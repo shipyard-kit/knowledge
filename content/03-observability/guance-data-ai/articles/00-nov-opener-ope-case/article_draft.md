@@ -3,6 +3,7 @@ title: 线上出问题，让编程 Agent 直接查，还是让观测 Agent 先�
 series: 独立开发观察者计划 · 2026-11 开篇补充案例（OPE）
 status: draft
 fact_checked: 2026-10-28（观测云官方文档）
+draft: true
 ---
 
 # 线上出问题，让编程 Agent 直接查，还是让观测 Agent 先巡检？

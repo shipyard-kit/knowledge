@@ -1,5 +1,5 @@
 ---
-title: "No More Multi-Account Switching: Building Your Personal All-in-One AI Aggregator Gateway (Part 1) — Technology Selection: Kong vs APISIX"
+title: "AI Aggregator Gateway (1/5) · Selection: Kong vs APISIX"
 description: An in-depth evaluation of architectural trade-offs for personal and small-team AI aggregator gateways. Comparing Kong vs APISIX Standalone across GitOps workflows, control plane dependencies, AI proxy plugin ecosystems, and operational overhead.
 slug: ai-aggregator-gateway-01-selection
 lang: en

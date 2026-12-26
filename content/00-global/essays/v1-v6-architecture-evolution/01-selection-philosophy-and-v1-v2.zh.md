@@ -1,5 +1,5 @@
 ---
-title: 一路从 V1 狂奔到 V6：AI时代下部署架构的六次演进迭代和实战探索复盘笔记-01：选型哲学与荒蛮起步——V1/V2 从手工作坊到容器化自愈
+title: V1→V6 部署架构演进复盘（1/7）· 技术选型哲学与 V1/V2 起步
 description: 实战经验派的第一心法、2C4G 极端预算约束、V1 Docker 单体与 V2 进程守护架构演进。
 slug: v1-v6-01-selection-philosophy-and-v1-v2
 lang: zh

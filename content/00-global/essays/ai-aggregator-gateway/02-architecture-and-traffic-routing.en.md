@@ -1,5 +1,5 @@
 ---
-title: "No More Multi-Account Switching: Building Your Personal All-in-One AI Aggregator Gateway (Part 2) — Architecture: Dual-Layer Routing & Traffic Hub"
+title: "AI Aggregator Gateway (2/5) · Architecture & Dual-Layer Routing"
 description: A comprehensive architectural breakdown of the AI Aggregator Gateway. Covering dual-layer network topology, unified protocol path routing, single-token client decoupling, and OpenResty Real-IP zero-trust boundaries.
 slug: ai-aggregator-gateway-02-architecture
 lang: en

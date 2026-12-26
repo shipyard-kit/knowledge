@@ -1,5 +1,5 @@
 ---
-title: 一路从 V1 狂奔到 V6：AI时代下部署架构的六次演进迭代和实战探索复盘笔记-04：生产终局——V6 四大核心支柱与轻量三权分立
+title: V1→V6 部署架构演进复盘（4/7）· V6 四大支柱与轻量三权分立
 description: V6 物理重构、轻量三权分立、100GB 独立云盘挂载 /data、FluxCD GitOps 与外部观测云 SaaS 架构。
 slug: v1-v6-04-v6-production-finality-four-pillars
 lang: zh

@@ -1,36 +1,15 @@
 ---
-title: Cloud-Neutral Toolkit Docs
-description: English entry for docs.svc.plus, organized by onboarding, foundations, integrations, and reference.
+title: XWorkTech Documentation
+description: Technical documentation, architecture guides, and operational handbooks for XWorkmate, XConnect, XConnect Zero, and Open Platform.
 ---
 
-# Cloud-Neutral Toolkit Docs
+# XWorkTech Documentation
 
-This is the English home page for **`docs.svc.plus`**.
+Welcome to the official **XWorkTech (XWork Technologies LLC)** documentation center.
 
-The documentation is now grouped around four navigation lanes:
+Our documentation is organized around **three core products and one open-source solution suite**:
 
-- **Get started**: entry pages for new readers
-- **Foundations**: architecture and operating model
-- **Integrations**: service and repository connections
-- **Reference**: schemas, coverage, and legacy maps
-
-## Recommended path
-
-1. [Welcome](/docs/get-started/overview)
-2. [Quickstart](/docs/get-started/quickstart)
-3. [Information architecture](/docs/core-concepts/information-architecture)
-4. [Integrations overview](/docs/integrations/overview)
-5. [Reference overview](/docs/reference/overview)
-
-## Existing canonical bilingual pages
-
-- [Architecture](architecture.md)
-- [Design](design.md)
-- [Deployment](deployment.md)
-- [User guide](user-guide.md)
-- [Developer guide](developer-guide.md)
-- [Vibe coding reference](vibe-coding-reference.md)
-
-## Platform engineering white paper
-
-- [Multi-Cloud Platform Engineering Technical White Paper](../reference/multi-cloud-platform-engineering-whitepaper.en.md)
+- **XWorkmate** — Open AI collaborative workspace connecting models, agents, tools, and project context.
+- **XConnect** — Cross-platform open-source AI acceleration client with route selection and real-time network diagnostics.
+- **XConnect Zero** — Self-hosted zero-trust private overlay network powered by a single-binary client and Linux relay.
+- **Open Platform** — Self-hosted multi-cloud governance and deployment suite integrating IaC, GitOps, Vault, and observability.

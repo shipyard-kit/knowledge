@@ -1,6 +1,6 @@
 ---
 title: 欢迎页
-description: 从这里开始理解 Cloud-Neutral Toolkit 的 docs.svc.plus 文档入口与组织方式。
+description: 从这里开始了解 XWorkTech 三个核心产品（XWorkmate、XConnect、XConnect Zero）与 Open Platform 开源方案的文档入口与组织方式。
 slug: overview
 lang: zh
 tags:

@@ -1,6 +1,6 @@
 ---
 title: 参考资料总索引与 PDF 合订编排 / Reference index and PDF compilation plan
-description:多云白皮书、总体架构、容灾、四仓契约、共用规范、数据库安全操作、三档权限、CMDB、AI Workspace、10 大核心服务 OrbStack 验证与性能调优规范及验收归档来源索引。
+description: 多云白皮书、总体架构、容灾、四仓契约、共用规范、数据库安全操作、三档权限、CMDB、AI Workspace、10 大核心服务 OrbStack 验证与性能调优规范及验收归档来源索引。
 slug: index
 lang: zh
 tags:

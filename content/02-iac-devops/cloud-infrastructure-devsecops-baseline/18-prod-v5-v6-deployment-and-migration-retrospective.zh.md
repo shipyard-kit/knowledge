@@ -1,3 +1,10 @@
+---
+title: "PROD V5 → V6：部署架构演进、核心控制面迁移与故障复盘"
+description: "系统复盘 Open Platform 生产控制面从 V5 单机 K3s 迁移至 V6 独立云盘与 FluxCD GitOps 架构的全过程，涵盖拓扑对照、数据迁移与核心工程经验。"
+date: 2026-11-03
+lang: zh
+---
+
 # PROD V5 → V6：部署架构演进、核心控制面迁移与故障复盘
 
 > 记录日期：2026-11-03，Asia/Shanghai。

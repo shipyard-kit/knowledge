@@ -1,5 +1,5 @@
 ---
-title: 一路从 V1 狂奔到 V6：AI时代下部署架构的六次演进迭代和实战探索复盘笔记-02：跨机容灾与品牌接流——V3/V4 异机恢复演练与双链路 OTel 防线
+title: V1→V6 部署架构演进复盘（2/7）· 跨机容灾与 V3/V4 演进
 description: 业务膨胀下的跨主机容灾演练、Vector 流量阻断排雷、品牌域名接流与双链路 OTel 方案。
 slug: v1-v6-02-cross-host-dr-and-v3-v4
 lang: zh

@@ -1,5 +1,5 @@
 ---
-title: "No More Multi-Account Switching: Building Your Personal All-in-One AI Aggregator Gateway (Part 5) — Operations: Real Inference Pitfalls & Home-Lab Maintenance"
+title: "AI Aggregator Gateway (5/5) · Inference Troubleshooting & Ops"
 description: Navigating the operational trenches of AI Aggregator Gateways. Diagnosing real-world 504 timeouts, 403 provider rejections, and abnormal connection resets, paired with automated verification scripts and maintenance runbooks.
 slug: ai-aggregator-gateway-05-troubleshooting
 lang: en

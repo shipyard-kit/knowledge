@@ -1,5 +1,5 @@
 ---
-title: 一路从 V1 狂奔到 V6：AI时代下部署架构的六次演进迭代和实战探索复盘笔记-06：72 小时拆弹实录——新集群落地 9 场排障暗战与根因复盘
+title: V1→V6 部署架构演进复盘（6/7）· 冷启动 72 小时 9 场排障复盘
 description: 冷启动 72 小时极限攻坚、DevSecOps 八步复盘法、9 场典型生产排障战斗全景剖析。
 slug: v1-v6-06-72h-nine-battles-postmortem
 lang: zh

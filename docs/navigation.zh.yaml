@@ -1,5 +1,5 @@
-title: Cloud-Neutral Toolkit 文档
-description: docs.svc.plus 的公开导航结构
+title: XWorkTech 文档
+description: 覆盖 XWorkmate、XConnect、XConnect Zero 与 Open Platform 的技术文档与工程指南
 sections:
   - title: 开始使用
     items:
@@ -21,25 +21,63 @@ sections:
         href: /docs/core-concepts/bilingual-support
       - title: 发布流程
         href: /docs/core-concepts/publishing-workflow
-  - title: 集成关系
+  - title: 产品与服务
     items:
-      - title: 总览
+      - title: 集成总览
         href: /docs/integrations/overview
-      - title: docs.svc.plus
-        href: /docs/integrations/docs-svc-plus
-      - title: 同步链路
-        href: /docs/integrations/sync-pipeline
-      - title: Console 服务文档
+      - title: Console 控制台服务
         href: /docs/01-console/overview
-      - title: Accounts 服务文档
-        href: /docs/02-accounts/SMTP_GMAIL_SETUP
-      - title: RAG Server 文档
+      - title: Accounts 账号与身份服务
+        href: /docs/02-accounts/overview
+      - title: RAG Server 后端服务
         href: /docs/03-rag-server/overview
-      - title: PostgreSQL 文档
+      - title: PostgreSQL 数据库服务
         href: /docs/04-postgresql/overview
+      - title: 同步链路说明
+        href: /docs/integrations/sync-pipeline
+  - title: 架构与设计
+    items:
+      - title: "AI Workspace 顶层架构：系列导读与目录"
+        href: /docs/design/ai-workspace-architecture-vision
+      - title: "第 1 篇：愿景与四个组织的长期边界"
+        href: /docs/design/ai-workspace-architecture-vision/01-vision-and-org-boundaries
+      - title: "第 2 篇：总体架构与 Workspace Specification 声明式契约"
+        href: /docs/design/ai-workspace-architecture-vision/02-architecture-and-workspace-spec
+      - title: "第 3 篇：两级 Lego 模型、三种消费方式与三阶段产品演进"
+        href: /docs/design/ai-workspace-architecture-vision/03-lego-model-and-product-evolution
+      - title: "第 4 篇：Services 层、Lab 生命周期、XConnect 与 Infra"
+        href: /docs/design/ai-workspace-architecture-vision/04-services-lab-xconnect-infra
+      - title: "第 5 篇：架构治理、Roadmap 与 North Star"
+        href: /docs/design/ai-workspace-architecture-vision/05-governance-roadmap-north-star
+      - title: Console 与内容服务架构规范
+        href: /docs/design/console-docs-content-architecture
+      - title: 平台操作中心与 Daily Snapshot 架构
+        href: /docs/design/platform-operations-daily-snapshot
+  - title: AI 协作指南
+    items:
+      - title: 专栏总览与目录
+        href: /docs/ai-collaboration-guide/overview
+      - title: 完整全渠道指南
+        href: /docs/ai-collaboration-guide/ai-collaboration-full-guide
+      - title: 第 1 篇：认知重构篇
+        href: /docs/ai-collaboration-guide/01-cognitive-shift
+      - title: 第 2 篇：执行双核篇
+        href: /docs/ai-collaboration-guide/02-dual-execution-engines
+      - title: 第 3 篇：工程中枢篇
+        href: /docs/ai-collaboration-guide/03-engineering-backbone-and-judge
+      - title: 第 4 篇：事实与壁垒篇
+        href: /docs/ai-collaboration-guide/04-research-grounding-and-specialist
+      - title: 第 5 篇：闭环与未来篇
+        href: /docs/ai-collaboration-guide/05-closed-loop-and-model-routing
+  - title: 性能与验收
+    items:
+      - title: 边缘反向代理演进与低延迟流式传输性能优化
+        href: /docs/performance-optimization/edge-reverse-proxy-performance-and-architecture-evolution-20261116
+      - title: 2026-12-26 XWorkTech 全链路 k6 压测报告
+        href: /docs/performance-optimization/2026-12-26-xworktech-svcplus-k6-loadtest-report
   - title: 参考资料
     items:
-      - title: 总览
+      - title: 参考资料总览
         href: /docs/reference/overview
       - title: 云中立 SaaS 平台架构与演进白皮书
         href: /docs/reference/cloud-neutral-saas-architecture-whitepaper
@@ -59,33 +97,7 @@ sections:
         href: /docs/reference/coverage-matrix
       - title: 历史文档映射
         href: /docs/reference/legacy-docs
-  - title: AI 协作指南
+  - title: 公司与合规
     items:
-      - title: 专栏总览与目录
-        href: /docs/ai-collaboration-guide/overview
-      - title: 完整全渠道指南
-        href: /docs/ai-collaboration-guide/ai-collaboration-full-guide
-      - title: 第 1 篇：认知重构篇
-        href: /docs/ai-collaboration-guide/01-cognitive-shift
-      - title: 第 2 篇：执行双核篇
-        href: /docs/ai-collaboration-guide/02-dual-execution-engines
-      - title: 第 3 篇：工程中枢篇
-        href: /docs/ai-collaboration-guide/03-engineering-backbone-and-judge
-      - title: 第 4 篇：事实与壁垒篇
-        href: /docs/ai-collaboration-guide/04-research-grounding-and-specialist
-      - title: 第 5 篇：闭环与未来篇
-        href: /docs/ai-collaboration-guide/05-closed-loop-and-model-routing
-  - title: AI Workspace 顶层架构与远景
-    items:
-      - title: "系列导读与目录"
-        href: /docs/design/ai-workspace-architecture-vision
-      - title: "第 1 篇：愿景与四个组织的长期边界"
-        href: /docs/design/ai-workspace-architecture-vision/01-vision-and-org-boundaries
-      - title: "第 2 篇：总体架构与 Workspace Specification 声明式契约"
-        href: /docs/design/ai-workspace-architecture-vision/02-architecture-and-workspace-spec
-      - title: "第 3 篇：两级 Lego 模型、三种消费方式与三阶段产品演进"
-        href: /docs/design/ai-workspace-architecture-vision/03-lego-model-and-product-evolution
-      - title: "第 4 篇：Services 层、Lab 生命周期、XConnect 与 Infra"
-        href: /docs/design/ai-workspace-architecture-vision/04-services-lab-xconnect-infra
-      - title: "第 5 篇：架构治理、Roadmap 与 North Star（附术语速查）"
-        href: /docs/design/ai-workspace-architecture-vision/05-governance-roadmap-north-star
+      - title: XWork Technologies LLC 公司主页、产品矩阵与合规审核规范
+        href: /docs/website/company-homepage-and-product-verification-specification

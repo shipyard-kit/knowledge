@@ -2,84 +2,132 @@
   "schemaVersion": 1,
   "source": {
     "repository": "shipyard-kit/ebooks",
-    "commit": "922b8f22f19a140aa19eb5742ed70a6ee125123c",
-    "release": "v2026.11.03"
+    "commit": "c530ce4659e3674151c1367941652865621b4a12",
+    "release": "v2026.12.27"
   },
   "release": {
-    "version": "v2026.11.03"
+    "version": "v2026.12.27"
   },
   "books": [
     {
-      "slug": "agent-skills-spec",
-      "title": "XWorkspace Agent Skills 工程规范 · 开放方案",
-      "version": "v0.2",
-      "readme": "https://github.com/shipyard-kit/ebooks/blob/922b8f22f19a140aa19eb5742ed70a6ee125123c/books/agent-skills-spec/README.md",
-      "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.11.03/agent-skills-spec-v0.2.zip",
-      "sha256": "4455d9cb0da51a068faacc4746292ffd870e79dc1913c833c994d1d21ff37119"
+      "slug": "it-history",
+      "title": "图解 IT 简史",
+      "version": "v4.9.1",
+      "readme": "https://github.com/shipyard-kit/ebooks/blob/c530ce4659e3674151c1367941652865621b4a12/books/it-history/README.md",
+      "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/it-history-v4.9.1.zip",
+      "sha256": "187aa7442774bdb8d8973df35f22f5a9d0c84fb826c1ba5e7407820d272dd042"
     },
     {
-      "slug": "ai-native",
-      "title": "AI-Native 超级个体 · 新时代游戏",
-      "version": "v0.9.6",
-      "readme": "https://github.com/shipyard-kit/ebooks/blob/922b8f22f19a140aa19eb5742ed70a6ee125123c/books/ai-native/README.md",
-      "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.11.03/ai-native-v0.9.6.zip",
-      "sha256": "869dbdc7750d854624e4fb7df451cb351f21037ede89020b66f085d5bab9f746"
-    },
-    {
-      "slug": "ai-tools-overseas",
-      "title": "AI 工具出海通关 · 注册与订阅全流程",
-      "version": "v0.2.5",
-      "readme": "https://github.com/shipyard-kit/ebooks/blob/922b8f22f19a140aa19eb5742ed70a6ee125123c/books/ai-tools-overseas/README.md",
-      "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.11.03/ai-tools-overseas-v0.2.5.zip",
-      "sha256": "c4b2dee552206e30eb34c001bc2c7896356abc761e16ef594890cb074b33db38"
-    },
-    {
-      "slug": "chuhai-first-step",
-      "title": "出海第一步 · 一人公司合规全流程",
-      "version": "v1.2",
-      "readme": "https://github.com/shipyard-kit/ebooks/blob/922b8f22f19a140aa19eb5742ed70a6ee125123c/books/chuhai-first-step/README.md",
-      "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.11.03/chuhai-first-step-v1.2.zip",
-      "sha256": "0f5bf086360c8d8dddd2b81c73702f86fd3df226d91352845d30433aab908f35"
-    },
-    {
-      "slug": "cny-overseas-card-routes",
-      "title": "人民币 ⇄ 海外卡 · 三条路线攻略",
-      "version": "v1.1",
-      "readme": "https://github.com/shipyard-kit/ebooks/blob/922b8f22f19a140aa19eb5742ed70a6ee125123c/books/cny-overseas-card-routes/README.md",
-      "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.11.03/cny-overseas-card-routes-v1.1.zip",
-      "sha256": "59c3b435c3b1ebc4a731048e22e26548e267616954a3cab6df07e41c83ac0d5c"
+      "slug": "platform-engineering",
+      "title": "图解平台工程 · 云中立实践",
+      "version": "v0.9.20",
+      "readme": "https://github.com/shipyard-kit/ebooks/blob/c530ce4659e3674151c1367941652865621b4a12/books/platform-engineering/README.md",
+      "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/platform-engineering-v0.9.20.zip",
+      "sha256": "3a7ec2efbdf35bfcc9888f4bb783433866ac010acdbf1ee1aecdc71f1929145a"
     },
     {
       "slug": "data-infra",
       "title": "趣谈数据基础设施 · AI 时代",
       "version": "v5.1",
-      "readme": "https://github.com/shipyard-kit/ebooks/blob/922b8f22f19a140aa19eb5742ed70a6ee125123c/books/data-infra/README.md",
-      "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.11.03/data-infra-v5.1.zip",
-      "sha256": "be6fb2430bb3ff064a5ff56feaf55f0573337f3198af50e0f5a49a1efc5eaa48"
+      "readme": "https://github.com/shipyard-kit/ebooks/blob/c530ce4659e3674151c1367941652865621b4a12/books/data-infra/README.md",
+      "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/data-infra-v5.1.zip",
+      "sha256": "36f81068cb7aea616a96f8020ef18375cf53520c8da2ad6fdc3559d35006c219"
+    },
+    {
+      "slug": "chuhai-first-step",
+      "title": "出海第一步 · 一人公司合规全流程",
+      "version": "v1.3",
+      "readme": "https://github.com/shipyard-kit/ebooks/blob/c530ce4659e3674151c1367941652865621b4a12/books/chuhai-first-step/README.md",
+      "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/chuhai-first-step-v1.3.zip",
+      "sha256": "4689c825678e199067f27df8b85b05d3f56719debf1f3b295aba290be23c4a8e"
+    },
+    {
+      "slug": "ai-tools-overseas",
+      "title": "AI 工具出海通关 · 注册与订阅全流程",
+      "version": "v0.2.7",
+      "readme": "https://github.com/shipyard-kit/ebooks/blob/c530ce4659e3674151c1367941652865621b4a12/books/ai-tools-overseas/README.md",
+      "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/ai-tools-overseas-v0.2.7.zip",
+      "sha256": "095c97cd6583567ebe74972166d7a826bbd0ee81fcfa111998aff21d5fce7263"
+    },
+    {
+      "slug": "ai-native",
+      "title": "AI-Native 超级个体 · 新时代游戏",
+      "version": "v0.9.6",
+      "readme": "https://github.com/shipyard-kit/ebooks/blob/c530ce4659e3674151c1367941652865621b4a12/books/ai-native/README.md",
+      "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/ai-native-v0.9.6.zip",
+      "sha256": "4653837b48a7f7e80669b29379da70501ff8cff8b6566a683ee7524cedd82ca8"
+    },
+    {
+      "slug": "agent-skills-spec",
+      "title": "XWorkspace Agent Skills 工程规范 · 开放方案",
+      "version": "v0.3",
+      "readme": "https://github.com/shipyard-kit/ebooks/blob/c530ce4659e3674151c1367941652865621b4a12/books/agent-skills-spec/README.md",
+      "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/agent-skills-spec-v0.3.zip",
+      "sha256": "e5506265a98239f0aa0996aaa3dc9d805473b8be310e08eb503fc7afbbd20935"
+    },
+    {
+      "slug": "cny-overseas-card-routes",
+      "title": "人民币 ⇄ 海外卡 · 三条路线攻略",
+      "version": "v1.2",
+      "readme": "https://github.com/shipyard-kit/ebooks/blob/c530ce4659e3674151c1367941652865621b4a12/books/cny-overseas-card-routes/README.md",
+      "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/cny-overseas-card-routes-v1.2.zip",
+      "sha256": "2be2e4569d0af48be695475def436608dc3e5adf0251c910b5bb952a331625ee"
     },
     {
       "slug": "indie-observer",
       "title": "独立开发观察者计划：AI × 可观测 SaaS 首季",
       "version": "v0.1-r5",
-      "readme": "https://github.com/shipyard-kit/ebooks/blob/922b8f22f19a140aa19eb5742ed70a6ee125123c/books/indie-observer/README.md",
-      "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.11.03/indie-observer-v0.1-r5.zip",
-      "sha256": "dca5617149d35a1619d245267ac1f5d1c28cb22d303be92f2d2fb00cfa619c64"
+      "readme": "https://github.com/shipyard-kit/ebooks/blob/c530ce4659e3674151c1367941652865621b4a12/books/indie-observer/README.md",
+      "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/indie-observer-v0.1-r5.zip",
+      "sha256": "8348e3a4864351217a0381b7b0b8d7186710181ba71217b8c21ab3dc197e2ac4"
     },
     {
-      "slug": "it-history",
-      "title": "图解 IT 简史",
-      "version": "v4.9.1",
-      "readme": "https://github.com/shipyard-kit/ebooks/blob/922b8f22f19a140aa19eb5742ed70a6ee125123c/books/it-history/README.md",
-      "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.11.03/it-history-v4.9.1.zip",
-      "sha256": "0186da1ca12ead5f8b88627a005cb261461afe2ccad4a7e503a5af9f9b8679ba"
+      "slug": "design-patterns-ai",
+      "title": "图解经典设计模式 · 遇到 AI 时代",
+      "version": "v0.1",
+      "readme": "https://github.com/shipyard-kit/ebooks/blob/c530ce4659e3674151c1367941652865621b4a12/books/design-patterns-ai/README.md",
+      "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/design-patterns-ai-v0.1.zip",
+      "sha256": "abf92b209f1a76ef509ea759f90bfb05e1bfcc0c6988627413d548e55c6a4fdf"
     },
     {
-      "slug": "platform-engineering",
-      "title": "图解平台工程 · 云中立实践",
-      "version": "v0.9.18",
-      "readme": "https://github.com/shipyard-kit/ebooks/blob/922b8f22f19a140aa19eb5742ed70a6ee125123c/books/platform-engineering/README.md",
-      "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.11.03/platform-engineering-v0.9.18.zip",
-      "sha256": "8b925fa35d0a1946ddf1764160a08a378df5ac969a2336db30d89c330f612582"
+      "slug": "cloud-neutral-saas",
+      "title": "云中立 SaaS 平台架构与演进 · 图文解决方案",
+      "version": "v2026.12.25",
+      "readme": "https://github.com/shipyard-kit/ebooks/blob/c530ce4659e3674151c1367941652865621b4a12/books/cloud-neutral-saas/README.md",
+      "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/cloud-neutral-saas-v2026.12.25.zip",
+      "sha256": "9dc43f952459e27e05da536f2ab7c3b70eeeeb9f4bc2998c1a25d9d6127743de"
+    },
+    {
+      "slug": "devops-solutions",
+      "title": "DevOps 解决方案系列（IaC + GitOps 合集）",
+      "version": "v1.1",
+      "readme": "https://github.com/shipyard-kit/ebooks/blob/c530ce4659e3674151c1367941652865621b4a12/books/devops-solutions/README.md",
+      "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/devops-solutions-v1.1.zip",
+      "sha256": "e1d1379aeef41c3cfc10e9448d58de533919b7c9f8c19fa1013365e6e24893cd"
+    },
+    {
+      "slug": "illustrated-ai-agent-principles",
+      "title": "图解 AI Agent 原理系列",
+      "version": "v0.1.4",
+      "readme": "https://github.com/shipyard-kit/ebooks/blob/c530ce4659e3674151c1367941652865621b4a12/books/illustrated-ai-agent-principles/README.md",
+      "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/illustrated-ai-agent-principles-v0.1.4.zip",
+      "sha256": "6472e137948a41896bfef24566da992644e68863bad7ff384237183301326e39"
+    },
+    {
+      "slug": "agent-teams-9grid",
+      "title": "别再折腾 AI 工作台 · 9 宫格 AI 流水线合集",
+      "version": "v2026.12.25",
+      "readme": "https://github.com/shipyard-kit/ebooks/blob/c530ce4659e3674151c1367941652865621b4a12/books/agent-teams-9grid/README.md",
+      "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/agent-teams-9grid-v2026.12.25.zip",
+      "sha256": "de3f562ef4680e625df302948890bd3357930915c99d84142af5e38afebf26e4"
+    },
+    {
+      "slug": "google-2026-70-tips",
+      "title": "Google 2026 年 70 条实用 AI 技巧与提示词",
+      "version": "v2026.12.25",
+      "readme": "https://github.com/shipyard-kit/ebooks/blob/c530ce4659e3674151c1367941652865621b4a12/books/google-2026-70-tips/README.md",
+      "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/google-2026-70-tips-v2026.12.25.zip",
+      "sha256": "f3a23791a3745006b4711d5e6b83ac36e887aff469890fd4a208e318abeadbb9"
     }
   ]
 }

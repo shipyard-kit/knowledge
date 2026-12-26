@@ -1,5 +1,5 @@
 ---
-title: "No More Multi-Account Switching: Building Your Personal All-in-One AI Aggregator Gateway (Part 3) — Credentials: CPA Account Matrix & Vault Injection"
+title: "AI Aggregator Gateway (3/5) · Account Matrix & Vault Injection"
 description: A practical deep dive into CLIProxyAPI single-account physical isolation matrices, strict 0700 OAuth credential security boundaries, interactive CLI login workflows with SSH tunnels, and dynamic tmpfs injection from HashiCorp Vault.
 slug: ai-aggregator-gateway-03-credentials
 lang: en
