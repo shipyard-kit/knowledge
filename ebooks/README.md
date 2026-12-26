@@ -1,17 +1,11 @@
-# XWorkTech E-books Catalog
+# XWorkTech 开源电子书
 
-This directory is the GitOps source for the public `/ebooks/` static page built and published by `shipyard-kit/content-service`.
+本栏目收录 **XWorkTech（XWork Technologies LLC）** 围绕**三个核心产品与一套开源解决方案**持续沉淀的 15 本开源电子书、架构白皮书与工程实战手册，全部支持在线章节阅读与 SHA-256 校验的离线 PDF 打包下载。
 
-## Files
+- **AI 工作空间与智能体实践（XWorkmate）**：涵盖 Agent Skills 工程规范、AI Agent 原理解析、9 宫格多智能体流水线与 AI-Native 超级个体方法论。
+- **平台工程与云中立基础设施（Open Platform · XConnect · XConnect Zero）**：涵盖图解 IT 简史、图解平台工程、数据基础设施、云中立 SaaS 架构、DevOps IaC/GitOps 解决方案与 AI 可观测 SaaS 实战。
+- **独立开发与出海实战**：涵盖一人公司合规全流程、AI 工具注册与订阅通关、跨境支付路线与高效 AI 工作流技巧。
 
-- `catalog.json`: Canonical release manifest copied from `shipyard-kit/ebooks` releases (schemaVersion, source repository/commit/release, release version, and book entries with `slug`, `title`, `version`, `readme`, `download`, and `sha256`).
-- `README.md` (or optional `index.md`): Optional Markdown introduction rendered above the catalog grid on `/ebooks/`.
+## 许可说明
 
-## Publishing
-
-Pushing changes under `content/**`, `docs/**`, or `ebooks/**` on `main` triggers `.github/workflows/publish-content-release.yml`, which emits a GitHub `repository_dispatch` event (`content-updated`) to `shipyard-kit/content-service` to rebuild and deploy the Cloudflare Pages bundle (`xworktech-content-pages`) and Worker (`content-service-edge`).
-
-## License / 许可
-
-- 主协议：[Apache-2.0](../LICENSE)
-- 附加协议：[NO CLAUDE License (`MITNC-1.0`)](../LICENSE-MITNC-1.0)（来源：<https://github.com/the-shop/mitnc>，仅适用于 Shipyard 原创内容与修改，明确保留对 Anthropic / Claude 相关主体及爬虫/训练/评测/蒸馏管道的全部权利）。
+- 电子书正文采用 **CC BY-SA 4.0** 许可（署名：Haitao Pan / XWork Technologies LLC），构建脚本采用 **MIT** 许可；原创内容附加 **NO CLAUDE License (`MITNC-1.0`)**。

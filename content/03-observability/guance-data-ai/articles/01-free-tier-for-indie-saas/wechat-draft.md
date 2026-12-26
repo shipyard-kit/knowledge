@@ -2,6 +2,7 @@
 title: 我的个人 SaaS 已经够便宜了，还能用什么补上监控？
 status: draft-evidence-pending
 article_no: 01
+draft: true
 ---
 
 # 我的个人 SaaS 已经够便宜了，还能用什么补上监控？

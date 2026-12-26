@@ -1,6 +1,6 @@
 ---
 title: Welcome
-description: Start here to understand how the Cloud-Neutral Toolkit docs are organized for docs.svc.plus.
+description: Start here to explore documentation for XWorkmate, XConnect, XConnect Zero, and Open Platform.
 slug: overview
 lang: en
 tags:

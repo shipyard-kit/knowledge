@@ -1,3 +1,7 @@
+---
+draft: true
+---
+
 # 我的个人 SaaS 已经够便宜了，还能用什么补上监控？
 
 ## Cloudflare + Cloud Run + Supabase 栈下的可观测 SaaS 选型与代码化接入

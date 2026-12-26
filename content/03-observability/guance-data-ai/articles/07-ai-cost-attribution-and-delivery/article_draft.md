@@ -1,3 +1,7 @@
+---
+draft: true
+---
+
 # Token 花掉以后，怎样知道它有没有换来交付？
 
 ## 从 API 消耗到 Git Commit：AI Coding 成本归因、产出对账与 AgentMeter 实践

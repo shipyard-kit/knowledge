@@ -1,3 +1,7 @@
+---
+draft: true
+---
+
 # AI 帮我搬 Grafana 面板：先让数字对上，再决定切换
 
 ## 从自建 VictoriaMetrics 到可观测 SaaS：语义对账、双写并跑与 15 分钟回退

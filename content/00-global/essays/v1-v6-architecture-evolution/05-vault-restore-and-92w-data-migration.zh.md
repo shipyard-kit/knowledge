@@ -1,5 +1,5 @@
 ---
-title: 一路从 V1 狂奔到 V6：AI时代下部署架构的六次演进迭代和实战探索复盘笔记-05：无缝换心手术——Vault 流式恢复与 92 万级账本原子晋级
+title: V1→V6 部署架构演进复盘（5/7）· Vault 流式恢复与 92 万级账本迁移
 description: 零秘密外泄、Vault Raft 状态全量内存流替换、PostgreSQL 42 表 370 用户与 921,430 笔账本单向迁移实战。
 slug: v1-v6-05-vault-restore-and-92w-data-migration
 lang: zh

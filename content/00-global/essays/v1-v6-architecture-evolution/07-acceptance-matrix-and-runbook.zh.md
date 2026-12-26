@@ -1,5 +1,5 @@
 ---
-title: 一路从 V1 狂奔到 V6：AI时代下部署架构的六次演进迭代和实战探索复盘笔记-07：客观存证大盘、SRE 七大生存铁律与代际迁移 7 阶段标准 Runbook
+title: V1→V6 部署架构演进复盘（7/7）· 验收大盘、SRE 铁律与迁移 Runbook
 description: 客观存证验收大盘、用户现场确认凭证、SRE 七大生存铁律与标准化 7 阶段代际迁移 Runbook。
 slug: v1-v6-07-acceptance-matrix-and-runbook
 lang: zh
