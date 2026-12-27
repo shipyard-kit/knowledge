@@ -1,4 +1,10 @@
 ---
+apple:
+  overview: "免费导入自建配置，或登录同步托管节点。iOS 支持 Apple 应用内订阅。"
+  accountData: "账号与订阅：登录时，我们通过账号标识、邮箱及设备授权信息验证访问权限。自营节点使用连接日志维护服务，并按账号汇总流量以计算剩余额度。通过 Apple 购买时，我们使用账号标识和 Apple 签名交易验证、开通及恢复订阅。"
+  vpnData: "我们不出售 VPN 用户数据，不将其用于广告、用户画像或其他与服务无关的目的，也不向第三方披露 VPN 流量或连接日志。下节所述的一般服务商安排不适用于 VPN 流量和连接日志。连接时，所选服务器负责转发流量，DNS 解析器处理查询，连通性检测会访问外部站点。"
+  subscriptions: "在 iPhone 或 iPad 上，打开 XConnect 的「连接器」，登录默认工作区后通过 Apple 购买月订阅。订阅按月自动续费，价格以确认页为准。请在当前周期结束前至少 24 小时在 Apple 账户中取消续费。恢复购买需使用原 Apple 账户和原 XConnect 账号。删除 XConnect 账号不会取消 Apple 订阅。"
+  updated: "最后更新：2026年12月27日"
 navigation:
   label: "XConnect 导航"
   links:
@@ -12,7 +18,7 @@ hero:
   badge: "OPEN SOURCE · AI ACCELERATION"
   title: "XConnect"
   headline: ["AI 加速，", "三步开始。"]
-  subtitle: "开源、全平台，连接状态实时可见。"
+  subtitle: "免费导入自建配置，无需登录。也可登录同步托管节点。"
   description: "开源 AI 加速客户端，支持 Android、iOS、macOS、Windows 和 Linux。"
   cta:
     label: "注册并开始"
@@ -29,8 +35,8 @@ services:
   title: "面向日常 AI 与开发工具的网络连接"
   names: ["ChatGPT", "Gemini", "Grok AI"]
 wizard:
-  title: "注册。下载。登录。"
-  description: "注册、下载、登录，三步开始。连接状态实时可见。"
+  title: "使用托管节点"
+  description: "自建连接可直接导入配置。需要托管节点时，按以下三步同步。"
   steps:
     - step: 1
       title: "注册"
@@ -42,7 +48,7 @@ wizard:
       link: "/download?product=xconnect"
     - step: 3
       title: "登录"
-      description: "登录客户端，启动 AI 加速。"
+      description: "在「连接器」登录，选择节点后连接。"
       link: "/download?product=xconnect"
 diagnostics:
   eyebrow: "REAL-TIME DIAGNOSTICS"
@@ -63,7 +69,7 @@ guide:
   cta:
     label: "阅读使用攻略"
     href: "https://github.com/shipyard-kit/knowledge/blob/main/docs/get-started/overseas-ai-service-access-guide.zh.md"
-  note: "网络连接与第三方账号注册是独立环节。"
+  note: "iPhone 和 iPad 用户可在「连接器」中通过 Apple 订阅 Plus Go、Plus 或 Pro。价格和可用方案以 App Store 为准。"
   image: "/marketing/xconnect/ai-service-guide.png"
   imageAlt: "XConnect AI 加速使用攻略"
 source:
@@ -79,10 +85,10 @@ source:
   pricingCta:
     label: "查看价格"
     href: "/prices"
-  availability: "全平台安装包可在下载页获取，先注册账号再开始使用。"
+  availability: "自建连接免费，无需账号。使用托管节点时，请登录客户端同步配置。"
 sharing:
   title: "XConnect — 开源 AI 加速客户端"
-  description: "注册、下载、登录，三步开始。连接状态实时可见。"
+  description: "自建配置免费使用。iOS 用户可在应用内通过 Apple 订阅托管服务。"
   image: "/marketing/xconnect/ai-connectivity-hero.png"
 team:
   title: "团队专属定制"

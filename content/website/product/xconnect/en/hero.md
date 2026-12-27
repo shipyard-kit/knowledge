@@ -1,4 +1,10 @@
 ---
+apple:
+  overview: "Import your own configuration for free or sign in to sync hosted nodes. Apple in-app subscriptions are available on iOS."
+  accountData: "Accounts and subscriptions: We verify access using your account ID, email and device authorization details. We use connection logs to maintain hosted nodes and aggregate traffic by account to calculate remaining allowances. For Apple purchases, we use your account ID and Apple-signed transactions to verify, activate and restore subscriptions."
+  vpnData: "We do not sell VPN user data, use it for advertising, profiling or unrelated purposes, or disclose VPN traffic or connection logs to third parties. The general service-provider provisions below do not apply to VPN traffic or connection logs. Your selected server forwards traffic, DNS resolvers process queries and connectivity checks contact external sites."
+  subscriptions: "On iPhone or iPad, sign in to the default workspace in Connectors and subscribe through Apple. Plans renew monthly at the price shown at confirmation. Cancel renewal in your Apple Account at least 24 hours before the current period ends. Restore purchases with the original Apple and XConnect accounts. Deleting your XConnect account does not cancel an Apple subscription."
+  updated: "Last updated December 27, 2026"
 navigation:
   label: "XConnect navigation"
   links:
@@ -12,7 +18,7 @@ hero:
   badge: "OPEN SOURCE · AI ACCELERATION"
   title: "XConnect"
   headline: ["AI acceleration.", "Three steps to start."]
-  subtitle: "Open source. All platforms. Connection status at a glance."
+  subtitle: "Import your own configuration for free without signing in, or sign in to sync hosted nodes."
   description: "Open-source AI acceleration client for Android, iOS, macOS, Windows, and Linux."
   cta:
     label: "Sign up and start"
@@ -29,8 +35,8 @@ services:
   title: "Network connectivity for everyday AI and developer tools"
   names: ["ChatGPT", "Gemini", "Grok AI"]
 wizard:
-  title: "Sign up. Download. Sign in."
-  description: "Sign up, download, and sign in. Three steps to start. Connection status stays visible."
+  title: "Set up hosted nodes"
+  description: "Import your own configuration directly. For hosted nodes, follow these three steps."
   steps:
     - step: 1
       title: "Sign up"
@@ -42,7 +48,7 @@ wizard:
       link: "/download?product=xconnect"
     - step: 3
       title: "Sign in"
-      description: "Sign in to the app and start AI acceleration."
+      description: "Sign in under Connectors, choose a node and connect."
       link: "/download?product=xconnect"
 diagnostics:
   eyebrow: "REAL-TIME DIAGNOSTICS"
@@ -63,7 +69,7 @@ guide:
   cta:
     label: "Read the guide"
     href: "https://github.com/shipyard-kit/knowledge/blob/main/docs/get-started/overseas-ai-service-access-guide.zh.md"
-  note: "Network connectivity and third-party account registration are separate steps. The linked guide is in Chinese."
+  note: "On iPhone and iPad, subscribe to Plus Go, Plus or Pro through Apple in Connectors. Prices and available plans depend on your App Store storefront."
   image: "/marketing/xconnect/ai-service-guide.png"
   imageAlt: "XConnect AI acceleration guide"
 source:
@@ -79,10 +85,10 @@ source:
   pricingCta:
     label: "View pricing"
     href: "/prices"
-  availability: "All-platform installers are on the download page. Create an account first, then start."
+  availability: "Self-hosted connections are free without an account. Sign in to sync hosted nodes."
 sharing:
   title: "XConnect — Open-source AI acceleration client"
-  description: "Sign up, download, and sign in. Three steps to start. Connection status stays visible."
+  description: "Use your own configuration for free. On iOS, subscribe to hosted service through Apple in the app."
   image: "/marketing/xconnect/ai-connectivity-hero.png"
 team:
   title: "Dedicated team service"
