@@ -1,3 +1,13 @@
+---
+title: Shared / UAT / PROD 多云环境与发布链路规划
+description: 日期：2026-09-30。状态：规划与控制面契约；未执行资源变更或发布。
+entity: open-platform
+doc_type: reference
+lang: zh
+status: published
+slug: shared-uat-prod-multicloud-environment-delivery
+---
+
 # Shared / UAT / PROD 多云环境与发布链路规划
 
 日期：2026-09-30。状态：规划与控制面契约；未执行资源变更或发布。

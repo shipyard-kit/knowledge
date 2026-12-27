@@ -4,15 +4,17 @@ description: GCP、AWS、Linode、UCloud 与 Serverless 资源的动态采集、
 slug: multi-cloud-cmdb-postgresql-grafana-plan
 lang: zh
 date: 2026-10-08
-version: "0.1"
-status: implementation-plan
+version: '0.1'
+status: published
 category: reference
 tags:
-  - multi-cloud
-  - cmdb
-  - postgresql
-  - grafana
-  - serverless
+- multi-cloud
+- cmdb
+- postgresql
+- grafana
+- serverless
+entity: open-platform
+doc_type: reference
 ---
 
 # 多云与 Serverless 动态 CMDB：独立 PostgreSQL 与 Grafana 落地规划

@@ -1,3 +1,13 @@
+---
+title: 多云 FinOps 统一资源与成本盘点台账（v1）
+description: '---'
+entity: open-platform
+doc_type: reference
+lang: zh
+status: published
+slug: multi-cloud-finops-cost-inventory-v1
+---
+
 # 多云 FinOps 统一资源与成本盘点台账（v1）
 
 > [!NOTE]

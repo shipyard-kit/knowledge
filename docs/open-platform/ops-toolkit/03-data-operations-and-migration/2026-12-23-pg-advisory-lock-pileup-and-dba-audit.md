@@ -1,11 +1,12 @@
 ---
 title: 2026-12-23 PostgreSQL 咨询锁堆积导致账号服务 502/504 故障复盘与 DBA 审计
-description: 记录 public.expire_account_monthly_usage_reset 锁顺序缺陷引发的账号登录 502/504 复盘，以及基于 Supabase Postgres Best Practices (v1.1.1) 的 8 大类完整审计矩阵与 Batch 1–5 整改跟踪。
-entity: xconnect
+description: 记录 public.expire_account_monthly_usage_reset 锁顺序缺陷引发的账号登录 502/504 复盘，以及基于
+  Supabase Postgres Best Practices (v1.1.1) 的 8 大类完整审计矩阵与 Batch 1–5 整改跟踪。
+entity: open-platform
 doc_type: reference
 lang: zh
 slug: 2026-12-23-pg-advisory-lock-pileup-and-dba-audit
-status: active
+status: published
 updated: 2026-12-23
 date: 2026-12-23
 category: reference

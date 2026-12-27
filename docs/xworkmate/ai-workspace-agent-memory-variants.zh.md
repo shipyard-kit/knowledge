@@ -4,16 +4,18 @@ description: 方案 A 历史多运行时、方案 B DSH 插件过渡兼容、方
 slug: ai-workspace-agent-memory-variants
 lang: zh
 date: 2026-10-12
-version: "0.1-variants"
-status: review-draft
+version: 0.1-variants
+status: published
 tags:
-  - ai-workspace
-  - dsh
-  - opencode
-  - codex-cli
-  - architecture-variants
-  - migration
+- ai-workspace
+- dsh
+- opencode
+- codex-cli
+- architecture-variants
+- migration
 category: reference
+entity: xworkmate
+doc_type: reference
 ---
 
 # AI Workspace 三套架构版本图与迁移验收索引

@@ -4,17 +4,19 @@ description: 面向 AI Workspace、XWorkmate、Bridge、多执行器、可选 Ga
 slug: ai-workspace-agent-memory-whitepaper-plan
 lang: zh
 date: 2026-10-12
-version: "0.1-plan"
-status: review-draft
+version: 0.1-plan
+status: published
 tags:
-  - ai-workspace
-  - xworkmate
-  - agent-routing
-  - memory
-  - qmd
-  - postgresql
-  - gitops
+- ai-workspace
+- xworkmate
+- agent-routing
+- memory
+- qmd
+- postgresql
+- gitops
 category: reference
+entity: xworkmate
+doc_type: reference
 ---
 
 # AI Workspace、XWorkmate 多执行器与三级记忆技术白皮书规划

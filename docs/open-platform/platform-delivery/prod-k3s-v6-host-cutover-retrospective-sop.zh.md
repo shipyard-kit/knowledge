@@ -1,3 +1,13 @@
+---
+title: PROD-K3S-V6 生产节点平滑换机迁移复盘与标准化 SOP 操作手册
+description: '---'
+entity: open-platform
+doc_type: reference
+lang: zh
+status: published
+slug: prod-k3s-v6-host-cutover-retrospective-sop
+---
+
 # PROD-K3S-V6 生产节点平滑换机迁移复盘与标准化 SOP 操作手册
 
 > **文档版本**：v1.0.0 (Release)  

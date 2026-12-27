@@ -1,3 +1,13 @@
+---
+title: UAT Hybrid 多云资源复用与串行部署计划
+description: 状态：编排契约已实现，真实 apply/destroy、现有节点改规格、数据迁移和 DNS 切换仍需单独审批。
+entity: open-platform
+doc_type: reference
+lang: zh
+status: published
+slug: hybrid-uat-multicloud-resource-reuse
+---
+
 # UAT Hybrid 多云资源复用与串行部署计划
 
 > 2026-09-30：本文保留历史方案。最新目标已将 Shared 平台从 Hybrid 业务 matrix 拆离，禁止 Web SaaS 复用受保护 Vault 节点，并分别定义 UAT/PROD 生命周期。详见 [Shared / UAT / PROD 多云环境与发布链路规划](shared-uat-prod-multicloud-environment-delivery.md)；新目标尚待落实到 GitOps/代码，不表示已部署完成。

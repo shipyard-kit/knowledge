@@ -1,11 +1,13 @@
 ---
 title: 2026-12-23 PostgreSQL 17 Batch 5 架构演进 RFC（RLS 分权、numeric 迁移、分区与 PG18 升级）
-description: 针对 prod-k3s-v6 PostgreSQL 17.12 account 库的四个分阶段、可回滚架构演进 RFC：RLS 策略与非 Superuser 最小权限切换、double precision 到 numeric 扩展-收缩迁移、流水表按月 RANGE 分区与 90 天冷归档，以及 PostgreSQL 17.12 到 18.x 安全蓝绿升级方案。
-entity: xconnect
+description: 针对 prod-k3s-v6 PostgreSQL 17.12 account 库的四个分阶段、可回滚架构演进 RFC：RLS 策略与非
+  Superuser 最小权限切换、double precision 到 numeric 扩展-收缩迁移、流水表按月 RANGE 分区与 90 天冷归档，以及 PostgreSQL
+  17.12 到 18.x 安全蓝绿升级方案。
+entity: open-platform
 doc_type: architecture
 lang: zh
 slug: 2026-12-23-pg17-batch5-architecture-rfcs
-status: draft
+status: published
 updated: 2026-12-23
 date: 2026-12-23
 category: reference

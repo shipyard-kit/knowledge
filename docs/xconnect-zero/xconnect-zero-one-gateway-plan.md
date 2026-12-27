@@ -1,3 +1,14 @@
+---
+title: XConnect Zero / Gateway / One 首期闭环规划与实施记录
+description: 更新时间：2026-09-07 状态：首期代码与云端联调流水线已建立；真实 AWS Spot apply 当前被 live Vault JWT
+  role 白名单阻塞。
+entity: xconnect-zero
+doc_type: reference
+lang: zh
+status: published
+slug: xconnect-zero-one-gateway-plan
+---
+
 # XConnect Zero / Gateway / One 首期闭环规划与实施记录
 
 更新时间：2026-09-07  

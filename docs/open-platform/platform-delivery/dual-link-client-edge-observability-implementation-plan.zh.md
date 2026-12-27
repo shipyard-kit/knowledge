@@ -4,15 +4,17 @@ description: 固定客户端至代理出口和独立流量统计两条基准，�
 slug: dual-link-client-edge-observability-implementation-plan
 lang: zh
 date: 2026-10-23
-version: "1.0"
-status: implementation-plan-not-deployed
+version: '1.0'
+status: published
 category: reference
 tags:
-  - observability
-  - performance
-  - tcp
-  - otel
-  - xconnect
+- observability
+- performance
+- tcp
+- otel
+- xconnect
+entity: open-platform
+doc_type: reference
 ---
 
 # 双链路可观测性深化实施规划

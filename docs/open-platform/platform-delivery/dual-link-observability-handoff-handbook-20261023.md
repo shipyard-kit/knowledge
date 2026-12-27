@@ -2,11 +2,16 @@
 title: 双链路可观测性实施与交付交接手册
 lang: zh
 date: 2026-10-23
-status: handoff-plan-not-deployed
+status: published
 category: reference
 tags:
-  - observability
-  - performance
+- observability
+- performance
+description: '**文档版本**：v2026.10.23-r2（保留 r1 历史回执） **编制时间**：2026-10-23T20:28:00+08:00
+  **项目看板**：[GitHub Projects #4: 网络延迟与流量统计可观测性](https://github.com/orgs/ai-workspace-service'
+entity: open-platform
+doc_type: reference
+slug: dual-link-observability-handoff-handbook-20261023
 ---
 
 # 双链路可观测性实施与交付交接手册 (Handoff Handbook)

@@ -1,3 +1,14 @@
+---
+title: V5 → V6 Accounts 独立迁移 API 与快照对齐规划
+description: 更新时间：2026-11-02（北京时间）。状态：现网只读盘点及代码/发布构件核对完成；迁移 API 尚未部署，快照、预览和业务写入均未执行。采用手动操作
+  / Ansible Playbooks + GitOps + Flux、Caddy + K3s ServiceLB。
+entity: open-platform
+doc_type: reference
+lang: zh
+status: published
+slug: prod-k3s-v6-accounts-migration-sync-plan
+---
+
 # V5 → V6 Accounts 独立迁移 API 与快照对齐规划
 
 更新时间：2026-11-02（北京时间）。状态：现网只读盘点及代码/发布构件核对完成；迁移 API 尚未部署，快照、预览和业务写入均未执行。采用手动操作 / Ansible Playbooks + GitOps + Flux、Caddy + K3s ServiceLB。

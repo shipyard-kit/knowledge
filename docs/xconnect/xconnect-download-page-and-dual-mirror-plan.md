@@ -1,18 +1,23 @@
 ---
 title: XConnect 下载页微调、CI Release 版本矩阵同步与双镜像分发规划
-description: 围绕 console.svc.plus/download?product=xconnect 的现状核查、xconnect-app CI（build-and-release.yml）驱动 Release 版本矩阵权威生成与同步、前端 UI 纯展示（零正则猜测）、CN（cn-dl.svc.plus 阿里云 OSS）/Global（dl.svc.plus Cloudflare R2）双镜像分流、应用商店预留槽及 Vault KV v2 + GitOps 对接规划。
+description: 围绕 console.svc.plus/download?product=xconnect 的现状核查、xconnect-app CI（build-and-release.yml）驱动
+  Release 版本矩阵权威生成与同步、前端 UI 纯展示（零正则猜测）、CN（cn-dl.svc.plus 阿里云 OSS）/Global（dl.svc.plus
+  Cloudflare R2）双镜像分流、应用商店预留槽及 Vault KV v2 + GitOps 对接规划。
 slug: xconnect-download-page-and-dual-mirror-plan
 lang: zh
 tags:
-  - xconnect
-  - download
-  - portal
-  - release-matrix
-  - aliyun-oss
-  - cloudflare-r2
-  - vault
-  - gitops
-  - ci-cd
+- xconnect
+- download
+- portal
+- release-matrix
+- aliyun-oss
+- cloudflare-r2
+- vault
+- gitops
+- ci-cd
+entity: xconnect
+doc_type: reference
+status: published
 ---
 
 # XConnect 下载页微调、CI Release 版本矩阵同步与双镜像分发规划

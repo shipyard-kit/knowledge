@@ -1,21 +1,27 @@
 ---
 title: 统一客户端分发与包仓库架构规划（Dual-Plane + Hub-and-Spoke）
-description: 整合已上线的直装双镜像（dl.svc.plus / cn-dl.svc.plus + console.svc.plus/download）与统一包仓库平面（repo.svc.plus / cn-repo.svc.plus），围绕 ai-workspace-lab/distribution Hub-and-Spoke 编排、单一 GPG 签名边界、macOS Homebrew / Linux APT & YUM-DNF / Windows Scoop & WinGet / install.sh & install.ps1 多端极速安装矩阵、以及 GitOps/Playbooks/IaC/Vault 可配置基础设施复用的全链路实施规划。
+description: 整合已上线的直装双镜像（dl.svc.plus / cn-dl.svc.plus + console.svc.plus/download）与统一包仓库平面（repo.svc.plus
+  / cn-repo.svc.plus），围绕 ai-workspace-lab/distribution Hub-and-Spoke 编排、单一 GPG 签名边界、macOS
+  Homebrew / Linux APT & YUM-DNF / Windows Scoop & WinGet / install.sh & install.ps1
+  多端极速安装矩阵、以及 GitOps/Playbooks/IaC/Vault 可配置基础设施复用的全链路实施规划。
 slug: unified-package-repository-plan
 lang: zh
 tags:
-  - client-distribution
-  - package-repository
-  - homebrew
-  - apt
-  - rpm
-  - scoop
-  - winget
-  - cloudflare-r2
-  - aliyun-oss
-  - vault
-  - gitops
-  - hub-and-spoke
+- client-distribution
+- package-repository
+- homebrew
+- apt
+- rpm
+- scoop
+- winget
+- cloudflare-r2
+- aliyun-oss
+- vault
+- gitops
+- hub-and-spoke
+entity: xconnect
+doc_type: reference
+status: published
 ---
 
 # 统一客户端分发与包仓库架构规划（Dual-Plane + Hub-and-Spoke）
