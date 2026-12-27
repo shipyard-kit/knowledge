@@ -1,6 +1,6 @@
 ---
 title: 集成总览
-description: 说明 docs.svc.plus 如何读取 knowledge/docs，并兼容历史服务文档。
+description: XWorkmate、XConnect、XConnect Zero 与 Open Platform 相关服务的集成总览、服务文档接入与同步链路说明。
 slug: overview
 lang: zh
 tags:

@@ -1,6 +1,6 @@
 ---
 title: 参考资料总览
-description: 用于维护 docs 源树的结构与运维参考页。
+description: 参考资料：云中立 SaaS、平台工程与多云架构白皮书，以及 Proxy Server 部署形态、内容规范与覆盖矩阵。
 slug: overview
 lang: zh
 tags:

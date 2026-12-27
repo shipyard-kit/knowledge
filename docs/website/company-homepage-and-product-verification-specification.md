@@ -1,3 +1,14 @@
+---
+title: XWork Technologies LLC 公司主页、产品矩阵与合规审核规范
+description: 公司与合规：XWork Technologies LLC 公司主页、XWorkmate、XConnect、XConnect Zero 产品矩阵与第三方合规审核规范。
+slug: company-homepage-and-product-verification-specification
+lang: zh
+tags:
+  - website
+  - branding
+  - compliance
+---
+
 # XWork Technologies LLC 公司主页、产品矩阵与合规审核规范
 
 ## 1. 品牌迁移背景与主体统一定义
