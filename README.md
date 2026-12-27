@@ -14,6 +14,7 @@
 - **仓库总目录**：[llms.txt](llms.txt) · [全量内容清单（INDEX.md）](INDEX.md) · [文档索引（docs/llms.txt）](docs/llms.txt) · [博客索引（content/llms.txt）](content/llms.txt)
 - **统一过滤规则**：[IGNORE.md](IGNORE.md)（`content-service` 在同步构建 `/docs`、`/blogs`、sitemap 与 `llms.txt` 时自动解析执行）
 - **内容与元数据契约**：[docs/CONTENT_SCHEMA.md](docs/CONTENT_SCHEMA.md)
+- **写入与目录治理规范**：[AGENTS.md](AGENTS.md)（约束 AI Agent 与人工对目录结构、内容类别与写入更新的规则）
 - **线上站点入口**：
   - 全站摘要：<https://xworktech.com/llms.txt>
   - 文档中心：<https://xworktech.com/docs/> · <https://xworktech.com/docs/llms.txt>
