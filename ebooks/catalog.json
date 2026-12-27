@@ -176,18 +176,6 @@
         "light": "covers/agent-teams-9grid-light.webp",
         "dark": "covers/agent-teams-9grid-dark.webp"
       }
-    },
-    {
-      "slug": "google-2026-70-tips",
-      "title": "Google 2026 年 70 条实用 AI 技巧与提示词",
-      "version": "v2026.12.25",
-      "readme": "https://github.com/shipyard-kit/ebooks/blob/c530ce4659e3674151c1367941652865621b4a12/books/google-2026-70-tips/README.md",
-      "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/google-2026-70-tips-v2026.12.25.zip",
-      "sha256": "f3a23791a3745006b4711d5e6b83ac36e887aff469890fd4a208e318abeadbb9",
-      "cover": {
-        "light": "covers/google-2026-70-tips-light.webp",
-        "dark": "covers/google-2026-70-tips-dark.webp"
-      }
     }
   ]
 }

@@ -249,6 +249,7 @@
 - [products/solution — 产品解决方案](https://xworktech.com/docs/open-platform/solutions/overview/)
 - [Open Platform 开源解决方案合集 v1.0：云中立平台工程全景](https://xworktech.com/docs/open-platform/solutions/solutions-collection-v1-0/)
 - [Open Platform 开源解决方案合集 v1.1：DevOps、多云治理与 IaC/GitOps](https://xworktech.com/docs/open-platform/solutions/solutions-collection-v1-1/)
+- [Google 2026 年 70 条实用 AI 技巧与提示词：单篇解决方案](https://xworktech.com/docs/open-platform/solutions/google-2026-70-ai-tips-and-prompts/)
 
 ## Get Started（入门导航与使用攻略） (4)
 - [XConnect 使用攻略：海外 AI 服务（ChatGPT、Claude、Grok、Gemini）注册与订阅实践](https://xworktech.com/docs/get-started/overseas-ai-service-access-guide/)
