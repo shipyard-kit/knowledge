@@ -798,6 +798,22 @@ export function defineHomepageSection<TProps>(
 3. **SMTP 钉死 VPS**：任何模板、渲染器或边缘分流改造不得触碰或代理 `/api/auth/{register/send,verify-email*,password/forgot/send-code,email-*}`。
 4. **内核零产品分支**：`PageTemplateRenderer` 与 `surface-manifests` 协作时仅识别 `surfaceKey`、`type` 与 `visibility`；移除任意单个产品配置后内核仍可完整编译与运行。
 
+#### 5. 实战验证红线与已合入基线（2026-12-27）
+
+在完成前端内核收口、`HomepageManifest` Phase 1 与 Phase A 清理的端到端 CI / Docker SSR 验证后，补充两条 Next.js 16 工程硬红线，并固化已合入 `main` 的权威基线：
+
+- **Next.js 16 SSR / RSC 边界红线**：被 Server Components（如 `page.tsx`、`templates.ts` 等服务端渲染链路）调用的纯辅助函数（如解析、校验或 JSON-LD 提取工具）**严禁**从标记为 `"use client"` 的 UI 文件导出。单元测试与 `--webpack` 静态构建无法捕获该类运行时 RSC 调用异常，**合并前必须通过 Docker SSR 冒烟校验**（已在 [`portal#697`](https://github.com/shipyard-kit/portal/pull/697) 的 CI 验证中实测拦截并闭环）。
+- **App Router `route.ts` 纯导出约束**：`src/app/**/route.ts` 仅允许导出合法的 HTTP 方法处理函数与 Next.js Route 配置字段（如 `dynamic`），**严禁**导出辅助函数或解析器（如 `parseRobotsBaseline`）；相关辅助逻辑必须下沉至 `src/lib/*`，确保 `next build` 路由类型校验一次通过。
+
+| 仓库 / PR | 合并提交（`main`） | 已验证收敛内容 |
+| --- | --- | --- |
+| [`shipyard-kit/portal#696`](https://github.com/shipyard-kit/portal/pull/696) | `bc53323cd04a1ffbb15af5b54659ef04453bc013` | 侧边栏声明式插件化与内核收敛（`builtin/user-center` 拆解为 6 个领域插件，壳组件零功能 ID 分支，SMTP 链路未触动）。 |
+| [`shipyard-kit/portal#697`](https://github.com/shipyard-kit/portal/pull/697) | `37d036a49eac71d0aaff40662448a2fbba685004` | `HomepageManifest` Phase 1（6 原子 section + Git JSON 模板 + `surface-manifests` 接入 + VPS standalone SSR 兜底 + 清理陈旧 `homepage.json`）。 |
+| [`shipyard-kit/portal#698`](https://github.com/shipyard-kit/portal/pull/698) | `600848b03276cd5e03662a6a405e1865bc61f70c` | `route.ts` 纯导出修复（抽离 `src/lib/aiBotPolicyBaseline.ts`）+ Phase A 死页与纯重定向清理，全量 `next build`（Turbopack / Webpack）与 18/18 CI 全绿。 |
+| [`shipyard-kit/knowledge#531`](https://github.com/shipyard-kit/knowledge/pull/531) | `a2ba7e32f3cda07e7ad5ba23721e1e5d8d52ddfd` | 本白皮书前端内核边界、Phase A/B/C 路线图与 `HomepageManifest` 章节初版合入。 |
+
+> **权威文档路径提醒**：`docs/reference/cloud-neutral-saas-architecture-whitepaper.zh.md` 为唯一权威基线文档；历史本地副本 `docs/reference/portal-accounts-modularization-plan.zh.md` 已重命名并作废，后续评审与改动请一律以此文件为准。
+
 ## 三个产品如何验证共享边界
 
 保留 `console.svc.plus` 作为平台聚合与管理入口。XConnect 先验证独立产品站，XConnect-Zero 验证同一产品家族内的权限和故障隔离，XWorkMate / AI Workspace 再验证跨业务复用。后两者先复用已有入口，独立域名和部署时机按用户入口、发布节奏和容量决定。下表中的产品 ID 为规划用名。
