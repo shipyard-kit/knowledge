@@ -1,3 +1,12 @@
+---
+title: AI 辅助 Grafana 面板搬家：从 JSON 到观测云配置，保留回退
+description: 披露：本文为观测云内容合作。沿用上一篇已核验的同一观测云空间（免费专区，北京）和同一条 UAT 链路；合作授权权益单列，读者不能默认复现
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # AI 辅助 Grafana 面板搬家：从 JSON 到观测云配置，保留回退
 
 

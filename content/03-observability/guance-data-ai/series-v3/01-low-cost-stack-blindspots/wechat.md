@@ -1,3 +1,12 @@
+---
+title: 一次登录失败翻了三个后台：低成本 SaaS 栈的可观测盲区复盘
+description: 样本系统是一套低成本栈：Cloudflare Pages / Workers 做入口，Cloud Run 跑后端，Supabase Free 存数据；基础指标由自建 Grafana + VictoriaMetrics承担。各层免费条件不同：Workers Free 每天 10 万请求、单次 10 m…
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 一次登录失败翻了三个后台：低成本 SaaS 栈的可观测盲区复盘
 
 ## 一、背景：栈很省，基础监控也在

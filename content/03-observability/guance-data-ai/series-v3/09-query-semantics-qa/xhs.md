@@ -1,3 +1,12 @@
+---
+title: PromQL 照抄能跑吗？查询口径 5 问🧐
+description: 面板背后是查询：自建侧是 PromQL（VictoriaMetrics）和 LogsQL（VictoriaLogs）。观测云图表支持 PromQL，也有自己的 DQL。语法能转，语义未必一样，曲线“看着差不多”最危险
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # PromQL 照抄能跑吗？查询口径 5 问🧐
 
 ## P1 背景

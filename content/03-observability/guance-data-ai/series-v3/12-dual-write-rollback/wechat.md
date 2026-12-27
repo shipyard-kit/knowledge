@@ -1,3 +1,12 @@
+---
+title: 迁移监控最怕回不去：双写、开关与回退实操
+description: 上一篇厘清了拨测与 blackbox 的分工。至此，系列已完成接入、控量、日志、搬面板、对口径、迁告警与拨测。最后一步决定能否长期演进：自建栈（VictoriaMetrics、VictoriaLogs、Grafana）一直在工作，观测云只是并行的新链路。痛点是：新链路失败或要退出时回不去。免费空间数…
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 迁移监控最怕回不去：双写、开关与回退实操
 
 ## 背景：入口、查询、告警都试过了

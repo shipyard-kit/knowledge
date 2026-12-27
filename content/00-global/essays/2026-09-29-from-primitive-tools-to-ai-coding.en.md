@@ -1,3 +1,12 @@
+---
+title: 'From Primitive Tools to AI Coding: When Code Generation Costs Approach Zero, What Is the True Moat of an Engineer?'
+description: — On Cognitive Reframing, Architectural Boundaries, and System Judgment in the Age of Intelligent Tooling
+entity: open-platform
+doc_type: blog
+lang: en
+status: published
+---
+
 # From Primitive Tools to AI Coding: When Code Generation Costs Approach Zero, What Is the True Moat of an Engineer?
 
 **— On Cognitive Reframing, Architectural Boundaries, and System Judgment in the Age of Intelligent Tooling**

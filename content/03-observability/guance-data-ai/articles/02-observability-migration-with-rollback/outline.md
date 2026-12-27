@@ -1,8 +1,12 @@
 ---
 title: 从自建 observability 到 Guance 的平滑迁移与可回退切换
+description: 这不是“Grafana 面板一键迁移”的宣传稿，而是一篇短小的迁移工程实录
+entity: open-platform
+doc_type: blog
+lang: zh
 status: outline
 series: quarterly-guance-collaboration
-article_no: 02
+article_no: 2
 target_length: 1000–1500 字（公众号）+ XHS 8 页；完整矩阵与实验见附录
 fact_checked: 2026-10-12
 ---

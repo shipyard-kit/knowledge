@@ -1,3 +1,12 @@
+---
+title: R3｜只给 AI 只读工具，它能解释异常吗？
+description: '状态：替补大纲（不额外增加篇数；可替换 #10）｜模板：动手实操型｜XHS 标题：AI 只能看不能改，还有用吗？'
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # R3｜只给 AI 只读工具，它能解释异常吗？
 
 > 状态：替补大纲（不额外增加篇数；可替换 #10）｜模板：动手实操型｜XHS 标题：AI 只能看不能改，还有用吗？

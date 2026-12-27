@@ -1,3 +1,12 @@
+---
+title: OpenCode CLI 与桌面 App 接入 AI Gateway
+description: 统一使用 Home-Lab 的 AI Gateway
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # OpenCode CLI 与桌面 App 接入 AI Gateway
 
 ## 目标

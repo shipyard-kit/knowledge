@@ -1,8 +1,11 @@
 ---
-title: "PROD V5 → V6 验收状态与未决事项矩阵"
-description: "按核心子系统逐项列出 V5 → V6 生产迁移的客观验收结果与后续优化项。"
-date: 2026-11-03
+title: PROD V5 → V6 验收状态与未决事项矩阵
+description: 按核心子系统逐项列出 V5 → V6 生产迁移的客观验收结果与后续优化项。
+entity: open-platform
+doc_type: blog
 lang: zh
+status: published
+date: 2026-11-03
 ---
 
 # PROD V5 → V6 验收状态与未决事项矩阵

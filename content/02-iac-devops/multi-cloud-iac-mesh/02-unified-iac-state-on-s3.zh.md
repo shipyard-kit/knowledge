@@ -1,20 +1,23 @@
 ---
-title: "以 AWS S3 为中央控制面的统一 IaC 状态中枢"
-description: "在异构多云环境中，若各云独立维护 Terraform Backend，状态将四分五裂，无法进行跨云依赖编排。本架构确立以 AWS S3 为全网中央状态仓库。"
-slug: multi-cloud-iac-mesh-02-unified-iac-state-on-s3
+title: 以 AWS S3 为中央控制面的统一 IaC 状态中枢
+description: 在异构多云环境中，若各云独立维护 Terraform Backend，状态将四分五裂，无法进行跨云依赖编排。本架构确立以 AWS S3 为全网中央状态仓库。
+entity: open-platform
+doc_type: blog
 lang: zh
+slug: multi-cloud-iac-mesh-02-unified-iac-state-on-s3
+status: published
 date: 2026-10-06
 author: shenlan
 category: iac-devops
-series: multi-cloud-iac-mesh
-weight: 2
 tags:
-  - multi-cloud
-  - iac
-  - terraform
-  - vault
-  - finops
-  - global-mesh
+- multi-cloud
+- iac
+- terraform
+- vault
+- finops
+- global-mesh
+weight: 2
+series: multi-cloud-iac-mesh
 ---
 
 # 以 AWS S3 为中央控制面的统一 IaC 状态中枢

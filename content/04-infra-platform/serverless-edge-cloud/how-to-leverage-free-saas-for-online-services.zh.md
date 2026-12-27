@@ -1,21 +1,24 @@
 ---
 title: 如何利用好 Free SaaS 开启自己的在线服务：从 Self-Host 到 Serverless 与边缘混合调度的全栈架构实战
 description: 系统化剖析基于 Cloudflare Edge (5 SSR + 3 Gateway Workers) + GCP Cloud Run + Supabase Cloud DB (PostgreSQL) 的端到端多环境可观测性架构、成本精算模型与生产级混合调度实践。
-slug: how-to-leverage-free-saas-for-online-services
+entity: open-platform
+doc_type: blog
 lang: zh
-date: 2026-08-19T00:00:00Z
+slug: how-to-leverage-free-saas-for-online-services
+status: published
+date: 2026-08-19 00:00:00+00:00
 author: shenlan
-tags:
-  - serverless
-  - edge-computing
-  - cloudflare
-  - cloud-run
-  - supabase
-  - observability
-  - architecture
-  - postgresql
-  - victoriametrics
 category: infra-platform
+tags:
+- serverless
+- edge-computing
+- cloudflare
+- cloud-run
+- supabase
+- observability
+- architecture
+- postgresql
+- victoriametrics
 ---
 
 # 如何利用好 Free SaaS 开启自己的在线服务：从 Self-Host 到 Serverless 与边缘混合调度的全栈架构实战

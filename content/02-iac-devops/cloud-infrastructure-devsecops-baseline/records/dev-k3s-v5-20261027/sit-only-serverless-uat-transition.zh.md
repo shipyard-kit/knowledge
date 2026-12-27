@@ -1,3 +1,12 @@
+---
+title: Dev V5 职责调整：临时 SIT、持久 Serverless UAT、2C4G
+description: 修订日期：2026-10-27，Asia/Shanghai。本文修改目标，不覆盖同日 08:46 的历史快照；尚未发生的云变更不记为完成
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Dev V5 职责调整：临时 SIT、持久 Serverless UAT、2C4G
 
 修订日期：2026-10-27，Asia/Shanghai。本文修改目标，不覆盖同日 08:46 的历史快照；尚未发生的云变更不记为完成。

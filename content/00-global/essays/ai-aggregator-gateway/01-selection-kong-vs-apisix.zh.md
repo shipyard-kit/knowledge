@@ -1,17 +1,20 @@
 ---
 title: 再也不用多账号切换了：手把手教你搭建个人专属全能 AI 聚合网关（一）—— 选型篇：告别割裂，个人网关与 Kong/APISIX 深度抉择
 description: 面向个人与小团队的 AI 聚合网关选型全景剖析，深度对比 Kong 与 APISIX Standalone 在 GitOps、控制面依赖、AI 插件生态与运维复杂度上的权衡考量。
-slug: ai-aggregator-gateway-01-selection
+entity: open-platform
+doc_type: blog
 lang: zh
-date: 2026-10-01T00:00:00Z
+slug: ai-aggregator-gateway-01-selection
+status: published
+date: 2026-10-01 00:00:00+00:00
 author: shenlan
-tags:
-  - ai-gateway
-  - apisix
-  - kong
-  - home-lab
-  - architecture
 category: essays
+tags:
+- ai-gateway
+- apisix
+- kong
+- home-lab
+- architecture
 ---
 
 # 再也不用多账号切换了：手把手教你搭建个人专属全能 AI 聚合网关（一）

@@ -1,11 +1,14 @@
 ---
 title: Reference overview
 description: Operational and structural references for the docs source tree.
-slug: overview
+entity: open-platform
+doc_type: reference
 lang: en
+slug: overview
+status: published
 tags:
-  - docs
-  - reference
+- docs
+- reference
 ---
 
 # Reference overview

@@ -1,62 +1,61 @@
-# Content Schema
+---
+title: "XWorkTech Knowledge 内容与 Frontmatter 元数据规范"
+description: "定义 shipyard-kit/knowledge 面向 AI Bot、搜索引擎爬虫、QMD 检索与 content-service 同步的统一 YAML Frontmatter、目录边界、命名与 IGNORE.md 过滤契约。"
+entity: open-platform
+doc_type: reference
+lang: zh
+status: published
+updated: 2026-12-27
+---
 
-This document defines the minimum frontmatter contract expected by `docs.svc.plus`.
+# XWorkTech Knowledge 内容与 Frontmatter 元数据规范
 
-## Supported Roots
+本规范定义 `shipyard-kit/knowledge` 面向 **AI Bot、搜索引擎与 LLM 爬虫、QMD 检索** 以及 `shipyard-kit/content-service` 同步链路的统一内容契约。
 
-- `docs/**`
-- `content/**`
+## 三层目录边界
 
-## Recommended Frontmatter
+| 层级 | 目录 | 发布去向 | 索引策略 |
+| --- | --- | --- | --- |
+| 公开可索引知识 | `docs/`、`content/`（除 `content/website/`）、`ebooks/` | `xworktech.com/docs`、`/blogs`、`/ebooks` | 默认公开发布、进入 sitemap 与 `llms.txt` |
+| 官网 CMS 契约 | `content/website/` | `portal`（`sync-content.sh`） | 路径冻结，不进入 `/blogs` |
+| 内部与归档 | `internal/` | 不发布 | 由根 `IGNORE.md` 统一排除 |
+
+## 统一 YAML Frontmatter Schema
 
 ```yaml
 ---
-title: Example title
-description: Short summary used for cards and metadata
-slug: overview
-lang: en
-date: 2026-03-19T00:00:00Z
-author: shenlan
+title: "XConnect Zero 控制面与数据面架构：混合部署与控制台契约"
+description: "一句话说明文档解决的问题、核心能力与适用读者。"
+entity: xconnect-zero        # xworkmate | xconnect | xconnect-zero | open-platform | platform-services
+doc_type: architecture       # whitepaper | solution | guide | architecture | runbook | blog | reference | internal
+lang: zh                     # zh | en
+slug: control-data-plane-architecture
+canonical: https://xworktech.com/docs/xconnect-zero/control-data-plane-architecture/
+status: published            # published | draft | review | archived | internal
+updated: 2026-12-27
+noindex: false
 tags:
-  - cloud-neutral
-  - docs
-category: example
+  - xconnect-zero
+  - zero-trust
 ---
 ```
 
-## Minimum Rules
+### 字段说明
 
-- Every new markdown document should include `title`
-- Blog-style content under `content/**` should include `date`
-- Use `tags` as a YAML array of strings
-- Keep content under the allowlisted trees only; `docs-agent` will refuse writes outside them
+- `title`（必填）：遵循「**实体名 + 核心能力/场景 + 文档类型**」原则，全站唯一，禁止「概述」「架构」「部署」「FAQ」「欢迎页」等无主语泛词。
+- `description`（必填）：清晰的一句话摘要，用于卡片、meta description 与 AI 检索上下文。
+- `entity`（必填）：归属产品或平台实体（`xworkmate` / `xconnect` / `xconnect-zero` / `open-platform` / `platform-services`）。
+- `doc_type`（必填）：文档类型（`whitepaper` / `solution` / `guide` / `architecture` / `runbook` / `blog` / `reference` / `internal`）。
+- `lang`（必填）：语言标记（`zh` / `en`）。
+- `slug`（可选）：英文小写 kebab-case URL 标识；禁止中文字符与 `.zh` 后缀。
+- `canonical`（可选）：自定义规范 URL，由 `content-sync` 透传至页面输出。
+- `status`（必填）：生命周期状态（`published` / `draft` / `review` / `archived` / `internal`）；状态词不写入标题。
+- `updated`（推荐）：最后更新日期（`YYYY-MM-DD`）。
+- `noindex`（可选）：布尔值，设为 `true` 时由 `content-sync` 透传为 `noindex, follow` 并移出 sitemap。
 
-## Language Rules
+## 命名与正文规范
 
-- Localized repository-level docs may live under `docs/zh/**` and `docs/en/**`
-- Service collections continue to live under top-level directories like `docs/01-console/**`
-- Collection pages may also use paired files such as `overview.en.md` and `overview.zh.md`
-- Use frontmatter `lang: en` or `lang: zh` on localized collection pages
-- Use frontmatter `slug` when different localized files should resolve to the same public route
-- When no localized page exists, `docs.svc.plus` falls back to the non-localized source
-
-## Navigation Manifest
-
-`docs.svc.plus` may read:
-
-- `docs/navigation.en.yaml`
-- `docs/navigation.zh.yaml`
-
-Each manifest defines grouped sidebar navigation for the public docs experience.
-
-```yaml
-title: Cloud-Neutral Toolkit Docs
-description: Public docs navigation
-sections:
-  - title: Get started
-    items:
-      - title: Welcome
-        href: /docs/get-started/overview
-```
-
-Use the manifest to control section order, labels, and legacy-page placement without moving the source files themselves.
+1. **文件名**：统一使用英文小写 kebab-case 与语言后缀 `<topic>.zh.md` / `<topic>.en.md`；公开目录禁止中文文件名。
+2. **唯一 H1**：每篇文档有且仅有一个 `# H1` 标题，且与 frontmatter `title` 保持语义一致。
+3. **过滤清单**：发布与索引排除规则统一维护在仓库根目录 [IGNORE.md](../IGNORE.md)，由 `content-service` 在同步期解析执行。
+4. **镜像服务目录**：`docs/01-console`、`docs/02-accounts`、`docs/03-rag-server`、`docs/04-postgresql` 每日由上游服务仓库自动同步覆盖，其展示标题前缀与集合摘要在 `content-service/cmd/content-sync` 映射层维护。

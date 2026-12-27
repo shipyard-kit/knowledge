@@ -1,3 +1,12 @@
+---
+title: 02 / 10｜JavaScript 到底运行在哪里？
+description: 很多初学 Web 的人会产生一个错觉
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 02 / 10｜JavaScript 到底运行在哪里？
 
 ## 微信 / 朋友圈

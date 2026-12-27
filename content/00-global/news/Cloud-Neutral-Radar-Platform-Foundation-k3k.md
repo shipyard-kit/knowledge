@@ -1,3 +1,12 @@
+---
+title: Cloud-Neutral 资讯雷达｜平台基础设施底座 · K3K
+description: 关注的不是“如何运行应用”，而是一个更偏平台工程的问题：如何规模化、低成本、可复制地“提供”Kubernetes 集群本身。在 Cloud-Neutral 体系中，K3k 将 Kubernetes 集群视为一种可交付资源（Cluster as a Resource）。它并不试图重新定义 Kubern…
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Cloud-Neutral 资讯雷达｜平台基础设施底座 · K3K
 
 ## **K3k** 

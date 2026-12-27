@@ -1,3 +1,12 @@
+---
+title: PROD V5 修复后环境快照与恢复验证
+description: 采样日期：2026-10-24，Asia/Shanghai。runid：20261024031956。这是在线 V5 的逻辑环境快照，未停止服务、修改 DNS、操作 V4 或改变写入权。原始配置、数据库、角色与证据只保留在受控位置，本文只记录脱敏回执
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # PROD V5 修复后环境快照与恢复验证
 
 采样日期：2026-10-24，Asia/Shanghai。run_id：`20261024031956`。这是在线 V5 的逻辑环境快照，未停止服务、修改 DNS、操作 V4 或改变写入权。原始配置、数据库、角色与证据只保留在受控位置，本文只记录脱敏回执。

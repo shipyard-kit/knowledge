@@ -1,3 +1,12 @@
+---
+title: AI、监控、账单：这一季到底值不值💰
+description: 这一季 AI 起草了接入声明、面板映射、告警规则和排障线索，观测云免费空间接了一条 UAT 链路。现在该决定：继续免费、升级商业版，还是退回自建
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # AI、监控、账单：这一季到底值不值💰
 
 ![exit-choice](diagrams/gif/exit-choice-xhs.gif)

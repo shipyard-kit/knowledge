@@ -1,20 +1,23 @@
 ---
-title: "A Centralized IaC State Control Plane on AWS S3"
-description: "Maintaining independent Terraform backends per cloud creates operational silos and prevents cross-cloud dependency orchestration. Our archit…"
-slug: multi-cloud-iac-mesh-02-unified-iac-state-on-s3
+title: A Centralized IaC State Control Plane on AWS S3
+description: Maintaining independent Terraform backends per cloud creates operational silos and prevents cross-cloud dependency orchestration. Our archit…
+entity: open-platform
+doc_type: blog
 lang: en
+slug: multi-cloud-iac-mesh-02-unified-iac-state-on-s3
+status: published
 date: 2026-10-06
 author: shenlan
 category: iac-devops
-series: multi-cloud-iac-mesh
-weight: 2
 tags:
-  - multi-cloud
-  - iac
-  - terraform
-  - vault
-  - finops
-  - global-mesh
+- multi-cloud
+- iac
+- terraform
+- vault
+- finops
+- global-mesh
+weight: 2
+series: multi-cloud-iac-mesh
 ---
 
 # A Centralized IaC State Control Plane on AWS S3

@@ -1,16 +1,19 @@
 ---
 title: AI Collaboration Reference Guide Series Index & Reading Order
 description: Complete index for the 2026 AI Team Collaboration Reference Guide, covering the 6-agent virtual team framework, Big Four commercial models, nine open-weight ecosystems, and hybrid intelligence routing.
-slug: overview
+entity: open-platform
+doc_type: guide
 lang: en
-date: 2026-10-07T14:00:00Z
+slug: overview
+status: published
+date: 2026-10-07 14:00:00+00:00
 author: shenlan
-tags:
-  - ai-collaboration
-  - series-index
-  - model-routing
-  - hybrid-ai
 category: ai-architecture
+tags:
+- ai-collaboration
+- series-index
+- model-routing
+- hybrid-ai
 ---
 
 # AI Collaboration Reference Guide: Table of Contents & Series Index

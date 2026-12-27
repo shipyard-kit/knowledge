@@ -1,3 +1,12 @@
+---
+title: 品牌域补齐 V4：DNS 变更回执
+description: 时间：2026-10-21 03:27（Asia/Shanghai）。用户在运行基线盘点后明确要求将 xworktech.com 和 www.xworktech.com 对齐 V4
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 品牌域补齐 V4：DNS 变更回执
 
 时间：2026-10-21 03:27（Asia/Shanghai）。用户在运行基线盘点后明确要求将 `xworktech.com` 和 `www.xworktech.com` 对齐 V4。

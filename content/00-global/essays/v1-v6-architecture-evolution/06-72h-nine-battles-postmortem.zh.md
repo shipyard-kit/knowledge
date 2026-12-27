@@ -1,12 +1,19 @@
 ---
 title: V1→V6 部署架构演进复盘（6/7）· 冷启动 72 小时 9 场排障复盘
 description: 冷启动 72 小时极限攻坚、DevSecOps 八步复盘法、9 场典型生产排障战斗全景剖析。
-slug: v1-v6-06-72h-nine-battles-postmortem
+entity: open-platform
+doc_type: blog
 lang: zh
-date: 2026-11-03
+slug: v1-v6-06-72h-nine-battles-postmortem
 status: published
-tags: [postmortem, troubleshooting, devsecops, k3s, rca]
+date: 2026-11-03
 category: cloud-infrastructure
+tags:
+- postmortem
+- troubleshooting
+- devsecops
+- k3s
+- rca
 ---
 
 # 笔记-06：72 小时拆弹实录——新集群落地 9 场排障暗战与根因复盘

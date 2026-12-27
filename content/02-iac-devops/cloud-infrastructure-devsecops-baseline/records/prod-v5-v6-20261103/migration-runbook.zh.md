@@ -1,8 +1,11 @@
 ---
-title: "控制面代际迁移与 K3s 部署标准化运行手册（Runbook）"
-description: "面向自建控制面与 K3s 集群的 7 阶段标准化代际迁移手册，覆盖前置检查、Vault/PostgreSQL 迁移、DNS 切换与回滚验证。"
-date: 2026-11-03
+title: 控制面代际迁移与 K3s 部署标准化运行手册（Runbook）
+description: 面向自建控制面与 K3s 集群的 7 阶段标准化代际迁移手册，覆盖前置检查、Vault/PostgreSQL 迁移、DNS 切换与回滚验证。
+entity: open-platform
+doc_type: blog
 lang: zh
+status: published
+date: 2026-11-03
 ---
 
 # 控制面代际迁移与 K3s 部署标准化运行手册 (Runbook)

@@ -1,3 +1,12 @@
+---
+title: 观测云免费版，我先记了一本账📒
+description: 想用观测云免费版做 POC？先别急着装 Agent。免费版只在“免费专区（北京）”注册，12 小时内审核；1 个账号只能建 1 个工作空间，最多 5 人，空间不能解散
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 观测云免费版，我先记了一本账📒
 
 ## P1 先记账再接入

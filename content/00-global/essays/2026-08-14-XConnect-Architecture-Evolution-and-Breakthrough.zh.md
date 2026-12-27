@@ -1,3 +1,12 @@
+---
+title: 🚀 从简陋的脚本玩具到坚如磐石的多端系统：XConnect 架构演进与突围之路
+description: ——跨越 14 个月、5 大操作系统、系统级 Packet Tunnel 与蜂窝网络 DNS 死锁攻坚实录
+entity: xconnect
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 🚀 从简陋的脚本玩具到坚如磐石的多端系统：XConnect 架构演进与突围之路
 
 **——跨越 14 个月、5 大操作系统、系统级 Packet Tunnel 与蜂窝网络 DNS 死锁攻坚实录**

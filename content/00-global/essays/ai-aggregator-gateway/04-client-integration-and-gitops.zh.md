@@ -1,17 +1,20 @@
 ---
 title: 再也不用多账号切换了：手把手教你搭建个人专属全能 AI 聚合网关（四）—— 实战篇：统一客户端零心智接入与 GitOps 自动化编排交付
 description: 像 Quick Start 一样，在任意 VPS 或云主机上完成 AI 聚合网关的准备、安装、验证和回滚，并以 Home-Lab 作为实际示例。
-slug: ai-aggregator-gateway-04-integration
+entity: open-platform
+doc_type: blog
 lang: zh
-date: 2026-10-05T00:00:00Z
+slug: ai-aggregator-gateway-04-integration
+status: published
+date: 2026-10-05 00:00:00+00:00
 author: shenlan
-tags:
-  - ai-gateway
-  - gitops
-  - ansible
-  - sdk
-  - claude-code
 category: essays
+tags:
+- ai-gateway
+- gitops
+- ansible
+- sdk
+- claude-code
 ---
 
 # 再也不用多账号切换了：手把手教你搭建个人专属全能 AI 聚合网关（四）

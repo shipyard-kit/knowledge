@@ -1,3 +1,12 @@
+---
+title: 09 / 10｜AI 生成依赖之后，项目为什么还能稳定运行？
+description: AI 可以一分钟生成一个 Node.js 项目，也可以顺手加入几十个依赖
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 09 / 10｜AI 生成依赖之后，项目为什么还能稳定运行？
 
 ## 微信 / 朋友圈

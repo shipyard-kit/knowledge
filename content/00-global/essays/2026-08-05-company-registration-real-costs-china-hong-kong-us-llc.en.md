@@ -1,16 +1,19 @@
 ---
-title: "Incorporation Is Not the Finish Line: China, Hong Kong, and US LLC Real Cost Breakdown"
-description: "An indie hacker's real-world research & breakdown of incorporation, compliance, hidden hurdles, and penalty risks across Mainland China, Hong Kong, and US Wyoming LLC."
-slug: 2026-08-05-company-registration-real-costs-china-hong-kong-us-llc
+title: 'Incorporation Is Not the Finish Line: China, Hong Kong, and US LLC Real Cost Breakdown'
+description: An indie hacker's real-world research & breakdown of incorporation, compliance, hidden hurdles, and penalty risks across Mainland China, Hong Kong, and US Wyoming LLC.
+entity: open-platform
+doc_type: blog
 lang: en
-date: 2026-08-05T00:00:00Z
+slug: 2026-08-05-company-registration-real-costs-china-hong-kong-us-llc
+status: published
+date: 2026-08-05 00:00:00+00:00
 author: shenlan
-tags:
-  - company-incorporation
-  - indie-hacker
-  - compliance
-  - global-business
 category: essays
+tags:
+- company-incorporation
+- indie-hacker
+- compliance
+- global-business
 ---
 
 # Incorporation Is Not the Finish Line: China, Hong Kong, and US LLC Real Cost Breakdown

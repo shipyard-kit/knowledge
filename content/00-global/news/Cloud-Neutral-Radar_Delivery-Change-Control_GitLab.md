@@ -1,3 +1,12 @@
+---
+title: Gitlab
+description: GitLab 是 Cloud-Neutral Tool Map 中 ② 交付与变更控制（IaC & DevOps） 这一层里，少数真正把“代码、协作、CI/CD”整合为一个工程系统的平台型项目。 它关注的并不是“怎么把一次流水线跑通”，而是一个更现实的问题
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Gitlab
 
 GitLab 是 Cloud-Neutral Tool Map 中 ② 交付与变更控制（IaC & DevOps）** 这一层里，少数真正把“代码、协作、CI/CD”整合为一个工程系统的平台型项目。 它关注的并不是“怎么把一次流水线跑通”，而是一个更现实的问题：

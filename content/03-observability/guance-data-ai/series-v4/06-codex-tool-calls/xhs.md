@@ -1,3 +1,12 @@
+---
+title: AI说完成了，我想看它做了什么
+description: 状态：大纲（证据未就绪，暂不成稿）
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # AI说完成了，我想看它做了什么
 
 > 状态：大纲（证据未就绪，暂不成稿）

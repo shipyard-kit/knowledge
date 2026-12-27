@@ -1,3 +1,12 @@
+---
+title: Kubernetes UAT (`web-saas-k3s-v5`) 运行基线与快照清单
+description: 核验时间：2026-10-24 19:40，Asia/Shanghai。本文为受控时间边界内的真实环境运行基线与验收回执，配置权威严格归 GitOps、Playbooks、IaC 与对应组件 Repository。生产环境 web-saas-prod-v5、vault.svc.plus、observ…
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Kubernetes UAT (`web-saas-k3s-v5`) 运行基线与快照清单
 
 核验时间：2026-10-24 19:40，Asia/Shanghai。本文为受控时间边界内的真实环境运行基线与验收回执，配置权威严格归 GitOps、Playbooks、IaC 与对应组件 Repository。生产环境 `web-saas-prod-v5`、`vault.svc.plus`、`observability.svc.plus` 及公共生产 DNS 保持原有服务关系不变。

@@ -1,3 +1,12 @@
+---
+title: V3 公共 SNI 证书恢复与发布验收
+description: 验证时间：2026-10-19 19:56（Asia/Shanghai）。范围仅 web-saas-prod-v3
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # V3 公共 SNI 证书恢复与发布验收
 
 验证时间：2026-10-19 19:56（Asia/Shanghai）。范围仅 `web-saas-prod-v3`。

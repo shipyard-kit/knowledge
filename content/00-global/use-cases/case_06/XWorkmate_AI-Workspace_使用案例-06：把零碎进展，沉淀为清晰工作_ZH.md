@@ -1,3 +1,12 @@
+---
+title: XWorkmate / AI-Workspace 使用案例-06：把零碎进展，沉淀为清晰工作
+description: 纵览全局 · 进度可视 · 智能跟进 · 告别日报周报
+entity: xworkmate
+doc_type: blog
+lang: zh
+status: published
+---
+
 # XWorkmate / AI-Workspace 使用案例-06：把零碎进展，沉淀为清晰工作
 
 > **纵览全局 · 进度可视 · 智能跟进 · 告别日报周报**

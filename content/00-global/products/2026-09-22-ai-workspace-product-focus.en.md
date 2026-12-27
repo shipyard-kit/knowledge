@@ -1,9 +1,17 @@
 ---
-title: "Product focus: AI Workspace moves from conversation to delivery"
-date: 2026-09-22T00:00:00Z
+title: 'Product focus: AI Workspace moves from conversation to delivery'
+description: AI Workspace is XWork Technologies' browser-based work entry point. It organizes conversations, tasks, tool calls, files, and delivered results into o…
+entity: xworkmate
+doc_type: blog
+lang: en
+status: published
+date: 2026-09-22 00:00:00+00:00
 category: products
-tags: [AI Workspace, delivery, product focus]
-excerpt: "How AI Workspace organizes conversations, tasks, tool calls, and durable delivery into one flow."
+tags:
+- AI Workspace
+- delivery
+- product focus
+excerpt: How AI Workspace organizes conversations, tasks, tool calls, and durable delivery into one flow.
 ---
 
 # Product focus: AI Workspace moves from conversation to delivery

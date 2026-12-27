@@ -1,3 +1,12 @@
+---
+title: PROD V5 运行基线与快照清单
+description: 本页是 V5 VPS / Compose 的历史运行基线。“当前”均受下列采样日期约束。2026-10-25 后续承载见 V5 K3s PROD 基线；跨代证据索引串联逐轮回执、复盘、真实 case、重验与缺失字段。旧 Docker/旧 apply 样本已经由 10-24 净室实际执行回执取代，不作…
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # PROD V5 运行基线与快照清单
 
 > 本页是 **V5 VPS / Compose** 的历史运行基线。“当前”均受下列采样日期约束。2026-10-25 后续承载见 [V5 K3s PROD 基线](../prod-v5-k3s-20261025/prod-v5-vps-to-k3s-runtime-and-acceptance-20261025.zh.md)；[跨代证据索引](../generation-deployment-evidence-index-20261025.zh.md)串联逐轮回执、复盘、真实 case、重验与缺失字段。旧 Docker/旧 apply 样本已经由 10-24 净室实际执行回执取代，不作为当前线上判断。

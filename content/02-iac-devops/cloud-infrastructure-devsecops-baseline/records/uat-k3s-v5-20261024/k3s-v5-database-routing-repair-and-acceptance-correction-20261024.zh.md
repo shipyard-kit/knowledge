@@ -1,3 +1,12 @@
+---
+title: Kubernetes UAT：数据库连接修复与验收结论更正
+description: 记录日期：2026-10-24，Asia/Shanghai。接手诊断及修复窗口约 20:38—20:48；完整起止以受控执行记录为准。runid：k3s-uat-takeover-20261024。本文为实测追加回执，不覆盖此前材料的时间背景
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Kubernetes UAT：数据库连接修复与验收结论更正
 
 记录日期：2026-10-24，Asia/Shanghai。接手诊断及修复窗口约 20:38—20:48；完整起止以受控执行记录为准。run_id：`k3s-uat-takeover-20261024`。本文为实测追加回执，不覆盖此前材料的时间背景。

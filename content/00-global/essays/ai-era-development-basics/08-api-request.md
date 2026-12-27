@@ -1,3 +1,12 @@
+---
+title: 08 / 10｜AI 设计 API 时，不能只画一条调用线
+description: AI 可以很快生成一个 GET /api/user，但一个 API 请求真正重要的，不是“能不能调通”，而是
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 08 / 10｜AI 设计 API 时，不能只画一条调用线
 
 ## 微信 / 朋友圈

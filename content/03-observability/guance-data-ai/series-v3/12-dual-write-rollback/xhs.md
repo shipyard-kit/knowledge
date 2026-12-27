@@ -1,3 +1,12 @@
+---
+title: 迁移监控最怕回不去🔙
+description: 接入、控量、日志、搬面板、对口径、告警、拨测都试过了。自建 VictoriaMetrics、VictoriaLogs、Grafana 一直在跑，观测云只是并行的新链路
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 迁移监控最怕回不去🔙
 
 ## P1 背景

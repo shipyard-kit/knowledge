@@ -1,11 +1,14 @@
 ---
 title: 内容规范
 description: 概览 docs.svc.plus 当前要求的 frontmatter 与导航契约。
-slug: content-schema
+entity: open-platform
+doc_type: reference
 lang: zh
+slug: content-schema
+status: published
 tags:
-  - docs
-  - schema
+- docs
+- schema
 ---
 
 # 内容规范

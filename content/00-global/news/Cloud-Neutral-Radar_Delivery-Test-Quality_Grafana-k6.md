@@ -1,3 +1,12 @@
+---
+title: Cloud-Neutral 资讯雷达｜交付与测试 · Grafana k6
+description: Grafana k6 是 Cloud-Neutral Tool Map 中 交付与测试（Performance & Quality Gate） 这一层里，最具工程化特征的性能测试工具之一。它并不试图模拟完整的“真实用户世界”，而是明确聚焦在一个问题上
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Cloud-Neutral 资讯雷达｜交付与测试 · Grafana k6
 
 ## Grafana k6

@@ -1,3 +1,12 @@
+---
+title: GitHub ↔ 新 Vault：30 角色 / 11 策略矩阵与复用待办
+description: 记录日期：2026-10-25，Asia/Shanghai。本页是 V5 K3s all-in-one 核心控制面的身份配置与验收附件，不包含秘密值或秘密存储路径
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # GitHub ↔ 新 Vault：30 角色 / 11 策略矩阵与复用待办
 
 记录日期：2026-10-25，Asia/Shanghai。本页是 V5 K3s all-in-one 核心控制面的身份配置与验收附件，不包含秘密值或秘密存储路径。

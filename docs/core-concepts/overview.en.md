@@ -1,11 +1,14 @@
 ---
 title: Foundations overview
 description: Core concepts behind the docs information architecture and maintenance workflow.
-slug: overview
+entity: open-platform
+doc_type: reference
 lang: en
+slug: overview
+status: published
 tags:
-  - docs
-  - foundations
+- docs
+- foundations
 ---
 
 # Foundations overview

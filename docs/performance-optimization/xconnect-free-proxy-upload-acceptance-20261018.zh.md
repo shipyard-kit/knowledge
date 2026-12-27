@@ -1,17 +1,20 @@
 ---
 title: XConnect Free 节点大文件上传实测与优化验收
-slug: xconnect-free-proxy-upload-acceptance-20261018
+description: 对三个 Free Selfhost PROD 节点执行真实文件上传，验证当前 policy.levels.0.connIdle=3600 配置下的传输正确性，并记录完整链路耗时、吞吐和失败阶段。所有 payload 均为随机合成二进制内容，不包含业务文件
+entity: xconnect
+doc_type: reference
 lang: zh
-date: 2026-10-18
-version: "1.1"
+slug: xconnect-free-proxy-upload-acceptance-20261018
 status: partial-acceptance
+date: 2026-10-18
 category: performance-optimization
 tags:
-  - xconnect
-  - xhttp
-  - upload
-  - performance
-  - operations
+- xconnect
+- xhttp
+- upload
+- performance
+- operations
+version: '1.1'
 ---
 
 # Free Proxy 大文件上传配置验收 case（2026-10-18）

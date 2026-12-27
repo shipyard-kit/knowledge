@@ -1,3 +1,12 @@
+---
+title: 🚀 实践验证：Docker 单机也能玩 GitOps
+description: ——零信任凭证 + 声明式状态 + AI 加速的多环境交付实录
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 🚀 实践验证：Docker 单机也能玩 GitOps
 
 **——零信任凭证 + 声明式状态 + AI 加速的多环境交付实录**

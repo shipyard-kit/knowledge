@@ -1,7 +1,15 @@
+---
+title: Cloud-Neutral 资讯雷达｜交付与变更控制 · Terraform / OpenTofu
+description: Terraform / OpenTofu 是 Cloud-Neutral Tool Map 中 交付与变更控制（IaC & DevOps) 这一层的基础设施级核心工具，用于解决一个最根本的问题
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
 
 # Cloud-Neutral 资讯雷达｜交付与变更控制 · Terraform / OpenTofu
 
-# Terraform / OpenTofu
+## Terraform / OpenTofu
 
 
 **Terraform / OpenTofu** 是 Cloud-Neutral Tool Map 中 交付与变更控制（IaC & DevOps) 这一层的基础设施级核心工具，用于解决一个最根本的问题：

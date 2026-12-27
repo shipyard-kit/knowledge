@@ -1,20 +1,23 @@
 ---
-title: "问题背景与 FinOps 拓扑对冲模型"
-description: "在公有云军备竞赛进入深水区的今天，很多企业和独立工程师的手中都同时散落着多家云厂商的资源与赠金：GCP、AWS、Azure、Akamai (Linode)、Vultr，以及像 UCloud 轻量云（uLighthost）这种极致性价比的小众算力。"
-slug: multi-cloud-iac-mesh-01-background-and-finops-arbitrage
+title: 问题背景与 FinOps 拓扑对冲模型
+description: 在公有云军备竞赛进入深水区的今天，很多企业和独立工程师的手中都同时散落着多家云厂商的资源与赠金：GCP、AWS、Azure、Akamai (Linode)、Vultr，以及像 UCloud 轻量云（uLighthost）这种极致性价比的小众算力。
+entity: open-platform
+doc_type: blog
 lang: zh
+slug: multi-cloud-iac-mesh-01-background-and-finops-arbitrage
+status: published
 date: 2026-10-06
 author: shenlan
 category: iac-devops
-series: multi-cloud-iac-mesh
-weight: 1
 tags:
-  - multi-cloud
-  - iac
-  - terraform
-  - vault
-  - finops
-  - global-mesh
+- multi-cloud
+- iac
+- terraform
+- vault
+- finops
+- global-mesh
+weight: 1
+series: multi-cloud-iac-mesh
 ---
 
 # 问题背景与 FinOps 拓扑对冲模型

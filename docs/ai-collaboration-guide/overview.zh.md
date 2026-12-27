@@ -1,16 +1,19 @@
 ---
 title: 《与 AI 协作参考指南》专栏导读与目录索引
 description: 2026 年现代 AI 团队协作指南专栏索引，从 Chat 到 Specialist 的六大角色体系，横跨商业闭源与开放权重混合智能路由。
-slug: overview
+entity: open-platform
+doc_type: guide
 lang: zh
-date: 2026-10-07T14:00:00Z
+slug: overview
+status: published
+date: 2026-10-07 14:00:00+00:00
 author: shenlan
-tags:
-  - ai-collaboration
-  - series-index
-  - model-routing
-  - hybrid-ai
 category: ai-architecture
+tags:
+- ai-collaboration
+- series-index
+- model-routing
+- hybrid-ai
 ---
 
 # 《与 AI 协作参考指南》专栏目录与全景索引

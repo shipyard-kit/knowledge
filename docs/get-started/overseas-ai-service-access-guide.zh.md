@@ -1,22 +1,25 @@
 ---
-title: 海外 AI 服务注册与订阅实践攻略
+title: XConnect 使用攻略：海外 AI 服务（ChatGPT、Claude、Grok、Gemini）注册与订阅实践
 description: 使用长期可控的海外手机号、Gmail、Apple ID、Google 账号和 Visa，完成 ChatGPT、Claude、Grok、Gemini 与 Antigravity 的合规注册、登录与订阅准备；并整理网页填卡、商店订阅与相关 PDF 下载入口。
-slug: overseas-ai-service-access-guide
+entity: xconnect
+doc_type: guide
 lang: zh
-date: 2026-12-03T00:00:00+08:00
+slug: overseas-ai-service-access-guide
+status: published
+date: 2026-12-03 00:00:00+08:00
 author: shenlan
-tags:
-  - overseas-services
-  - account-registration
-  - ChatGPT
-  - Claude
-  - Grok
-  - Gemini
-  - Antigravity
-  - Maya
-  - Apple Pay
-  - Google Play
 category: guide
+tags:
+- overseas-services
+- account-registration
+- ChatGPT
+- Claude
+- Grok
+- Gemini
+- Antigravity
+- Maya
+- Apple Pay
+- Google Play
 ---
 
 # 海外 AI 服务注册与订阅实践攻略

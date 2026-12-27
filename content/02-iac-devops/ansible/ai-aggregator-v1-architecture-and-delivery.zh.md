@@ -1,3 +1,12 @@
+---
+title: 个人 AI 聚合服务 v1：架构、选型与实施交付契约
+description: 更新入口（2026-10-01）：AI Aggregator Gateway：APISIX Standalone 与 Home-Lab 架构。本文保留历史交付基线，其中 Kong、双域名和“尚未部署”的描述不代表当前 Home-Lab 状态；当前选型与已验证范围请见新文档
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 个人 AI 聚合服务 v1：架构、选型与实施交付契约
 
 > 更新入口（2026-10-01）：[AI Aggregator Gateway：APISIX Standalone 与 Home-Lab 架构](../../04-infra-platform/apisix/ai-aggregator-gateway-architecture.zh.md)。本文保留历史交付基线，其中 Kong、双域名和“尚未部署”的描述不代表当前 Home-Lab 状态；当前选型与已验证范围请见新文档。

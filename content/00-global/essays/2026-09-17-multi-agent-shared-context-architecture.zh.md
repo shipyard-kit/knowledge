@@ -1,3 +1,12 @@
+---
+title: 破解商业壁垒：在 Google Antigravity、GPT Codex 与 Claude Code 之间打通多 Agent 共享任务上下文的架构实践
+description: ——以 Git PR/分支为锚点、本地会话直采与轻量协调中枢的工程突围
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 破解商业壁垒：在 Google Antigravity、GPT Codex 与 Claude Code 之间打通多 Agent 共享任务上下文的架构实践
 
 **——以 Git PR/分支为锚点、本地会话直采与轻量协调中枢的工程突围**

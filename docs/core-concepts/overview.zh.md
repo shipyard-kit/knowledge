@@ -1,11 +1,14 @@
 ---
 title: 基础认知总览
 description: XWorkTech 文档的基础认知：围绕 XWorkmate、XConnect、XConnect Zero 与 Open Platform 的信息架构、双语组织与发布流程。
-slug: overview
+entity: open-platform
+doc_type: reference
 lang: zh
+slug: overview
+status: published
 tags:
-  - docs
-  - foundations
+- docs
+- foundations
 ---
 
 # 基础认知总览

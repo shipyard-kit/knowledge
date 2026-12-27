@@ -1,3 +1,12 @@
+---
+title: AI Gateway 统一入口：设计、Home-Lab 状态与实施任务
+description: 更新日期：2026-10-04（Asia/Shanghai）。本次通过 SSH 核实 Home-Lab 生效配置与 systemd 状态；未执行网关切换或真实模型推理
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # AI Gateway 统一入口：设计、Home-Lab 状态与实施任务
 
 更新日期：2026-10-04（Asia/Shanghai）。本次通过 SSH 核实 Home-Lab 生效配置与 systemd 状态；未执行网关切换或真实模型推理。

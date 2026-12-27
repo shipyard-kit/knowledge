@@ -1,3 +1,12 @@
+---
+title: V5 在线业务追加与实时流量回归回执
+description: 时间口径：Asia/Shanghai。本文只提交脱敏摘要；原始数据库、完整计划、用户数据和认证材料留在受控证据库。历史失败不由后续成功覆盖
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # V5 在线业务追加与实时流量回归回执
 
 时间口径：Asia/Shanghai。本文只提交脱敏摘要；原始数据库、完整计划、用户数据和认证材料留在受控证据库。历史失败不由后续成功覆盖。

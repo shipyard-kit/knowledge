@@ -1,3 +1,12 @@
+---
+title: 用户说卡，AI写的页面哪里慢？
+description: 状态：大纲（证据未就绪，暂不成稿）
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 用户说卡，AI写的页面哪里慢？
 
 > 状态：大纲（证据未就绪，暂不成稿）

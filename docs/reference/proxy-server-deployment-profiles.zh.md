@@ -1,15 +1,17 @@
 ---
 title: Proxy Server 三种部署形态与控制面边界
 description: 从 GitOps PR 428 迁入知识库白皮书体系的部署形态记录，保留固定来源并区分设计与运行验收。
-slug: proxy-server-deployment-profiles
+entity: open-platform
+doc_type: reference
 lang: zh
-date: 2026-10-25
+slug: proxy-server-deployment-profiles
 status: archived-design-not-runtime-acceptance
-tags:
-  - xconnect
-  - proxy-server
-  - platform-engineering
+date: 2026-10-25
 category: reference
+tags:
+- xconnect
+- proxy-server
+- platform-engineering
 ---
 
 # Proxy Server 三种部署形态与控制面边界

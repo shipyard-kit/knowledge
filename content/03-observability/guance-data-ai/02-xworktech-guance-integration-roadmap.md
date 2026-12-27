@@ -1,19 +1,21 @@
 ---
 title: XWorkTech 从 UAT 到 PROD 的 Guance 可观测接入路线图
 description: 以 xworktech 的 Cloudflare、Cloud Run、Supabase 与 GitHub Actions 为真实案例，规划独立开发者逐步接入和长期使用 Guance 的实践路径。
-slug: xworktech-guance-integration-roadmap
+entity: open-platform
+doc_type: blog
 lang: zh
-date: 2026-09-15T00:00:00Z
-author: shenlan
-tags:
-  - guance
-  - xworktech
-  - indie-developer
-  - serverless
-  - uat
-  - production
-category: observability
+slug: xworktech-guance-integration-roadmap
 status: planning
+date: 2026-09-15 00:00:00+00:00
+author: shenlan
+category: observability
+tags:
+- guance
+- xworktech
+- indie-developer
+- serverless
+- uat
+- production
 ---
 
 # XWorkTech 从 UAT 到 PROD 的 Guance 可观测接入路线图

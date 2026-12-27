@@ -1,3 +1,12 @@
+---
+title: 日志双写不丢 trace_id：Vector 接 Log Streaming 实操
+description: 上一篇用三道闸把时间线控制在额度内。日志侧的现状是：主机上的 Vector 采集 systemd 与应用日志，经 HTTP 推入 VictoriaLogs，用 LogsQL 查询。痛点是：日志写进观测云后，如果整行只是一段文本、又没有 traceid，就既不能按字段检索，也无法和上一阶段接入的 Tr…
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 日志双写不丢 trace_id：Vector 接 Log Streaming 实操
 
 ## 背景：指标控住了，日志还没进来

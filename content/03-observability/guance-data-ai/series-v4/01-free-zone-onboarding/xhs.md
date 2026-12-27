@@ -1,3 +1,12 @@
+---
+title: 低成本 SaaS 拼好了，还差一双眼睛👀
+description: Cloudflare Pages/Workers 做入口，Cloud Run 跑后端，Supabase Free 存数据，自建 Grafana 看基础指标。可用户一句“登录失败”，我还是看不到他浏览器里发生了什么
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 低成本 SaaS 拼好了，还差一双眼睛👀
 
 ![onboarding-pipeline](diagrams/gif/onboarding-pipeline-xhs.gif)

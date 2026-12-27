@@ -1,3 +1,12 @@
+---
+title: 新代际主机快照恢复演练
+description: 适用于 V2 → V3、V3 → V4 等代际。版本来自 GitOps manifest，执行器不把 v2/v3 固定为业务分支。旧主机作为只读快照源；新主机、独立数据盘和本地恢复库是写入目标。公共域名切换与独立 Vault Raft 恢复不包含在本演练中
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 新代际主机快照恢复演练
 
 适用于 V2 → V3、V3 → V4 等代际。版本来自 GitOps manifest，执行器不把 v2/v3 固定为业务分支。旧主机作为只读快照源；新主机、独立数据盘和本地恢复库是写入目标。公共域名切换与独立 Vault Raft 恢复不包含在本演练中。

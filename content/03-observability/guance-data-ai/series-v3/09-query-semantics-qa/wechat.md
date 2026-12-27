@@ -1,3 +1,12 @@
+---
+title: PromQL 搬过去还能跑吗？查询口径的 5 个问答
+description: 上一篇选出了首批三个面板。面板背后是查询：自建侧是 VictoriaMetrics 的 PromQL 与 VictoriaLogs 的 LogsQL；观测云图表支持 PromQL 查询，也有自己的 DQL。痛点是：语法能转，语义未必一致，曲线“看起来差不多”最危险。拆成 5 个问题
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # PromQL 搬过去还能跑吗？查询口径的 5 个问答
 
 ## 背景

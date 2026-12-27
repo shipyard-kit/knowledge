@@ -1,9 +1,17 @@
 ---
-title: "Product focus: XConnect provides reliable AI connectivity"
-date: 2026-09-22T00:00:00Z
+title: 'Product focus: XConnect provides reliable AI connectivity'
+description: XConnect provides connectivity for AI workspaces, including secure access, remote environments, private-network reachability, and real-time collaborat…
+entity: xconnect
+doc_type: blog
+lang: en
+status: published
+date: 2026-09-22 00:00:00+00:00
 category: products
-tags: [XConnect, connectivity, product focus]
-excerpt: "A practical look at how XConnect connects AI workspaces, remote environments, and collaboration."
+tags:
+- XConnect
+- connectivity
+- product focus
+excerpt: A practical look at how XConnect connects AI workspaces, remote environments, and collaboration.
 ---
 
 # Product focus: XConnect provides reliable AI connectivity

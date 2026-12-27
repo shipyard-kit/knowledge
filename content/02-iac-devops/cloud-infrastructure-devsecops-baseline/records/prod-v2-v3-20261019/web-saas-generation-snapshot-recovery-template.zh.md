@@ -1,3 +1,12 @@
+---
+title: web-saas 代际快照与恢复证据模板
+description: 适用范围：prod-vN → prod-vN+1、冷备、隔离恢复、滚动升级 安全边界：只记录非敏感事实；不记录密码、Token、私钥、DSN、完整用户标识、备份内容或 unseal/recovery key
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # web-saas 代际快照与恢复证据模板
 
 版本：YYYY-MM-DD

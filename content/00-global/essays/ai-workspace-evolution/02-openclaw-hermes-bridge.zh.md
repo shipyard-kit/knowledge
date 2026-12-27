@@ -1,12 +1,19 @@
 ---
 title: OpenClaw、Hermes 与 Bridge：从集成试错到职责收敛
 description: 复盘 OpenClaw、Hermes 和 Bridge 在 AI Workspace 中的连接位置、试错路径与职责边界。
-slug: ai-workspace-openclaw-hermes-bridge
+entity: xworkmate
+doc_type: blog
 lang: zh
-date: 2026-10-13
+slug: ai-workspace-openclaw-hermes-bridge
 status: review-draft
-tags: [openclaw, hermes, bridge, xworkmate, agent]
+date: 2026-10-13
 category: ai-engineering
+tags:
+- openclaw
+- hermes
+- bridge
+- xworkmate
+- agent
 ---
 
 # OpenClaw、Hermes 与 Bridge：从集成试错到职责收敛

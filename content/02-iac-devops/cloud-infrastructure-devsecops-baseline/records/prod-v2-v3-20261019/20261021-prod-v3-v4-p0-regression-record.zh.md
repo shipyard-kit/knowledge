@@ -1,3 +1,12 @@
+---
+title: PROD V3→V4 P0 事件记录与回归 Case
+description: 记录日期：2026-10-21（Asia/Shanghai）。本文追加到 V2→V3 历史升级索引，记录本轮 V3→V4 候选运行中报告或观察到的问题。此文是事件索引，不代替当前在线状态检查；除明确标记“已验证”的证据外，Case 状态均不得推断为通过
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # PROD V3→V4 P0 事件记录与回归 Case
 
 记录日期：2026-10-21（Asia/Shanghai）。本文追加到 V2→V3 历史升级索引，记录本轮 V3→V4 候选运行中报告或观察到的问题。此文是事件索引，不代替当前在线状态检查；除明确标记“已验证”的证据外，Case 状态均不得推断为通过。

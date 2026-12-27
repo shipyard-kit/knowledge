@@ -1,3 +1,12 @@
+---
+title: Global Essays
+description: Long-form essays that apply across all cloud-neutral domains
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Global Essays
 
 Long-form essays that apply across all cloud-neutral domains.

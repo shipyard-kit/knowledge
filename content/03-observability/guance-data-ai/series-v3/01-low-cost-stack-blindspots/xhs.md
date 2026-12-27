@@ -1,3 +1,12 @@
+---
+title: 一次登录失败，我翻了三个后台😵
+description: Cloudflare Pages/Workers 做入口，Cloud Run 跑后端，Supabase Free 存数据，自建 Grafana 看基础指标。Workers Free 每天 10 万请求，Supabase Free 闲置 1 周会暂停，各层都有条件，不是永久全免费
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 一次登录失败，我翻了三个后台😵
 
 ## P1 省钱栈很香

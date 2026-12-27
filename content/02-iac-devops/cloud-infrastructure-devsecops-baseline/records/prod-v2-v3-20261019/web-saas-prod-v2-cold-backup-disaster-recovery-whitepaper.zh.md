@@ -1,3 +1,12 @@
+---
+title: web-saas PROD V2 冷备、容灾与跨机恢复技术白皮书
+description: 版本：2026-10-18 适用对象：web-saas-prod-v2、selfhost PostgreSQL、Vault 快照及独立恢复主机 安全等级：公开技术说明；不包含密码、Token、私钥、DSN、用户标识或备份内容
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # web-saas PROD V2 冷备、容灾与跨机恢复技术白皮书
 
 版本：2026-10-18

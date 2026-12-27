@@ -1,17 +1,19 @@
 ---
 title: 独立开发观察者计划：可观测 SaaS 年度内容合作方案
 description: 以独立开发与可观测 SaaS 服务为主线的每周内容路线，重点交付本次季度合作 12 篇，另保留 54 篇可按合作方和主题灵活调整的周更候选。
-slug: indie-developer-observability-saas-annual-plan
+entity: open-platform
+doc_type: blog
 lang: zh
-date: 2026-09-09T00:00:00Z
-author: shenlan
-tags:
-  - guance
-  - observability
-  - observability-saas
-  - content-strategy
-category: observability
+slug: indie-developer-observability-saas-annual-plan
 status: planning
+date: 2026-09-09 00:00:00+00:00
+author: shenlan
+category: observability
+tags:
+- guance
+- observability
+- observability-saas
+- content-strategy
 ---
 
 # 独立开发观察者计划：可观测 SaaS 年度内容合作方案

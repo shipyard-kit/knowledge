@@ -1,12 +1,19 @@
 ---
 title: 桌面、远控、共享记忆与持久任务：工作空间开始像工作空间
 description: 讨论桌面 App、WebRTC 远控、共享记忆和持久任务如何组成独立 Workspace 的基础能力。
-slug: ai-workspace-desktop-remote-memory-persistent-tasks
+entity: xworkmate
+doc_type: blog
 lang: zh
-date: 2026-10-13
+slug: ai-workspace-desktop-remote-memory-persistent-tasks
 status: review-draft
-tags: [desktop, webrtc, memory, tasks, xworkmate]
+date: 2026-10-13
 category: ai-engineering
+tags:
+- desktop
+- webrtc
+- memory
+- tasks
+- xworkmate
 ---
 
 # 桌面、远控、共享记忆与持久任务：工作空间开始像工作空间

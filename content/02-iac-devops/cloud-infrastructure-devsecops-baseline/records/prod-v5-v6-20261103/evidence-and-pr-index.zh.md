@@ -1,8 +1,11 @@
 ---
-title: "PROD V5 → V6 证据索引、跨仓 PR 与不可变构件清单"
-description: "汇总 V5 → V6 迁移涉及的跨仓 PR、镜像摘要与不可变交付构件清单，便于审计追溯与复现。"
-date: 2026-11-03
+title: PROD V5 → V6 证据索引、跨仓 PR 与不可变构件清单
+description: 汇总 V5 → V6 迁移涉及的跨仓 PR、镜像摘要与不可变交付构件清单，便于审计追溯与复现。
+entity: open-platform
+doc_type: blog
 lang: zh
+status: published
+date: 2026-11-03
 ---
 
 # PROD V5 → V6 证据索引、跨仓 PR 与不可变构件清单

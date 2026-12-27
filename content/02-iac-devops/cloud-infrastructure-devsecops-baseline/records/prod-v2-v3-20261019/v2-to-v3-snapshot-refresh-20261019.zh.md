@@ -1,3 +1,12 @@
+---
+title: V2 → V3 快照恢复、切库与平滑升级验收
+description: 日期：2026-10-19（北京时间）。执行路径：SSH → Playbooks → 已固定 GitOps → Doco-CD。 没有 dispatch GitHub Actions 部署；PR 自动检查仅作代码验证
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # V2 → V3 快照恢复、切库与平滑升级验收
 
 日期：2026-10-19（北京时间）。执行路径：SSH → Playbooks → 已固定 GitOps → Doco-CD。

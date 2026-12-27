@@ -1,19 +1,22 @@
 ---
-title: "三大典型场景落地实战"
-description: "这套架构绝非停留在图纸上的玩具，它已经在长达数月的真实跨端软件开发与外部技术交付中，经受了极其严苛的实战检验。"
-slug: xconnect-zero-trust-network-03-field-scenarios
+title: 三大典型场景落地实战
+description: 这套架构绝非停留在图纸上的玩具，它已经在长达数月的真实跨端软件开发与外部技术交付中，经受了极其严苛的实战检验。
+entity: xconnect-zero
+doc_type: blog
 lang: zh
+slug: xconnect-zero-trust-network-03-field-scenarios
+status: published
 date: 2026-10-06
 author: shenlan
 category: infra-cloud
-series: xconnect-zero-trust-network
-weight: 3
 tags:
-  - xconnect
-  - zero-trust
-  - wireguard
-  - networking
-  - indie-dev
+- xconnect
+- zero-trust
+- wireguard
+- networking
+- indie-dev
+weight: 3
+series: xconnect-zero-trust-network
 ---
 
 # 三大典型场景落地实战

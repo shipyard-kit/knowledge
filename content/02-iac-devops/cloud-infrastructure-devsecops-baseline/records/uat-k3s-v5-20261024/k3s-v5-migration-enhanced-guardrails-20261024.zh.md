@@ -1,3 +1,12 @@
+---
+title: Kubernetes UAT 数据迁移、Vault 隔离恢复及观测对接：增强安全与严格准入版
+description: 归档日期：2026-10-24（Asia/Shanghai）。来源：用户提供的同名增强版方案。本文记录执行目标、准入规则及预期结果，不是已经完成的运行回执。 用户材料中的“已核实”保留为来源声明，本次仅归档，未独立核验现场
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Kubernetes UAT 数据迁移、Vault 隔离恢复及观测对接：增强安全与严格准入版
 
 归档日期：2026-10-24（Asia/Shanghai）。来源：用户提供的同名增强版方案。**本文记录执行目标、准入规则及预期结果，不是已经完成的运行回执。** 用户材料中的“已核实”保留为来源声明，本次仅归档，未独立核验现场。

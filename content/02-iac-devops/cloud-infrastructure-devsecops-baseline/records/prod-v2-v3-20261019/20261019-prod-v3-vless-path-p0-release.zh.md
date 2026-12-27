@@ -1,3 +1,12 @@
+---
+title: V3 VLESS 传输路径 P0 修复发布验收
+description: 日期：2026-10-19（Asia/Shanghai）。V3 Accounts 新容器启动于 23:02:02。 执行路径：SSH → Playbooks → GitOps → Doco-CD。未 dispatch CI 部署。 使用已经发布的 main 源码镜像，不在目标主机编译
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # V3 VLESS 传输路径 P0 修复发布验收
 
 日期：2026-10-19（Asia/Shanghai）。V3 Accounts 新容器启动于 23:02:02。

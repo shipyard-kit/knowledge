@@ -1,24 +1,26 @@
 ---
 title: QMD 单体运行引擎、分布式异步同步与渐进演进架构规范
 description: 确立 QMD 坚持单体运行与分布式异步同步的战略定位，定义极简模式（QMD + SQLite + sync）、简单的分布式模式（QMD Hub-Spoke）、扩展模式（QMD + PG vector）与企业持久归档模式（QMD + PG vector + 外部归档/Google Drive/S3）的完整架构规范。
-slug: qmd-monolithic-engine-distributed-async-sync-spec
+entity: open-platform
+doc_type: reference
 lang: zh
-date: 2026-11-14
-version: "1.2"
+slug: qmd-monolithic-engine-distributed-async-sync-spec
 status: release
+date: 2026-11-14
 category: reference
 tags:
-  - qmd
-  - sqlite
-  - postgresql
-  - pgvector
-  - google-drive
-  - s3
-  - monolithic-runtime
-  - simple-distributed
-  - hub-spoke
-  - distributed-async-sync
-  - ai-memory-hub
+- qmd
+- sqlite
+- postgresql
+- pgvector
+- google-drive
+- s3
+- monolithic-runtime
+- simple-distributed
+- hub-spoke
+- distributed-async-sync
+- ai-memory-hub
+version: '1.2'
 ---
 
 # QMD 单体运行引擎、分布式异步同步与渐进演进架构规范

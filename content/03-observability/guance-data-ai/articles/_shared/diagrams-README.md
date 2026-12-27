@@ -1,3 +1,12 @@
+---
+title: 图表清单（graphviz 源在 src/*.dot，`src/compose.py` 合成；-wechat.png 宽 1080，-xhs.png 为 1080×1440）
+description: 图中不含任何实测数值；额度数字来自官方版本区分页。重新生成：cd src && for f in .dot; do dot -Tpng -Gdpi=150 $f -o ${f%.dot}.raw.png; done && cd .. && python3 src/compose.py
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 图表清单（graphviz 源在 src/*.dot，`src/compose.py` 合成；-wechat.png 宽 1080，-xhs.png 为 1080×1440）
 
 | 文件 | 图注 |

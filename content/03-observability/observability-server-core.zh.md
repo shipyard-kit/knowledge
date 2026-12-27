@@ -1,21 +1,24 @@
 ---
 title: 集中式可观测性服务端架构解密：VictoriaMetrics、VictoriaLogs、Grafana 阵列与 MCP 智能 Server 集成
 description: 详细剖析企业级集中式 Observability Server 架构，涵盖 Caddy 反向代理网关、VictoriaMetrics 高性能指标存储、VictoriaLogs 日志检索、Grafana 可视化大盘、Observability Agent 管道，以及原生 Model Context Protocol (MCP) Server 接入 Ansible Role 让 AI Agent 深度参与运维排障的设计与实践。
-slug: observability-server-core
+entity: open-platform
+doc_type: blog
 lang: zh
-date: 2026-08-07T00:00:00Z
+slug: observability-server-core
+status: published
+date: 2026-08-07 00:00:00+00:00
 author: shenlan
-tags:
-  - observability
-  - victoriametrics
-  - victorialogs
-  - victoriatraces
-  - grafana
-  - mcp
-  - caddy
-  - ansible
-  - vector
 category: observability
+tags:
+- observability
+- victoriametrics
+- victorialogs
+- victoriatraces
+- grafana
+- mcp
+- caddy
+- ansible
+- vector
 ---
 
 # 集中式可观测性服务端架构解密：VictoriaMetrics、VictoriaLogs、Grafana 阵列与 MCP 智能 Server 集成

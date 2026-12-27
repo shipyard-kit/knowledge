@@ -1,3 +1,12 @@
+---
+title: Cloud OIDC Bootstrap：操作 TLDR
+description: 身份和 state 的跨云契约见 多云身份 Bootstrap 与状态契约。以下命令在 platform-ops-toolkit 仓库根目录执行。不要把 Token、ADC 文件或 Vault Secret 写进 Git、Issue、日志或聊天
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Cloud OIDC Bootstrap：操作 TLDR
 
 > 身份和 state 的跨云契约见 [多云身份 Bootstrap 与状态契约](../../02-iac-devops/cloud-infrastructure-devsecops-baseline/11-cloud-oidc-bootstrap-contract.zh.md)。以下命令在 `platform-ops-toolkit` 仓库根目录执行。不要把 Token、ADC 文件或 Vault Secret 写进 Git、Issue、日志或聊天。

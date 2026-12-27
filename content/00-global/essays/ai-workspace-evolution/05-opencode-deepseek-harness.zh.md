@@ -1,12 +1,19 @@
 ---
 title: OpenCode、DeepSeek Harness 与 DS Bot：上游能力如何划边界
 description: 讨论 OpenCode、DeepSeek Harness、DSH 与 DS Bot 在 AgentWorkspace 中的上游关系、适配边界和证据要求。
-slug: ai-workspace-opencode-deepseek-harness
+entity: xworkmate
+doc_type: blog
 lang: zh
-date: 2026-10-13
+slug: ai-workspace-opencode-deepseek-harness
 status: review-draft
-tags: [opencode, deepseek, dsh, dsbot, executor]
+date: 2026-10-13
 category: ai-engineering
+tags:
+- opencode
+- deepseek
+- dsh
+- dsbot
+- executor
 ---
 
 # OpenCode、DeepSeek Harness 与 DS Bot：上游能力如何划边界

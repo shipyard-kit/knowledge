@@ -1,17 +1,20 @@
 ---
-title: "Part 4: Research Grounding & Domain Defense — The Researcher and Specialist Roles"
+title: 'Part 4: Research Grounding & Domain Defense — The Researcher and Specialist Roles'
 description: Decoupling reasoning from factual retrieval, commercial and open Researcher evidence schemas (Kimi K3 / Grok), and Specialist moats across cybersecurity, extreme math, and computer use.
-slug: 04-research-grounding-and-specialist
+entity: open-platform
+doc_type: guide
 lang: en
-date: 2026-10-07T14:00:00Z
+slug: 04-research-grounding-and-specialist
+status: published
+date: 2026-10-07 14:00:00+00:00
 author: shenlan
-tags:
-  - ai-collaboration
-  - deep-research
-  - specialist-ai
-  - cybersecurity
-  - kimi-k3
 category: ai-architecture
+tags:
+- ai-collaboration
+- deep-research
+- specialist-ai
+- cybersecurity
+- kimi-k3
 ---
 
 # Part 4: Research Grounding & Domain Defense

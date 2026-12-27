@@ -1,3 +1,12 @@
+---
+title: 拨测≠blackbox，免费版这点要知道📡
+description: 你以为把 Blackbox Exporter 的探测搬到观测云拨测，就是换个地方跑？其实频率档位不一样：HTTP 拨测 1 / 5 / 15 分钟仅限商业版及以上，免费能选 30 分钟、1 / 6 / 12 / 24 小时或自定义 crontab。海外节点也只给商业版及以上
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 拨测≠blackbox，免费版这点要知道📡
 
 ## P1 你以为…其实… 🙅

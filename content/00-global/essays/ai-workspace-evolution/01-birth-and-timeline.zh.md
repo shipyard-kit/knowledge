@@ -1,12 +1,18 @@
 ---
 title: AI Workspace 为什么诞生：从产品入口到工作闭环
 description: 从 XWorkmate 的产品目标出发，梳理 AI Workspace 从 Chat、Work、Code 到可验证任务闭环的演变。
-slug: ai-workspace-birth-and-timeline
+entity: xworkmate
+doc_type: blog
 lang: zh
-date: 2026-10-13
+slug: ai-workspace-birth-and-timeline
 status: review-draft
-tags: [ai-workspace, xworkmate, agent, architecture]
+date: 2026-10-13
 category: ai-engineering
+tags:
+- ai-workspace
+- xworkmate
+- agent
+- architecture
 ---
 
 # AI Workspace 为什么诞生：从产品入口到工作闭环

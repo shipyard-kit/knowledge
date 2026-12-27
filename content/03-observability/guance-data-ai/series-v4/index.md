@@ -1,3 +1,12 @@
+---
+title: 独立开发观察者计划：AI × 可观测 SaaS 首季（v4）
+description: 本季主题：AI 如何帮助一个个人 SaaS 被开发出来、被看懂、被持续运行。共 12 篇核心稿，另有 R1–R3 替补选题（不额外增加篇数）
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 独立开发观察者计划：AI × 可观测 SaaS 首季（v4）
 
 本季主题：AI 如何帮助一个个人 SaaS 被开发出来、被看懂、被持续运行。共 12 篇核心稿，另有 R1–R3 替补选题（不额外增加篇数）。

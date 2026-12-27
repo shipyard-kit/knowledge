@@ -1,3 +1,12 @@
+---
+title: V3 共享服务令牌来源修正与部署验收
+description: 验收时间：2026-10-19 20:54（Asia/Shanghai）。执行路径：SSH → Playbooks → GitOps → Doco-CD。 仅在 V3 发布；没有 dispatch GitHub Actions 部署。PR 检查为代码门禁
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # V3 共享服务令牌来源修正与部署验收
 
 验收时间：2026-10-19 20:54（Asia/Shanghai）。执行路径：SSH → Playbooks → GitOps → Doco-CD。

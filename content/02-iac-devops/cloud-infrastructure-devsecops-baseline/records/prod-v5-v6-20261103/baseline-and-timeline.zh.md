@@ -1,8 +1,11 @@
 ---
-title: "PROD V5 → V6 基线参数、网络拓扑与全景时间线"
-description: "记录 V5 → V6 生产迁移的集群基线参数、WireGuard 隧道拓扑与完整操作时间线。"
-date: 2026-11-03
+title: PROD V5 → V6 基线参数、网络拓扑与全景时间线
+description: 记录 V5 → V6 生产迁移的集群基线参数、WireGuard 隧道拓扑与完整操作时间线。
+entity: open-platform
+doc_type: blog
 lang: zh
+status: published
+date: 2026-11-03
 ---
 
 # PROD V5 → V6 基线参数、网络拓扑与全景时间线

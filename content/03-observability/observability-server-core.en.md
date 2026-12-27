@@ -1,21 +1,24 @@
 ---
 title: Demystifying Centralized Observability Architecture:VictoriaMetrics, VictoriaLogs, VictoriaTraces Suite, and Integrated MCP Server
 description: An architectural breakdown of an enterprise centralized Observability Server, covering VictoriaMetrics (Metrics), VictoriaLogs (Logs), and VictoriaTraces (Traces) engines, Ansible playbooks automation, Caddy reverse proxy routing, Model Context Protocol (MCP) Server array capabilities, and a 4-MCP automated incident resolution case study.
-slug: observability-server-core
+entity: open-platform
+doc_type: blog
 lang: en
-date: 2026-08-10T00:00:00Z
+slug: observability-server-core
+status: published
+date: 2026-08-10 00:00:00+00:00
 author: shenlan
-tags:
-  - observability
-  - victoriametrics
-  - victorialogs
-  - victoriatraces
-  - grafana
-  - mcp
-  - caddy
-  - ansible
-  - aiops
 category: observability
+tags:
+- observability
+- victoriametrics
+- victorialogs
+- victoriatraces
+- grafana
+- mcp
+- caddy
+- ansible
+- aiops
 ---
 
 # Demystifying Centralized Observability Architecture: VictoriaMetrics, VictoriaLogs, VictoriaTraces Suite, and Integrated MCP Server

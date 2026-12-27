@@ -1,3 +1,12 @@
+---
+title: 没有值班团队，AI先查什么？
+description: 状态：大纲（证据未就绪，暂不成稿）
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 没有值班团队，AI先查什么？
 
 > 状态：大纲（证据未就绪，暂不成稿）

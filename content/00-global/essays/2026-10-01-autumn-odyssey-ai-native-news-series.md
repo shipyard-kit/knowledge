@@ -1,3 +1,12 @@
+---
+title: 🍂【秋日奥德赛 · AI Native 假期漫游手记】
+description: 策划寄语 2026 年的深秋，世界正被两股强大的力量同时浸染： 一股是大自然打翻调色盘带来的金黄、赤红与苍茫；另一股是硅谷与全球 AI 实验室里疯狂爆发的算力巨浪与产品迭代。 从 Grok Bot 走向泥泞荒野，到 ChatGPT dots 锚定物理空间；从 Manus Cue 变身随身自主 Age…
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 🍂【秋日奥德赛 · AI Native 假期漫游手记】
 ### 迎战十一黄金周：7 天 7 种秋色，解锁海外 AI 圈最前沿的诸神之战
 
@@ -27,7 +36,7 @@
 
 ---
 
-# 🟡 Day 1（10.1 · 启程）
+## 🟡 Day 1（10.1 · 启程）
 ## 【银杏明黄】随身智能体的革命：物理世界的数字锚点
 
 ![Day 1 Ginkgo Golden](https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80)
@@ -57,7 +66,7 @@
 
 ---
 
-# 🔴 Day 2（10.2 · 纵深）
+## 🔴 Day 2（10.2 · 纵深）
 ## 【赤红枫林】算力巨兽与极限狂飙：十万卡星火背后的暴力美学
 
 ![Day 2 Crimson Maple](https://images.unsplash.com/photo-1508873696983-2df5293cb325?auto=format&fit=crop&w=1200&q=80)
@@ -87,7 +96,7 @@
 
 ---
 
-# 🟠 Day 3（10.3 · 探索）
+## 🟠 Day 3（10.3 · 探索）
 ## 【暮色琥珀】具身智能走入荒野：当算法在泥泞中学会呼吸
 
 ![Day 3 Amber Dusk](https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80)
@@ -117,7 +126,7 @@
 
 ---
 
-# 🔵 Day 4（10.4 · 沉思）
+## 🔵 Day 4（10.4 · 沉思）
 ## 【群青澄空】终极理性与深度思考：Claude Opus 5.6 的思维罗盘
 
 ![Day 4 Ultramarine Sky](https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=1200&q=80)
@@ -145,7 +154,7 @@
 
 ---
 
-# 🌅 Day 5（10.5 · 漫步）
+## 🌅 Day 5（10.5 · 漫步）
 ## 【落日熔金】视觉灵感与空间感知：Meta Muse 与无感记录的未来
 
 ![Day 5 Golden Sunset](https://images.unsplash.com/photo-1495616811223-4d98c6e9c869?auto=format&fit=crop&w=1200&q=80)
@@ -173,7 +182,7 @@
 
 ---
 
-# 🌲 Day 6（10.6 · 惊蛰）
+## 🌲 Day 6（10.6 · 惊蛰）
 ## 【冷杉霜绿】奇点前夜的窃窃私语：GPT-6 的阴影与强化推理范式
 
 ![Day 6 Frost Green](https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1200&q=80)
@@ -201,7 +210,7 @@
 
 ---
 
-# 🌫️ Day 7（10.7 · 归途）
+## 🌫️ Day 7（10.7 · 归途）
 ## 【云山苍茫】原生多模态与宇宙底座：Gemini 4 Pro 与人机关系的终极答案
 
 ![Day 7 Misty Mountains](https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80)

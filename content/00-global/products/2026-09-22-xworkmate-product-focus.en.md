@@ -1,9 +1,17 @@
 ---
-title: "Product focus: XWorkmate brings AI into real work"
-date: 2026-09-22T00:00:00Z
+title: 'Product focus: XWorkmate brings AI into real work'
+description: XWorkmate is XWork Technologies' AI workspace product. It brings models, agents, tools, files, and ongoing tasks into one working context. The goal is…
+entity: xworkmate
+doc_type: blog
+lang: en
+status: published
+date: 2026-09-22 00:00:00+00:00
 category: products
-tags: [XWorkmate, AI Workspace, product focus]
-excerpt: "Understand the product boundary and workflow behind XWorkmate, from context to durable delivery."
+tags:
+- XWorkmate
+- AI Workspace
+- product focus
+excerpt: Understand the product boundary and workflow behind XWorkmate, from context to durable delivery.
 ---
 
 # Product focus: XWorkmate brings AI into real work

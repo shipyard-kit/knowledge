@@ -1,3 +1,12 @@
+---
+title: Kubernetes UAT：用户与核心身份目标、Vault 平滑迁移规划
+description: 2026-10-24，Asia/Shanghai。本文为接手诊断后的实施规划，未执行阶段保持 NOTRUN；不是全链路验收成功证明
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Kubernetes UAT：用户与核心身份目标、Vault 平滑迁移规划
 
 2026-10-24，Asia/Shanghai。本文为接手诊断后的实施规划，未执行阶段保持 NOT_RUN；不是全链路验收成功证明。

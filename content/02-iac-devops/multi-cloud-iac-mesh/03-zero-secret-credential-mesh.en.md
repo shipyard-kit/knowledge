@@ -1,20 +1,23 @@
 ---
-title: "The Zero-Secret Credential Brokerage Mesh"
-description: "Storing long-lived cloud API keys (AK/SK) in repositories or CI/CD runners is an unacceptable security posture. We deploy a dynamic credenti…"
-slug: multi-cloud-iac-mesh-03-zero-secret-credential-mesh
+title: The Zero-Secret Credential Brokerage Mesh
+description: Storing long-lived cloud API keys (AK/SK) in repositories or CI/CD runners is an unacceptable security posture. We deploy a dynamic credenti…
+entity: open-platform
+doc_type: blog
 lang: en
+slug: multi-cloud-iac-mesh-03-zero-secret-credential-mesh
+status: published
 date: 2026-10-06
 author: shenlan
 category: iac-devops
-series: multi-cloud-iac-mesh
-weight: 3
 tags:
-  - multi-cloud
-  - iac
-  - terraform
-  - vault
-  - finops
-  - global-mesh
+- multi-cloud
+- iac
+- terraform
+- vault
+- finops
+- global-mesh
+weight: 3
+series: multi-cloud-iac-mesh
 ---
 
 # The Zero-Secret Credential Brokerage Mesh

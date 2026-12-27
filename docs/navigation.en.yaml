@@ -1,79 +1,41 @@
 title: XWorkTech Documentation
-description: Documentation for XWorkmate, XConnect, XConnect Zero, and Open Platform
+description: Whitepapers, Open Platform solutions, and product documentation for XWorkmate, XConnect, and XConnect Zero
 sections:
-  - title: Get started
+  - title: Get Started
     items:
-      - title: Welcome
+      - title: Documentation Overview
         href: /docs/get-started/overview
       - title: Quickstart
         href: /docs/get-started/quickstart
-      - title: Project map
-        href: /docs/get-started/project-map
-  - title: Foundations
+      - title: Overseas AI Service Access Guide
+        href: /docs/get-started/overseas-ai-service-access-guide
+  - title: Architecture Whitepapers
     items:
-      - title: Overview
-        href: /docs/core-concepts/overview
-      - title: Information architecture
-        href: /docs/core-concepts/information-architecture
-      - title: Bilingual support
-        href: /docs/core-concepts/bilingual-support
-      - title: Publishing workflow
-        href: /docs/core-concepts/publishing-workflow
-  - title: Products & Services
+      - title: Whitepapers Overview
+        href: /docs/whitepapers/overview
+  - title: XWorkmate
     items:
-      - title: Integrations overview
-        href: /docs/integrations/overview
-      - title: Console service docs
+      - title: XWorkmate Overview
+        href: /docs/xworkmate/overview
+  - title: XConnect
+    items:
+      - title: XConnect Overview
+        href: /docs/xconnect/overview
+  - title: XConnect Zero
+    items:
+      - title: XConnect Zero Overview
+        href: /docs/xconnect-zero/overview
+  - title: Open Platform Solutions
+    items:
+      - title: Open Platform Overview
+        href: /docs/open-platform/overview
+  - title: Platform Microservices Reference
+    items:
+      - title: Console Service
         href: /docs/01-console/overview
-      - title: Accounts service docs
+      - title: Accounts Service
         href: /docs/02-accounts/overview
-      - title: RAG server docs
+      - title: RAG Server
         href: /docs/03-rag-server/overview
-      - title: PostgreSQL docs
+      - title: PostgreSQL Service
         href: /docs/04-postgresql/overview
-      - title: Sync pipeline
-        href: /docs/integrations/sync-pipeline
-  - title: Architecture & Design
-    items:
-      - title: Console & content-service architecture
-        href: /docs/design/console-docs-content-architecture
-      - title: AI Workspace architecture & vision
-        href: /docs/design/ai-workspace-architecture-vision
-  - title: AI Collaboration Guide
-    items:
-      - title: Series Overview & Index
-        href: /docs/ai-collaboration-guide/overview
-      - title: Full Multi-Channel Guide
-        href: /docs/ai-collaboration-guide/ai-collaboration-full-guide
-      - title: "Part 1: Cognitive Shift"
-        href: /docs/ai-collaboration-guide/01-cognitive-shift
-      - title: "Part 2: Dual Execution Engines"
-        href: /docs/ai-collaboration-guide/02-dual-execution-engines
-      - title: "Part 3: The Engineering Backbone"
-        href: /docs/ai-collaboration-guide/03-engineering-backbone-and-judge
-      - title: "Part 4: Research Grounding & Defense"
-        href: /docs/ai-collaboration-guide/04-research-grounding-and-specialist
-      - title: "Part 5: Closed-Loop Lifecycle"
-        href: /docs/ai-collaboration-guide/05-closed-loop-and-model-routing
-  - title: Performance & Verification
-    items:
-      - title: Edge reverse proxy performance evolution
-        href: /docs/performance-optimization/edge-reverse-proxy-performance-and-architecture-evolution-20261116
-  - title: Reference
-    items:
-      - title: Overview
-        href: /docs/reference/overview
-      - title: Multi-cloud platform engineering white paper
-        href: /docs/reference/multi-cloud-platform-engineering-whitepaper
-      - title: Proxy Server deployment profiles
-        href: /docs/reference/proxy-server-deployment-profiles
-      - title: Content schema
-        href: /docs/reference/content-schema
-      - title: Coverage matrix
-        href: /docs/reference/coverage-matrix
-      - title: Legacy docs map
-        href: /docs/reference/legacy-docs
-  - title: Company & Compliance
-    items:
-      - title: XWork Technologies LLC product matrix & compliance specification
-        href: /docs/website/company-homepage-and-product-verification-specification

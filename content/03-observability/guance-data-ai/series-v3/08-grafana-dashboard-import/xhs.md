@@ -1,3 +1,12 @@
+---
+title: Grafana 面板搬家，我一次控制台都没点🚚
+description: 指标和日志已经并行写进观测云，面板还在 Grafana，数据源是 VictoriaMetrics（PromQL）和 VictoriaLogs（LogsQL）。问题：Grafana JSON 不等于观测云 JSON，官方也提示部分高级特性可能显示不了；免费版仪表板最多 10 个，还没有 Open AP…
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Grafana 面板搬家，我一次控制台都没点🚚
 
 ## P1 背景

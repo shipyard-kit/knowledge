@@ -1,3 +1,12 @@
+---
+title: 'Breaking Vendor Walled Gardens: Practical Architecture for Multi-Agent Shared Task Context Across Google Antigravity, GPT Codex, and Claude Code'
+description: — Anchoring on Git PR/Branches, Local Session Direct Extraction, and a Lightweight Coordination Hub
+entity: open-platform
+doc_type: blog
+lang: en
+status: published
+---
+
 # Breaking Vendor Walled Gardens: Practical Architecture for Multi-Agent Shared Task Context Across Google Antigravity, GPT Codex, and Claude Code
 
 **— Anchoring on Git PR/Branches, Local Session Direct Extraction, and a Lightweight Coordination Hub**

@@ -1,3 +1,12 @@
+---
+title: AI生成的页面上线后变卡，我先看用户体验而不是CPU
+description: 状态：大纲（证据未就绪，暂不成稿）｜模板：误区纠偏型
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # AI生成的页面上线后变卡，我先看用户体验而不是CPU
 
 > 状态：大纲（证据未就绪，暂不成稿）｜模板：误区纠偏型

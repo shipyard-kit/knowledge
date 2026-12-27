@@ -1,3 +1,12 @@
+---
+title: V3 → V4 回归检查点与收尾清单
+description: 记录日期：2026-10-21，Asia/Shanghai。状态区分 PASS、FAIL、BLOCKED、NOTRUN；人工探针结果与脚本 case 回执单列，不互相冒充。当前基线见运行记录，问题编号见复盘
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # V3 → V4 回归检查点与收尾清单
 
 记录日期：2026-10-21，Asia/Shanghai。状态区分 PASS、FAIL、BLOCKED、NOT_RUN；人工探针结果与脚本 case 回执单列，不互相冒充。当前基线见[运行记录](prod-v4-runtime-and-snapshot-baseline-20261021.zh.md)，问题编号见[复盘](v3-v4-upgrade-retrospective-20261021.zh.md)。

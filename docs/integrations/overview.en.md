@@ -1,11 +1,14 @@
 ---
 title: Integrations overview
 description: How docs.svc.plus connects to the knowledge repository and legacy service docs.
-slug: overview
+entity: open-platform
+doc_type: reference
 lang: en
+slug: overview
+status: published
 tags:
-  - docs
-  - integrations
+- docs
+- integrations
 ---
 
 # Integrations overview

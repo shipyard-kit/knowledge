@@ -1,9 +1,17 @@
 ---
-title: "产品专题：XConnect 为 AI 工作提供稳定连接"
-date: 2026-09-22T00:00:00Z
+title: 产品专题：XConnect 为 AI 工作提供稳定连接
+description: XConnect 是面向 AI 工作空间的连接能力产品，关注安全连接、远程访问、环境穿透和实时协作。它把工作空间与需要访问的网络、设备和服务连接起来，同时保留清晰的边界和可观测性
+entity: xconnect
+doc_type: blog
+lang: zh
+status: published
+date: 2026-09-22 00:00:00+00:00
 category: products
-tags: [XConnect, 连接能力, 产品专题]
-excerpt: "了解 XConnect 如何连接 AI 工作空间、远程环境与实时协作。"
+tags:
+- XConnect
+- 连接能力
+- 产品专题
+excerpt: 了解 XConnect 如何连接 AI 工作空间、远程环境与实时协作。
 ---
 
 # 产品专题：XConnect 为 AI 工作提供稳定连接

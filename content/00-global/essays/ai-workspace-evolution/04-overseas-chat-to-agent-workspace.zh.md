@@ -1,12 +1,19 @@
 ---
 title: 海外产品从 Chat 到 Agent Workspace 的形态变化
 description: 用产品形态而非营销口号，比较 OpenAI、Anthropic、xAI/Grok 和 Google/Gemini 从 Chat 到工作空间的共同变化。
-slug: ai-workspace-overseas-chat-to-agent-workspace
+entity: xworkmate
+doc_type: blog
 lang: zh
-date: 2026-10-13
+slug: ai-workspace-overseas-chat-to-agent-workspace
 status: review-draft
-tags: [openai, anthropic, grok, gemini, agent-workspace]
+date: 2026-10-13
 category: ai-engineering
+tags:
+- openai
+- anthropic
+- grok
+- gemini
+- agent-workspace
 ---
 
 # 海外产品从 Chat 到 Agent Workspace 的形态变化

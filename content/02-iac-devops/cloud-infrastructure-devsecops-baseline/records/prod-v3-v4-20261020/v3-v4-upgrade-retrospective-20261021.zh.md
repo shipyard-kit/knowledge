@@ -1,3 +1,12 @@
+---
+title: V3 → V4 升级复盘：从候选恢复到正式运行
+description: 记录：2026-10-21，Asia/Shanghai。关联运行基线、历史 V2→V3 事件与回归清单
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # V3 → V4 升级复盘：从候选恢复到正式运行
 
 记录：2026-10-21，Asia/Shanghai。关联[运行基线](prod-v4-runtime-and-snapshot-baseline-20261021.zh.md)、[历史 V2→V3 事件](../../15-prod-v2-v3-snapshots-and-upgrade-retrospective.zh.md)与[回归清单](regression-and-closure-checklist-20261021.zh.md)。

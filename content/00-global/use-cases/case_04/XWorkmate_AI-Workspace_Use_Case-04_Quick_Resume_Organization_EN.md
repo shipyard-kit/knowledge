@@ -1,3 +1,12 @@
+---
+title: 'XWorkmate / AI-Workspace Use Case 04: Quick Resume Organization & Tailoring'
+description: 'Author: Haitao Pan (Xingzhe Shenlan) | Date: July 23, 2026'
+entity: xworkmate
+doc_type: blog
+lang: en
+status: published
+---
+
 # XWorkmate / AI-Workspace Use Case 04: Quick Resume Organization & Tailoring
 
 > **Author**: Haitao Pan (Xingzhe Shenlan) | **Date**: July 23, 2026

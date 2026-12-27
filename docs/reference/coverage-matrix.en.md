@@ -1,11 +1,14 @@
 ---
 title: Coverage matrix
 description: Summary entry for the bilingual documentation coverage matrix.
-slug: coverage-matrix
+entity: open-platform
+doc_type: reference
 lang: en
+slug: coverage-matrix
+status: published
 tags:
-  - docs
-  - coverage
+- docs
+- coverage
 ---
 
 # Coverage matrix

@@ -1,3 +1,12 @@
+---
+title: 平台工程的核心命题：开发环境 ≠ 构建环境 ≠ 运行环境，隔离与收敛
+description: 导读：很多团队「每次全新构建、全新部署，线上依然出玄学问题」。本文从 LFS → chroot → mock 的构建环境演进出发，论证平台工程的核心不是 Kubernetes、不是 IaC、不是 CI/CD，而是持续缩小「开发环境、构建环境、运行环境」之间的差异，同时保持三者隔离。所有平台能力——I…
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 平台工程的核心命题：开发环境 ≠ 构建环境 ≠ 运行环境，隔离与收敛
 
 > **导读**：很多团队「每次全新构建、全新部署，线上依然出玄学问题」。本文从 LFS → chroot → mock 的构建环境演进出发，论证平台工程的核心不是 Kubernetes、不是 IaC、不是 CI/CD，而是持续缩小「开发环境、构建环境、运行环境」之间的差异，同时保持三者隔离。所有平台能力——IaC、CI/CD、Artifact Registry、Config、Observability——都只是这件事的支撑。

@@ -1,17 +1,20 @@
 ---
 title: 再也不用多账号切换了：手把手教你搭建个人专属全能 AI 聚合网关（二）—— 架构篇：双层分流与安全契约，从 Caddy 到 APISIX 的流量中枢设计
 description: 深入解析 AI 聚合网关的双层网络拓扑、统一协议路径分流规划、客户端单一 Token 鉴权解耦契约，以及基于 OpenResty Real-IP 的内网零信任防线设计。
-slug: ai-aggregator-gateway-02-architecture
+entity: open-platform
+doc_type: blog
 lang: zh
-date: 2026-10-01T00:00:00Z
+slug: ai-aggregator-gateway-02-architecture
+status: published
+date: 2026-10-01 00:00:00+00:00
 author: shenlan
-tags:
-  - ai-gateway
-  - caddy
-  - apisix
-  - architecture
-  - security
 category: essays
+tags:
+- ai-gateway
+- caddy
+- apisix
+- architecture
+- security
 ---
 
 # 再也不用多账号切换了：手把手教你搭建个人专属全能 AI 聚合网关（二）

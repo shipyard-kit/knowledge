@@ -1,19 +1,22 @@
 ---
-title: "Why Off-the-Shelf Mesh Networks Fall Short"
-description: "In an era where AI-assisted coding dramatically reduces the friction of writing cross-platform software, an independent developer or small a…"
-slug: xconnect-zero-trust-network-01-why-mature-mesh-falls-short
+title: Why Off-the-Shelf Mesh Networks Fall Short
+description: In an era where AI-assisted coding dramatically reduces the friction of writing cross-platform software, an independent developer or small a…
+entity: xconnect-zero
+doc_type: blog
 lang: en
+slug: xconnect-zero-trust-network-01-why-mature-mesh-falls-short
+status: published
 date: 2026-10-06
 author: shenlan
 category: infra-cloud
-series: xconnect-zero-trust-network
-weight: 1
 tags:
-  - xconnect
-  - zero-trust
-  - wireguard
-  - networking
-  - indie-dev
+- xconnect
+- zero-trust
+- wireguard
+- networking
+- indie-dev
+weight: 1
+series: xconnect-zero-trust-network
 ---
 
 # Why Off-the-Shelf Mesh Networks Fall Short

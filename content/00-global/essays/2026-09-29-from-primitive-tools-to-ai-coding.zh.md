@@ -1,3 +1,12 @@
+---
+title: 从刀耕火种到 AI 编程：当代码生成成本趋零，工程师的核心壁垒究竟是什么？
+description: ——论工具跃迁下的认知重构、系统分层与架构判断力
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 从刀耕火种到 AI 编程：当代码生成成本趋零，工程师的核心壁垒究竟是什么？
 
 **——论工具跃迁下的认知重构、系统分层与架构判断力**

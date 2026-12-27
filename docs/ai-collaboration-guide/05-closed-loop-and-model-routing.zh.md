@@ -1,17 +1,20 @@
 ---
 title: 第 5 篇：闭环与未来篇 —— 商业与开源混合调度！完整研发闭环与系统级 Model Routing
 description: 六级动态按需升级阶梯、AI 研发全生命周期闭环、开源许可证合规审查，以及人类从 Operator 升维到 Owner 的定位跃迁。
-slug: 05-closed-loop-and-model-routing
+entity: open-platform
+doc_type: guide
 lang: zh
-date: 2026-10-07T14:00:00Z
+slug: 05-closed-loop-and-model-routing
+status: published
+date: 2026-10-07 14:00:00+00:00
 author: shenlan
-tags:
-  - ai-collaboration
-  - development-loop
-  - human-in-the-loop
-  - ai-workspace
-  - model-routing
 category: ai-architecture
+tags:
+- ai-collaboration
+- development-loop
+- human-in-the-loop
+- ai-workspace
+- model-routing
 ---
 
 # 第 5 篇：闭环与未来篇

@@ -1,3 +1,12 @@
+---
+title: 只有 10 个监控器，告警怎么分？💸
+description: 面板对上了，告警还在 Grafana：主机资源、失联、站点和证书、Vector 管道自监控。观测云免费版：监控器最多 10 个，只有阈值检测；拨测每天 20 万次，海外节点仅商业版
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 只有 10 个监控器，告警怎么分？💸
 
 ## P1 背景

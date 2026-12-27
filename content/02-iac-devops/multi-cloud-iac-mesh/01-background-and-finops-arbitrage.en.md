@@ -1,20 +1,23 @@
 ---
-title: "Background and the FinOps Topology Arbitrage Model"
-description: "As the public cloud arms race enters maturity, engineering teams and solo builders often find themselves juggling fragmented resources and p…"
-slug: multi-cloud-iac-mesh-01-background-and-finops-arbitrage
+title: Background and the FinOps Topology Arbitrage Model
+description: As the public cloud arms race enters maturity, engineering teams and solo builders often find themselves juggling fragmented resources and p…
+entity: open-platform
+doc_type: blog
 lang: en
+slug: multi-cloud-iac-mesh-01-background-and-finops-arbitrage
+status: published
 date: 2026-10-06
 author: shenlan
 category: iac-devops
-series: multi-cloud-iac-mesh
-weight: 1
 tags:
-  - multi-cloud
-  - iac
-  - terraform
-  - vault
-  - finops
-  - global-mesh
+- multi-cloud
+- iac
+- terraform
+- vault
+- finops
+- global-mesh
+weight: 1
+series: multi-cloud-iac-mesh
 ---
 
 # Background and the FinOps Topology Arbitrage Model

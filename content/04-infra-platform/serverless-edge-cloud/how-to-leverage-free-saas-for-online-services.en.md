@@ -1,21 +1,24 @@
 ---
 title: How to Leverage Free SaaS to Launch Online Services - Full-Stack Architecture from Self-Hosted to Serverless and Hybrid Edge Scheduling
 description: An in-depth engineering blueprint for indie hackers and tech leads covering Cloudflare Edge (5 SSR + 3 Gateway Workers), GCP Cloud Run, Supabase Cloud PostgreSQL, multi-environment GitOps, and end-to-end VictoriaMetrics/Grafana observability.
-slug: how-to-leverage-free-saas-for-online-services
+entity: open-platform
+doc_type: blog
 lang: en
-date: 2026-08-19T00:00:00Z
+slug: how-to-leverage-free-saas-for-online-services
+status: published
+date: 2026-08-19 00:00:00+00:00
 author: shenlan
-tags:
-  - serverless
-  - edge-computing
-  - cloudflare
-  - cloud-run
-  - supabase
-  - observability
-  - architecture
-  - postgresql
-  - victoriametrics
 category: infra-platform
+tags:
+- serverless
+- edge-computing
+- cloudflare
+- cloud-run
+- supabase
+- observability
+- architecture
+- postgresql
+- victoriametrics
 ---
 
 # How to Leverage Free SaaS to Launch Online Services: Full-Stack Architecture from Self-Hosted to Serverless and Hybrid Edge Scheduling

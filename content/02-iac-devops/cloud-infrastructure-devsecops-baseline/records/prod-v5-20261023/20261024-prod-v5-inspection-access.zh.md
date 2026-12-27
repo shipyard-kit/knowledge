@@ -1,3 +1,12 @@
+---
+title: PROD V5 系统与业务只读巡检回执
+description: 采样及执行：2026-10-24 13:11:56–13:14:58，Asia/Shanghai；runid：v5-inspection-access-20261024。本记录仅补充巡检权限，未执行数据迁移、镜像更新、公共 DNS 或 V4 变更
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # PROD V5 系统与业务只读巡检回执
 
 采样及执行：2026-10-24 13:11:56–13:14:58，Asia/Shanghai；run_id：`v5-inspection-access-20261024`。本记录仅补充巡检权限，未执行数据迁移、镜像更新、公共 DNS 或 V4 变更。

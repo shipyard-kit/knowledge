@@ -1,3 +1,12 @@
+---
+title: 🚀 实践验证：PROD 数据如何安全“倒灌”？——防呆熔断、Schema 契约与 UAT 自动化验证闭环
+description: ——从 Daily Tag 到 4 层数据隔离屏障，让生产数据在不越界的前提下驱动新版本对账
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 🚀 实践验证：PROD 数据如何安全“倒灌”？——防呆熔断、Schema 契约与 UAT 自动化验证闭环
 
 **——从 Daily Tag 到 4 层数据隔离屏障，让生产数据在不越界的前提下驱动新版本对账**

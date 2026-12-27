@@ -1,16 +1,20 @@
 ---
-title: "XWorkmate / AI-Workspace Use Case 04: Quick Resume Organization & Tailoring"
-description: "In 3 minutes, let AI reorganize your experiences for maximum job alignment."
-date: 2026-08-12T00:00:00Z
-author: shenlan
+title: 'XWorkmate / AI-Workspace Use Case 04: Quick Resume Organization & Tailoring'
+description: In 3 minutes, let AI reorganize your experiences for maximum job alignment.
+entity: xworkmate
+doc_type: blog
 lang: en
+status: published
+date: 2026-08-12 00:00:00+00:00
+author: shenlan
 category: essays
 tags:
-  - xworkmate
-  - ai-workspace
-  - resume-optimizer
+- xworkmate
+- ai-workspace
+- resume-optimizer
 ---
 
+# XWorkmate / AI-Workspace Use Case 04: Quick Resume Organization & Tailoring
 
 > **Author**: Haitao Pan (Xingzhe Shenlan) | **Date**: July 23, 2026
 

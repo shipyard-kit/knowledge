@@ -1,3 +1,12 @@
+---
+title: Cloud-Neutral 资讯雷达｜可观测系统与真相层 · DeepFlow
+description: 是一款以 eBPF + 流量数据 为核心的可观测系统， 定位非常明确：从“系统内部真实发生了什么”出发，还原分布式系统的运行事实。与以 Metrics 为起点的传统可观测体系不同， DeepFlow 更关注网络、调用链与运行时行为本身，试图回答一个更底层的问题
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Cloud-Neutral 资讯雷达｜可观测系统与真相层 · DeepFlow
 
 ## DeepFlow

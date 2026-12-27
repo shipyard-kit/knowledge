@@ -1,11 +1,14 @@
 ---
 title: Information architecture
 description: The public docs are organized by reader task, not by raw repository folder layout.
-slug: information-architecture
+entity: open-platform
+doc_type: architecture
 lang: en
+slug: information-architecture
+status: published
 tags:
-  - docs
-  - ia
+- docs
+- ia
 ---
 
 # Information architecture

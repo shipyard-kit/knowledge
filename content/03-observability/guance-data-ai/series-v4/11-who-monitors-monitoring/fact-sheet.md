@@ -1,3 +1,12 @@
+---
+title: Fact sheet｜自建监控自己挂了，谁来提醒我？
+description: Fact sheet｜自建监控自己挂了，谁来提醒我？
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Fact sheet｜自建监控自己挂了，谁来提醒我？
 
 | 项 | 内容 |

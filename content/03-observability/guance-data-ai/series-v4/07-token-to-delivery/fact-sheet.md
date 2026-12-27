@@ -1,3 +1,12 @@
+---
+title: Fact sheet｜Token花掉以后，怎样知道它有没有换来交付？
+description: Fact sheet｜Token花掉以后，怎样知道它有没有换来交付？
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Fact sheet｜Token花掉以后，怎样知道它有没有换来交付？
 
 | 项 | 内容 |

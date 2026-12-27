@@ -1,16 +1,20 @@
 ---
-title: "XWorkmate / AI-Workspace 使用案例-04：快速整理个人简历"
-description: "3 分钟，让 AI 帮你把经历重新组织一遍。"
-date: 2026-08-12T00:00:00Z
-author: shenlan
+title: XWorkmate / AI-Workspace 使用案例-04：快速整理个人简历
+description: 3 分钟，让 AI 帮你把经历重新组织一遍。
+entity: xworkmate
+doc_type: blog
 lang: zh
+status: published
+date: 2026-08-12 00:00:00+00:00
+author: shenlan
 category: essays
 tags:
-  - xworkmate
-  - ai-workspace
-  - resume-optimizer
+- xworkmate
+- ai-workspace
+- resume-optimizer
 ---
 
+# XWorkmate / AI-Workspace 使用案例-04：快速整理个人简历
 
 > **作者**：潘海涛 (行者深蓝) | **发布时间**：2026年7月23日
 

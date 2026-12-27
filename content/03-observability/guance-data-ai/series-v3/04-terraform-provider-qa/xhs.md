@@ -1,3 +1,12 @@
+---
+title: 观测云能用 Terraform 管吗？5 问 5 答🤔
+description: 我的 IaC 链路：GitOps 声明 → Python + Jinja2 renderer 生成 HCL → plan/apply。想让观测云的面板和监控器也走这条路
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 观测云能用 Terraform 管吗？5 问 5 答🤔
 
 ## P1 背景

@@ -1,6 +1,15 @@
+---
+title: Cloud-Neutral 资讯雷达｜平台基础设施底座 · KVM / QEMU
+description: KVM / QEMU 是 Cloud-Neutral Tool Map 中 ⑥ 平台基础设施底座（Platform Foundation） 这一层最关键、也最容易被忽视的一块能力。如果说容器与 Kubernetes 定义了“应用如何运行”， 那么 KVM / QEMU 解决的则是一个更底层的问题
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Cloud-Neutral 资讯雷达｜平台基础设施底座 · KVM / QEMU
 
-# KVM / QEMU
+## KVM / QEMU
 
 **KVM / QEMU** 是 Cloud-Neutral Tool Map 中 **⑥ 平台基础设施底座（Platform Foundation）** 这一层最关键、也最容易被忽视的一块能力。如果说容器与 Kubernetes 定义了“应用如何运行”，  那么 **KVM / QEMU** 解决的则是一个更底层的问题：
 

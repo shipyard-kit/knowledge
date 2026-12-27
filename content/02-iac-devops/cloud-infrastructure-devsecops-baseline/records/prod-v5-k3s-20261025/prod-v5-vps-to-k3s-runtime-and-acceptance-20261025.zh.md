@@ -1,3 +1,12 @@
+---
+title: V5 VPS → V5 K3s all-in-one：核心控制面汇聚、降本与验收待办
+description: 记录日期：2026-10-25，Asia/Shanghai。本文是配置与验收状态快照，不代表本轮新建了云快照或数据库备份。历史采样保留；全文 PASS 才能关闭验收，部分通过、BLOCKED 和 NOTRUN 不放行。 最终承载目标：PROD K3s V5。旧 V5 VPS 为本次迁移来源，不再把早…
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # V5 VPS → V5 K3s all-in-one：核心控制面汇聚、降本与验收待办
 
 > 记录日期：2026-10-25，Asia/Shanghai。本文是配置与验收状态快照，不代表本轮新建了云快照或数据库备份。历史采样保留；全文 PASS 才能关闭验收，部分通过、BLOCKED 和 NOT_RUN 不放行。

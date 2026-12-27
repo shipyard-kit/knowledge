@@ -1,3 +1,12 @@
+---
+title: 拨测≠blackbox：免费版 HTTP 拨测最快 30 分钟一次
+description: 你以为把自建 Blackbox Exporter 的站点探测搬到观测云拨测，只是换个地方跑，其实频率档位不同。背景是：上一篇把站点与证书类告警划给了可用性监测；自建侧由 Blackbox Exporter 探测并进 Grafana，探测间隔由自己配置。痛点在于：HTTP 拨测文档写明，1 分钟、5…
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 拨测≠blackbox：免费版 HTTP 拨测最快 30 分钟一次
 
 ## 误区一：拨测只是换个地方跑 blackbox

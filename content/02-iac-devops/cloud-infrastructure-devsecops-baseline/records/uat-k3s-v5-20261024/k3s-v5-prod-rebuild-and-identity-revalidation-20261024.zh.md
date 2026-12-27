@@ -1,3 +1,12 @@
+---
+title: K3s V5 PROD 目标数据库重建与身份重验回执
+description: 本记录追加在历史 UAT 目录中以保留原有链接；本轮目标按 PROD 管理。历史“全部通过”报告不能替代本轮证据。源端仍在线写入；迁移连接只读。公共 DNS、生产流量及原环境写入权切换均为 NOTRUN
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # K3s V5 PROD 目标数据库重建与身份重验回执
 
 本记录追加在历史 UAT 目录中以保留原有链接；本轮目标按 PROD 管理。历史“全部通过”报告不能替代本轮证据。源端仍在线写入；迁移连接只读。公共 DNS、生产流量及原环境写入权切换均为 `NOT_RUN`。

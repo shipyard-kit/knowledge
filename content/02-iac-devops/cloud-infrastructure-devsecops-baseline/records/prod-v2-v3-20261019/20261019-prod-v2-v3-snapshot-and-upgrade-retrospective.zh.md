@@ -1,3 +1,12 @@
+---
+title: PROD V2 → V3 全量快照、恢复与升级复盘
+description: 日期：2026-10-19（北京时间）
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # PROD V2 → V3 全量快照、恢复与升级复盘
 
 日期：2026-10-19（北京时间）

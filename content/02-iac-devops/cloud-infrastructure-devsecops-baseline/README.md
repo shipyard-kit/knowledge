@@ -1,3 +1,12 @@
+---
+title: 云基础设施 DevSecOps 基线与代际演进目录索引 (PROD V2 - V6)
+description: 部署记录完整链路：既有统一流程 → 跨代基线、逐轮回执、专项故障、固定源码 case 与重验 → V5→V6 复盘总述。V5 VPS / Compose 与 V5 K3s PROD 独立采样；字段缺失、旧 OPEN PR 与新回执替代关系也在该证据索引中逐项列明
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 云基础设施 DevSecOps 基线与代际演进目录索引 (PROD V2 - V6)
 
 部署记录完整链路：[既有统一流程](https://github.com/ai-workspace-services/.github/blob/main/docs/control-plane-deployment-and-migration.zh.md) → [跨代基线、逐轮回执、专项故障、固定源码 case 与重验](records/generation-deployment-evidence-index-20261025.zh.md) → [V5→V6 复盘总述](18-prod-v5-v6-deployment-and-migration-retrospective.zh.md)。V5 VPS / Compose 与 V5 K3s PROD 独立采样；字段缺失、旧 OPEN PR 与新回执替代关系也在该证据索引中逐项列明。

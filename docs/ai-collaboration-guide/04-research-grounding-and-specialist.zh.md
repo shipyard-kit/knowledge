@@ -1,17 +1,20 @@
 ---
 title: 第 4 篇：事实与壁垒篇 —— “知道”不等于“查到证据”！Researcher 与 Specialist 的垂直防线
 description: 为什么必须区分逻辑推理与事实检索？全平台 Researcher 证据链条，以及 Specialist 在网安漏洞、极限数学与 Computer Use 领域的专业壁垒。
-slug: 04-research-grounding-and-specialist
+entity: open-platform
+doc_type: guide
 lang: zh
-date: 2026-10-07T14:00:00Z
+slug: 04-research-grounding-and-specialist
+status: published
+date: 2026-10-07 14:00:00+00:00
 author: shenlan
-tags:
-  - ai-collaboration
-  - deep-research
-  - specialist-ai
-  - cybersecurity
-  - kimi-k3
 category: ai-architecture
+tags:
+- ai-collaboration
+- deep-research
+- specialist-ai
+- cybersecurity
+- kimi-k3
 ---
 
 # 第 4 篇：事实与壁垒篇

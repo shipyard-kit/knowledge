@@ -1,3 +1,12 @@
+---
+title: 'XWorkmate / AI-Workspace Case Study #01: Automated Multi-Platform Social Media Content Generation'
+description: 'Intro: In today''s rapidly evolving AI landscape, whether you are an indie developer, freelancer, or a small team, building your own distribution chann…'
+entity: xworkmate
+doc_type: blog
+lang: en
+status: published
+---
+
 # XWorkmate / AI-Workspace Case Study #01: Automated Multi-Platform Social Media Content Generation
 
 > **Intro**: In today's rapidly evolving AI landscape, whether you are an indie developer, freelancer, or a small team, building your own distribution channel is more crucial than ever. However, adapting content across multiple platforms with distinct tones is a time-consuming friction point. In this post, we’ll show you how **XWorkmate AI-Workspace** enables you to generate a comprehensive, platform-specific content matrix from a single prompt.

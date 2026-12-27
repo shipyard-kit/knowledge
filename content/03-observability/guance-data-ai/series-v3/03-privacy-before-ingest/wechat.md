@@ -1,3 +1,12 @@
+---
+title: 免费版没有平台脱敏：敏感字段该在哪一层拦
+description: 上一篇把额度记成了账本。接入一条链路后，应用日志、Trace 属性和前端会话会离开自建环境，写入 SaaS 工作空间。现有栈的采集链是 exporter / 应用 → Vector 或 OTel Collector → 存储，凭据由 Vault 运行时注入
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 免费版没有平台脱敏：敏感字段该在哪一层拦
 
 ## 一、背景：日志、Trace、会话要出门了

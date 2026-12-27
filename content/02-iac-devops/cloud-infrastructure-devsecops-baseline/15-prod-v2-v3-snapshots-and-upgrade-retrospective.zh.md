@@ -1,3 +1,12 @@
+---
+title: PROD V2 → V3：快照、跨机恢复与升级复盘索引
+description: 记录日期：2026-10-19（Asia/Shanghai）。本文汇集已执行的代际升级与快照证据，供 V3→V4 等后续变更参考。历史记录保留当时的计数、release 和验收边界，不作为当前在线状态的自动声明
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # PROD V2 → V3：快照、跨机恢复与升级复盘索引
 
 记录日期：2026-10-19（Asia/Shanghai）。本文汇集已执行的代际升级与快照证据，供 V3→V4 等后续变更参考。历史记录保留当时的计数、release 和验收边界，不作为当前在线状态的自动声明。

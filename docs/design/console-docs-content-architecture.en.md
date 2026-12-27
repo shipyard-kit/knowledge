@@ -1,16 +1,19 @@
 ---
-title: "Console and content-service Content Architecture"
-description: "Defines the code/content boundary, Git synchronization, in-memory indexing, and release contract between console.svc.plus, content-service, knowledge.git, and GitOps."
-slug: console-docs-content-architecture
+title: Console and content-service Content Architecture
+description: Defines the code/content boundary, Git synchronization, in-memory indexing, and release contract between console.svc.plus, content-service, knowledge.git, and GitOps.
+entity: open-platform
+doc_type: architecture
 lang: en
-date: 2026-08-13T00:00:00Z
+slug: console-docs-content-architecture
+status: published
+date: 2026-08-13 00:00:00+00:00
 author: shenlan
 category: design
 tags:
-  - architecture
-  - docs
-  - content-service
-  - gitops
+- architecture
+- docs
+- content-service
+- gitops
 ---
 
 # Console and content-service Content Architecture

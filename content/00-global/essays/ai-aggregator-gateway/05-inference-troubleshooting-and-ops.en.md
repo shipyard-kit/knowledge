@@ -1,17 +1,20 @@
 ---
-title: "AI Aggregator Gateway (5/5) · Inference Troubleshooting & Ops"
+title: AI Aggregator Gateway (5/5) · Inference Troubleshooting & Ops
 description: Navigating the operational trenches of AI Aggregator Gateways. Diagnosing real-world 504 timeouts, 403 provider rejections, and abnormal connection resets, paired with automated verification scripts and maintenance runbooks.
-slug: ai-aggregator-gateway-05-troubleshooting
+entity: open-platform
+doc_type: blog
 lang: en
-date: 2026-10-01T00:00:00Z
+slug: ai-aggregator-gateway-05-troubleshooting
+status: published
+date: 2026-10-01 00:00:00+00:00
 author: shenlan
-tags:
-  - ai-gateway
-  - troubleshooting
-  - operations
-  - homelab
-  - monitoring
 category: essays
+tags:
+- ai-gateway
+- troubleshooting
+- operations
+- homelab
+- monitoring
 ---
 
 # No More Multi-Account Switching: Building Your Personal All-in-One AI Aggregator Gateway (Part 5)

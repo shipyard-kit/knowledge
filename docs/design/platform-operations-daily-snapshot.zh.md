@@ -1,17 +1,20 @@
 ---
-title: "平台操作中心与 Daily Snapshot 发布验收架构"
-description: "将 Daily Main Snapshot 的完整输入、执行计划、父子运行回执和验收证据接入 Portal Operations 与 Releases。"
-slug: platform-operations-daily-snapshot
+title: 平台操作中心与 Daily Snapshot 发布验收架构
+description: 将 Daily Main Snapshot 的完整输入、执行计划、父子运行回执和验收证据接入 Portal Operations 与 Releases。
+entity: open-platform
+doc_type: architecture
 lang: zh
-date: 2026-10-06T00:00:00+08:00
+slug: platform-operations-daily-snapshot
+status: published
+date: 2026-10-06 00:00:00+08:00
 author: shenlan
 category: design
 tags:
-  - architecture
-  - portal
-  - github-actions
-  - release
-  - operations
+- architecture
+- portal
+- github-actions
+- release
+- operations
 ---
 
 # 平台操作中心与 Daily Snapshot 发布验收架构

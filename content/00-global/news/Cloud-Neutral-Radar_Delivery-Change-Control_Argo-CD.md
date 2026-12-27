@@ -1,3 +1,12 @@
+---
+title: Cloud-Neutral 资讯雷达｜交付与变更控制 · Argo CD
+description: Argo CD 是云原生时代最具代表性的 GitOps 项目之一，也是 Cloud-Neutral Tool Map 中② 交付与变更控制（IaC & DevOps） 这一工程责任层的事实标准
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Cloud-Neutral 资讯雷达｜交付与变更控制 · Argo CD
 
 **Argo CD** 是云原生时代最具代表性的 GitOps 项目之一，也是 **Cloud-Neutral Tool Map** 中② 交付与变更控制（IaC & DevOps）** 这一工程责任层的事实标准。

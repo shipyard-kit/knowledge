@@ -1,3 +1,12 @@
+---
+title: 1 万条时间线≠1 万个指标‼️
+description: 你以为免费版 10,000 条时间线 = 1 万个指标？其实时间线 = 指标名 × 标签取值组合。同一个指标带上 host、pid，瞬间裂变成很多条。超额就不再上报，数据直接断
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 1 万条时间线≠1 万个指标‼️
 
 ## P1 你以为…其实… 🙅

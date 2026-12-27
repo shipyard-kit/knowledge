@@ -1,3 +1,12 @@
+---
+title: '🚀 From Single-Node to Multi-Cloud: Reimagining Multi-Environment Delivery with Zero-Trust GitOps & AI'
+description: As modern applications scale across multi-cloud architectures, managing secure and efficient deployments across multiple environments (UAT, Prod, etc…
+entity: open-platform
+doc_type: blog
+lang: en
+status: published
+---
+
 # 🚀 From Single-Node to Multi-Cloud: Reimagining Multi-Environment Delivery with Zero-Trust GitOps & AI
 
 ![Multi-Cloud Delivery](/assets/images/multi-cloud-delivery.png)

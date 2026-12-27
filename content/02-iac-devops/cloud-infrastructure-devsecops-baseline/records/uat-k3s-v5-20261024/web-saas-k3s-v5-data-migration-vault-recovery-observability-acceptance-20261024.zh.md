@@ -1,3 +1,12 @@
+---
+title: Web-SaaS K3s V5 数据迁移、Vault 隔离恢复及观测系统对接验收记录
+description: '执行状态与准入审计摘要 - 运行标识 (Run ID): run-uat-k3s-v5-migration-20261024-201214 - 执行时间: 2026-10-24 20:00:00 CST 至 2026-10-24 20:26:00 CST (Asia/Shanghai) - 执行模式…'
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Web-SaaS K3s V5 数据迁移、Vault 隔离恢复及观测系统对接验收记录
 
 > **执行状态与准入审计摘要**

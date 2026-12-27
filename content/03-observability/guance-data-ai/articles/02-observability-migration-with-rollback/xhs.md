@@ -1,3 +1,12 @@
+---
+title: 面板搬家，最难的是查询口径对上
+description: （观测云内容合作；沿用上一篇同一免费专区空间与 UAT 链路）
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 面板搬家，最难的是查询口径对上
 
 （观测云内容合作；沿用上一篇同一免费专区空间与 UAT 链路）

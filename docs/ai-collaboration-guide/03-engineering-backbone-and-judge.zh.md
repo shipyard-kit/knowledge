@@ -1,17 +1,20 @@
 ---
 title: 第 3 篇：工程中枢篇 —— 颠覆直觉：“次旗舰”统治日常，顶峰模型去当“裁判”
 description: 为什么 GPT-6.1 Sol、Sonnet 5.5、Grok 4.7 与 DeepSeek V4-Pro 是主力？四大顶峰架构师与 A/B 方案自动仲裁（Judge）。
-slug: 03-engineering-backbone-and-judge
+entity: open-platform
+doc_type: guide
 lang: zh
-date: 2026-10-07T14:00:00Z
+slug: 03-engineering-backbone-and-judge
+status: published
+date: 2026-10-07 14:00:00+00:00
 author: shenlan
-tags:
-  - ai-collaboration
-  - engineer-agent
-  - architect-judge
-  - code-review
-  - deepseek-v4
 category: ai-architecture
+tags:
+- ai-collaboration
+- engineer-agent
+- architect-judge
+- code-review
+- deepseek-v4
 ---
 
 # 第 3 篇：工程中枢篇

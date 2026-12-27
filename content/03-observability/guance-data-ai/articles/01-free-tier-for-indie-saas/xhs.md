@@ -1,3 +1,12 @@
+---
+title: 低成本 SaaS 拼好了，还差一双眼睛
+description: （观测云内容合作；“北京”仅指观测云免费专区）
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 低成本 SaaS 拼好了，还差一双眼睛
 
 （观测云内容合作；“北京”仅指观测云免费专区）

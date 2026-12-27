@@ -1,20 +1,23 @@
 ---
-title: "Global Mesh 跨云流量抹平与跨仓库工程闭环"
-description: "各云算力通过 IaC 拉起后，如何安全高效打通？传统公网绑定与企业专线均无法适应低成本多云架构。"
-slug: multi-cloud-iac-mesh-04-global-mesh-and-cross-repo-orchestration
+title: Global Mesh 跨云流量抹平与跨仓库工程闭环
+description: 各云算力通过 IaC 拉起后，如何安全高效打通？传统公网绑定与企业专线均无法适应低成本多云架构。
+entity: open-platform
+doc_type: blog
 lang: zh
+slug: multi-cloud-iac-mesh-04-global-mesh-and-cross-repo-orchestration
+status: published
 date: 2026-10-06
 author: shenlan
 category: iac-devops
-series: multi-cloud-iac-mesh
-weight: 4
 tags:
-  - multi-cloud
-  - iac
-  - terraform
-  - vault
-  - finops
-  - global-mesh
+- multi-cloud
+- iac
+- terraform
+- vault
+- finops
+- global-mesh
+weight: 4
+series: multi-cloud-iac-mesh
 ---
 
 # Global Mesh 跨云流量抹平与跨仓库工程闭环

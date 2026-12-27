@@ -1,7 +1,11 @@
 ---
 title: 同一场线上排障：Coding Agent 和观测 Agent 谁更适合独立开发者？
-article_no: 03
+description: 公众号备选标题：同一个线上问题，让 ChatGPT、Claude Code 和观测 Agent 分别查一遍
+entity: open-platform
+doc_type: blog
+lang: zh
 status: planning-evidence-pending
+article_no: 3
 ---
 
 # 03｜同一场线上排障：Coding Agent 和观测 Agent 谁更适合独立开发者？

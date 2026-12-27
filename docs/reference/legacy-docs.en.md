@@ -1,11 +1,14 @@
 ---
 title: Legacy docs map
 description: Reference map for older service documentation collections still exposed by the new docs outline.
-slug: legacy-docs
+entity: open-platform
+doc_type: reference
 lang: en
+slug: legacy-docs
+status: published
 tags:
-  - docs
-  - legacy
+- docs
+- legacy
 ---
 
 # Legacy docs map

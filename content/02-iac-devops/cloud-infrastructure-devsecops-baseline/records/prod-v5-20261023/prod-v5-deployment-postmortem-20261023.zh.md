@@ -1,3 +1,12 @@
+---
+title: PROD V4→V5 部署流程复盘
+description: 时间边界：第 1–6 节保留 2026-10-23 的失败现场与准入门；10-24 追加说明属于后续 VPS 周期。V5 VPS 基线的净室/业务追加/恢复回执已取代旧“Docker 未安装、旧 apply 运行中”的交接结论。10-25 的后续承载与未完成项见 K3s PROD 基线，不能反向把历…
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # PROD V4→V5 部署流程复盘
 
 > 时间边界：第 1–6 节保留 **2026-10-23** 的失败现场与准入门；10-24 追加说明属于后续 VPS 周期。[V5 VPS 基线](prod-v5-runtime-and-snapshot-baseline-20261023.zh.md)的净室/业务追加/恢复回执已取代旧“Docker 未安装、旧 apply 运行中”的交接结论。10-25 的后续承载与未完成项见 [K3s PROD 基线](../prod-v5-k3s-20261025/prod-v5-vps-to-k3s-runtime-and-acceptance-20261025.zh.md)，不能反向把历史失败改为成功。

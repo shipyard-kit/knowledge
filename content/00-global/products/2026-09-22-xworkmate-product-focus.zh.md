@@ -1,9 +1,17 @@
 ---
-title: "产品专题：XWorkmate 如何把 AI 带进真实工作"
-date: 2026-09-22T00:00:00Z
+title: 产品专题：XWorkmate 如何把 AI 带进真实工作
+description: XWorkmate 是 XWork Technologies 的 AI 工作空间产品。它把模型、智能体、工具、文件和持续任务放在同一个工作上下文中，目标不是只生成一段回答，而是帮助用户把工作推进到可交付成果
+entity: xworkmate
+doc_type: blog
+lang: zh
+status: published
+date: 2026-09-22 00:00:00+00:00
 category: products
-tags: [XWorkmate, AI Workspace, 产品专题]
-excerpt: "从任务、工具、上下文到成果交付，了解 XWorkmate 的产品边界与适用场景。"
+tags:
+- XWorkmate
+- AI Workspace
+- 产品专题
+excerpt: 从任务、工具、上下文到成果交付，了解 XWorkmate 的产品边界与适用场景。
 ---
 
 # 产品专题：XWorkmate 如何把 AI 带进真实工作

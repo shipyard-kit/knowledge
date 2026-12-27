@@ -1,3 +1,12 @@
+---
+title: Kubernetes UAT：业务数据迁移、Vault 隔离恢复及观测对接方案归档
+description: 归档日期：2026-10-24，Asia/Shanghai。资料类型：用户提供的实施方案脱敏整理；不是本次执行回执，也不是迁移成功或切换证明。资料中的现场数值尚未在本次归档中独立实测
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Kubernetes UAT：业务数据迁移、Vault 隔离恢复及观测对接方案归档
 
 归档日期：2026-10-24，Asia/Shanghai。资料类型：用户提供的实施方案脱敏整理；**不是本次执行回执，也不是迁移成功或切换证明**。资料中的现场数值尚未在本次归档中独立实测。

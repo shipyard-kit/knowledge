@@ -1,3 +1,12 @@
+---
+title: 04 / 10｜CSR、SSR、RSC 怎么选？
+description: CSR、SSR、RSC 没有谁天然更高级
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 04 / 10｜CSR、SSR、RSC 怎么选？
 
 ## 微信 / 朋友圈

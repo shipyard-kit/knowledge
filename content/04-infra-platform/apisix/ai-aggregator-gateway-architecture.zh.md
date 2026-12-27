@@ -1,3 +1,12 @@
+---
+title: AI Aggregator Gateway：选型、架构与 Home-Lab 实施
+description: 当前入口与认证设计已更新：请先阅读 AI Gateway 统一入口：设计与任务。2026-10-04 实测为 Caddy 直连 New API，APISIX/Kong 已停用；本文的 APISIX 分流及双 Key 方案属于历史记录
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # AI Aggregator Gateway：选型、架构与 Home-Lab 实施
 
 > 当前入口与认证设计已更新：请先阅读 [AI Gateway 统一入口：设计与任务](./ai-gateway-unified-entrypoint.zh.md)。2026-10-04 实测为 Caddy 直连 New API，APISIX/Kong 已停用；本文的 APISIX 分流及双 Key 方案属于历史记录。

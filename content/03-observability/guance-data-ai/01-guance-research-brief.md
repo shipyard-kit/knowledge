@@ -1,17 +1,19 @@
 ---
 title: Guance 可观测 SaaS 深度调研与独立开发内容事实基线
 description: 面向“独立开发 × 可观测 SaaS 服务”合作方向的 Guance 产品、服务、案例、价值与表达边界研究。
-slug: guance-research-brief
+entity: open-platform
+doc_type: blog
 lang: zh
-date: 2026-09-09T00:00:00Z
-author: shenlan
-tags:
-  - guance
-  - observability
-  - agent-observability
-  - research
-category: observability
+slug: guance-research-brief
 status: research
+date: 2026-09-09 00:00:00+00:00
+author: shenlan
+category: observability
+tags:
+- guance
+- observability
+- agent-observability
+- research
 ---
 
 # Guance 可观测 SaaS 深度调研与独立开发内容事实基线

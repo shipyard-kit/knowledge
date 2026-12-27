@@ -1,3 +1,12 @@
+---
+title: 凌晨收到告警，让AI先帮我整理排障线索
+description: 状态：大纲（证据未就绪，暂不成稿）｜模板：问答拆解型
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 凌晨收到告警，让AI先帮我整理排障线索
 
 > 状态：大纲（证据未就绪，暂不成稿）｜模板：问答拆解型

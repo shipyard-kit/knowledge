@@ -1,5 +1,9 @@
 ---
 title: 观测云合作专题 · 2026-10 事实核验记录
+description: 1. 免费版 Trace 额度（1 万还是 2 万）与时间线口径（全量还是每日新增）。 2. 免费版拨测任务数与节点范围。 3. 观测云是否就免费版用于 XWorkTech 项目及公开发表给出书面授权。 4. 免费版是否对 promremotewrite、logstreaming 等采集器有额外限制…
+entity: open-platform
+doc_type: blog
+lang: zh
 status: fact-review
 fact_checked: 2026-10-12
 ---

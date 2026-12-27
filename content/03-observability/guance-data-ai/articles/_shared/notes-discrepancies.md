@@ -1,3 +1,12 @@
+---
+title: 核验与差异记录（内部，不发布）
+description: 读取的文件（只读，main 分支，未提交任何改动）： content/03-observability/guance-data-ai/ 下 README.md、00-annual-content-plan.md（仅确认存在，未逐段采用）、01-guance-research-brief.md（同上）…
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 核验与差异记录（内部，不发布）
 
 - 核验日期：2026-10-27（北京时间），全部来源以 curl 抓取当日页面；快照在 `_sources/`。

@@ -1,17 +1,19 @@
 ---
 title: Supabase 操作参考：专用只读角色、RLS 与受控连接
 description: 在不暴露项目标识和凭据的前提下，说明如何为审计、报表和受控数据操作准备 Supabase PostgreSQL 专用只读角色。
-slug: supabase-operations
+entity: open-platform
+doc_type: reference
 lang: zh
-date: 2026-10-07
+slug: supabase-operations
 status: review-draft
-tags:
-  - supabase
-  - postgresql
-  - rls
-  - least-privilege
-  - data-migration
+date: 2026-10-07
 category: reference
+tags:
+- supabase
+- postgresql
+- rls
+- least-privilege
+- data-migration
 ---
 
 # Supabase 操作参考：专用只读角色、RLS 与受控连接

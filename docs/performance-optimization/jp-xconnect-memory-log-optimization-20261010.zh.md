@@ -1,19 +1,21 @@
 ---
 title: jp-xconnect 内存与日志优化分析报告
 description: XHTTP 取消请求引发的 Caddy 日志放大、journald 保留治理、Vector 内存优化与凭据风险复盘。
-slug: jp-xconnect-memory-log-optimization-20261010
+entity: xconnect
+doc_type: reference
 lang: zh
-date: 2026-10-10T20:28:00+08:00
+slug: jp-xconnect-memory-log-optimization-20261010
+status: reported-results-pending-follow-up
+date: 2026-10-10 20:28:00+08:00
 author: Haitao Pan
 category: performance-optimization
-status: reported-results-pending-follow-up
 tags:
-  - xconnect
-  - xray
-  - caddy
-  - vector
-  - observability
-  - linux-runtime
+- xconnect
+- xray
+- caddy
+- vector
+- observability
+- linux-runtime
 ---
 
 # jp-xconnect 内存与日志优化分析报告

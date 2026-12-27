@@ -1,3 +1,13 @@
+---
+title: Argo CD Application 与同步模型：声明式状态、比较与收敛
+description: Argo CD 是如何“接管交付控制权”的？
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
+# Argo CD Application 与同步模型：声明式状态、比较与收敛
 
 这一篇解决的核心问题
 

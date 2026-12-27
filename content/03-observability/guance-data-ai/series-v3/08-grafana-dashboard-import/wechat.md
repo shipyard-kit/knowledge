@@ -1,3 +1,12 @@
+---
+title: Grafana 面板搬家不点控制台：JSON 转声明，再 plan
+description: 上一篇把日志也接进了双写。现在指标与日志都已并行写入，下一步是排障入口：自建 Grafana 的数据源是 VictoriaMetrics（PromQL）与 VictoriaLogs（LogsQL），没有 Loki。痛点是：Grafana JSON 不等于观测云 JSON，官方文档也提示 Grafan…
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Grafana 面板搬家不点控制台：JSON 转声明，再 plan
 
 ## 背景：数据进来了，面板还在 Grafana

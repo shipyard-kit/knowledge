@@ -1,6 +1,15 @@
+---
+title: Cloud-Neutral 资讯雷达｜交付与变更控制 · Ansible
+description: Ansible 是 Cloud-Neutral Tool Map 中交付与变更控制（IaC & DevOps）这一层里，最“老派”、却依然最具落地能力的自动化工具之一。相比 Puppet / SaltStack 更偏系统工程的设计，Ansible 可以无压力地从管理1台机器起步，逐步扩展到成百上千台…
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Cloud-Neutral 资讯雷达｜交付与变更控制 · Ansible
 
-# Ansible
+## Ansible
 
 Ansible 是 Cloud-Neutral Tool Map 中交付与变更控制（IaC & DevOps）这一层里，最“老派”、却依然最具落地能力的自动化工具之一。相比 Puppet / SaltStack 更偏系统工程的设计，Ansible 可以无压力地从管理1台机器起步，逐步扩展到成百上千台。在 Kubernetes、GitOps、IaC 成为主流之前，它就已经在解决一个非常现实的问题：
 

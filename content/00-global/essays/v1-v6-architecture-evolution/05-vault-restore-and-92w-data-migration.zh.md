@@ -1,12 +1,19 @@
 ---
 title: V1→V6 部署架构演进复盘（5/7）· Vault 流式恢复与 92 万级账本迁移
 description: 零秘密外泄、Vault Raft 状态全量内存流替换、PostgreSQL 42 表 370 用户与 921,430 笔账本单向迁移实战。
-slug: v1-v6-05-vault-restore-and-92w-data-migration
+entity: open-platform
+doc_type: blog
 lang: zh
-date: 2026-11-03
+slug: v1-v6-05-vault-restore-and-92w-data-migration
 status: published
-tags: [vault, postgresql, database-migration, raft, idempotent]
+date: 2026-11-03
 category: cloud-infrastructure
+tags:
+- vault
+- postgresql
+- database-migration
+- raft
+- idempotent
 ---
 
 # 笔记-05：无缝换心手术——Vault 流式恢复与 92 万级账本原子晋级

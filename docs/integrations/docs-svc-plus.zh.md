@@ -1,11 +1,14 @@
 ---
 title: docs.svc.plus
 description: 文档投递服务的运行假设与结构边界。
-slug: docs-svc-plus
+entity: open-platform
+doc_type: reference
 lang: zh
+slug: docs-svc-plus
+status: published
 tags:
-  - docs
-  - service
+- docs
+- service
 ---
 
 # docs.svc.plus

@@ -1,3 +1,12 @@
+---
+title: 远端管不了？采集端照样 GitOps🛠️
+description: 免费空间远端写不进去（无 Open API），但采集端在自己机器上，部署、配置、凭据都能代码化。现有栈：Vector 推指标和日志，OTel Collector 收应用 Trace，Playbook 负责部署
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 远端管不了？采集端照样 GitOps🛠️
 
 ## P1 背景

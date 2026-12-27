@@ -1,3 +1,12 @@
+---
+title: XWorkmate / AI-Workspace 使用案例-04：快速整理个人简历
+description: 作者：潘海涛 (行者深蓝) | 发布时间：2026年7月23日
+entity: xworkmate
+doc_type: blog
+lang: zh
+status: published
+---
+
 # XWorkmate / AI-Workspace 使用案例-04：快速整理个人简历
 
 > **作者**：潘海涛 (行者深蓝) | **发布时间**：2026年7月23日

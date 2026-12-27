@@ -1,3 +1,12 @@
+---
+title: Fact sheet｜R2｜AI 调用慢，是模型慢还是工具慢？
+description: Fact sheet｜R2｜AI 调用慢，是模型慢还是工具慢？
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Fact sheet｜R2｜AI 调用慢，是模型慢还是工具慢？
 
 | 项 | 内容 |

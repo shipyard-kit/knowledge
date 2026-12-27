@@ -1,3 +1,12 @@
+---
+title: PROD V5：净室部署、用户同步与三轮幂等验证回执
+description: 采样更新：2026-10-24 03:09:59 +0800，Asia/Shanghai。所有执行为操作员本地调用已合并 owner 的实际操作；local-、deploy-、users- 是真实本地 runid，不构造 GitHub Actions 运行链接。只有 r104 发布是 Account…
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # PROD V5：净室部署、用户同步与三轮幂等验证回执
 
 采样更新：2026-10-24 03:09:59 +0800，Asia/Shanghai。所有执行为操作员本地调用已合并 owner 的实际操作；`local-*`、`deploy-*`、`users-*` 是真实本地 run_id，不构造 GitHub Actions 运行链接。只有 r104 发布是 [Accounts CI run 40005176848](https://github.com/ai-workspace-services/accounts/actions/runs/40005176848)。

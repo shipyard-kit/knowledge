@@ -1,17 +1,20 @@
 ---
 title: Cloud-Native Observability Agent Architecture:High-Performance Data Pipeline and Billing Fan-out via Vector (v0.41.1) and Exporters
 description: A comprehensive deep dive into the lightweight observability agent architecture based on Vector (v0.41.1), featuring Node/Process/Xray Exporters, Prometheus Remote Write, VictoriaLogs aggregation, and billing snapshot fan-out.
-slug: observability-agent-architecture
+entity: open-platform
+doc_type: blog
 lang: en
-date: 2026-08-07T00:00:00Z
+slug: observability-agent-architecture
+status: published
+date: 2026-08-07 00:00:00+00:00
 author: shenlan
-tags:
-  - observability
-  - vector
-  - exporters
-  - architecture
-  - pipeline
 category: observability
+tags:
+- observability
+- vector
+- exporters
+- architecture
+- pipeline
 ---
 
 # Cloud-Native Observability Agent Architecture: High-Performance Data Pipeline and Billing Fan-out via Vector (v0.41.1) and Exporters

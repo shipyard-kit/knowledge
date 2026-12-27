@@ -1,3 +1,12 @@
+---
+title: 免费版不帮你脱敏，敏感字段自己拦🛡️
+description: 接一条链路后，日志、Trace 属性、前端会话都会写进 SaaS 工作空间。现有采集链：exporter/应用 → Vector 或 OTel Collector → 存储，凭据由 Vault 运行时注入
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 免费版不帮你脱敏，敏感字段自己拦🛡️
 
 ## P1 数据要出门了

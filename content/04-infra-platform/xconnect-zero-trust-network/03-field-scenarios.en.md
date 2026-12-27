@@ -1,19 +1,22 @@
 ---
-title: "Three Real-World Operational Scenarios"
-description: "This architecture is not a theoretical whitepaper exercise. It has powered months of production cross-platform development and high-stakes c…"
-slug: xconnect-zero-trust-network-03-field-scenarios
+title: Three Real-World Operational Scenarios
+description: This architecture is not a theoretical whitepaper exercise. It has powered months of production cross-platform development and high-stakes c…
+entity: xconnect-zero
+doc_type: blog
 lang: en
+slug: xconnect-zero-trust-network-03-field-scenarios
+status: published
 date: 2026-10-06
 author: shenlan
 category: infra-cloud
-series: xconnect-zero-trust-network
-weight: 3
 tags:
-  - xconnect
-  - zero-trust
-  - wireguard
-  - networking
-  - indie-dev
+- xconnect
+- zero-trust
+- wireguard
+- networking
+- indie-dev
+weight: 3
+series: xconnect-zero-trust-network
 ---
 
 # Three Real-World Operational Scenarios

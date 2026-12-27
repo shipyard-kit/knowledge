@@ -1,3 +1,12 @@
+---
+title: 数据库同步与发布晋级状态机
+description: 工作流描述与验收规格 · 版本 1.4 迁移前置条件与准备 TLDR · 2026 年 10 月 5 日
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 数据库同步与发布晋级状态机
 
 工作流描述与验收规格  ·  版本 1.4 迁移前置条件与准备 TLDR  ·  2026 年 10 月 5 日

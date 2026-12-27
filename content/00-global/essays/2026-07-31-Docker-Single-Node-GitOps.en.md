@@ -1,3 +1,12 @@
+---
+title: '🚀 Practical Validation: Single-Node Docker Can Do GitOps Too'
+description: — Zero-Trust Credentials + Declarative State + AI-Accelerated Multi-Environment Delivery in Practice
+entity: open-platform
+doc_type: blog
+lang: en
+status: published
+---
+
 # 🚀 Practical Validation: Single-Node Docker Can Do GitOps Too
 
 **— Zero-Trust Credentials + Declarative State + AI-Accelerated Multi-Environment Delivery in Practice**

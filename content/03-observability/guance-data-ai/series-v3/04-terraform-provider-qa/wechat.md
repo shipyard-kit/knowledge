@@ -1,3 +1,12 @@
+---
+title: 观测云能 Terraform 吗？面板即代码的 5 个问答
+description: 上一篇把敏感字段挡在了采集之前。下一个问题是配置：现有 IaC 链路是 GitOps 声明 → Python + Jinja2 renderer 生成显式 HCL → 按环境 plan / apply，凭据由 Vault 运行时注入。希望观测云的仪表板和监控器也走这条链路。痛点是：远端资源的增删改依…
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 观测云能 Terraform 吗？面板即代码的 5 个问答
 
 ## 背景

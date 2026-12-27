@@ -1,9 +1,17 @@
 ---
-title: "产品专题：Open Platform 保留代码、数据与部署控制权"
-date: 2026-09-22T00:00:00Z
+title: 产品专题：Open Platform 保留代码、数据与部署控制权
+description: Open Platform 面向希望自建部署、深度集成或持续扩展的开发者与平台团队。它强调源码可见、数据可控、部署可复现，并把 AI 工作空间、连接能力和基础设施放在清晰的工程边界内
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+date: 2026-09-22 00:00:00+00:00
 category: products
-tags: [Open Platform, 开源, 产品专题]
-excerpt: "了解 XWork Open Platform 面向自建部署、开发者和平台团队的能力边界。"
+tags:
+- Open Platform
+- 开源
+- 产品专题
+excerpt: 了解 XWork Open Platform 面向自建部署、开发者和平台团队的能力边界。
 ---
 
 # 产品专题：Open Platform 保留代码、数据与部署控制权

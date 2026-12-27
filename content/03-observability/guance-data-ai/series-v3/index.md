@@ -1,3 +1,12 @@
+---
+title: 观测云可观测性系列（12 篇）索引
+description: 说明：v3 是素材归档；当前计划以 v4 为准
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 > **说明**：v3 是素材归档；当前计划以 [v4](../series-v4/) 为准。
 
 # 观测云可观测性系列（12 篇）索引

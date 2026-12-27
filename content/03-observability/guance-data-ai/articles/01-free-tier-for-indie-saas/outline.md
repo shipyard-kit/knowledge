@@ -1,8 +1,12 @@
 ---
 title: 个人 SaaS 为什么先试观测云免费专区
+description: 这不是“免费版功能介绍”，而是一篇短小的独立开发者选型笔记：已经有自建 Grafana/OTel 的人，为什么仍值得开一个观测云免费空间做对照？
+entity: open-platform
+doc_type: blog
+lang: zh
 status: outline
 series: quarterly-guance-collaboration
-article_no: 01
+article_no: 1
 target_length: 1000–1500 字（公众号）+ XHS 8 页
 fact_checked: 2026-10-12
 ---

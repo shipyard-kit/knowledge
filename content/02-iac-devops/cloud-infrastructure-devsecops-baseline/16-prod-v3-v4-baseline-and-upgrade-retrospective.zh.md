@@ -1,3 +1,12 @@
+---
+title: PROD V3 → V4：运行基线、快照与升级复盘
+description: 更新：2026-10-21，Asia/Shanghai。现场核验窗口约 03:16–03:22
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # PROD V3 → V4：运行基线、快照与升级复盘
 
 更新：2026-10-21，Asia/Shanghai。现场核验窗口约 03:16–03:22。

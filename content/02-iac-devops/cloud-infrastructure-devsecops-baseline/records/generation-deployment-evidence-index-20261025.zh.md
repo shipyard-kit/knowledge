@@ -1,11 +1,15 @@
 ---
 title: V2 至 V5 部署、迁移、故障与回归证据索引
-date: 2026-10-25
+description: '本页是既有统一部署迁移流程的证据附件。需求：Knowledge #227。文档核对基线为 Knowledge 87ae34a6aca3aaaae72c6ff85202bfd084f9e2ff、组织流程 d179da5b3ec7c0cc83e4fbb1bac92719934730b6；这是归档版本，不…'
+entity: open-platform
+doc_type: blog
 lang: zh
+status: published
+date: 2026-10-25
 tags:
-  - platform-engineering
-  - deployment-evidence
-  - regression
+- platform-engineering
+- deployment-evidence
+- regression
 ---
 
 # V2 至 V5：部署回执、故障复盘与重验双向索引

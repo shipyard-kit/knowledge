@@ -1,19 +1,22 @@
 ---
-title: "XConnect Zero: Layered Design and Topology Evolution"
-description: "To solve these compounding bottlenecks, I designed and implemented a sovereign zero-trust overlay network tailored specifically for hostile…"
-slug: xconnect-zero-trust-network-02-architecture-and-topology
+title: 'XConnect Zero: Layered Design and Topology Evolution'
+description: To solve these compounding bottlenecks, I designed and implemented a sovereign zero-trust overlay network tailored specifically for hostile…
+entity: xconnect-zero
+doc_type: blog
 lang: en
+slug: xconnect-zero-trust-network-02-architecture-and-topology
+status: published
 date: 2026-10-06
 author: shenlan
 category: infra-cloud
-series: xconnect-zero-trust-network
-weight: 2
 tags:
-  - xconnect
-  - zero-trust
-  - wireguard
-  - networking
-  - indie-dev
+- xconnect
+- zero-trust
+- wireguard
+- networking
+- indie-dev
+weight: 2
+series: xconnect-zero-trust-network
 ---
 
 # XConnect Zero: Layered Design and Topology Evolution

@@ -1,17 +1,19 @@
 ---
 title: AI Workspace 演变记录：从 Chat 到可验证的 Agent 工作空间
 description: 以 XWorkmate、Bridge、OpenClaw、Hermes、OpenCode 与 DeepSeek Harness 为线索，记录 AI Workspace 的设计演变与验收边界。
-slug: ai-workspace-evolution
+entity: xworkmate
+doc_type: blog
 lang: zh
-date: 2026-10-13
+slug: ai-workspace-evolution
 status: review-draft
-tags:
-  - ai-workspace
-  - agent
-  - xworkmate
-  - openclaw
-  - opencode
+date: 2026-10-13
 category: ai-engineering
+tags:
+- ai-workspace
+- agent
+- xworkmate
+- openclaw
+- opencode
 ---
 
 # AI Workspace 演变记录

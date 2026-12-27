@@ -1,3 +1,12 @@
+---
+title: PostgreSQL 扩展生态（Extensions）
+description: PostgreSQL（Extensions）是 Cloud‑Neutral Tool Map 中 ⑤ 数据与智能能力层（Data & AI）最容易被低估、但长期价值极高的一块能力。它并不是一款“新型数据库”，而是通过 扩展机制（Extension System），持续演化为一个：可组合、可生长的数据…
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # PostgreSQL 扩展生态（Extensions）
 
 PostgreSQL（Extensions）是 Cloud‑Neutral Tool Map 中 ⑤ 数据与智能能力层（Data & AI）最容易被低估、但**长期价值极高**的一块能力。它并不是一款“新型数据库”，而是通过 **扩展机制（Extension System）**，持续演化为一个：可组合、可生长的数据能力平台。它真正回答的问题是：

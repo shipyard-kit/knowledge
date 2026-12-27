@@ -1,3 +1,12 @@
+---
+title: PROD V5 → V6 迁移、K3s 修复与代际演进归档 (2026-11-03)
+description: 记录日期：2026-11-03，Asia/Shanghai。 统一入口：PROD V5 → V6 复盘与演进总述 · 跨代证据索引 · 既有统一部署迁移流程。 本目录归档 2026-11-01 至 2026-11-03 期间完成的 V5 → V6 迁移、K3s 平台故障修复、数据迁移、DNS 切换及…
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # PROD V5 → V6 迁移、K3s 修复与代际演进归档 (2026-11-03)
 
 > 记录日期：2026-11-03，Asia/Shanghai。

@@ -1,9 +1,17 @@
 ---
-title: "Product focus: Open Platform keeps control of code, data, and deployment"
-date: 2026-09-22T00:00:00Z
+title: 'Product focus: Open Platform keeps control of code, data, and deployment'
+description: Open Platform is for developers and platform teams that want to self-host, integrate deeply, or extend the system over time. It emphasizes visible sou…
+entity: open-platform
+doc_type: blog
+lang: en
+status: published
+date: 2026-09-22 00:00:00+00:00
 category: products
-tags: [Open Platform, open source, product focus]
-excerpt: "The boundary and intended audience for XWork Open Platform: self-hosting, integration, and control."
+tags:
+- Open Platform
+- open source
+- product focus
+excerpt: 'The boundary and intended audience for XWork Open Platform: self-hosting, integration, and control.'
 ---
 
 # Product focus: Open Platform keeps control of code, data, and deployment

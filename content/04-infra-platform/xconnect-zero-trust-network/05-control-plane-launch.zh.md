@@ -1,19 +1,22 @@
 ---
-title: "XConnect 控制面上线与抗干扰落地"
-description: "在上一篇《一个人、4台设备、5端全平台（一）：成熟方案为何不够？自建零信任私网》中，我复盘了为什么成熟的商业组网方案（Tailscale、ZeroTier）和纯 WireGuard 在复杂的真实网络中屡屡碰壁：纯 UDP 极易遭遇运营商 QoS 惩罚与阻断，公共中继延迟不可控，且…"
-slug: xconnect-zero-trust-network-05-control-plane-launch
+title: XConnect 控制面上线与抗干扰落地
+description: 在上一篇《一个人、4台设备、5端全平台（一）：成熟方案为何不够？自建零信任私网》中，我复盘了为什么成熟的商业组网方案（Tailscale、ZeroTier）和纯 WireGuard 在复杂的真实网络中屡屡碰壁：纯 UDP 极易遭遇运营商 QoS 惩罚与阻断，公共中继延迟不可控，且…
+entity: xconnect-zero
+doc_type: blog
 lang: zh
+slug: xconnect-zero-trust-network-05-control-plane-launch
+status: published
 date: 2026-10-06
 author: shenlan
 category: infra-cloud
-series: xconnect-zero-trust-network
-weight: 5
 tags:
-  - xconnect
-  - zero-trust
-  - wireguard
-  - networking
-  - indie-dev
+- xconnect
+- zero-trust
+- wireguard
+- networking
+- indie-dev
+weight: 5
+series: xconnect-zero-trust-network
 ---
 
 # XConnect 控制面上线与抗干扰落地

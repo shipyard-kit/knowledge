@@ -1,3 +1,12 @@
+---
+title: 独立开发观察者计划：AI × 可观测 SaaS 首季文章工作区
+description: 本目录收录《独立开发观察者计划：AI × 可观测 SaaS》首季全部 15 篇成套双端图文交付草稿（12 篇核心主题 + R1–R3 可替换候选池）
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 独立开发观察者计划：AI × 可观测 SaaS 首季文章工作区
 
 本目录收录《独立开发观察者计划：AI × 可观测 SaaS》首季全部 15 篇成套双端图文交付草稿（12 篇核心主题 + R1–R3 可替换候选池）。

@@ -1,16 +1,20 @@
 ---
-title: "XWorkmate / AI-Workspace 使用案例-01：如何一键输出自媒体矩阵文案"
-description: "输入一句话即可自动输出适配全平台的自媒体矩阵文案。"
-date: 2026-08-12T00:00:00Z
-author: shenlan
+title: XWorkmate / AI-Workspace 使用案例-01：如何一键输出自媒体矩阵文案
+description: 输入一句话即可自动输出适配全平台的自媒体矩阵文案。
+entity: xworkmate
+doc_type: blog
 lang: zh
+status: published
+date: 2026-08-12 00:00:00+00:00
+author: shenlan
 category: essays
 tags:
-  - xworkmate
-  - ai-workspace
-  - content-matrix
+- xworkmate
+- ai-workspace
+- content-matrix
 ---
 
+# XWorkmate / AI-Workspace 使用案例-01：如何一键输出自媒体矩阵文案
 
 > **导语**：在 AI 快速发展的今天，无论是独立开发者、自由职业者还是小团队，都需要建立自己的内容传播渠道。然而，不同平台的内容调性差异极大，多平台分发的“改写”成本往往让人望而却步。本文将为你展示如何通过 **XWorkmate AI-Workspace**，输入一句话即可自动输出适配全平台的自媒体矩阵文案。
 

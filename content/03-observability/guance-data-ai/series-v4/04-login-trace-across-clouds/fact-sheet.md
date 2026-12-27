@@ -1,3 +1,12 @@
+---
+title: Fact sheet｜一个登录请求经过几朵云？用Trace把它接起来
+description: Fact sheet｜一个登录请求经过几朵云？用Trace把它接起来
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Fact sheet｜一个登录请求经过几朵云？用Trace把它接起来
 
 | 项 | 内容 |

@@ -1,3 +1,12 @@
+---
+title: 网络延迟与流量统计：双链路 OTel 实施及验收方案
+description: 日期：2026-10-21（Asia/Shanghai）。状态：可审阅规划，尚未实施。需求来源：本次规划任务；历史上下文 codex://threads/01a12e73-ea52-7011-9fb8-56cdcb33cdd8
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 网络延迟与流量统计：双链路 OTel 实施及验收方案
 
 日期：2026-10-21（Asia/Shanghai）。状态：可审阅规划，尚未实施。需求来源：本次规划任务；历史上下文 `codex://threads/01a12e73-ea52-7011-9fb8-56cdcb33cdd8`。

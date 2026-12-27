@@ -1,3 +1,12 @@
+---
+title: AI没崩，但一直在原地打转
+description: 状态：大纲（证据未就绪，暂不成稿）
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # AI没崩，但一直在原地打转
 
 > 状态：大纲（证据未就绪，暂不成稿）

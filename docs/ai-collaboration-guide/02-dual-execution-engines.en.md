@@ -1,16 +1,19 @@
 ---
-title: "Part 2: Dual Execution Engines — Chat Control Plane & Worker's 1,000x Rule"
+title: 'Part 2: Dual Execution Engines — Chat Control Plane & Worker''s 1,000x Rule'
 description: Understanding why Chat is the control plane rather than a code generator, and how commercial and open-weight Worker models maximize efficiency with the 1,000x scalability rule and local edge deployment.
-slug: 02-dual-execution-engines
+entity: open-platform
+doc_type: guide
 lang: en
-date: 2026-10-07T14:00:00Z
+slug: 02-dual-execution-engines
+status: published
+date: 2026-10-07 14:00:00+00:00
 author: shenlan
-tags:
-  - ai-collaboration
-  - chat-orchestration
-  - worker-execution
-  - local-models
 category: ai-architecture
+tags:
+- ai-collaboration
+- chat-orchestration
+- worker-execution
+- local-models
 ---
 
 # Part 2: Dual Execution Engines

@@ -1,3 +1,12 @@
+---
+title: 首季计划（v4）
+description: '状态说明：全文稿 = 依据已核验官方文档成稿，实测数据仍标【待实测】；大纲 = 关键证据尚未就绪，只保留大纲与 fact sheet，证据补齐后再成稿。替补选题不额外增加篇数：R1 / R2 可替换 #08，R3 可替换 #03。原 R3 的只读 MCP 大纲保留作为 #03 / #10 参考，不增…'
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 首季计划（v4）
 
 ## 本季弧线

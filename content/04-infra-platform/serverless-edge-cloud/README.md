@@ -1,3 +1,12 @@
+---
+title: Cloud-Neutral Radar | Infra & Platform · Serverless & Edge Cloud Architecture
+description: This directory covers modern Cloud-Neutral and Edge-First Serverless Infrastructure Architectures, focusing on multi-environment setups, hybrid schedu…
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Cloud-Neutral Radar | Infra & Platform · Serverless & Edge Cloud Architecture
 
 This directory covers modern Cloud-Neutral and Edge-First Serverless Infrastructure Architectures, focusing on multi-environment setups, hybrid scheduling between edge workers, containerized elastic compute, and managed stateful cloud databases.

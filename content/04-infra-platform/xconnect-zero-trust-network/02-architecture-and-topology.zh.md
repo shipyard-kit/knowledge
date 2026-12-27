@@ -1,19 +1,22 @@
 ---
-title: "XConnect Zero 的分层设计与抗干扰拓扑演进"
-description: "针对上述痛点，我放弃了“通用 Mesh 组网能解决一切”的幻想，根据多年 IT 运维与网络底层开发经验，自研并落地了一套专为恶劣物理网络和多端异构环境而生的私有零信任架构——XConnect Zero。"
-slug: xconnect-zero-trust-network-02-architecture-and-topology
+title: XConnect Zero 的分层设计与抗干扰拓扑演进
+description: 针对上述痛点，我放弃了“通用 Mesh 组网能解决一切”的幻想，根据多年 IT 运维与网络底层开发经验，自研并落地了一套专为恶劣物理网络和多端异构环境而生的私有零信任架构——XConnect Zero。
+entity: xconnect-zero
+doc_type: blog
 lang: zh
+slug: xconnect-zero-trust-network-02-architecture-and-topology
+status: published
 date: 2026-10-06
 author: shenlan
 category: infra-cloud
-series: xconnect-zero-trust-network
-weight: 2
 tags:
-  - xconnect
-  - zero-trust
-  - wireguard
-  - networking
-  - indie-dev
+- xconnect
+- zero-trust
+- wireguard
+- networking
+- indie-dev
+weight: 2
+series: xconnect-zero-trust-network
 ---
 
 # XConnect Zero 的分层设计与抗干扰拓扑演进

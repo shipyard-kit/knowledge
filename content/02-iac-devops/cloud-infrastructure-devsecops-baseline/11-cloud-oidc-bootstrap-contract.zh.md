@@ -1,3 +1,12 @@
+---
+title: 多云身份 Bootstrap 与状态契约
+description: 操作命令见 Cloud Bootstrap TLDR
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 多云身份 Bootstrap 与状态契约
 
 > 操作命令见 [Cloud Bootstrap TLDR](../../04-infra-platform/public-cloud-iaas/cloud-oidc-bootstrap-tldr.zh.md)。

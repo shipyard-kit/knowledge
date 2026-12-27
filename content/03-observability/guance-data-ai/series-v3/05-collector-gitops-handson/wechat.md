@@ -1,3 +1,12 @@
+---
+title: 采集端照样 GitOps：DataKit 接入的 Playbook 实操
+description: 上一篇确认免费空间的远端资源无法经 Open API 写入，apply 被阻断。但采集端在自己机器上，部署、配置和凭据仍可全部代码化。现有栈：主机侧 Vector 抓取 exporter，以 Prometheus Remote Write 推指标、以 HTTP 推日志；应用 OTLP 进入 OTel…
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 采集端照样 GitOps：DataKit 接入的 Playbook 实操
 
 ## 背景：远端管不了，采集端可以

@@ -1,3 +1,12 @@
+---
+title: 06 / 10｜AI 设计请求层时，fetch 和 Axios 到底怎么选？
+description: AI 可以很快生成一个 HTTP 请求，但“能发出去”不等于“请求层设计正确”
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 06 / 10｜AI 设计请求层时，fetch 和 Axios 到底怎么选？
 
 ## 微信 / 朋友圈

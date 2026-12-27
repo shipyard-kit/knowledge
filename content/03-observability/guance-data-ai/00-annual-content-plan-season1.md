@@ -1,3 +1,12 @@
+---
+title: 独立开发观察者计划：AI × 可观测 SaaS 首季策划方案
+description: 全季核心命题：AI 如何帮助个人 SaaS 被开发、被理解和持续运行。 核心交付目标：首合同 12 篇核心主题（微信公众号长文 + 小红书种草图文） + R1–R3 可替换候选池。 工程实践主线：AI 辅助的 IaC / GitOps / Playbook / Vault 闭环，彻底杜绝 Web 界…
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 独立开发观察者计划：AI × 可观测 SaaS 首季策划方案
 
 > **全季核心命题**：AI 如何帮助个人 SaaS 被开发、被理解和持续运行。  

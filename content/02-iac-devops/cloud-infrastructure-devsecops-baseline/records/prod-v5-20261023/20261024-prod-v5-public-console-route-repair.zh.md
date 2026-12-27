@@ -1,3 +1,12 @@
+---
+title: V5 公共 Console 白屏：路由遗漏与修复回执
+description: 日期：2026-10-24，Asia/Shanghai。本文承接 V5 基线、业务及流量回执和修复后快照，保留先前结果的时间与范围，不将 DNS 校验改写为业务访问成功
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # V5 公共 Console 白屏：路由遗漏与修复回执
 
 日期：2026-10-24，Asia/Shanghai。本文承接 [V5 基线](prod-v5-runtime-and-snapshot-baseline-20261023.zh.md)、[业务及流量回执](20261024-prod-v5-business-append-and-traffic-regression.zh.md)和[修复后快照](20261024-prod-v5-post-repair-environment-snapshot.zh.md)，保留先前结果的时间与范围，不将 DNS 校验改写为业务访问成功。

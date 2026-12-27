@@ -1,3 +1,12 @@
+---
+title: PROD V4 → V5：基线与升级复盘索引
+description: 2026-10-25 归档补链：统一流程白皮书 → V2→V5 双向证据索引 → 各代基线 → 每轮回执 → 故障复盘 → 固定源码 case → 独立重验。索引区分 V5 VPS 与 K3s，标注旧字段缺口；下文 10-24 的“最新”仍指当时采样，后续承载以 K3s 专页为准
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # PROD V4 → V5：基线与升级复盘索引
 
 2026-10-25 归档补链：[统一流程白皮书](https://github.com/ai-workspace-services/.github/blob/main/docs/control-plane-deployment-and-migration.zh.md) → [V2→V5 双向证据索引](records/generation-deployment-evidence-index-20261025.zh.md) → 各代基线 → 每轮回执 → 故障复盘 → 固定源码 case → 独立重验。索引区分 V5 VPS 与 K3s，标注旧字段缺口；下文 10-24 的“最新”仍指当时采样，后续承载以 K3s 专页为准。

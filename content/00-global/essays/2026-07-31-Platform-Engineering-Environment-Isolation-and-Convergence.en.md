@@ -1,3 +1,12 @@
+---
+title: 'The Core Proposition of Platform Engineering: Development ≠ Build ≠ Runtime — Isolation and Convergence'
+description: By an engineer who spent years in Linux distro packaging, software delivery, and now platform work
+entity: open-platform
+doc_type: blog
+lang: en
+status: published
+---
+
 # The Core Proposition of Platform Engineering: Development ≠ Build ≠ Runtime — Isolation and Convergence
 
 **By an engineer who spent years in Linux distro packaging, software delivery, and now platform work**

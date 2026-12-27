@@ -1,3 +1,12 @@
+---
+title: 日志双写，别把 trace_id 弄丢了🧵
+description: 指标控住了，轮到日志。我的 Vector 采 systemd 和应用日志，经 HTTP 推进 VictoriaLogs，用 LogsQL 查。现在要多写一份到观测云
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 日志双写，别把 trace_id 弄丢了🧵
 
 ## P1 背景

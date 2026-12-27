@@ -1,3 +1,12 @@
+---
+title: Cloudflare + Cloud Run + Supabase 之后，我给个人 SaaS 补上了观测云免费专区
+description: 披露：本文为观测云内容合作。“北京”仅指观测云免费专区（北京）；合作授权权益单列，读者不能默认复现
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Cloudflare + Cloud Run + Supabase 之后，我给个人 SaaS 补上了观测云免费专区
 
 

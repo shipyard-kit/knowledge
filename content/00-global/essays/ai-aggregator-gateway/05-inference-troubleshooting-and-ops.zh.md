@@ -1,17 +1,20 @@
 ---
 title: 再也不用多账号切换了：手把手教你搭建个人专属全能 AI 聚合网关（五）—— 排障篇：真实推理避坑实测与 Home-Lab 运维巡检复盘
 description: 直面 AI 聚合网关落地中的真实坑点，深度复盘 504 超时、403 风控拒绝、连接异常中断等典型故障，并提供轻量级自动化探活脚本与日常运维指令集。
-slug: ai-aggregator-gateway-05-troubleshooting
+entity: open-platform
+doc_type: blog
 lang: zh
-date: 2026-10-01T00:00:00Z
+slug: ai-aggregator-gateway-05-troubleshooting
+status: published
+date: 2026-10-01 00:00:00+00:00
 author: shenlan
-tags:
-  - ai-gateway
-  - troubleshooting
-  - operations
-  - homelab
-  - monitoring
 category: essays
+tags:
+- ai-gateway
+- troubleshooting
+- operations
+- homelab
+- monitoring
 ---
 
 # 再也不用多账号切换了：手把手教你搭建个人专属全能 AI 聚合网关（五）

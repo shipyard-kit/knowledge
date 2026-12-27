@@ -1,3 +1,12 @@
+---
+title: Token用得多，不代表真的干成了
+description: 状态：大纲（证据未就绪，暂不成稿）
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Token用得多，不代表真的干成了
 
 > 状态：大纲（证据未就绪，暂不成稿）

@@ -1,3 +1,12 @@
+---
+title: PROD V4 运行基线与快照清单
+description: 核验日期：2026-10-21，Asia/Shanghai。与升级复盘、回归清单配套使用。本文是有时间边界的运维记录，不是第二套配置源
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # PROD V4 运行基线与快照清单
 
 核验日期：2026-10-21，Asia/Shanghai。与[升级复盘](v3-v4-upgrade-retrospective-20261021.zh.md)、[回归清单](regression-and-closure-checklist-20261021.zh.md)配套使用。本文是有时间边界的运维记录，不是第二套配置源。

@@ -1,11 +1,14 @@
 ---
 title: 同步链路
 description: 说明历史服务文档如何继续被新的公开结构稳定引用。
-slug: sync-pipeline
+entity: open-platform
+doc_type: reference
 lang: zh
+slug: sync-pipeline
+status: published
 tags:
-  - docs
-  - sync
+- docs
+- sync
 ---
 
 # 同步链路

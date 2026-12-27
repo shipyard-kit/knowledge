@@ -1,17 +1,20 @@
 ---
 title: 云原生可观测性 Agent 架构：基于 Vector (v0.41.1) 与 Exporters 的高性能数据管线与计费分流实战
 description: 详细剖析基于 Vector (v0.41.1) 的轻量级 Agent 架构，涵盖 Node/Process/Xray Exporters 数据采集、Prometheus Remote Write、VictoriaLogs 日志汇聚以及计费快照 (Billing Fan-out) 的端到端设计。
-slug: observability-agent-architecture
+entity: open-platform
+doc_type: blog
 lang: zh
-date: 2026-08-07T00:00:00Z
+slug: observability-agent-architecture
+status: published
+date: 2026-08-07 00:00:00+00:00
 author: shenlan
-tags:
-  - observability
-  - vector
-  - exporters
-  - architecture
-  - pipeline
 category: observability
+tags:
+- observability
+- vector
+- exporters
+- architecture
+- pipeline
 ---
 
 # 云原生可观测性 Agent 架构：基于 Vector (v0.41.1) 与 Exporters 的高性能数据管线与计费分流实战

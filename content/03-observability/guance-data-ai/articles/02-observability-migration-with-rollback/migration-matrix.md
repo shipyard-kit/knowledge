@@ -1,8 +1,12 @@
 ---
 title: 附录：自建 observability → 观测云 迁移矩阵与验证实验
+description: 服务于 文章 02 大纲。现状以 ai-workspace-infra/observability 及其固定的 ai-workspace-infra/playbooks 提交为准；观测云能力以官方文档为准（见文末）
+entity: open-platform
+doc_type: blog
+lang: zh
 status: outline
 series: quarterly-guance-collaboration
-article_no: 02
+article_no: 2
 fact_checked: 2026-10-12
 ---
 

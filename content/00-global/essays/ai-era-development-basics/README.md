@@ -1,3 +1,12 @@
+---
+title: 《AI 时代需要掌握的开发基础知识》
+description: Engineering Decision Canvas · 工程决策画布
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 《AI 时代需要掌握的开发基础知识》
 
 Engineering Decision Canvas · 工程决策画布

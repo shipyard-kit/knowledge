@@ -1,19 +1,22 @@
 ---
-title: "Benchmark Comparison and Final Reflections"
-description: "Under identical stress conditions (residential broadband with severe UDP packet drops + cellular tethering against a standard cloud endpoint…"
-slug: xconnect-zero-trust-network-04-benchmarks-and-reflections
+title: Benchmark Comparison and Final Reflections
+description: Under identical stress conditions (residential broadband with severe UDP packet drops + cellular tethering against a standard cloud endpoint…
+entity: xconnect-zero
+doc_type: blog
 lang: en
+slug: xconnect-zero-trust-network-04-benchmarks-and-reflections
+status: published
 date: 2026-10-06
 author: shenlan
 category: infra-cloud
-series: xconnect-zero-trust-network
-weight: 4
 tags:
-  - xconnect
-  - zero-trust
-  - wireguard
-  - networking
-  - indie-dev
+- xconnect
+- zero-trust
+- wireguard
+- networking
+- indie-dev
+weight: 4
+series: xconnect-zero-trust-network
 ---
 
 # Benchmark Comparison and Final Reflections

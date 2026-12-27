@@ -1,3 +1,12 @@
+---
+title: 01 / 10｜一张图看懂现代 Web 开发
+description: AI 写代码越来越快，但现代 Web 开发真正难的，已经不是“语法怎么写”
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 01 / 10｜一张图看懂现代 Web 开发
 
 ## 微信 / 朋友圈贴图文案

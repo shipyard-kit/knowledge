@@ -1,12 +1,19 @@
 ---
 title: 最终 AgentWorkspace：职责、实施次序与验收
 description: 给出 AgentWorkspace 的职责契约、分阶段实施顺序和从设计到真实端到端验收的证据门槛。
-slug: ai-workspace-agent-contract-and-acceptance
+entity: xworkmate
+doc_type: blog
 lang: zh
-date: 2026-10-13
+slug: ai-workspace-agent-contract-and-acceptance
 status: review-draft
-tags: [agent-workspace, bridge, dsh, memory, acceptance]
+date: 2026-10-13
 category: ai-engineering
+tags:
+- agent-workspace
+- bridge
+- dsh
+- memory
+- acceptance
 ---
 
 # 最终 AgentWorkspace：职责、实施次序与验收

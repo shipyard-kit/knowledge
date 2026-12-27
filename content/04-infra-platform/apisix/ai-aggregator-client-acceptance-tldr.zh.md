@@ -1,3 +1,12 @@
+---
+title: AI Aggregator Gateway 对接与验证 TLDR
+description: 本文为历史验收快照。当前统一使用 New API 用户 Key，Caddy 直连 New API；APISIX bootstrap key 与内部共享 Token 注入不再适用。当前配置、认证和验证流程见 统一入口设计与任务
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # AI Aggregator Gateway 对接与验证 TLDR
 
 > 本文为历史验收快照。当前统一使用 New API 用户 Key，Caddy 直连 New API；APISIX bootstrap key 与内部共享 Token 注入不再适用。当前配置、认证和验证流程见 [统一入口设计与任务](./ai-gateway-unified-entrypoint.zh.md)。

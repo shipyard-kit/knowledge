@@ -1,3 +1,12 @@
+---
+title: CPA 人工 OAuth TLDR：OpenAI / Anthropic / xAI / Google
+description: 核对日期：2026-10-01。以下参数已通过 Home-Lab /opt/ai-aggregator/cliproxyapi --help 实际核对；本文不执行登录或启用渠道
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # CPA 人工 OAuth TLDR：OpenAI / Anthropic / xAI / Google
 
 核对日期：2026-10-01。以下参数已通过 Home-Lab `/opt/ai-aggregator/cliproxyapi --help` 实际核对；本文不执行登录或启用渠道。

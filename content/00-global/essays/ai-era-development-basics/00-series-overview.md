@@ -1,3 +1,12 @@
+---
+title: 系列统一定位与发布策略
+description: AI 时代需要掌握的开发基础知识 Engineering Decision Canvas · 工程决策画布
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 系列统一定位与发布策略
 
 ## 系列名称

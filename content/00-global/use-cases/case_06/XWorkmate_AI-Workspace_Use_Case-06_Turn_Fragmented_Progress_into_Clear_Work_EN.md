@@ -1,3 +1,12 @@
+---
+title: 'XWorkmate / AI-Workspace Use Case 06: Turn Fragmented Progress into Clear Work'
+description: Global Overview · Visual Progress · Smart Tracking · Say Goodbye to Daily/Weekly Reports
+entity: xworkmate
+doc_type: blog
+lang: en
+status: published
+---
+
 # XWorkmate / AI-Workspace Use Case 06: Turn Fragmented Progress into Clear Work
 
 > **Global Overview · Visual Progress · Smart Tracking · Say Goodbye to Daily/Weekly Reports**

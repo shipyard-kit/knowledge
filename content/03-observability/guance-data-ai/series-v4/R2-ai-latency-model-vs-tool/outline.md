@@ -1,3 +1,12 @@
+---
+title: R2｜AI 调用慢，是模型慢还是工具慢？
+description: '状态：替补大纲（不额外增加篇数；可替换 #08）｜模板：问答拆解型｜XHS 标题：AI 慢，别急着骂模型'
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # R2｜AI 调用慢，是模型慢还是工具慢？
 
 > 状态：替补大纲（不额外增加篇数；可替换 #08）｜模板：问答拆解型｜XHS 标题：AI 慢，别急着骂模型

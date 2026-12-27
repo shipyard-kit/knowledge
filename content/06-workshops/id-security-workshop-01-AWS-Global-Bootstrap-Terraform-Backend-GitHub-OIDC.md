@@ -1,3 +1,12 @@
+---
+title: AWS × GitHub 一次性 Bootstrap（Root AccessKey 仅初始化使用）
+description: 目标：只用一次 root AccessKey，把“无密钥体系”搭起来（OIDC / IAM / Terraform Backend）。 完成后彻底删除所有长期凭证，后续全部改用 GitHub Actions OIDC + IAM Role 获取 AWS 临时凭证
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # AWS × GitHub 一次性 Bootstrap（Root AccessKey 仅初始化使用）
 
 > 目标：只用一次 root AccessKey，把“无密钥体系”搭起来（OIDC / IAM / Terraform Backend）。  

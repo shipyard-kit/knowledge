@@ -1,103 +1,87 @@
 title: XWorkTech 文档
-description: 覆盖 XWorkmate、XConnect、XConnect Zero 与 Open Platform 的技术文档与工程指南
+description: 聚焦白皮书、解决方案系列与 XWorkmate、XConnect、XConnect Zero 核心产品文档
 sections:
   - title: 开始使用
     items:
-      - title: 欢迎页
+      - title: 文档中心入门导航
         href: /docs/get-started/overview
       - title: 快速开始
         href: /docs/get-started/quickstart
-      - title: 海外 AI 服务注册与订阅攻略
+      - title: XConnect 海外 AI 服务注册与订阅实践攻略
         href: /docs/get-started/overseas-ai-service-access-guide
       - title: 项目地图
         href: /docs/get-started/project-map
-  - title: 基础认知
+  - title: 架构白皮书系列
     items:
-      - title: 总览
-        href: /docs/core-concepts/overview
-      - title: 信息架构
-        href: /docs/core-concepts/information-architecture
-      - title: 双语支持
-        href: /docs/core-concepts/bilingual-support
-      - title: 发布流程
-        href: /docs/core-concepts/publishing-workflow
-  - title: 产品与服务
+      - title: 白皮书总览
+        href: /docs/whitepapers/overview
+      - title: 云中立 SaaS 平台架构与演进白皮书
+        href: /docs/whitepapers/cloud-neutral-saas-architecture-whitepaper
+      - title: 多云平台工程技术白皮书
+        href: /docs/whitepapers/multi-cloud-platform-engineering-whitepaper
+      - title: Cloud Hub（Global Mesh）架构白皮书
+        href: /docs/whitepapers/global-mesh-cloud-hub-whitepaper
+      - title: Shipyard Core + Edge / Fluxgate / MCP 白皮书
+        href: /docs/whitepapers/shipyard-next-core-edge-fluxgate-mcp-whitepaper
+      - title: 开源自主 AI Bot 与三级记忆自建白皮书
+        href: /docs/whitepapers/ai-bot-desktop-qmd-selfhost-whitepaper
+  - title: XWorkmate
     items:
-      - title: 集成总览
-        href: /docs/integrations/overview
-      - title: Console 控制台服务
-        href: /docs/01-console/overview
-      - title: Accounts 账号与身份服务
-        href: /docs/02-accounts/overview
-      - title: RAG Server 后端服务
-        href: /docs/03-rag-server/overview
-      - title: PostgreSQL 数据库服务
-        href: /docs/04-postgresql/overview
-      - title: 同步链路说明
-        href: /docs/integrations/sync-pipeline
-  - title: 架构与设计
+      - title: XWorkmate 文档总览
+        href: /docs/xworkmate/overview
+      - title: AI Workspace 顶层架构系列
+        href: /docs/xworkmate/architecture
+  - title: XConnect
     items:
-      - title: "AI Workspace 顶层架构：系列导读与目录"
-        href: /docs/design/ai-workspace-architecture-vision
-      - title: "第 1 篇：愿景与四个组织的长期边界"
-        href: /docs/design/ai-workspace-architecture-vision/01-vision-and-org-boundaries
-      - title: "第 2 篇：总体架构与 Workspace Specification 声明式契约"
-        href: /docs/design/ai-workspace-architecture-vision/02-architecture-and-workspace-spec
-      - title: "第 3 篇：两级 Lego 模型、三种消费方式与三阶段产品演进"
-        href: /docs/design/ai-workspace-architecture-vision/03-lego-model-and-product-evolution
-      - title: "第 4 篇：Services 层、Lab 生命周期、XConnect 与 Infra"
-        href: /docs/design/ai-workspace-architecture-vision/04-services-lab-xconnect-infra
-      - title: "第 5 篇：架构治理、Roadmap 与 North Star"
-        href: /docs/design/ai-workspace-architecture-vision/05-governance-roadmap-north-star
-      - title: Console 与内容服务架构规范
-        href: /docs/design/console-docs-content-architecture
-      - title: 平台操作中心与 Daily Snapshot 架构
-        href: /docs/design/platform-operations-daily-snapshot
-  - title: AI 协作指南
+      - title: XConnect 文档总览
+        href: /docs/xconnect/overview
+      - title: XConnect 使用与排障指南
+        href: /docs/xconnect/guides
+  - title: XConnect Zero
+    items:
+      - title: XConnect Zero 文档总览
+        href: /docs/xconnect-zero/overview
+  - title: Open Platform 解决方案
+    items:
+      - title: Open Platform 解决方案总览
+        href: /docs/open-platform/overview
+      - title: Open Platform 解决方案合集 v1.1
+        href: /docs/open-platform/solutions/solutions-collection-v1-1
+  - title: 与 AI 协作指南
     items:
       - title: 专栏总览与目录
         href: /docs/ai-collaboration-guide/overview
       - title: 完整全渠道指南
         href: /docs/ai-collaboration-guide/ai-collaboration-full-guide
-      - title: 第 1 篇：认知重构篇
-        href: /docs/ai-collaboration-guide/01-cognitive-shift
-      - title: 第 2 篇：执行双核篇
-        href: /docs/ai-collaboration-guide/02-dual-execution-engines
-      - title: 第 3 篇：工程中枢篇
-        href: /docs/ai-collaboration-guide/03-engineering-backbone-and-judge
-      - title: 第 4 篇：事实与壁垒篇
-        href: /docs/ai-collaboration-guide/04-research-grounding-and-specialist
-      - title: 第 5 篇：闭环与未来篇
-        href: /docs/ai-collaboration-guide/05-closed-loop-and-model-routing
-  - title: 性能与验收
+  - title: 性能与压测
     items:
       - title: 边缘反向代理演进与低延迟流式传输性能优化
         href: /docs/performance-optimization/edge-reverse-proxy-performance-and-architecture-evolution-20261116
       - title: 2026-12-26 XWorkTech 全链路 k6 压测报告
         href: /docs/performance-optimization/2026-12-26-xworktech-svcplus-k6-loadtest-report
-  - title: 参考资料
+  - title: 跨产品技术参考
     items:
       - title: 参考资料总览
         href: /docs/reference/overview
-      - title: 云中立 SaaS 平台架构与演进白皮书
-        href: /docs/reference/cloud-neutral-saas-architecture-whitepaper
-      - title: Shipyard 下一版规划目标白皮书（Core + Edge / Fluxgate / MCP）
-        href: /docs/reference/shipyard-next-core-edge-fluxgate-mcp-whitepaper
-      - title: 多云平台工程技术白皮书
-        href: /docs/reference/multi-cloud-platform-engineering-whitepaper
-      - title: 云中立架构评审指南 · 个人开发者版
-        href: /docs/reference/cloud-neutral-well-architected-review
-      - title: 开源自主 AI Bot 与云桌面全栈自建白皮书
-        href: /docs/reference/ai-bot-desktop-qmd-selfhost-whitepaper
-      - title: Proxy Server 三种部署形态与控制面边界
-        href: /docs/reference/proxy-server-deployment-profiles
-      - title: 内容规范
+      - title: 内容与元数据规范
         href: /docs/reference/content-schema
-      - title: 覆盖矩阵
-        href: /docs/reference/coverage-matrix
-      - title: 历史文档映射
-        href: /docs/reference/legacy-docs
   - title: 公司与合规
     items:
       - title: XWork Technologies LLC 公司主页、产品矩阵与合规审核规范
         href: /docs/website/company-homepage-and-product-verification-specification
+  - title: 基础认知与集成
+    items:
+      - title: 基础认知总览
+        href: /docs/core-concepts/overview
+      - title: 集成总览
+        href: /docs/integrations/overview
+  - title: 底层平台微服务参考
+    items:
+      - title: Console 控制台服务
+        href: /docs/01-console/overview
+      - title: Accounts 账号与身份服务
+        href: /docs/02-accounts/overview
+      - title: RAG Server 知识检索服务
+        href: /docs/03-rag-server/overview
+      - title: PostgreSQL 托管数据服务
+        href: /docs/04-postgresql/overview

@@ -1,3 +1,12 @@
+---
+title: Cloud-Neutral 资讯雷达｜交付与测试 · DevTools MCP
+description: DevTools MCP 通常指 基于 Chrome DevTools Protocol 的 MCP（Model Context Protocol）Server 实现。 它并不是传统意义上的测试工具，而是 Cloud-Neutral Tool Map 中测试与自动化智能化方向的重要代表
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Cloud-Neutral 资讯雷达｜交付与测试 · DevTools MCP
 
 ## DevTools MCP

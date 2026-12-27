@@ -1,16 +1,19 @@
 ---
 title: xworktech.com 与 svc.plus 全链路只读压测报告（k6 · 100–500 VUs）
 description: 基于 k6 v2.4.0 对 xworktech.com 与 svc.plus 执行 5 -> 100 -> 250 -> 500 并发在线用户的分阶段全链路只读压测，同步采集 prod-k3s-v6（2 vCPU / 3.8Gi RAM）与 PostgreSQL 18.7 遥测，定位 SSR 吞吐平台与容量边界。
-slug: xworktech-svcplus-k6-loadtest-report-20261226
+entity: open-platform
+doc_type: reference
 lang: zh
+slug: xworktech-svcplus-k6-loadtest-report-20261226
+status: published
 category: performance-optimization
 tags:
-  - performance
-  - k6
-  - load-testing
-  - k3s
-  - postgresql
-  - edge-architecture
+- performance
+- k6
+- load-testing
+- k3s
+- postgresql
+- edge-architecture
 ---
 
 # xworktech.com 与 svc.plus 全链路只读压测报告（2026-12-26）

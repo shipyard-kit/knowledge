@@ -1,6 +1,11 @@
 ---
 title: Core API v1 全量路由、SSR 与后端 API 动态盘点清单
+description: 本文档由 portal/scripts/discover-surface-inventory.mjs 自动生成，严禁手工修改条目；任何路由、SSR Boundary、Worker 规则或后端 API 变更均应重新运行扫描脚本刷新
+entity: open-platform
+doc_type: reference
+lang: zh
 slug: core-api-v1-surface-inventory
+status: published
 ---
 
 # Core API v1 全量路由、SSR 与后端 API 动态盘点清单

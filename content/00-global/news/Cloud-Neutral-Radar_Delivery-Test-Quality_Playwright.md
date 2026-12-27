@@ -1,3 +1,11 @@
+---
+title: Cloud-Neutral 资讯雷达｜交付与测试 · Playwright
+description: Playwright 是 Cloud-Neutral Tool Map 中 交付与测试（E2E & Frontend Validation） 层的核心工具之一。它关注的不是系统极限，而是一个更基础、也更刚性的工程问题
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
 
 # Cloud-Neutral 资讯雷达｜交付与测试 · Playwright
 

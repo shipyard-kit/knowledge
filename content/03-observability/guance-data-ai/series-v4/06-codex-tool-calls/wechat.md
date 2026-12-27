@@ -1,3 +1,12 @@
+---
+title: Codex的一次任务，到底调用了多少次工具？
+description: 状态：大纲（证据未就绪，暂不成稿）｜模板：动手实操型
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Codex的一次任务，到底调用了多少次工具？
 
 > 状态：大纲（证据未就绪，暂不成稿）｜模板：动手实操型

@@ -1,3 +1,12 @@
+---
+title: 1 万条时间线≠1 万个指标：采集前的三道闸
+description: 你以为免费版的 10,000 条时间线就是 1 万个指标，其实时间线是“指标名 × 标签取值组合”：同一个指标带上 host、pid 等标签，会裂变成多条。背景是：上一篇把 DataKit 接入口用 Playbook 部署好了，主机侧 Vector 抓取 node / process / black…
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 1 万条时间线≠1 万个指标：采集前的三道闸
 
 ## 误区一：时间线 = 指标数

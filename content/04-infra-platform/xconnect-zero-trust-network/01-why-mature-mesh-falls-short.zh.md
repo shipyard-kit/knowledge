@@ -1,19 +1,22 @@
 ---
-title: "成熟组网方案为何在物理世界失灵"
-description: "在 AI 辅助编程极大降低全平台编码门槛的今天，独立工程师或小微团队可以在数天内产出覆盖 macOS、Windows、Linux、iOS、Android 五端的应用代码。然而，真正的工程挑战往往始于代码编译之后——如何对异构物理设备进行低延迟的远程调试、如何穿透极其恶劣的运营商网…"
-slug: xconnect-zero-trust-network-01-why-mature-mesh-falls-short
+title: 成熟组网方案为何在物理世界失灵
+description: 在 AI 辅助编程极大降低全平台编码门槛的今天，独立工程师或小微团队可以在数天内产出覆盖 macOS、Windows、Linux、iOS、Android 五端的应用代码。然而，真正的工程挑战往往始于代码编译之后——如何对异构物理设备进行低延迟的远程调试、如何穿透极其恶劣的运营商网…
+entity: xconnect-zero
+doc_type: blog
 lang: zh
+slug: xconnect-zero-trust-network-01-why-mature-mesh-falls-short
+status: published
 date: 2026-10-06
 author: shenlan
 category: infra-cloud
-series: xconnect-zero-trust-network
-weight: 1
 tags:
-  - xconnect
-  - zero-trust
-  - wireguard
-  - networking
-  - indie-dev
+- xconnect
+- zero-trust
+- wireguard
+- networking
+- indie-dev
+weight: 1
+series: xconnect-zero-trust-network
 ---
 
 # 成熟组网方案为何在物理世界失灵

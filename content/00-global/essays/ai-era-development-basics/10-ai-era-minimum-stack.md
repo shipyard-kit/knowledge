@@ -1,3 +1,12 @@
+---
+title: 10 / 10｜AI 会写代码以后，开发者还需要掌握什么？
+description: 做完这套图以后，我越来越确定一件事
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 10 / 10｜AI 会写代码以后，开发者还需要掌握什么？
 
 ## 微信 / 朋友圈

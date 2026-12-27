@@ -1,3 +1,12 @@
+---
+title: 05 / 10｜AI 写 SSR 页面时，为什么按钮还点不了？
+description: AI 可以很快生成一个 SSR 页面，但页面“看得见”，不代表它已经“能交互”
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 05 / 10｜AI 写 SSR 页面时，为什么按钮还点不了？
 
 ## 微信 / 朋友圈

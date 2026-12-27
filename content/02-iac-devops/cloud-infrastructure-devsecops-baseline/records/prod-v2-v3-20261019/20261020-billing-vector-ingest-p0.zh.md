@@ -1,3 +1,12 @@
+---
+title: V2 → V3 升级关联 P0：Vector 流量入库被入口规则阻断
+description: 时区：Asia/Shanghai（北京时间）。事件编号：P0-V3-BILLING-INGEST-20261020
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # V2 → V3 升级关联 P0：Vector 流量入库被入口规则阻断
 
 时区：Asia/Shanghai（北京时间）。事件编号：`P0-V3-BILLING-INGEST-20261020`。

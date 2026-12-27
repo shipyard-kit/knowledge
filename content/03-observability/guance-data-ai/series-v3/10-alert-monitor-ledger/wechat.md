@@ -1,3 +1,12 @@
+---
+title: 只有 10 个阈值监控器：告警迁移的预算账
+description: 上一篇对齐了查询口径。自建侧告警跑在 Grafana，规则覆盖主机资源、失联、站点与证书探测，以及 Vector 管道自身。痛点是预算：免费版监控器最多 10 个，且仅支持“阈值检测”；可用性监测每天 20 万次，海外拨测节点仅限商业版及以上
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 只有 10 个阈值监控器：告警迁移的预算账
 
 ## 一、背景：面板对上了，告警还在 Grafana

@@ -1,3 +1,12 @@
+---
+title: Cloud-Neutral 资讯雷达｜交付与安全合规 · Teleport
+description: Teleport 是 Cloud-Neutral Tool Map 中 交付与安全合规（Access & Audit Control） 这一层里，极具代表性的现代访问控制平台。 它并不是传统意义上的“堡垒机”，而是从工程视角重新回答了一个老问题
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Cloud-Neutral 资讯雷达｜交付与安全合规 · Teleport
 
 ## Teleport

@@ -1,20 +1,23 @@
 ---
-title: "Global Mesh Ingress Hardening and Cross-Repository Orchestration"
-description: "Once multi-cloud compute nodes are provisioned, establishing secure, low-latency inter-node communication is paramount."
-slug: multi-cloud-iac-mesh-04-global-mesh-and-cross-repo-orchestration
+title: Global Mesh Ingress Hardening and Cross-Repository Orchestration
+description: Once multi-cloud compute nodes are provisioned, establishing secure, low-latency inter-node communication is paramount.
+entity: open-platform
+doc_type: blog
 lang: en
+slug: multi-cloud-iac-mesh-04-global-mesh-and-cross-repo-orchestration
+status: published
 date: 2026-10-06
 author: shenlan
 category: iac-devops
-series: multi-cloud-iac-mesh
-weight: 4
 tags:
-  - multi-cloud
-  - iac
-  - terraform
-  - vault
-  - finops
-  - global-mesh
+- multi-cloud
+- iac
+- terraform
+- vault
+- finops
+- global-mesh
+weight: 4
+series: multi-cloud-iac-mesh
 ---
 
 # Global Mesh Ingress Hardening and Cross-Repository Orchestration

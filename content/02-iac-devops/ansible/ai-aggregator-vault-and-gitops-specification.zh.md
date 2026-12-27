@@ -1,3 +1,12 @@
+---
+title: AI Aggregator：GitOps 声明路径与 Vault 凭据全景规格说明书
+description: 状态：正式规划规范基线 (Normative Baseline) 适用环境：uat, prod 统一入口域名：ai.onwalk.net (UAT) / ai.svc.plus (PROD)
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # AI Aggregator：GitOps 声明路径与 Vault 凭据全景规格说明书
 
 状态：正式规划规范基线 (Normative Baseline)  

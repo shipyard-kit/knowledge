@@ -1,3 +1,12 @@
+---
+title: AI Gateway v1 架构图
+description: 本图是 AI Gateway v1 的拓扑事实源。CPA 节点必须通过 AI Desktop Role 部署桌面基线，再装配 Agent Runtime、基础监控和一个账号对应的 CPA 实例
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # AI Gateway v1 架构图
 
 > 本图是 AI Gateway v1 的拓扑事实源。CPA 节点必须通过 `AI Desktop Role`

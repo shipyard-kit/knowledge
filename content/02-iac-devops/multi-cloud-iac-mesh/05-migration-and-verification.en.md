@@ -1,20 +1,23 @@
 ---
-title: "Migration Sequence, Production Verification and Conclusion"
-description: "bash terraform init -migrate-state terraform plan -detailed-exitcode # Strict verification: expects 0 to add, 0 to change, 0 to destroy"
-slug: multi-cloud-iac-mesh-05-migration-and-verification
+title: Migration Sequence, Production Verification and Conclusion
+description: 'bash terraform init -migrate-state terraform plan -detailed-exitcode # Strict verification: expects 0 to add, 0 to change, 0 to destroy'
+entity: open-platform
+doc_type: blog
 lang: en
+slug: multi-cloud-iac-mesh-05-migration-and-verification
+status: published
 date: 2026-10-06
 author: shenlan
 category: iac-devops
-series: multi-cloud-iac-mesh
-weight: 5
 tags:
-  - multi-cloud
-  - iac
-  - terraform
-  - vault
-  - finops
-  - global-mesh
+- multi-cloud
+- iac
+- terraform
+- vault
+- finops
+- global-mesh
+weight: 5
+series: multi-cloud-iac-mesh
 ---
 
 # Migration Sequence, Production Verification and Conclusion

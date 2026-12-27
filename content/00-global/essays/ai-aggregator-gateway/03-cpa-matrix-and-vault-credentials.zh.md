@@ -1,17 +1,20 @@
 ---
 title: 再也不用多账号切换了：手把手教你搭建个人专属全能 AI 聚合网关（三）—— 凭据篇：CPA 账号矩阵隔离与 Vault 敏感凭据注入落地
 description: 详解 CLIProxyAPI 单账号物理隔离矩阵设计、OAuth 凭据 0700 存储铁律、四大主流大模型平台交互式登录与 SSH 隧道回调技巧，以及 HashiCorp Vault 动态 tmpfs 注入实践。
-slug: ai-aggregator-gateway-03-credentials
+entity: open-platform
+doc_type: blog
 lang: zh
-date: 2026-10-01T00:00:00Z
+slug: ai-aggregator-gateway-03-credentials
+status: published
+date: 2026-10-01 00:00:00+00:00
 author: shenlan
-tags:
-  - ai-gateway
-  - oauth
-  - vault
-  - security
-  - cpa
 category: essays
+tags:
+- ai-gateway
+- oauth
+- vault
+- security
+- cpa
 ---
 
 # 再也不用多账号切换了：手把手教你搭建个人专属全能 AI 聚合网关（三）

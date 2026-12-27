@@ -1,3 +1,12 @@
+---
+title: 使用 Argo CD 管理 Helm / Helmfile
+description: 本篇是 Argo CD 系列的第 04 篇，聚焦一个非常具体的工程问题： 在 Argo CD 已经接管“状态收敛”之后，Kubernetes 应用的期望状态是如何被生成出来的？
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 使用 Argo CD 管理 Helm / Helmfile  
 
 ## 当 Helm 不再足以描述系统结构

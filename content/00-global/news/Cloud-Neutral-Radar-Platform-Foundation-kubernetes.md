@@ -1,3 +1,12 @@
+---
+title: Cloud-Neutral 资讯雷达｜基础设施与平台 · Kubernetes（控制平面）
+description: 在 Cloud-Neutral Tool Map 中，集群调度与编排（Cluster Orchestration）这一层，最终收敛为一个事实中心——Kubernetes。在它之前，Mesos / Marathon、Docker Swarm、Nomad、Cloud Foundry Diego 等方案都…
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Cloud-Neutral 资讯雷达｜基础设施与平台 · Kubernetes（控制平面）
 
 ## 概述

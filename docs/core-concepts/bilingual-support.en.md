@@ -1,11 +1,14 @@
 ---
 title: Bilingual support
 description: How localized docs pages and navigation labels are paired for English and Chinese readers.
-slug: bilingual-support
+entity: open-platform
+doc_type: reference
 lang: en
+slug: bilingual-support
+status: published
 tags:
-  - docs
-  - i18n
+- docs
+- i18n
 ---
 
 # Bilingual support

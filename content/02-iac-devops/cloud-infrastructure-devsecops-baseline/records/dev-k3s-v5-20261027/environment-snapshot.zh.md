@@ -1,3 +1,12 @@
+---
+title: Dev K3s V5：SIT / UAT 环境快照与发布缺口
+description: 后续目标修订（2026-10-27）： Dev K3s V5 仅承载临时 SIT，目标规格 2C4G；UAT 改为现有 Serverless 持久部署。下文 08:46 快照保留历史实况，原“同节点 UAT”仅为当时已废止的待发布声明。参见调整方案与缩容预检
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Dev K3s V5：SIT / UAT 环境快照与发布缺口
 
 > **后续目标修订（2026-10-27）：** Dev K3s V5 仅承载临时 SIT，目标规格 2C4G；UAT 改为现有 Serverless 持久部署。下文 08:46 快照保留历史实况，原“同节点 UAT”仅为当时已废止的待发布声明。参见[调整方案与缩容预检](sit-only-serverless-uat-transition.zh.md)。

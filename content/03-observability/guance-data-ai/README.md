@@ -1,17 +1,19 @@
 ---
 title: 独立开发观察者计划：可观测 SaaS 实践专题
 description: 围绕独立开发全生命周期，记录从 observability.svc.plus/Grafana 自建底座到 Guance 可观测 SaaS 服务的真实选择与实践。
-slug: indie-developer-observability-saas
+entity: open-platform
+doc_type: blog
 lang: zh
-date: 2026-09-09T00:00:00Z
-author: shenlan
-tags:
-  - guance
-  - observability
-  - observability-saas
-  - indie-developer
-category: observability
+slug: indie-developer-observability-saas
 status: planning
+date: 2026-09-09 00:00:00+00:00
+author: shenlan
+category: observability
+tags:
+- guance
+- observability
+- observability-saas
+- indie-developer
 ---
 
 # 独立开发观察者计划：可观测 SaaS 实践专题

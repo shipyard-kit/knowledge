@@ -1,3 +1,12 @@
+---
+title: V3 全量快照：2026-10-19 维护源码归档
+description: 这些 .py.txt 文件保存本次受授权 V3 维护操作使用的原始源码，供审计与迁入 Playbooks 时参考。扩展名刻意保留为文本，Knowledge 不提供新的生产执行入口。源码不包含凭据值、备份实物、Terraform state、实际用户行或完整 Docker inspect
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # V3 全量快照：2026-10-19 维护源码归档
 
 这些 `.py.txt` 文件保存本次受授权 V3 维护操作使用的原始源码，供审计与迁入 Playbooks 时参考。扩展名刻意保留为文本，Knowledge 不提供新的生产执行入口。源码不包含凭据值、备份实物、Terraform state、实际用户行或完整 Docker inspect。
