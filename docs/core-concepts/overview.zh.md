@@ -1,6 +1,6 @@
 ---
 title: 基础认知总览
-description: 解释 docs.svc.plus 文档信息架构与维护方式的核心概念。
+description: XWorkTech 文档的基础认知：围绕 XWorkmate、XConnect、XConnect Zero 与 Open Platform 的信息架构、双语组织与发布流程。
 slug: overview
 lang: zh
 tags:
