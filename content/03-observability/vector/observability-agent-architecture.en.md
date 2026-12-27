@@ -1,4 +1,5 @@
 ---
+cover: /content/03-observability/assets/cover-vector-otel-pipeline.webp
 title: Cloud-Native Observability Agent Architecture:High-Performance Data Pipeline and Billing Fan-out via Vector (v0.41.1) and Exporters
 description: A comprehensive deep dive into the lightweight observability agent architecture based on Vector (v0.41.1), featuring Node/Process/Xray Exporters, Prometheus Remote Write, VictoriaLogs aggregation, and billing snapshot fan-out.
 entity: open-platform

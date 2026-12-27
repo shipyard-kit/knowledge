@@ -1,69 +1,49 @@
 ---
-title: AWS × GitHub 一次性 Bootstrap（Root AccessKey 仅初始化使用）
-description: 目标：只用一次 root AccessKey，把“无密钥体系”搭起来（OIDC / IAM / Terraform Backend）。 完成后彻底删除所有长期凭证，后续全部改用 GitHub Actions OIDC + IAM Role 获取 AWS 临时凭证
+title: 工作坊 01：AWS × GitHub OIDC 一次性免密钥 Bootstrap 实战
+description: 手把手完成多云零信任第一步：在 30 分钟内初始化 AWS Terraform S3 Remote State Backend、配置 GitHub Actions OIDC 联邦身份认证、验证免密钥 Plan/Apply 闭环并彻底撤销临时静态密钥。
+date: 2026-12-26
+author: 潘海涛
+cover: /content/06-workshops/assets/cover-workshop-01-aws-github-oidc.webp
 entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+tags:
+  - Workshop
+  - AWS
+  - OIDC
+  - Terraform
+  - 零信任
 ---
 
-# AWS × GitHub 一次性 Bootstrap（Root AccessKey 仅初始化使用）
+## 实验目标与交付成果
 
-> 目标：只用一次 root AccessKey，把“无密钥体系”搭起来（OIDC / IAM / Terraform Backend）。  
-> 完成后彻底删除所有长期凭证，后续全部改用 **GitHub Actions OIDC + IAM Role** 获取 **AWS 临时凭证**。
+本工作坊是 Open Platform 多云零信任落地的第一课。完成后，你将获得一套**完全不依赖长期 AccessKey/SecretKey** 的 AWS 基础设施自动化起点：
+- 一个开启版本控制、加密与锁保护的 Terraform S3 Remote State 存储桶；
+- 一个精确绑定到你指定 GitHub 仓库与分支的 AWS IAM OIDC Role；
+- 一条通过 GitHub Actions 免密钥完成 `terraform plan` 验证的 CI 流水线。
 
----
+## 实验步骤全览
 
-## 1️⃣ AWS 侧：root 用户一次性 Bootstrap 准备（仅此一次）
+```mermaid
+flowchart LR
+  S1["Step 1：前置准备<br/>确认 AWS CLI 临时会话与目标 GitHub 仓库"] --> S2["Step 2：初始化 State Backend<br/>创建加密 S3 Bucket 与防误删策略"]
+  S2 --> S3["Step 3：注册 GitHub OIDC Provider<br/>配置精确 repo + branch Trust Policy"]
+  S3 --> S4["Step 4：GitHub Actions 实测<br/>配置 id-token: write 验证免密钥 AssumeRole"]
+  S4 --> S5["Step 5：收敛清理<br/>撤销一次性 Bootstrap 临时密钥并验证审计日志"]
+```
 
-**仅此一次**使用 AWS 账号 **root 用户**创建 AccessKey，用于初始化全局基础设施（OIDC / IAM / Backend）。
+## 核心验收检查清单
 
-### 步骤要点
-- 进入 **IAM → 安全凭证**
-- 创建 **访问密钥（AccessKey：AK / SK）**
-- **仅用于 bootstrap**, 完成后立即删除
+| 步骤 | 关键验证动作 | 预期通过标准 |
+| --- | --- | --- |
+| **1. State 后端** | 检查 S3 存储桶开启 `SSE-S3/KMS` 加密与 `Versioning`，禁止 Public Access | 远程状态文件可写入且支持历史版本回滚 |
+| **2. 信任策略收敛** | 核验 IAM Role Trust Policy 的 `sub` 条件是否精确限定到目标仓库与受保护分支 | 非授权分支或外部 Fork 无法换取任何 AWS 临时凭据 |
+| **3. 流水线免密钥运行** | 在 GitHub Actions 中移除所有 `AWS_ACCESS_KEY_ID` 静态 Secret，仅保留 Role ARN | Workflow 成功通过 STS 换取短期凭据并输出 `aws sts get-caller-identity` |
+| **4. 静态密钥清零** | 在 IAM 控制台确认临时初始化密钥已停用并删除 | 账号下零活跃长期 CI AccessKey |
 
-### 目的（为什么需要 root AK/SK）
+## 延伸阅读（配套原理与多云扩展）
 
-用于创建/初始化以下全局基础设施：
-
-- 创建 **GitHub Actions OIDC Provider**
-- 创建 **IAM Role**（支持 `AssumeRoleWithWebIdentity`）
-- 初始化 **Terraform backend**（S3 / DynamoDB）
-
----
-
-## 2️⃣ GitHub 侧：配置临时 Secrets（仅 Bootstrap 使用）
-
-在 GitHub **Organization/Repo** 中配置一次性 Secrets（仅供 bootstrap workflow 使用）：
-
-- `AWS_BOOTSTRAP_ACCESS_KEY_ID`
-- `AWS_BOOTSTRAP_SECRET_ACCESS_KEY`
-
----
-
-## 3️⃣ 运行 Bootstrap Pipeline
-
-执行仓库中的 workflow：
-    - `.github/workflows/iac-pipeline-aws-global-bootstrap.yaml`
-
-该流程会完成以下事项：
-
-- 初始化 Terraform backend（**S3 / DynamoDB**）
-- 创建 GitHub Actions **OIDC Provider**
-- 创建 IAM Role（**AssumeRoleWithWebIdentity**）
-- 建立后续 CI/CD 的 **最小权限边界**
-
-### 依赖仓库
-
-- `https://github.com/cloud-neutral-workshop/gitops.git`
-- `https://github.com/cloud-neutral-workshop/iac_modules.git`
-
----
-
-## 4️⃣ Bootstrap 完成后的正确姿势（关键）
-
-### ✅ 必须立刻做
-
-- ✅ 删除 root 用户的 **AK / SK**
-- ✅ 后续所有 workflow 使用 **OIDC + IAM Role**
+- [GitHub Actions OIDC 免密钥访问 AWS 与 GCP 原理详解](/blogs/01-id-security/github-actions-oidc-aws-gcp-keyless/)
+- [GCP Cloud IaC 方案：Bootstrap OIDC 与多云 Landing Zone 接入](/docs/open-platform/solutions/gcp-oidc-bootstrap-solution/)
+- [六云统一 IaC Pipeline：Bootstrap、账号、资源与销毁设计](/docs/open-platform/multi-cloud-iac-unified-pipeline-design/)

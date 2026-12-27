@@ -1,4 +1,5 @@
 ---
+cover: /content/00-global/assets/cover-xworkmate-workspace.webp
 title: 'Product focus: XWorkmate brings AI into real work'
 description: XWorkmate is XWork Technologies' AI workspace product. It brings models, agents, tools, files, and ongoing tasks into one working context. The goal is…
 entity: xworkmate

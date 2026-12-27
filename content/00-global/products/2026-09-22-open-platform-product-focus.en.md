@@ -1,4 +1,5 @@
 ---
+cover: /content/00-global/assets/cover-open-platform-sovereignty.webp
 title: 'Product focus: Open Platform keeps control of code, data, and deployment'
 description: Open Platform is for developers and platform teams that want to self-host, integrate deeply, or extend the system over time. It emphasizes visible sou…
 entity: open-platform

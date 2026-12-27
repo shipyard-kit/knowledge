@@ -1,4 +1,5 @@
 ---
+cover: /content/04-infra-platform/assets/cover-xconnect-zero-overview.webp
 title: 'XConnect Zero: Layered Design and Topology Evolution'
 description: To solve these compounding bottlenecks, I designed and implemented a sovereign zero-trust overlay network tailored specifically for hostile…
 entity: xconnect-zero

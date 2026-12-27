@@ -1,4 +1,5 @@
 ---
+cover: /content/04-infra-platform/assets/cover-free-saas-edge-serverless.webp
 title: How to Leverage Free SaaS to Launch Online Services - Full-Stack Architecture from Self-Hosted to Serverless and Hybrid Edge Scheduling
 description: An in-depth engineering blueprint for indie hackers and tech leads covering Cloudflare Edge (5 SSR + 3 Gateway Workers), GCP Cloud Run, Supabase Cloud PostgreSQL, multi-environment GitOps, and end-to-end VictoriaMetrics/Grafana observability.
 entity: open-platform

@@ -1,4 +1,5 @@
 ---
+cover: /content/02-iac-devops/assets/cover-multi-cloud-iac-mesh.webp
 title: Global Mesh Ingress Hardening and Cross-Repository Orchestration
 description: Once multi-cloud compute nodes are provisioned, establishing secure, low-latency inter-node communication is paramount.
 entity: open-platform

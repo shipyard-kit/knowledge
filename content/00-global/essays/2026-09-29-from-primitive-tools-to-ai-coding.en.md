@@ -1,4 +1,5 @@
 ---
+cover: /content/00-global/assets/cover-ai-native-parallel-agents.webp
 title: 'From Primitive Tools to AI Coding: When Code Generation Costs Approach Zero, What Is the True Moat of an Engineer?'
 description: — On Cognitive Reframing, Architectural Boundaries, and System Judgment in the Age of Intelligent Tooling
 entity: open-platform

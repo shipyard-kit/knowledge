@@ -1,4 +1,5 @@
 ---
+cover: /content/00-global/assets/cover-xconnect-zero-roadmap.webp
 title: 'Product focus: XConnect provides reliable AI connectivity'
 description: XConnect provides connectivity for AI workspaces, including secure access, remote environments, private-network reachability, and real-time collaborat…
 entity: xconnect
