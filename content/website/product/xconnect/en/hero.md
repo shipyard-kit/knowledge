@@ -9,7 +9,7 @@ navigation:
   label: "XConnect navigation"
   links:
     - { label: "Product", href: "#xconnect-title" }
-    - { label: "Guide", href: "https://github.com/shipyard-kit/knowledge/blob/main/docs/get-started/overseas-ai-service-access-guide.zh.md" }
+    - { label: "Guide", href: "https://xworktech.com/docs/get-started/overseas-ai-service-access-guide/" }
     - { label: "Referral program", href: "/referral" }
     - { label: "GitHub", href: "https://github.com/shipyard-products/xconnect-app" }
   cta: { label: "Sign up", href: "/register" }
@@ -68,7 +68,7 @@ guide:
   description: "A practical reference for registration, sign-in, subscriptions, and account recovery."
   cta:
     label: "Read the guide"
-    href: "https://github.com/shipyard-kit/knowledge/blob/main/docs/get-started/overseas-ai-service-access-guide.zh.md"
+    href: "https://xworktech.com/docs/get-started/overseas-ai-service-access-guide/"
   note: "On iPhone and iPad, subscribe to Plus Go, Plus or Pro through Apple in Connectors. Prices and available plans depend on your App Store storefront."
   image: "/marketing/xconnect/ai-service-guide.png"
   imageAlt: "XConnect AI acceleration guide"

@@ -9,7 +9,7 @@ navigation:
   label: "XConnect 导航"
   links:
     - { label: "产品", href: "#xconnect-title" }
-    - { label: "使用攻略", href: "https://github.com/shipyard-kit/knowledge/blob/main/docs/get-started/overseas-ai-service-access-guide.zh.md" }
+    - { label: "使用攻略", href: "https://xworktech.com/docs/get-started/overseas-ai-service-access-guide/" }
     - { label: "好友推荐活动", href: "/referral" }
     - { label: "GitHub", href: "https://github.com/shipyard-products/xconnect-app" }
   cta: { label: "注册", href: "/register" }
@@ -68,7 +68,7 @@ guide:
   description: "注册、登录、订阅与账号恢复的参考攻略。"
   cta:
     label: "阅读使用攻略"
-    href: "https://github.com/shipyard-kit/knowledge/blob/main/docs/get-started/overseas-ai-service-access-guide.zh.md"
+    href: "https://xworktech.com/docs/get-started/overseas-ai-service-access-guide/"
   note: "iPhone 和 iPad 用户可在「连接器」中通过 Apple 订阅 Plus Go、Plus 或 Pro。价格和可用方案以 App Store 为准。"
   image: "/marketing/xconnect/ai-service-guide.png"
   imageAlt: "XConnect AI 加速使用攻略"
