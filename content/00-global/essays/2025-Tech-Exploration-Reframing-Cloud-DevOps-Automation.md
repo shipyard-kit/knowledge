@@ -5,6 +5,7 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # 2025：在多云现实中重建工程认知体系
@@ -109,3 +110,12 @@ AWS、Azure、阿里云、GCP 同时存在，工具链不断叠加，能力看�
 
 这不是一次完成的设计，而是一条需要不断校准的工程路径。  
 但至少，在 2025 年，我开始确信自己走在一条值得继续走下去的方向上。
+
+## AI 原生工程闭环
+
+```mermaid
+flowchart LR
+  Goal["目标设定与架构边界"] --> Agents["多 AI Agent 协同执行"]
+  Agents --> Repo["Git 真相源与持久知识沉淀"]
+  Repo --> Gate["自动化构建与验收门禁"]
+```

@@ -14,6 +14,7 @@ tags:
 - indie-hacker
 - compliance
 - global-business
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # Incorporation Is Not the Finish Line: China, Hong Kong, and US LLC Real Cost Breakdown

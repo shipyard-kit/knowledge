@@ -17,6 +17,7 @@ tags:
 - indie-dev
 weight: 1
 series: xconnect-zero-trust-network
+cover: /content/04-infra-platform/assets/cover-column.webp
 ---
 
 # Why Off-the-Shelf Mesh Networks Fall Short
@@ -114,3 +115,13 @@ True Zero Trust begins with **sovereign control over the control plane**.
 ---
 
 Next: [XConnect Zero: Layered Design and Topology Evolution](02-architecture-and-topology.en.md) · [Back to series index](README.md)
+
+## Architecture Overview
+
+```mermaid
+flowchart LR
+  Client["Multi-Platform Clients"] --> Edge["Edge / Gateway Router"]
+  Edge --> Mesh["Zero-Trust Overlay Mesh"]
+  Control["Self-Hosted Control Plane"] -. "Policy & Identity" .-> Edge
+  Control -. "Topology Sync" .-> Mesh
+```

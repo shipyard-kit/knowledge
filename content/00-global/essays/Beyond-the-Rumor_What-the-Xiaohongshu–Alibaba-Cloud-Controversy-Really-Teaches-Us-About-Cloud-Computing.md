@@ -5,6 +5,7 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # IT 漫谈｜当“小红书下云”遇上“阿里云辟谣”：谁在误解谁？
@@ -134,3 +135,13 @@ status: published
 - 自建的确定性
 
 这不是反云，也不是拥云，而是走向一个越来越多公司都会抵达的位置——选择开源与中立。**当技术讨论回到工程常识，很多“争议”，自然就消失了。
+
+## 可观测闭环流程
+
+```mermaid
+flowchart LR
+  App["业务服务与 AI Agent"] --> Pipe["OTel / Vector 采集与清洗管道"]
+  Pipe --> Store["指标 / 日志 / 链路统一存储"]
+  Store --> View["看板对齐与可执行告警"]
+  Store --> MCP["只读观测取证与持续复盘"]
+```

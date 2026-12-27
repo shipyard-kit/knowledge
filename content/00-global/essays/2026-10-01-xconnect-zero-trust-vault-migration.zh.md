@@ -16,6 +16,7 @@ tags:
 - ai-agent
 - migration
 - devops
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # 自建零信任网络应用案例：告别裸奔，XConnect + AI Agent 协同 生产级 Vault Server 跨云迁移实战

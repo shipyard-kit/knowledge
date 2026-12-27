@@ -5,6 +5,7 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+cover: /content/03-observability/assets/cover-column.webp
 ---
 
 # 独立开发观察者计划：AI × 可观测 SaaS 首季（v4）
@@ -42,4 +43,14 @@ status: published
 
 阅读顺序为 01 → 12；#03 为新大纲，实测前不视为全文稿。原 R3 的 [只读 MCP 大纲](R3-readonly-mcp-explain/outline.md)继续保留供 #03 / #10 参考，不计入本季三个替补。季度计划见 [quarterly-plan.md](quarterly-plan.md)。
 
-参考素材：[OPE 开篇案例（PR #250）](../articles/00-nov-opener-ope-case/article_draft.md) · [#01 新增底稿与素材核验](../articles/01-free-tier-for-indie-saas/evidence-and-followups.md)
+参考素材：`OPE 开篇案例（PR #250）`（已归档至内部审计记录） · `#01 新增底稿与素材核验`（已归档至内部审计记录）
+
+## 可观测闭环流程
+
+```mermaid
+flowchart LR
+  App["业务服务与 AI Agent"] --> Pipe["OTel / Vector 采集与清洗管道"]
+  Pipe --> Store["指标 / 日志 / 链路统一存储"]
+  Store --> View["看板对齐与可执行告警"]
+  Store --> MCP["只读观测取证与持续复盘"]
+```

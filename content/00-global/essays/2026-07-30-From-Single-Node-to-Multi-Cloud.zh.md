@@ -1,10 +1,11 @@
 ---
-title: 🚀 从单机到多云：Zero-Trust GitOps & AI 重塑多环境交付
+title: 从单机到多云：Zero-Trust GitOps & AI 重塑多环境交付
 description: 随着现代应用在多云架构中的规模不断扩大，如何高效且安全地管理多环境（UAT、Prod 等）的发布流程成为了一个巨大挑战。在近期的工程重构中，我们依托 GitHub Actions 构建了一套高度自动化、强安全约束的体系
 entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # 🚀 从单机到多云：Zero-Trust GitOps & AI 重塑多环境交付
@@ -84,7 +85,7 @@ status: published
 
 能够实现这一整套如丝般顺滑的“流”，并非一朝一夕之功。**背后支撑这一切的，是我们高度解耦与模块化的基础设施生态版图**（位于 `ai-workspace-infra` 组织下）：
 
-- **[platform-ops-toolkit](https://github.com/ai-workspace-infra/platform-ops-toolkit)**：基于 AI 驱动的迁移与平台运维核心大脑。
+- **[Open Platform Ops Toolkit](https://github.com/ai-workspace-infra/platform-ops-toolkit)**：基于 AI 驱动的迁移与平台运维核心大脑。
 - **[gitops](https://github.com/ai-workspace-infra/gitops)** / **[playbooks](https://github.com/ai-workspace-infra/playbooks)** / **[iac_modules](https://github.com/ai-workspace-infra/iac_modules)**：将环境清单、配置管理（Ansible）和多云基础设施（Terraform/Pulumi）从业务中彻底剥离的“三驾马车”。
 - **[observability.svc.plus](https://github.com/ai-workspace-infra/observability.svc.plus)**：端到端的可观测性解决方案，将 OpenTelemetry、Prometheus、Loki 完美整合。
 - **[postgresql.svc.plus](https://github.com/ai-workspace-infra/postgresql.svc.plus)**：自带向量搜索、分词器、高可用与安全 TLS 隧道的生产级数据库组件。

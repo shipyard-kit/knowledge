@@ -5,6 +5,7 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # 系列统一定位与发布策略
@@ -64,3 +65,11 @@ status: published
 4. 技术名词保留英文，解释使用中文；X 与 LinkedIn 直接使用英文版本。
 5. 发布前只做平台适配性删减，不改变原文的核心判断。
 
+## AI 原生工程闭环
+
+```mermaid
+flowchart LR
+  Goal["目标设定与架构边界"] --> Agents["多 AI Agent 协同执行"]
+  Agents --> Repo["Git 真相源与持久知识沉淀"]
+  Repo --> Gate["自动化构建与验收门禁"]
+```

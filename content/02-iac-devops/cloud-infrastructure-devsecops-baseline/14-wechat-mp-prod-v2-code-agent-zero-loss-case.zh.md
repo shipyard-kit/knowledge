@@ -5,6 +5,7 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+cover: /content/02-iac-devops/assets/cover-column.webp
 ---
 
 # 生产带病升级突发7重连环断门！AI如何做到300客户与12万账本零丢失？

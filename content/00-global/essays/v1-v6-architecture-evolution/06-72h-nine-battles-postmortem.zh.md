@@ -14,6 +14,7 @@ tags:
 - devsecops
 - k3s
 - rca
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # 笔记-06：72 小时拆弹实录——新集群落地 9 场排障暗战与根因复盘

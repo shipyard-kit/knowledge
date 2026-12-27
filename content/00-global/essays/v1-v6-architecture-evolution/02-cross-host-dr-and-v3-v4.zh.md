@@ -13,6 +13,7 @@ tags:
 - runbook
 - otel
 - observability
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # 笔记-02：跨机容灾与品牌接流——V3/V4 异机恢复演练与双链路 OTel 防线

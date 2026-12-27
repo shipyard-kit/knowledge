@@ -1,10 +1,11 @@
 ---
-title: 🚀 实践验证：PROD 数据如何安全“倒灌”？——防呆熔断、Schema 契约与 UAT 自动化验证闭环
+title: 实践验证：PROD 数据如何安全“倒灌”？——防呆熔断、Schema 契约与 UAT 自动化验证闭环
 description: ——从 Daily Tag 到 4 层数据隔离屏障，让生产数据在不越界的前提下驱动新版本对账
 entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # 🚀 实践验证：PROD 数据如何安全“倒灌”？——防呆熔断、Schema 契约与 UAT 自动化验证闭环
@@ -32,7 +33,7 @@ status: published
 然而当镜像制品与基础设施实现不可变之后，团队很快会撞上**环境一致性（Environment Parity）的最后一个隐形巨坑：数据环境脱节**。
 UAT 环境里跑着最新的代码，数据库里却只有三两条脏数据，复杂的历史边界条件与真实业务场景根本测不出来；而如果直接把生产数据库 Dump 到预发环境，又极易引发**数据误覆盖、写穿线上、敏感数据泄漏**的毁灭性灾难。
 
-本文结合 `platform-ops-toolkit` 工具链中的 `daily-main-snapshot.yaml`、`platform-ops.yaml` 与 `data-migration.yaml` 三条核心流水线，分享我们如何通过 **Schema 哈希契约、四层防呆熔断屏障与自动化增量合并**，实现从 PROD 到 UAT 的安全数据镜像，构建新版本交付的完整验证闭环。
+本文结合 `Open Platform Ops Toolkit` 工具链中的 `daily-main-snapshot.yaml`、`platform-ops.yaml` 与 `data-migration.yaml` 三条核心流水线，分享我们如何通过 **Schema 哈希契约、四层防呆熔断屏障与自动化增量合并**，实现从 PROD 到 UAT 的安全数据镜像，构建新版本交付的完整验证闭环。
 
 ---
 
@@ -53,7 +54,7 @@ UAT 环境里跑着最新的代码，数据库里却只有三两条脏数据，�
 
 ## 二、总体架构：制品快照 + 部署编排 + 数据镜像三位一体
 
-在 `platform-ops-toolkit` 中，我们将“UAT 新版本数据验证”解耦为三个标准化阶段：
+在 `Open Platform Ops Toolkit` 中，我们将“UAT 新版本数据验证”解耦为三个标准化阶段：
 
 ```text
  ┌────────────────────────┐
@@ -72,7 +73,7 @@ UAT 环境里跑着最新的代码，数据库里却只有三两条脏数据，�
 ```
 
 ### 2.1 每日不可变快照 (`daily-main-snapshot.yaml`)
-- 每日午夜由 cron 触发，利用 Vault OIDC 签发的 GitHub App 动态 Token，对多组织（`ai-workspace-infra`, `ai-workspace-services` 等）仓库代码进行集成测试，并打上 `daily-build-YYYY.MM.DD` 标签。
+- 每日午夜由 cron 触发，利用 Vault OIDC 签发的 GitHub App 动态 Token，对多组织（`ai-workspace-infra`, `shipyard-kit` 等）仓库代码进行集成测试，并打上 `daily-build-YYYY.MM.DD` 标签。
 - 确保 UAT 验证所使用的**镜像制品是经过检验的唯一事实来源**。
 
 ### 2.2 多云部署与 GitOps 联动 (`platform-ops.yaml`)

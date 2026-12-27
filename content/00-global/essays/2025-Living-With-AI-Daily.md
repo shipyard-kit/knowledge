@@ -5,6 +5,7 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # 2025 年，我已经把 AI 当成了生活的一部分
@@ -22,3 +23,12 @@ status: published
 ## 最稀缺的是什么？
 
 技术不会把我们带向一个“全自动”的未来，它只是在逼迫我们重新回答一个古老的问题：什么是只有人才能完成的事？答案并不宏大，往往只是判断、理解、选择，以及为表达承担后果的意愿。AI 可以重组世界，却无法替你决定意义。真正成熟的使用方式，是让技术减少摩擦，而不是替代方向。当你把注意力从工具转回人本，从效率转回秩序，从结果转回动机，会发现一个反直觉的事实：越回到人，技术反而越好用。而下一年的分水岭，或许正藏在这里——当所有人都用着同样的工具，你靠什么被记住？
+
+## AI 原生工程闭环
+
+```mermaid
+flowchart LR
+  Goal["目标设定与架构边界"] --> Agents["多 AI Agent 协同执行"]
+  Agents --> Repo["Git 真相源与持久知识沉淀"]
+  Repo --> Gate["自动化构建与验收门禁"]
+```

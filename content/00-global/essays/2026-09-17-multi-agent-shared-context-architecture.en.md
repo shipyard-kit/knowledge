@@ -5,6 +5,7 @@ entity: open-platform
 doc_type: blog
 lang: en
 status: published
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # Breaking Vendor Walled Gardens: Practical Architecture for Multi-Agent Shared Task Context Across Google Antigravity, GPT Codex, and Claude Code

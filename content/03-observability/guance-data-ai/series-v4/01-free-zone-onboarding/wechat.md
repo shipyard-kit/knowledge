@@ -5,6 +5,7 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+cover: /content/03-observability/assets/cover-column.webp
 ---
 
 # Cloudflare + Cloud Run + Supabase 之后，我给个人 SaaS 补上了观测云免费专区

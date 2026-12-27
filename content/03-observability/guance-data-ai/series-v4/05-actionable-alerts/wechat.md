@@ -5,6 +5,7 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+cover: /content/03-observability/assets/cover-column.webp
 ---
 
 # AI帮我生成的告警，怎样才能真的值得打断我？

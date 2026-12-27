@@ -12,6 +12,7 @@ tags:
 - xworkmate
 - ai-workspace
 - content-matrix
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # XWorkmate / AI-Workspace 使用案例-01：如何一键输出自媒体矩阵文案

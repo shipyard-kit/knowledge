@@ -18,6 +18,7 @@ tags:
 - global-mesh
 weight: 5
 series: multi-cloud-iac-mesh
+cover: /content/02-iac-devops/assets/cover-column.webp
 ---
 
 # 迁移指南、生产验收清单与结语
@@ -35,7 +36,7 @@ series: multi-cloud-iac-mesh
    terraform init -migrate-state
    terraform plan -detailed-exitcode # 严格校验：预期返回 0 to add, 0 to change, 0 to destroy
    ```
-5. **散装云归档**：执行 `platform-ops-toolkit` 导入脚本，将 UCloud、Ulighthost 的既有资产解析为 JSON，回写至 `inventory/` 前缀。
+5. **散装云归档**：执行 `Open Platform Ops Toolkit` 导入脚本，将 UCloud、Ulighthost 的既有资产解析为 JSON，回写至 `inventory/` 前缀。
 
 ### 6.2 验收清单（Verification Matrix）
 - [x] **状态互斥测试**：并发触发同一状态的 Terraform 任务，第二个流水线被 `.tflock` 准确拦截。
@@ -63,3 +64,13 @@ series: multi-cloud-iac-mesh
 ---
 
 上一篇：[Global Mesh 跨云流量抹平与跨仓库工程闭环](04-global-mesh-and-cross-repo-orchestration.zh.md) · [返回系列目录](README.md)
+
+## 核心架构示意
+
+```mermaid
+flowchart LR
+  Client["多端客户端"] --> Edge["边缘入口 / Gateway 转发"]
+  Edge --> Mesh["零信任覆盖网络（Overlay Mesh）"]
+  Control["自主可控控制面"] -. "身份与策略下发" .-> Edge
+  Control -. "拓扑与健康探测" .-> Mesh
+```

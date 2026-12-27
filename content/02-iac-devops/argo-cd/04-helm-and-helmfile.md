@@ -5,6 +5,7 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+cover: /content/02-iac-devops/assets/cover-column.webp
 ---
 
 # 使用 Argo CD 管理 Helm / Helmfile  
@@ -291,3 +292,13 @@ markdown
 只是从“能跑的教程”，变成了：
 
 > **Argo CD 系列中，关于 Helm / Helmfile 的那一篇**
+
+## 声明式交付与验证闭环
+
+```mermaid
+flowchart LR
+  Git["Git 声明式真相源"] --> OIDC["OIDC 免密钥流水线"]
+  OIDC --> Infra["IaC / Ansible 基础设施编排"]
+  Infra --> Deploy["GitOps 灰度发布与健康门禁"]
+  Deploy --> Audit["快照留存与可验证回滚"]
+```

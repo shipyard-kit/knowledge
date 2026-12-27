@@ -5,6 +5,7 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+cover: /content/03-observability/assets/cover-column.webp
 ---
 
 # Codex的一次任务，到底调用了多少次工具？

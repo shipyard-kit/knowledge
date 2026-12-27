@@ -26,3 +26,13 @@ Open Platform is for developers and platform teams that want to self-host, integ
 - Teams integrating with existing GitOps, networking, and identity systems.
 
 See the [Open Platform product page](https://xworktech.com/products/open-platform) for architecture, source repositories, and release artifacts.
+
+## Delivery & Verification Loop
+
+```mermaid
+flowchart LR
+  Git["Git Source of Truth"] --> OIDC["OIDC Keyless CI"]
+  OIDC --> Infra["IaC & Ansible Provisioning"]
+  Infra --> Deploy["GitOps Rollout & Health Gate"]
+  Deploy --> Audit["Snapshot & Rollback Readiness"]
+```

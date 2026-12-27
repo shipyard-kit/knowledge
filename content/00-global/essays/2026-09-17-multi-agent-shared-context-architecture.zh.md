@@ -5,6 +5,7 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # 破解商业壁垒：在 Google Antigravity、GPT Codex 与 Claude Code 之间打通多 Agent 共享任务上下文的架构实践

@@ -5,6 +5,7 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # 微信平台| 文字、图文与视频的投入产出比较
@@ -44,3 +45,12 @@ status: published
 | 图文     | 公众号       | 中等         | 广告、带货、私域转化       | 低         | 低（写作 + 排版)         | ⭐               |
 | 纯文字   | 公众号       | 较高         | 流量主、广告植入、知识付费 | 高         | 高（选题 + 写作）        | ⭐⭐             |
 | 短视频   | 视频号       | 较低         | 带货、广告、评论区转化     | 波动较大   | 高（前提拍摄 + 后期剪辑）| ⭐⭐⭐           |
+
+## AI 原生工程闭环
+
+```mermaid
+flowchart LR
+  Goal["目标设定与架构边界"] --> Agents["多 AI Agent 协同执行"]
+  Agents --> Repo["Git 真相源与持久知识沉淀"]
+  Repo --> Gate["自动化构建与验收门禁"]
+```

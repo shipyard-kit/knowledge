@@ -14,6 +14,7 @@ tags:
 - acceptance-matrix
 - golden-rules
 - migration
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # 笔记-07：客观存证大盘、SRE 七大生存铁律与代际迁移 7 阶段标准 Runbook

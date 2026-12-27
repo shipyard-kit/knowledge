@@ -1,13 +1,14 @@
 ---
-title: 🚀 AI Apps Are Incredibly Competitive. Why Am I Still Building Xworkmate During My Gap Year?
+title: AI Apps Are Incredibly Competitive. Why Am I Still Building XWorkmate During My Gap Year?
 description: 'After reading the leaked transcript of the conversation with Liang Wenfeng, I became even more convinced of one thing: The path of AI cannot be judged…'
 entity: xworkmate
 doc_type: blog
 lang: en
 status: published
+cover: /content/00-global/assets/cover-column.webp
 ---
 
-# 🚀 AI Apps Are Incredibly Competitive. Why Am I Still Building Xworkmate During My Gap Year?
+# 🚀 AI Apps Are Incredibly Competitive. Why Am I Still Building XWorkmate During My Gap Year?
 
 ![Cartoon IT Guy Coding with AI in Cafe](/assets/images/cartoon_it_coffee.jpg)
 
@@ -19,7 +20,7 @@ When many people look at the AI App space, their first reaction is: **It's too c
 
 Chatbots, writing assistants, search engines, productivity tools, Agents—the market is flooded with identical products, funding stories, and homogenization. More realistically, the vast majority of AI Apps are not profitable right now. You might build something today, only to have it wiped out tomorrow by a new feature released by major foundational model providers.
 
-But I still want to keep building. Not because I think the app I'm working on, **[Xworkmate](https://console.svc.plus/products/xworkmate)**, is guaranteed to go viral, but because I know this is how I train myself to enter the next generation of production.
+But I still want to keep building. Not because I think the app I'm working on, **[XWorkmate](https://console.svc.plus/products/xworkmate)**, is guaranteed to go viral, but because I know this is how I train myself to enter the next generation of production.
 
 ## A Key Judgment: AI Competition Is Becoming an Ecosystem Battle
 

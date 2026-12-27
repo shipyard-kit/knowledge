@@ -5,6 +5,7 @@ entity: open-platform
 doc_type: blog
 lang: en
 status: published
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # The Core Proposition of Platform Engineering: Development ≠ Build ≠ Runtime — Isolation and Convergence
@@ -187,3 +188,12 @@ That's environment engineering. That's the real platform work.
 ---
 
 #PlatformEngineering #DevOps #SoftwareEngineering #CI #CD #ReproducibleBuilds #CleanRoom #Linux #SiteReliability #CloudNative
+
+## AI-Native Engineering Workflow
+
+```mermaid
+flowchart LR
+  Goal["Human Goal & Architecture Boundary"] --> Agents["Parallel AI Agents"]
+  Agents --> Repo["Git Repo & Persistent Memory"]
+  Repo --> Gate["Automated Tests & Verification Gate"]
+```

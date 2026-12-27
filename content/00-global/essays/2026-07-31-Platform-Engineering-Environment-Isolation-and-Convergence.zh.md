@@ -5,6 +5,7 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # 平台工程的核心命题：开发环境 ≠ 构建环境 ≠ 运行环境，隔离与收敛
@@ -352,3 +353,12 @@ app:
 ---
 
 *（本文整理自工程实践讨论，围绕 LFS/chroot/mock 构建隔离、静态/动态链接、config/env、Runtime Contract 与平台工程展开。）*
+
+## AI 原生工程闭环
+
+```mermaid
+flowchart LR
+  Goal["目标设定与架构边界"] --> Agents["多 AI Agent 协同执行"]
+  Agents --> Repo["Git 真相源与持久知识沉淀"]
+  Repo --> Gate["自动化构建与验收门禁"]
+```

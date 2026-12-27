@@ -5,6 +5,7 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+cover: /content/04-infra-platform/assets/cover-column.webp
 ---
 
 # AI Aggregator Gateway 对接与验证 TLDR
@@ -194,4 +195,14 @@ APISIX worker 必须可读配置；曾将配置统一设为 root-only 造成 wor
 
 ```bash
 unset AI_GATEWAY_CLIENT_KEY OPENAI_API_KEY ANTHROPIC_API_KEY
+```
+
+## 核心架构示意
+
+```mermaid
+flowchart LR
+  Client["多端客户端"] --> Edge["边缘入口 / Gateway 转发"]
+  Edge --> Mesh["零信任覆盖网络（Overlay Mesh）"]
+  Control["自主可控控制面"] -. "身份与策略下发" .-> Edge
+  Control -. "拓扑与健康探测" .-> Mesh
 ```

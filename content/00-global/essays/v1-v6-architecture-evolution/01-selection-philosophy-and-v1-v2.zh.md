@@ -13,6 +13,7 @@ tags:
 - docker
 - devsecops
 - philosophy
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # 笔记-01：选型哲学与荒蛮起步——V1/V2 从手工作坊到容器化自愈

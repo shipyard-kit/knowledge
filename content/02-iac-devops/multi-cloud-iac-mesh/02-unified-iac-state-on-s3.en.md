@@ -18,6 +18,7 @@ tags:
 - global-mesh
 weight: 2
 series: multi-cloud-iac-mesh
+cover: /content/02-iac-devops/assets/cover-column.webp
 ---
 
 # A Centralized IaC State Control Plane on AWS S3
@@ -76,3 +77,13 @@ The CI/CD engine is strictly forbidden from executing `terraform apply` or `terr
 ---
 
 Previous: [Background and the FinOps Topology Arbitrage Model](01-background-and-finops-arbitrage.en.md) · Next: [The Zero-Secret Credential Brokerage Mesh](03-zero-secret-credential-mesh.en.md) · [Back to series index](README.md)
+
+## Architecture Overview
+
+```mermaid
+flowchart LR
+  Client["Multi-Platform Clients"] --> Edge["Edge / Gateway Router"]
+  Edge --> Mesh["Zero-Trust Overlay Mesh"]
+  Control["Self-Hosted Control Plane"] -. "Policy & Identity" .-> Edge
+  Control -. "Topology Sync" .-> Mesh
+```

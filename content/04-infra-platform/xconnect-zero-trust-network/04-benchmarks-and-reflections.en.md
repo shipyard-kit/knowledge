@@ -17,6 +17,7 @@ tags:
 - indie-dev
 weight: 4
 series: xconnect-zero-trust-network
+cover: /content/04-infra-platform/assets/cover-column.webp
 ---
 
 # Benchmark Comparison and Final Reflections
@@ -55,3 +56,13 @@ AI helps you write code faster; but delivering software reliably into the real p
 ---
 
 Previous: [Three Real-World Operational Scenarios](03-field-scenarios.en.md) · [Back to series index](README.md)
+
+## Architecture Overview
+
+```mermaid
+flowchart LR
+  Client["Multi-Platform Clients"] --> Edge["Edge / Gateway Router"]
+  Edge --> Mesh["Zero-Trust Overlay Mesh"]
+  Control["Self-Hosted Control Plane"] -. "Policy & Identity" .-> Edge
+  Control -. "Topology Sync" .-> Mesh
+```

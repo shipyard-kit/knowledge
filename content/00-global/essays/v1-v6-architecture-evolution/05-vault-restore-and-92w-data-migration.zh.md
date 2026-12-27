@@ -14,6 +14,7 @@ tags:
 - database-migration
 - raft
 - idempotent
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # 笔记-05：无缝换心手术——Vault 流式恢复与 92 万级账本原子晋级

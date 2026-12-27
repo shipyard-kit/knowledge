@@ -1,10 +1,11 @@
 ---
-title: '🚀 Practical Validation: Single-Node Docker Can Do GitOps Too'
+title: 'Practical Validation: Single-Node Docker Can Do GitOps Too'
 description: — Zero-Trust Credentials + Declarative State + AI-Accelerated Multi-Environment Delivery in Practice
 entity: open-platform
 doc_type: blog
 lang: en
 status: published
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # 🚀 Practical Validation: Single-Node Docker Can Do GitOps Too
@@ -193,7 +194,7 @@ This architecture succeeds thanks to the **high-cohesion, low-coupling multi-rep
 
 | Repository | Responsibility |
 | --- | --- |
-| `platform-ops-toolkit` | AI-driven platform operations brain (migrations and platform tasks) |
+| `Open Platform Ops Toolkit` | AI-driven platform operations brain (migrations and platform tasks) |
 | `gitops` / `playbooks` / `iac_modules` | The GitOps Troika: Environment Manifests (State) / Ansible (Config) / Terraform (Multi-Cloud IaC) |
 | `observability.svc.plus` | End-to-end observability stack: OpenTelemetry + Prometheus + Loki |
 | `postgresql.svc.plus` | Production-grade PG cluster: Vector search, TLS tunneling, High Availability |

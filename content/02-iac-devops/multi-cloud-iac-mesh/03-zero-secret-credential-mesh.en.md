@@ -18,6 +18,7 @@ tags:
 - global-mesh
 weight: 3
 series: multi-cloud-iac-mesh
+cover: /content/02-iac-devops/assets/cover-column.webp
 ---
 
 # The Zero-Secret Credential Brokerage Mesh
@@ -85,3 +86,13 @@ Sensitive tokens exist solely in runner memory and are never persisted to disk o
 ---
 
 Previous: [A Centralized IaC State Control Plane on AWS S3](02-unified-iac-state-on-s3.en.md) · Next: [Global Mesh Ingress Hardening and Cross-Repository Orchestration](04-global-mesh-and-cross-repo-orchestration.en.md) · [Back to series index](README.md)
+
+## Architecture Overview
+
+```mermaid
+flowchart LR
+  Client["Multi-Platform Clients"] --> Edge["Edge / Gateway Router"]
+  Edge --> Mesh["Zero-Trust Overlay Mesh"]
+  Control["Self-Hosted Control Plane"] -. "Policy & Identity" .-> Edge
+  Control -. "Topology Sync" .-> Mesh
+```

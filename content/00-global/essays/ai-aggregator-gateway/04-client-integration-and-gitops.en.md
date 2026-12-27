@@ -15,6 +15,7 @@ tags:
 - ansible
 - sdk
 - claude-code
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # No More Multi-Account Switching: Building Your Personal All-in-One AI Aggregator Gateway (Part 4)
@@ -163,7 +164,7 @@ To guarantee reproducibility and swift disaster recovery, the infrastructure con
 gateway              # Public routing schemas, template rendering scripts, APISIX plugins
 gitops               # Environment matrices (UAT/Prod), IP topologies, account matrices, tenant ACLs
 playbooks            # Core Ansible roles, source compilation, system users, systemd services
-platform-ops-toolkit # Pre-flight validation linters, smoke tests, pipeline automation tools
+Open Platform Ops Toolkit # Pre-flight validation linters, smoke tests, pipeline automation tools
 knowledge            # Unified architectural blueprints, runbooks, and operational post-mortems
 ```
 

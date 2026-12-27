@@ -15,6 +15,7 @@ tags:
 - datakit
 - security
 - debian13
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # 笔记-04：生产终局——V6 四大核心支柱与轻量三权分立

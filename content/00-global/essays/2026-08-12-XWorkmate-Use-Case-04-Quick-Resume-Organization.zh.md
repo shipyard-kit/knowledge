@@ -12,6 +12,7 @@ tags:
 - xworkmate
 - ai-workspace
 - resume-optimizer
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # XWorkmate / AI-Workspace 使用案例-04：快速整理个人简历

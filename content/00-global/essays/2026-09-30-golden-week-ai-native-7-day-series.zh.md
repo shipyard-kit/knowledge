@@ -5,6 +5,7 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # 十一 AI 七日乐：7 篇 AI Native 图文选题与关键词（含 XConnect 加速全景融合）
@@ -418,3 +419,13 @@ status: published
   - [NBC News：特朗普与近 20 位顶尖科技掌门人闭门会谈](https://www.nbcnews.com/politics/donald-trump/trump-host-summit-top-ai-leaders-washington-rcna599853)
 * **DeepSeek V4.1 Flash**:
   - [LLM Gateway：9 月全球 25 款主力模型发布时间线全景一览](https://llmgateway.io/timeline)
+
+## 核心架构示意
+
+```mermaid
+flowchart LR
+  Client["多端客户端"] --> Edge["边缘入口 / Gateway 转发"]
+  Edge --> Mesh["零信任覆盖网络（Overlay Mesh）"]
+  Control["自主可控控制面"] -. "身份与策略下发" .-> Edge
+  Control -. "拓扑与健康探测" .-> Mesh
+```

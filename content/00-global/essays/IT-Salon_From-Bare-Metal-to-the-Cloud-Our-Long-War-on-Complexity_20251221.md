@@ -5,6 +5,7 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 ## IT漫谈| 从物理机到云端：人类对抗复杂性的工程史
@@ -51,3 +52,12 @@ Kubernetes 默认你在数据中心：网络稳定、资源充足、运维专业
 ## 未来
 
 这个世界从来不是“技术越来越先进”这么简单，而是工程在社区共识、商业压力、现实条件之间反复妥协：每一步都不完美，但都把失控边界往后推了一点。下一步很可能不是更强的系统，而是更克制的系统——知道什么时候该出现，什么时候该退场。复杂性不会消失，它只会被重新分配；我们的工作，是把它放到人还能思考、还能治理的位置上。
+
+## AI 原生工程闭环
+
+```mermaid
+flowchart LR
+  Goal["目标设定与架构边界"] --> Agents["多 AI Agent 协同执行"]
+  Agents --> Repo["Git 真相源与持久知识沉淀"]
+  Repo --> Gate["自动化构建与验收门禁"]
+```

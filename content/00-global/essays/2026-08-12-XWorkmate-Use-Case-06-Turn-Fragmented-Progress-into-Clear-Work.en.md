@@ -12,6 +12,7 @@ tags:
 - xworkmate
 - ai-workspace
 - workbench
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # XWorkmate / AI-Workspace Use Case 06: Turn Fragmented Progress into Clear Work

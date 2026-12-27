@@ -5,6 +5,7 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+cover: /content/03-observability/assets/cover-column.webp
 ---
 
 # 一个登录请求经过几朵云？用Trace把它接起来

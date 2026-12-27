@@ -5,6 +5,7 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+cover: /content/03-observability/assets/cover-column.webp
 ---
 
 # 和AI一起运营个人SaaS一季，我还会继续用观测SaaS吗？

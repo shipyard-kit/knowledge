@@ -26,3 +26,13 @@ XConnect provides connectivity for AI workspaces, including secure access, remot
 - Carry task state and collaboration results across environments.
 
 XConnect owns connectivity and access; XWorkmate / AI Workspace owns tasks, model calls, and delivery. See the [XConnect product page](https://xworktech.com/products/xconnect) for source and release links.
+
+## Architecture Overview
+
+```mermaid
+flowchart LR
+  Client["Multi-Platform Clients"] --> Edge["Edge / Gateway Router"]
+  Edge --> Mesh["Zero-Trust Overlay Mesh"]
+  Control["Self-Hosted Control Plane"] -. "Policy & Identity" .-> Edge
+  Control -. "Topology Sync" .-> Mesh
+```

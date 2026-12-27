@@ -5,6 +5,7 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # OpenCode CLI 与桌面 App 接入 AI Gateway
@@ -162,3 +163,13 @@ opencode auth login ai-internal
 - 需要撤销暴露过的旧 Key，并在本机重新执行 `opencode auth login ai-internal`。
 
 完成重新登录后，重新执行 CLI 和桌面 App 两套验证，才能判定端到端可用。
+
+## 核心架构示意
+
+```mermaid
+flowchart LR
+  Client["多端客户端"] --> Edge["边缘入口 / Gateway 转发"]
+  Edge --> Mesh["零信任覆盖网络（Overlay Mesh）"]
+  Control["自主可控控制面"] -. "身份与策略下发" .-> Edge
+  Control -. "拓扑与健康探测" .-> Mesh
+```

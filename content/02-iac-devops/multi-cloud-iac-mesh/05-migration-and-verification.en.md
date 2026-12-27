@@ -18,6 +18,7 @@ tags:
 - global-mesh
 weight: 5
 series: multi-cloud-iac-mesh
+cover: /content/02-iac-devops/assets/cover-column.webp
 ---
 
 # Migration Sequence, Production Verification and Conclusion
@@ -35,7 +36,7 @@ series: multi-cloud-iac-mesh
    terraform init -migrate-state
    terraform plan -detailed-exitcode # Strict verification: expects 0 to add, 0 to change, 0 to destroy
    ```
-5. **Inventory Onboarding**: Ingest UCloud and Ulighthost hosts using `platform-ops-toolkit`, writing parsed facts to the `inventory/` S3 prefix.
+5. **Inventory Onboarding**: Ingest UCloud and Ulighthost hosts using `Open Platform Ops Toolkit`, writing parsed facts to the `inventory/` S3 prefix.
 
 ### 6.2 Production Verification Checklist
 - [x] **Concurrency Locking**: Concurrent runs against the same state key are successfully blocked by `.tflock`.
@@ -60,3 +61,13 @@ By establishing a unified state contract in **AWS S3**, eliminating static secre
 ---
 
 Previous: [Global Mesh Ingress Hardening and Cross-Repository Orchestration](04-global-mesh-and-cross-repo-orchestration.en.md) · [Back to series index](README.md)
+
+## Architecture Overview
+
+```mermaid
+flowchart LR
+  Client["Multi-Platform Clients"] --> Edge["Edge / Gateway Router"]
+  Edge --> Mesh["Zero-Trust Overlay Mesh"]
+  Control["Self-Hosted Control Plane"] -. "Policy & Identity" .-> Edge
+  Control -. "Topology Sync" .-> Mesh
+```

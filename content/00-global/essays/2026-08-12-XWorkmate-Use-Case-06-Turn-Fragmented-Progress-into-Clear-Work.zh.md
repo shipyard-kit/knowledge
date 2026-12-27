@@ -12,6 +12,7 @@ tags:
 - xworkmate
 - ai-workspace
 - workbench
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # XWorkmate / AI-Workspace 使用案例-06：把零碎进展，沉淀为清晰工作

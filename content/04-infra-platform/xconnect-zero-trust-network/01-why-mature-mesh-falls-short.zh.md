@@ -17,6 +17,7 @@ tags:
 - indie-dev
 weight: 1
 series: xconnect-zero-trust-network
+cover: /content/04-infra-platform/assets/cover-column.webp
 ---
 
 # 成熟组网方案为何在物理世界失灵
@@ -114,3 +115,13 @@ Tailscale 的核心卖点在于基于 ICE/STUN 机制的 P2P 穿透。但 P2P �
 ---
 
 下一篇：[XConnect Zero 的分层设计与抗干扰拓扑演进](02-architecture-and-topology.zh.md) · [返回系列目录](README.md)
+
+## 核心架构示意
+
+```mermaid
+flowchart LR
+  Client["多端客户端"] --> Edge["边缘入口 / Gateway 转发"]
+  Edge --> Mesh["零信任覆盖网络（Overlay Mesh）"]
+  Control["自主可控控制面"] -. "身份与策略下发" .-> Edge
+  Control -. "拓扑与健康探测" .-> Mesh
+```

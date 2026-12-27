@@ -123,3 +123,13 @@ XConnect Zero adopts a **pragmatic hybrid routing model**:
 ---
 
 Previous: [Why Off-the-Shelf Mesh Networks Fall Short](01-why-mature-mesh-falls-short.en.md) · Next: [Three Real-World Operational Scenarios](03-field-scenarios.en.md) · [Back to series index](README.md)
+
+## Architecture Overview
+
+```mermaid
+flowchart LR
+  Client["Multi-Platform Clients"] --> Edge["Edge / Gateway Router"]
+  Edge --> Mesh["Zero-Trust Overlay Mesh"]
+  Control["Self-Hosted Control Plane"] -. "Policy & Identity" .-> Edge
+  Control -. "Topology Sync" .-> Mesh
+```

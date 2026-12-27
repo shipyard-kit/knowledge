@@ -5,11 +5,12 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+cover: /content/02-iac-devops/assets/cover-column.webp
 ---
 
 # 云基础设施 DevSecOps 基线与代际演进目录索引 (PROD V2 - V6)
 
-部署记录完整链路：[既有统一流程](https://github.com/ai-workspace-services/.github/blob/main/docs/control-plane-deployment-and-migration.zh.md) → [跨代基线、逐轮回执、专项故障、固定源码 case 与重验](records/generation-deployment-evidence-index-20261025.zh.md) → [V5→V6 复盘总述](18-prod-v5-v6-deployment-and-migration-retrospective.zh.md)。V5 VPS / Compose 与 V5 K3s PROD 独立采样；字段缺失、旧 OPEN PR 与新回执替代关系也在该证据索引中逐项列明。
+部署记录完整链路：[既有统一流程](https://github.com/ai-workspace-services/.github/blob/main/docs/control-plane-deployment-and-migration.zh.md) → `跨代基线、逐轮回执、专项故障、固定源码 case 与重验`（已归档至内部审计记录） → [V5→V6 复盘总述](18-prod-v5-v6-deployment-and-migration-retrospective.zh.md)。V5 VPS / Compose 与 V5 K3s PROD 独立采样；字段缺失、旧 OPEN PR 与新回执替代关系也在该证据索引中逐项列明。
 
 ## 1. 概述与代际演进规格
 
@@ -47,8 +48,8 @@ status: published
 | :---: | :--- | :--- | :---: | :--- |
 | **01** | **PROD V2 升级零数据丢失实战复盘** | [`13-prod-v2-upgrade-recovery-zero-data-loss-case.zh.md`](13-prod-v2-upgrade-recovery-zero-data-loss-case.zh.md) | 深度案例复盘 | 面对镜像 digest 错误、Schema 漂移等 7 重故障的 Code Agent 自主恢复全过程 |
 | **02** | **PROD V2 升级突发断门与自愈传播案例** | [`14-wechat-mp-prod-v2-code-agent-zero-loss-case.zh.md`](14-wechat-mp-prod-v2-code-agent-zero-loss-case.zh.md) | 媒体/对外版本 | 微信公众号传播版，侧重工程技能护栏与自动化容灾表现 |
-| **03** | **web-saas PROD V2 冷备、容灾与跨机恢复技术白皮书** | [`records/prod-v2-v3-20261019/web-saas-prod-v2-cold-backup-disaster-recovery-whitepaper.zh.md`](records/prod-v2-v3-20261019/web-saas-prod-v2-cold-backup-disaster-recovery-whitepaper.zh.md) | 技术白皮书 | 冷备策略、物理盘持久化规范与跨机演练技术标准 |
-| **04** | **web-saas 代际快照与恢复证据模板** | [`records/prod-v2-v3-20261019/web-saas-generation-snapshot-recovery-template.zh.md`](records/prod-v2-v3-20261019/web-saas-generation-snapshot-recovery-template.zh.md) | 标准模板 | 代际演进中标准证据采集、数据完整性比对模板 |
+| **03** | **web-saas PROD V2 冷备、容灾与跨机恢复技术白皮书** | ``records/prod-v2-v3-20261019/web-saas-prod-v2-cold-backup-disaster-recovery-whitepaper.zh.md``（已归档至内部审计记录） | 技术白皮书 | 冷备策略、物理盘持久化规范与跨机演练技术标准 |
+| **04** | **web-saas 代际快照与恢复证据模板** | ``records/prod-v2-v3-20261019/web-saas-generation-snapshot-recovery-template.zh.md``（已归档至内部审计记录） | 标准模板 | 代际演进中标准证据采集、数据完整性比对模板 |
 
 ---
 
@@ -59,15 +60,15 @@ status: published
 | 编号 | 文档名称 / 标题 | 相对路径与链接 | 文档类型 | 核心范围与说明 |
 | :---: | :--- | :--- | :---: | :--- |
 | **01** | **PROD V2 → V3：快照、跨机恢复与升级复盘索引** | [`15-prod-v2-v3-snapshots-and-upgrade-retrospective.zh.md`](15-prod-v2-v3-snapshots-and-upgrade-retrospective.zh.md) | 总索引 | V2→V3 核心导航，关联 P0 事件与历史快照证据 |
-| **02** | **V2/V3 快照与恢复记录归档说明** | [`records/prod-v2-v3-20261019/README.md`](records/prod-v2-v3-20261019/README.md) | 归档说明 | V2/V3 历史归档清单与环境状态总述 |
-| **03** | **PROD V2 → V3 全量快照、恢复与升级复盘** | [`records/prod-v2-v3-20261019/20261019-prod-v2-v3-snapshot-and-upgrade-retrospective.zh.md`](records/prod-v2-v3-20261019/20261019-prod-v2-v3-snapshot-and-upgrade-retrospective.zh.md) | 升级复盘 | 跨主机迁移、切库、停机窗口与全量业务核验全景 |
-| **04** | **V2 → V3 快照恢复、切库与平滑升级验收** | [`records/prod-v2-v3-20261019/v2-to-v3-snapshot-refresh-20261019.zh.md`](records/prod-v2-v3-20261019/v2-to-v3-snapshot-refresh-20261019.zh.md) | 验收回执 | 数据目录挂载、数据库同步与业务切库验收凭证 |
-| **05** | **新代际主机快照恢复演练** | [`records/prod-v2-v3-20261019/new-generation-recovery-runbook.zh.md`](records/prod-v2-v3-20261019/new-generation-recovery-runbook.zh.md) | 演练手册 | 目标主机初始化、快照解压与沙箱环境重建指引 |
-| **06** | **V3 共享服务令牌来源修正与部署验收** | [`records/prod-v2-v3-20261019/20261019-prod-v3-canonical-service-token.zh.md`](records/prod-v2-v3-20261019/20261019-prod-v3-canonical-service-token.zh.md) | 修复验收 | 服务互信 Token 来源收敛与部署校验 |
-| **07** | **V3 公共 SNI 证书恢复与发布验收** | [`records/prod-v2-v3-20261019/20261019-prod-v3-public-sni-repair.zh.md`](records/prod-v2-v3-20261019/20261019-prod-v3-public-sni-repair.zh.md) | 修复验收 | 边缘网关 TLS/SNI 证书缺失修复与拨测验证 |
-| **08** | **V3 VLESS 传输路径 P0 修复发布验收** | [`records/prod-v2-v3-20261019/20261019-prod-v3-vless-path-p0-release.zh.md`](records/prod-v2-v3-20261019/20261019-prod-v3-vless-path-p0-release.zh.md) | P0 修复 | 传输网关路径转发异常修复及发布验证 |
-| **09** | **V2 → V3 关联 P0：Vector 流量入库被阻断** | [`records/prod-v2-v3-20261019/20261020-billing-vector-ingest-p0.zh.md`](records/prod-v2-v3-20261019/20261020-billing-vector-ingest-p0.zh.md) | P0 复盘 | 探针正常但采集 POST 被入口规则拦截事件分析 |
-| **10** | **V3 全量快照维护源码归档说明及脚本** | [`examples/prod-v3-full-snapshot-20261019/README.md`](examples/prod-v3-full-snapshot-20261019/README.md) | 工具集归档 | 包含 `capture.py`, `capture_remote.py`, `capture_vault.py` 等 5 个快照工具 |
+| **02** | **V2/V3 快照与恢复记录归档说明** | ``records/prod-v2-v3-20261019/README.md``（已归档至内部审计记录） | 归档说明 | V2/V3 历史归档清单与环境状态总述 |
+| **03** | **PROD V2 → V3 全量快照、恢复与升级复盘** | ``records/prod-v2-v3-20261019/20261019-prod-v2-v3-snapshot-and-upgrade-retrospective.zh.md``（已归档至内部审计记录） | 升级复盘 | 跨主机迁移、切库、停机窗口与全量业务核验全景 |
+| **04** | **V2 → V3 快照恢复、切库与平滑升级验收** | ``records/prod-v2-v3-20261019/v2-to-v3-snapshot-refresh-20261019.zh.md``（已归档至内部审计记录） | 验收回执 | 数据目录挂载、数据库同步与业务切库验收凭证 |
+| **05** | **新代际主机快照恢复演练** | ``records/prod-v2-v3-20261019/new-generation-recovery-runbook.zh.md``（已归档至内部审计记录） | 演练手册 | 目标主机初始化、快照解压与沙箱环境重建指引 |
+| **06** | **V3 共享服务令牌来源修正与部署验收** | ``records/prod-v2-v3-20261019/20261019-prod-v3-canonical-service-token.zh.md``（已归档至内部审计记录） | 修复验收 | 服务互信 Token 来源收敛与部署校验 |
+| **07** | **V3 公共 SNI 证书恢复与发布验收** | ``records/prod-v2-v3-20261019/20261019-prod-v3-public-sni-repair.zh.md``（已归档至内部审计记录） | 修复验收 | 边缘网关 TLS/SNI 证书缺失修复与拨测验证 |
+| **08** | **V3 VLESS 传输路径 P0 修复发布验收** | ``records/prod-v2-v3-20261019/20261019-prod-v3-vless-path-p0-release.zh.md``（已归档至内部审计记录） | P0 修复 | 传输网关路径转发异常修复及发布验证 |
+| **09** | **V2 → V3 关联 P0：Vector 流量入库被阻断** | ``records/prod-v2-v3-20261019/20261020-billing-vector-ingest-p0.zh.md``（已归档至内部审计记录） | P0 复盘 | 探针正常但采集 POST 被入口规则拦截事件分析 |
+| **10** | **V3 全量快照维护源码归档说明及脚本** | ``examples/prod-v3-full-snapshot-20261019/README.md``（已归档至内部审计记录） | 工具集归档 | 包含 `capture.py`, `capture_remote.py`, `capture_vault.py` 等 5 个快照工具 |
 
 ---
 
@@ -78,13 +79,13 @@ status: published
 | 编号 | 文档名称 / 标题 | 相对路径与链接 | 文档类型 | 核心范围与说明 |
 | :---: | :--- | :--- | :---: | :--- |
 | **01** | **PROD V3 → V4：运行基线、快照与升级复盘** | [`16-prod-v3-v4-baseline-and-upgrade-retrospective.zh.md`](16-prod-v3-v4-baseline-and-upgrade-retrospective.zh.md) | 总索引 | V3→V4 核心导航，线上服务状态盘点与待决事项 |
-| **02** | **PROD V4 运行基线与快照清单** | [`records/prod-v3-v4-20261020/prod-v4-runtime-and-snapshot-baseline-20261021.zh.md`](records/prod-v3-v4-20261020/prod-v4-runtime-and-snapshot-baseline-20261021.zh.md) | 权威基线 | V4 运行组件版本、Digest、数据库状态及快照清单 |
-| **03** | **V3 → V4 升级复盘：从候选恢复到正式运行** | [`records/prod-v3-v4-20261020/v3-v4-upgrade-retrospective-20261021.zh.md`](records/prod-v3-v4-20261020/v3-v4-upgrade-retrospective-20261021.zh.md) | 升级复盘 | 候选环境拉起、数据对齐到正式接流复盘 |
-| **04** | **品牌域补齐 V4：DNS 变更回执** | [`records/prod-v3-v4-20261020/brand-dns-handoff-20261021.zh.md`](records/prod-v3-v4-20261020/brand-dns-handoff-20261021.zh.md) | 变更回执 | 品牌双域名对齐 V4 入口的变更证据与解析验证 |
-| **05** | **V3 → V4 主线候选与实际验收检查点** | [`records/prod-v3-v4-20261020/main-candidate-acceptance-20261021.zh.md`](records/prod-v3-v4-20261020/main-candidate-acceptance-20261021.zh.md) | 验收清单 | 各服务端到端可用性及逐项测试结果检查点 |
-| **06** | **V3 → V4 回归检查点与收尾清单** | [`records/prod-v3-v4-20261020/regression-and-closure-checklist-20261021.zh.md`](records/prod-v3-v4-20261020/regression-and-closure-checklist-20261021.zh.md) | 收尾清单 | 权限、出站 Webhook、用量展示等收尾清单 |
-| **07** | **网络延迟与流量统计：双链路 OTel 实施及验收方案** | [`records/prod-v3-v4-20261020/network-and-traffic-otel-plan-20261021.zh.md`](records/prod-v3-v4-20261020/network-and-traffic-otel-plan-20261021.zh.md) | 方案规格 | 客户端与边缘端双链路 OpenTelemetry 追踪及验收规范 |
-| **08** | **PROD V3 → V4 P0 事件记录与回归 Case** | [`records/prod-v2-v3-20261019/20261021-prod-v3-v4-p0-regression-record.zh.md`](records/prod-v2-v3-20261019/20261021-prod-v3-v4-p0-regression-record.zh.md) | 回归测试集 | 跨代际边界 P0 故障集与自动化回归用例 |
+| **02** | **PROD V4 运行基线与快照清单** | ``records/prod-v3-v4-20261020/prod-v4-runtime-and-snapshot-baseline-20261021.zh.md``（已归档至内部审计记录） | 权威基线 | V4 运行组件版本、Digest、数据库状态及快照清单 |
+| **03** | **V3 → V4 升级复盘：从候选恢复到正式运行** | ``records/prod-v3-v4-20261020/v3-v4-upgrade-retrospective-20261021.zh.md``（已归档至内部审计记录） | 升级复盘 | 候选环境拉起、数据对齐到正式接流复盘 |
+| **04** | **品牌域补齐 V4：DNS 变更回执** | ``records/prod-v3-v4-20261020/brand-dns-handoff-20261021.zh.md``（已归档至内部审计记录） | 变更回执 | 品牌双域名对齐 V4 入口的变更证据与解析验证 |
+| **05** | **V3 → V4 主线候选与实际验收检查点** | ``records/prod-v3-v4-20261020/main-candidate-acceptance-20261021.zh.md``（已归档至内部审计记录） | 验收清单 | 各服务端到端可用性及逐项测试结果检查点 |
+| **06** | **V3 → V4 回归检查点与收尾清单** | ``records/prod-v3-v4-20261020/regression-and-closure-checklist-20261021.zh.md``（已归档至内部审计记录） | 收尾清单 | 权限、出站 Webhook、用量展示等收尾清单 |
+| **07** | **网络延迟与流量统计：双链路 OTel 实施及验收方案** | ``records/prod-v3-v4-20261020/network-and-traffic-otel-plan-20261021.zh.md``（已归档至内部审计记录） | 方案规格 | 客户端与边缘端双链路 OpenTelemetry 追踪及验收规范 |
+| **08** | **PROD V3 → V4 P0 事件记录与回归 Case** | ``records/prod-v2-v3-20261019/20261021-prod-v3-v4-p0-regression-record.zh.md``（已归档至内部审计记录） | 回归测试集 | 跨代际边界 P0 故障集与自动化回归用例 |
 
 ---
 
@@ -95,12 +96,12 @@ status: published
 | 编号 | 文档名称 / 标题 | 相对路径与链接 | 文档类型 | 核心范围与说明 |
 | :---: | :--- | :--- | :---: | :--- |
 | **01** | **PROD V4 → V5：基线与升级复盘索引** | [`17-prod-v4-v5-baseline-and-upgrade-retrospective.zh.md`](17-prod-v4-v5-baseline-and-upgrade-retrospective.zh.md) | 总索引 | V4→V5 核心导航，连接统一流程、修复回执与回归结论 |
-| **02** | **PROD V5 运行基线与快照清单** | [`records/prod-v5-20261023/prod-v5-runtime-and-snapshot-baseline-20261023.zh.md`](records/prod-v5-20261023/prod-v5-runtime-and-snapshot-baseline-20261023.zh.md) | 权威基线 | V5 服务组件、固定来源、内部数据库与快照状态总表 |
-| **03** | **PROD V4 → V5 部署流程复盘** | [`records/prod-v5-20261023/prod-v5-deployment-postmortem-20261023.zh.md`](records/prod-v5-20261023/prod-v5-deployment-postmortem-20261023.zh.md) | 部署复盘 | 发布中断与恢复复盘，明确净室流程与边界缺失分析 |
-| **04** | **PROD V5：净室部署、用户同步与三轮幂等验证回执** | [`records/prod-v5-20261023/prod-v5-cleanroom-deployment-migration-validation-20261024.zh.md`](records/prod-v5-20261023/prod-v5-cleanroom-deployment-migration-validation-20261024.zh.md) | 验证回执 | Cleanroom 环境全新拉起、账号增量对账及幂等性实测 |
-| **05** | **V5 公共 Console 白屏：路由遗漏与修复回执** | [`records/prod-v5-20261023/20261024-prod-v5-public-console-route-repair.zh.md`](records/prod-v5-20261023/20261024-prod-v5-public-console-route-repair.zh.md) | 修复回执 | Caddy host matcher 遗漏导致的前端白屏紧急排障与回执 |
-| **06** | **V5 在线业务追加与实时流量回归回执** | [`records/prod-v5-20261023/20261024-prod-v5-business-append-and-traffic-regression.zh.md`](records/prod-v5-20261023/20261024-prod-v5-business-append-and-traffic-regression.zh.md) | 验证回执 | 在线业务数据追加、真实流量拨测与完整性对账 |
-| **07** | **PROD V5 修复后环境快照与恢复验证** | [`records/prod-v5-20261023/20261024-prod-v5-post-repair-environment-snapshot.zh.md`](records/prod-v5-20261023/20261024-prod-v5-post-repair-environment-snapshot.zh.md) | 快照验证 | 路由修复后的最终干净基线快照与跨环境恢复验证 |
+| **02** | **PROD V5 运行基线与快照清单** | ``records/prod-v5-20261023/prod-v5-runtime-and-snapshot-baseline-20261023.zh.md``（已归档至内部审计记录） | 权威基线 | V5 服务组件、固定来源、内部数据库与快照状态总表 |
+| **03** | **PROD V4 → V5 部署流程复盘** | ``records/prod-v5-20261023/prod-v5-deployment-postmortem-20261023.zh.md``（已归档至内部审计记录） | 部署复盘 | 发布中断与恢复复盘，明确净室流程与边界缺失分析 |
+| **04** | **PROD V5：净室部署、用户同步与三轮幂等验证回执** | ``records/prod-v5-20261023/prod-v5-cleanroom-deployment-migration-validation-20261024.zh.md``（已归档至内部审计记录） | 验证回执 | Cleanroom 环境全新拉起、账号增量对账及幂等性实测 |
+| **05** | **V5 公共 Console 白屏：路由遗漏与修复回执** | ``records/prod-v5-20261023/20261024-prod-v5-public-console-route-repair.zh.md``（已归档至内部审计记录） | 修复回执 | Caddy host matcher 遗漏导致的前端白屏紧急排障与回执 |
+| **06** | **V5 在线业务追加与实时流量回归回执** | ``records/prod-v5-20261023/20261024-prod-v5-business-append-and-traffic-regression.zh.md``（已归档至内部审计记录） | 验证回执 | 在线业务数据追加、真实流量拨测与完整性对账 |
+| **07** | **PROD V5 修复后环境快照与恢复验证** | ``records/prod-v5-20261023/20261024-prod-v5-post-repair-environment-snapshot.zh.md``（已归档至内部审计记录） | 快照验证 | 路由修复后的最终干净基线快照与跨环境恢复验证 |
 
 ---
 
@@ -110,8 +111,8 @@ status: published
 
 | 编号 | 文档名称 / 标题 | 相对路径与链接 | 文档类型 | 核心范围与说明 |
 | :---: | :--- | :--- | :---: | :--- |
-| **01** | **Kubernetes UAT (`web-saas-k3s-v5`) 运行基线与快照清单** | [`records/uat-k3s-v5-20261024/web-saas-k3s-v5-runtime-and-snapshot-baseline-20261024.zh.md`](records/uat-k3s-v5-20261024/web-saas-k3s-v5-runtime-and-snapshot-baseline-20261024.zh.md) | 权威基线 | Akamai VPS 实机全栈工作负载、不可变构件 Digest、公网 HTTPS 验证与快照矩阵 |
-| **02** | **Kubernetes UAT GitOps web-saas-k3s-v5 验收与验证回执** | [`../../../docs/reference/kubernetes-uat-gitops-web-saas-k3s-v5-acceptance.zh.md`](../../../docs/reference/kubernetes-uat-gitops-web-saas-k3s-v5-acceptance.zh.md) | 验收回执 | 跨仓库 PR 追踪、流水线 Run 40086294084 证据与 7 阶段全流程验收 |
+| **01** | **Kubernetes UAT (`web-saas-k3s-v5`) 运行基线与快照清单** | ``records/uat-k3s-v5-20261024/web-saas-k3s-v5-runtime-and-snapshot-baseline-20261024.zh.md``（已归档至内部审计记录） | 权威基线 | Akamai VPS 实机全栈工作负载、不可变构件 Digest、公网 HTTPS 验证与快照矩阵 |
+| **02** | **Kubernetes UAT GitOps web-saas-k3s-v5 验收与验证回执** | [`/docs/open-platform/ops-toolkit/02-delivery-and-orchestration/prod-selfhost-mainline-status/`](/docs/open-platform/ops-toolkit/02-delivery-and-orchestration/prod-selfhost-mainline-status/) | 验收回执 | 跨仓库 PR 追踪、流水线 Run 40086294084 证据与 7 阶段全流程验收 |
 
 ---
 
@@ -122,29 +123,29 @@ status: published
 
 ### Kubernetes UAT 后续方案归档
 
-- [业务数据迁移、Vault 隔离恢复及观测对接方案（2026-10-24）](records/uat-k3s-v5-20261024/k3s-v5-data-vault-observability-plan-20261024.zh.md)：用户材料脱敏归档，保留待决项与阶段状态，未执行项不作为验收成功。
+- `业务数据迁移、Vault 隔离恢复及观测对接方案（2026-10-24）`（已归档至内部审计记录）：用户材料脱敏归档，保留待决项与阶段状态，未执行项不作为验收成功。
 
-- [Kubernetes UAT 增强安全与严格准入方案（2026-10-24）](records/uat-k3s-v5-20261024/k3s-v5-migration-enhanced-guardrails-20261024.zh.md)：追加计划标识、期望状态和证据缺口；不代表迁移完成。
+- `Kubernetes UAT 增强安全与严格准入方案（2026-10-24）`（已归档至内部审计记录）：追加计划标识、期望状态和证据缺口；不代表迁移完成。
 
 
 ## 追加：2026-10-25 V5 VPS → K3s 容器化承载
 
 本节保留上文采样背景，不把旧 VPS/UAT 的成功重写为当前 PROD K3s 全流程通过。
 
-- [V5 VPS → V5 K3s 运行快照、服务配置路径与验收 TODO](records/prod-v5-k3s-20261025/prod-v5-vps-to-k3s-runtime-and-acceptance-20261025.zh.md)
-- [可复用 Markdown 验收检查表](records/prod-v5-k3s-20261025/deployment-migration-acceptance-checklist.template.zh.md)
-- [GitHub ↔ 新 Vault：30 角色 / 11 策略矩阵与复用待办](records/prod-v5-k3s-20261025/github-vault-role-policy-matrix-20261025.zh.md)（实现：[Toolkit #1443](https://github.com/ai-workspace-infra/platform-ops-toolkit/pull/1443)、[#1444](https://github.com/ai-workspace-infra/platform-ops-toolkit/pull/1444)；[Playbooks #765](https://github.com/ai-workspace-infra/playbooks/pull/765)；归档：[Knowledge #225](https://github.com/ai-workspace-services/knowledge/pull/225)）
+- `V5 VPS → V5 K3s 运行快照、服务配置路径与验收 TODO`（已归档至内部审计记录）
+- `可复用 Markdown 验收检查表`（已归档至内部审计记录）
+- `GitHub ↔ 新 Vault：30 角色 / 11 策略矩阵与复用待办`（已归档至内部审计记录）（实现：[Toolkit #1443](https://github.com/ai-workspace-infra/platform-ops-toolkit/pull/1443)、[#1444](https://github.com/ai-workspace-infra/platform-ops-toolkit/pull/1444)；[Playbooks #765](https://github.com/ai-workspace-infra/playbooks/pull/765)；归档：[Knowledge #225](https://github.com/ai-workspace-services/knowledge/pull/225)）
 
 本组快照与检查表归档于 [Knowledge #224](https://github.com/ai-workspace-services/knowledge/pull/224)，组织流程入口见 [.github #48](https://github.com/ai-workspace-services/.github/pull/48)。
 
 本轮采用 V5 K3s all-in-one，将 Web-SaaS、Vault Server 与 Grafana/观测栈这一核心控制面汇聚到一台 Linode 2C4G VPS，以资源整合进一步降本；当前固定构件、DNS、数据范围、批准例外及待办见新回执。资源整合不等于已完成旧资源回收或已实现账单节省。
 
 
-GitHub 与新 Vault 的[30 角色 / 11 策略矩阵及复用待办](records/prod-v5-k3s-20261025/github-vault-role-policy-matrix-20261025.zh.md)：按仓库与环境列出工作流/ref、权限类型、回读、幂等和实际 CI 证据。
+GitHub 与新 Vault 的`30 角色 / 11 策略矩阵及复用待办`（已归档至内部审计记录）：按仓库与环境列出工作流/ref、权限类型、回读、幂等和实际 CI 证据。
 
-- [Dev K3s V5：SIT / UAT 环境快照与发布缺口（2026-10-27）](records/dev-k3s-v5-20261027/environment-snapshot.zh.md)
+- `Dev K3s V5：SIT / UAT 环境快照与发布缺口（2026-10-27）`（已归档至内部审计记录）
 
-- [Dev V5 职责调整：临时 SIT、持久 Serverless UAT、2C4G](records/dev-k3s-v5-20261027/sit-only-serverless-uat-transition.zh.md)
+- `Dev V5 职责调整：临时 SIT、持久 Serverless UAT、2C4G`（已归档至内部审计记录）
 
 ---
 
@@ -155,9 +156,19 @@ GitHub 与新 Vault 的[30 角色 / 11 策略矩阵及复用待办](records/prod
 | 编号 | 文档名称 / 标题 | 相对路径与链接 | 文档类型 | 核心范围与说明 |
 | :---: | :--- | :--- | :---: | :--- |
 | **01** | **PROD V5 → V6：部署架构演进、核心控制面迁移与故障复盘** | [`18-prod-v5-v6-deployment-and-migration-retrospective.zh.md`](18-prod-v5-v6-deployment-and-migration-retrospective.zh.md) | 总索引 / 架构复盘 | 总体叙事、架构对照、三幅 Mermaid 架构与数据流图、核心经验总结 |
-| **02** | **PROD V5 → V6 迁移、K3s 修复与代际演进归档总述** | [`records/prod-v5-v6-20261103/README.md`](records/prod-v5-v6-20261103/README.md) | 归档说明 | 2026-11-03 归档原则、安全红线（独立只读身份、零状态变更）及文件导航 |
-| **03** | **PROD V5 → V6 基线参数、网络拓扑与全景时间线** | [`records/prod-v5-v6-20261103/baseline-and-timeline.zh.md`](records/prod-v5-v6-20261103/baseline-and-timeline.zh.md) | 权威基线 / 时间线 | 硬件/存储/网络 CIDR 对比，WireGuard 隧道角色，双时区全景执行时间线 |
-| **04** | **PROD V5 → V6 证据索引、跨仓 PR 与不可变构件清单** | [`records/prod-v5-v6-20261103/evidence-and-pr-index.zh.md`](records/prod-v5-v6-20261103/evidence-and-pr-index.zh.md) | 证据索引 | GitOps/Playbooks/Accounts 跨仓 PR、不可变镜像 Digest、快照存证与校验和 |
-| **05** | **PROD V5 → V6 故障根因分析与纠正措施复盘** | [`records/prod-v5-v6-20261103/root-cause-and-corrective-actions.zh.md`](records/prod-v5-v6-20261103/root-cause-and-corrective-actions.zh.md) | 故障深度复盘 | GHCR 403、Datakit OOM、ServiceLB、Nginx 权限、Caddy reload 等 9 项故障八步法复盘 |
-| **06** | **PROD V5 → V6 验收状态与未决事项矩阵** | [`records/prod-v5-v6-20261103/acceptance-and-todo-matrix.zh.md`](records/prod-v5-v6-20261103/acceptance-and-todo-matrix.zh.md) | 验收矩阵 | 23 项细粒度验收状态分类表（PASS/PARTIAL/BLOCKED/NOT_RUN），线上与用户确认事实 |
-| **07** | **控制面代际迁移与 K3s 部署标准化运行手册** | [`records/prod-v5-v6-20261103/migration-runbook.zh.md`](records/prod-v5-v6-20261103/migration-runbook.zh.md) | 标准化 Runbook | 提炼标准化 7 阶段操作手册，供后续代际演进、容灾恢复演练复用 |
+| **02** | **PROD V5 → V6 迁移、K3s 修复与代际演进归档总述** | ``records/prod-v5-v6-20261103/README.md``（已归档至内部审计记录） | 归档说明 | 2026-11-03 归档原则、安全红线（独立只读身份、零状态变更）及文件导航 |
+| **03** | **PROD V5 → V6 基线参数、网络拓扑与全景时间线** | ``records/prod-v5-v6-20261103/baseline-and-timeline.zh.md``（已归档至内部审计记录） | 权威基线 / 时间线 | 硬件/存储/网络 CIDR 对比，WireGuard 隧道角色，双时区全景执行时间线 |
+| **04** | **PROD V5 → V6 证据索引、跨仓 PR 与不可变构件清单** | ``records/prod-v5-v6-20261103/evidence-and-pr-index.zh.md``（已归档至内部审计记录） | 证据索引 | GitOps/Playbooks/Accounts 跨仓 PR、不可变镜像 Digest、快照存证与校验和 |
+| **05** | **PROD V5 → V6 故障根因分析与纠正措施复盘** | ``records/prod-v5-v6-20261103/root-cause-and-corrective-actions.zh.md``（已归档至内部审计记录） | 故障深度复盘 | GHCR 403、Datakit OOM、ServiceLB、Nginx 权限、Caddy reload 等 9 项故障八步法复盘 |
+| **06** | **PROD V5 → V6 验收状态与未决事项矩阵** | ``records/prod-v5-v6-20261103/acceptance-and-todo-matrix.zh.md``（已归档至内部审计记录） | 验收矩阵 | 23 项细粒度验收状态分类表（PASS/PARTIAL/BLOCKED/NOT_RUN），线上与用户确认事实 |
+| **07** | **控制面代际迁移与 K3s 部署标准化运行手册** | ``records/prod-v5-v6-20261103/migration-runbook.zh.md``（已归档至内部审计记录） | 标准化 Runbook | 提炼标准化 7 阶段操作手册，供后续代际演进、容灾恢复演练复用 |
+
+## 声明式交付与验证闭环
+
+```mermaid
+flowchart LR
+  Git["Git 声明式真相源"] --> OIDC["OIDC 免密钥流水线"]
+  OIDC --> Infra["IaC / Ansible 基础设施编排"]
+  Infra --> Deploy["GitOps 灰度发布与健康门禁"]
+  Deploy --> Audit["快照留存与可验证回滚"]
+```

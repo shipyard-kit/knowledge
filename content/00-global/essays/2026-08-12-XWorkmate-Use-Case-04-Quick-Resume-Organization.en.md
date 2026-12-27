@@ -12,6 +12,7 @@ tags:
 - xworkmate
 - ai-workspace
 - resume-optimizer
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # XWorkmate / AI-Workspace Use Case 04: Quick Resume Organization & Tailoring

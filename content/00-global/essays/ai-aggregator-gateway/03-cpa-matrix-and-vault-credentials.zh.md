@@ -15,6 +15,7 @@ tags:
 - vault
 - security
 - cpa
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # 再也不用多账号切换了：手把手教你搭建个人专属全能 AI 聚合网关（三）

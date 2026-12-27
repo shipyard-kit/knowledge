@@ -5,6 +5,7 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # AI 与生活：一切从人类生活中来，又回到生活中去
@@ -40,3 +41,12 @@ status: published
 - https://www.haha.ai/xiaohongshu-mcp
 
 **愿意动手的，可以尝试下，关于以上这些工具的真实效果，后续系列继续分享**
+
+## AI 原生工程闭环
+
+```mermaid
+flowchart LR
+  Goal["目标设定与架构边界"] --> Agents["多 AI Agent 协同执行"]
+  Agents --> Repo["Git 真相源与持久知识沉淀"]
+  Repo --> Gate["自动化构建与验收门禁"]
+```

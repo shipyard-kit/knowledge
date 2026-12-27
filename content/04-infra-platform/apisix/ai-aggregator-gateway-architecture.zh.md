@@ -5,6 +5,7 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+cover: /content/04-infra-platform/assets/cover-column.webp
 ---
 
 # AI Aggregator Gateway：选型、架构与 Home-Lab 实施
@@ -192,7 +193,7 @@ Home-Lab 客户端凭据已迁移到 `kv/uat/ai-aggregator/gateway/apisix#bootst
 | `gateway` | 公共契约、配置渲染、适配器和 AI profiles |
 | `gitops` | 环境、节点、域名、矩阵、租户、路由、版本与生命周期 |
 | `playbooks` | 安装、systemd、Vault 注入、权限和配置部署 |
-| `platform-ops-toolkit` | 校验、部署、验证和环境 promotion |
+| `Open Platform Ops Toolkit` | 校验、部署、验证和环境 promotion |
 | `knowledge` | 架构与实施说明 |
 | `edge-gateway` | 原 Cloudflare Worker / Web SaaS 功能 |
 

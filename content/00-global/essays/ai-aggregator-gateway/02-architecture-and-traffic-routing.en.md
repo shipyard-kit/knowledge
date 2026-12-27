@@ -15,6 +15,7 @@ tags:
 - apisix
 - architecture
 - security
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # No More Multi-Account Switching: Building Your Personal All-in-One AI Aggregator Gateway (Part 2)

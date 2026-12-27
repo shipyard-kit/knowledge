@@ -14,6 +14,7 @@ tags:
 - gitops
 - flux
 - vault
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # 笔记-03：极限降本大决战——V5 在 2C4G 上实现 K3s all-in-one

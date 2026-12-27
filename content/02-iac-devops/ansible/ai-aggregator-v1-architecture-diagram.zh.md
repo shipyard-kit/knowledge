@@ -5,6 +5,7 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+cover: /content/02-iac-devops/assets/cover-column.webp
 ---
 
 # AI Gateway v1 架构图

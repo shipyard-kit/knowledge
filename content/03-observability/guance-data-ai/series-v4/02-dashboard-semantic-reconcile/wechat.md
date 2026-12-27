@@ -5,6 +5,7 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+cover: /content/03-observability/assets/cover-column.webp
 ---
 
 # AI 辅助 Grafana 面板搬家：从 JSON 到观测云配置，保留回退

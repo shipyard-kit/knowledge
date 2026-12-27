@@ -12,6 +12,7 @@ tags:
 - xworkmate
 - ai-workspace
 - content-matrix
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # XWorkmate / AI-Workspace Case Study #01: Automated Multi-Platform Social Media Content Generation

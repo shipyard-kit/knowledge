@@ -31,3 +31,13 @@ Traditional chat windows split conversations, files, and execution results apart
 4. Review, iterate, and export or deliver the result.
 
 See the [XWorkmate product page](https://xworktech.com/products/xworkmate) for availability, source repositories, and release artifacts.
+
+## Delivery & Verification Loop
+
+```mermaid
+flowchart LR
+  Git["Git Source of Truth"] --> OIDC["OIDC Keyless CI"]
+  OIDC --> Infra["IaC & Ansible Provisioning"]
+  Infra --> Deploy["GitOps Rollout & Health Gate"]
+  Deploy --> Audit["Snapshot & Rollback Readiness"]
+```

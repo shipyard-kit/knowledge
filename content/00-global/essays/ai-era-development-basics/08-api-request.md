@@ -5,6 +5,7 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # 08 / 10｜AI 设计 API 时，不能只画一条调用线
@@ -186,3 +187,11 @@ The key security principle remains simple:
 
 AI can generate the endpoint implementation, but engineers still need to define the trust boundary, ownership model, error contract and verification path.
 
+## AI 原生工程闭环
+
+```mermaid
+flowchart LR
+  Goal["目标设定与架构边界"] --> Agents["多 AI Agent 协同执行"]
+  Agents --> Repo["Git 真相源与持久知识沉淀"]
+  Repo --> Gate["自动化构建与验收门禁"]
+```

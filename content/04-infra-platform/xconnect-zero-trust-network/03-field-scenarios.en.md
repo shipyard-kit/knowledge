@@ -17,6 +17,7 @@ tags:
 - indie-dev
 weight: 3
 series: xconnect-zero-trust-network
+cover: /content/04-infra-platform/assets/cover-column.webp
 ---
 
 # Three Real-World Operational Scenarios
@@ -150,3 +151,13 @@ server {
 ---
 
 Previous: [XConnect Zero: Layered Design and Topology Evolution](02-architecture-and-topology.en.md) · Next: [Benchmark Comparison and Final Reflections](04-benchmarks-and-reflections.en.md) · [Back to series index](README.md)
+
+## Architecture Overview
+
+```mermaid
+flowchart LR
+  Client["Multi-Platform Clients"] --> Edge["Edge / Gateway Router"]
+  Edge --> Mesh["Zero-Trust Overlay Mesh"]
+  Control["Self-Hosted Control Plane"] -. "Policy & Identity" .-> Edge
+  Control -. "Topology Sync" .-> Mesh
+```

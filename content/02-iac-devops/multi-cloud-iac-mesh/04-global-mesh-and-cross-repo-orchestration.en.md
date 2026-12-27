@@ -49,7 +49,7 @@ In the [`ai-workspace-infra`](https://github.com/ai-workspace-infra) engineering
                                │ Trigger Webhook / GHA
                                ▼
               ┌───────────────────────────────────┐
-              │       platform-ops-toolkit        │ Orchestration & Routing Router
+              │       Open Platform Ops Toolkit        │ Orchestration & Routing Router
               └───────┬───────────────────┬───────┘
                       │                   │
         [Terraform Adapter]      [Existing-Resource Adapter]
@@ -73,10 +73,20 @@ In the [`ai-workspace-infra`](https://github.com/ai-workspace-infra) engineering
    resources/<project>/<env>/<provider>/*.yaml
    ```
    The `akamai` alias targets the `akamai-cloud` Terraform tree, while `ucloud` configurations record host facts without Terraform syntax.
-2. **Execution Router (`platform-ops-toolkit`)**: Dispatches tasks based on the provider registry. Terraform workloads trigger validation, lock acquisitions, and speculative plans. Non-Terraform workloads invoke Ansible modules to collect facts and update the central S3 inventory.
+2. **Execution Router (`Open Platform Ops Toolkit`)**: Dispatches tasks based on the provider registry. Terraform workloads trigger validation, lock acquisitions, and speculative plans. Non-Terraform workloads invoke Ansible modules to collect facts and update the central S3 inventory.
 3. **IaC Blueprints (`iac_modules`)**: Modular components pre-configured with stateless S3 backend definitions.
 4. **Configuration Convergence (`playbooks`)**: Consumes the S3 inventory via Ansible, ensuring bare VPS instances converge to their target state and register with Global Mesh within 30 seconds of boot.
 
 ---
 
 Previous: [The Zero-Secret Credential Brokerage Mesh](03-zero-secret-credential-mesh.en.md) · Next: [Migration Sequence, Production Verification and Conclusion](05-migration-and-verification.en.md) · [Back to series index](README.md)
+
+## Architecture Overview
+
+```mermaid
+flowchart LR
+  Client["Multi-Platform Clients"] --> Edge["Edge / Gateway Router"]
+  Edge --> Mesh["Zero-Trust Overlay Mesh"]
+  Control["Self-Hosted Control Plane"] -. "Policy & Identity" .-> Edge
+  Control -. "Topology Sync" .-> Mesh
+```

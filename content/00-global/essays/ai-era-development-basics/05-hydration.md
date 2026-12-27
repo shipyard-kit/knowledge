@@ -5,6 +5,7 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # 05 / 10｜AI 写 SSR 页面时，为什么按钮还点不了？
@@ -158,3 +159,11 @@ The engineering lesson is broader than React:
 
 > **AI can generate implementation details, but humans still need to define runtime boundaries, invariants and acceptance criteria.**
 
+## AI 原生工程闭环
+
+```mermaid
+flowchart LR
+  Goal["目标设定与架构边界"] --> Agents["多 AI Agent 协同执行"]
+  Agents --> Repo["Git 真相源与持久知识沉淀"]
+  Repo --> Gate["自动化构建与验收门禁"]
+```

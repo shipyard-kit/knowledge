@@ -5,6 +5,7 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # 07 / 10｜AI 写状态管理前，先问：这份数据是谁的？
@@ -197,3 +198,11 @@ The broader lesson is:
 
 > **AI can generate state-management code, but engineers still need to define ownership, lifecycle, synchronization and consistency guarantees.**
 
+## AI 原生工程闭环
+
+```mermaid
+flowchart LR
+  Goal["目标设定与架构边界"] --> Agents["多 AI Agent 协同执行"]
+  Agents --> Repo["Git 真相源与持久知识沉淀"]
+  Repo --> Gate["自动化构建与验收门禁"]
+```

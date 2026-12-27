@@ -18,6 +18,7 @@ tags:
 - global-mesh
 weight: 3
 series: multi-cloud-iac-mesh
+cover: /content/02-iac-devops/assets/cover-column.webp
 ---
 
 # 全链路零信任凭据网络（Zero-Secret）
@@ -85,3 +86,13 @@ jobs:
 ---
 
 上一篇：[以 AWS S3 为中央控制面的统一 IaC 状态中枢](02-unified-iac-state-on-s3.zh.md) · 下一篇：[Global Mesh 跨云流量抹平与跨仓库工程闭环](04-global-mesh-and-cross-repo-orchestration.zh.md) · [返回系列目录](README.md)
+
+## 核心架构示意
+
+```mermaid
+flowchart LR
+  Client["多端客户端"] --> Edge["边缘入口 / Gateway 转发"]
+  Edge --> Mesh["零信任覆盖网络（Overlay Mesh）"]
+  Control["自主可控控制面"] -. "身份与策略下发" .-> Edge
+  Control -. "拓扑与健康探测" .-> Mesh
+```

@@ -5,6 +5,7 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # 《AI 时代需要掌握的开发基础知识》
@@ -129,3 +130,12 @@ Engineering Decision Canvas · 工程决策画布
 > That makes architectural judgment, system boundaries, contracts and verification more—not less—important.
 >
 > **Understand the boundary first. Then let AI accelerate implementation.**
+
+## AI 原生工程闭环
+
+```mermaid
+flowchart LR
+  Goal["目标设定与架构边界"] --> Agents["多 AI Agent 协同执行"]
+  Agents --> Repo["Git 真相源与持久知识沉淀"]
+  Repo --> Gate["自动化构建与验收门禁"]
+```
