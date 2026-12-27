@@ -15,7 +15,11 @@
       "version": "v4.9.1",
       "readme": "https://github.com/shipyard-kit/ebooks/blob/c530ce4659e3674151c1367941652865621b4a12/books/it-history/README.md",
       "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/it-history-v4.9.1.zip",
-      "sha256": "187aa7442774bdb8d8973df35f22f5a9d0c84fb826c1ba5e7407820d272dd042"
+      "sha256": "187aa7442774bdb8d8973df35f22f5a9d0c84fb826c1ba5e7407820d272dd042",
+      "cover": {
+        "light": "covers/it-history-light.webp",
+        "dark": "covers/it-history-dark.webp"
+      }
     },
     {
       "slug": "platform-engineering",
@@ -23,7 +27,11 @@
       "version": "v0.9.20",
       "readme": "https://github.com/shipyard-kit/ebooks/blob/c530ce4659e3674151c1367941652865621b4a12/books/platform-engineering/README.md",
       "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/platform-engineering-v0.9.20.zip",
-      "sha256": "3a7ec2efbdf35bfcc9888f4bb783433866ac010acdbf1ee1aecdc71f1929145a"
+      "sha256": "3a7ec2efbdf35bfcc9888f4bb783433866ac010acdbf1ee1aecdc71f1929145a",
+      "cover": {
+        "light": "covers/platform-engineering-light.webp",
+        "dark": "covers/platform-engineering-dark.webp"
+      }
     },
     {
       "slug": "data-infra",
@@ -31,7 +39,11 @@
       "version": "v5.1",
       "readme": "https://github.com/shipyard-kit/ebooks/blob/c530ce4659e3674151c1367941652865621b4a12/books/data-infra/README.md",
       "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/data-infra-v5.1.zip",
-      "sha256": "36f81068cb7aea616a96f8020ef18375cf53520c8da2ad6fdc3559d35006c219"
+      "sha256": "36f81068cb7aea616a96f8020ef18375cf53520c8da2ad6fdc3559d35006c219",
+      "cover": {
+        "light": "covers/data-infra-light.webp",
+        "dark": "covers/data-infra-dark.webp"
+      }
     },
     {
       "slug": "chuhai-first-step",
@@ -39,7 +51,11 @@
       "version": "v1.3",
       "readme": "https://github.com/shipyard-kit/ebooks/blob/c530ce4659e3674151c1367941652865621b4a12/books/chuhai-first-step/README.md",
       "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/chuhai-first-step-v1.3.zip",
-      "sha256": "4689c825678e199067f27df8b85b05d3f56719debf1f3b295aba290be23c4a8e"
+      "sha256": "4689c825678e199067f27df8b85b05d3f56719debf1f3b295aba290be23c4a8e",
+      "cover": {
+        "light": "covers/chuhai-first-step-light.webp",
+        "dark": "covers/chuhai-first-step-dark.webp"
+      }
     },
     {
       "slug": "ai-tools-overseas",
@@ -47,7 +63,11 @@
       "version": "v0.2.7",
       "readme": "https://github.com/shipyard-kit/ebooks/blob/c530ce4659e3674151c1367941652865621b4a12/books/ai-tools-overseas/README.md",
       "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/ai-tools-overseas-v0.2.7.zip",
-      "sha256": "095c97cd6583567ebe74972166d7a826bbd0ee81fcfa111998aff21d5fce7263"
+      "sha256": "095c97cd6583567ebe74972166d7a826bbd0ee81fcfa111998aff21d5fce7263",
+      "cover": {
+        "light": "covers/ai-tools-overseas-light.webp",
+        "dark": "covers/ai-tools-overseas-dark.webp"
+      }
     },
     {
       "slug": "ai-native",
@@ -55,7 +75,11 @@
       "version": "v0.9.6",
       "readme": "https://github.com/shipyard-kit/ebooks/blob/c530ce4659e3674151c1367941652865621b4a12/books/ai-native/README.md",
       "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/ai-native-v0.9.6.zip",
-      "sha256": "4653837b48a7f7e80669b29379da70501ff8cff8b6566a683ee7524cedd82ca8"
+      "sha256": "4653837b48a7f7e80669b29379da70501ff8cff8b6566a683ee7524cedd82ca8",
+      "cover": {
+        "light": "covers/ai-native-light.webp",
+        "dark": "covers/ai-native-dark.webp"
+      }
     },
     {
       "slug": "agent-skills-spec",
@@ -63,7 +87,11 @@
       "version": "v0.3",
       "readme": "https://github.com/shipyard-kit/ebooks/blob/c530ce4659e3674151c1367941652865621b4a12/books/agent-skills-spec/README.md",
       "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/agent-skills-spec-v0.3.zip",
-      "sha256": "e5506265a98239f0aa0996aaa3dc9d805473b8be310e08eb503fc7afbbd20935"
+      "sha256": "e5506265a98239f0aa0996aaa3dc9d805473b8be310e08eb503fc7afbbd20935",
+      "cover": {
+        "light": "covers/agent-skills-spec-light.webp",
+        "dark": "covers/agent-skills-spec-dark.webp"
+      }
     },
     {
       "slug": "cny-overseas-card-routes",
@@ -71,7 +99,11 @@
       "version": "v1.2",
       "readme": "https://github.com/shipyard-kit/ebooks/blob/c530ce4659e3674151c1367941652865621b4a12/books/cny-overseas-card-routes/README.md",
       "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/cny-overseas-card-routes-v1.2.zip",
-      "sha256": "2be2e4569d0af48be695475def436608dc3e5adf0251c910b5bb952a331625ee"
+      "sha256": "2be2e4569d0af48be695475def436608dc3e5adf0251c910b5bb952a331625ee",
+      "cover": {
+        "light": "covers/cny-overseas-card-routes-light.webp",
+        "dark": "covers/cny-overseas-card-routes-dark.webp"
+      }
     },
     {
       "slug": "indie-observer",
@@ -79,7 +111,11 @@
       "version": "v0.1-r5",
       "readme": "https://github.com/shipyard-kit/ebooks/blob/c530ce4659e3674151c1367941652865621b4a12/books/indie-observer/README.md",
       "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/indie-observer-v0.1-r5.zip",
-      "sha256": "8348e3a4864351217a0381b7b0b8d7186710181ba71217b8c21ab3dc197e2ac4"
+      "sha256": "8348e3a4864351217a0381b7b0b8d7186710181ba71217b8c21ab3dc197e2ac4",
+      "cover": {
+        "light": "covers/indie-observer-light.webp",
+        "dark": "covers/indie-observer-dark.webp"
+      }
     },
     {
       "slug": "design-patterns-ai",
@@ -87,7 +123,11 @@
       "version": "v0.1",
       "readme": "https://github.com/shipyard-kit/ebooks/blob/c530ce4659e3674151c1367941652865621b4a12/books/design-patterns-ai/README.md",
       "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/design-patterns-ai-v0.1.zip",
-      "sha256": "abf92b209f1a76ef509ea759f90bfb05e1bfcc0c6988627413d548e55c6a4fdf"
+      "sha256": "abf92b209f1a76ef509ea759f90bfb05e1bfcc0c6988627413d548e55c6a4fdf",
+      "cover": {
+        "light": "covers/design-patterns-ai-light.webp",
+        "dark": "covers/design-patterns-ai-dark.webp"
+      }
     },
     {
       "slug": "cloud-neutral-saas",
@@ -95,7 +135,11 @@
       "version": "v2026.12.25",
       "readme": "https://github.com/shipyard-kit/ebooks/blob/c530ce4659e3674151c1367941652865621b4a12/books/cloud-neutral-saas/README.md",
       "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/cloud-neutral-saas-v2026.12.25.zip",
-      "sha256": "9dc43f952459e27e05da536f2ab7c3b70eeeeb9f4bc2998c1a25d9d6127743de"
+      "sha256": "9dc43f952459e27e05da536f2ab7c3b70eeeeb9f4bc2998c1a25d9d6127743de",
+      "cover": {
+        "light": "covers/cloud-neutral-saas-light.webp",
+        "dark": "covers/cloud-neutral-saas-dark.webp"
+      }
     },
     {
       "slug": "devops-solutions",
@@ -103,7 +147,11 @@
       "version": "v1.1",
       "readme": "https://github.com/shipyard-kit/ebooks/blob/c530ce4659e3674151c1367941652865621b4a12/books/devops-solutions/README.md",
       "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/devops-solutions-v1.1.zip",
-      "sha256": "e1d1379aeef41c3cfc10e9448d58de533919b7c9f8c19fa1013365e6e24893cd"
+      "sha256": "e1d1379aeef41c3cfc10e9448d58de533919b7c9f8c19fa1013365e6e24893cd",
+      "cover": {
+        "light": "covers/devops-solutions-light.webp",
+        "dark": "covers/devops-solutions-dark.webp"
+      }
     },
     {
       "slug": "illustrated-ai-agent-principles",
@@ -111,7 +159,11 @@
       "version": "v0.1.4",
       "readme": "https://github.com/shipyard-kit/ebooks/blob/c530ce4659e3674151c1367941652865621b4a12/books/illustrated-ai-agent-principles/README.md",
       "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/illustrated-ai-agent-principles-v0.1.4.zip",
-      "sha256": "6472e137948a41896bfef24566da992644e68863bad7ff384237183301326e39"
+      "sha256": "6472e137948a41896bfef24566da992644e68863bad7ff384237183301326e39",
+      "cover": {
+        "light": "covers/illustrated-ai-agent-principles-light.webp",
+        "dark": "covers/illustrated-ai-agent-principles-dark.webp"
+      }
     },
     {
       "slug": "agent-teams-9grid",
@@ -119,7 +171,11 @@
       "version": "v2026.12.25",
       "readme": "https://github.com/shipyard-kit/ebooks/blob/c530ce4659e3674151c1367941652865621b4a12/books/agent-teams-9grid/README.md",
       "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/agent-teams-9grid-v2026.12.25.zip",
-      "sha256": "de3f562ef4680e625df302948890bd3357930915c99d84142af5e38afebf26e4"
+      "sha256": "de3f562ef4680e625df302948890bd3357930915c99d84142af5e38afebf26e4",
+      "cover": {
+        "light": "covers/agent-teams-9grid-light.webp",
+        "dark": "covers/agent-teams-9grid-dark.webp"
+      }
     },
     {
       "slug": "google-2026-70-tips",
@@ -127,7 +183,11 @@
       "version": "v2026.12.25",
       "readme": "https://github.com/shipyard-kit/ebooks/blob/c530ce4659e3674151c1367941652865621b4a12/books/google-2026-70-tips/README.md",
       "download": "https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/google-2026-70-tips-v2026.12.25.zip",
-      "sha256": "f3a23791a3745006b4711d5e6b83ac36e887aff469890fd4a208e318abeadbb9"
+      "sha256": "f3a23791a3745006b4711d5e6b83ac36e887aff469890fd4a208e318abeadbb9",
+      "cover": {
+        "light": "covers/google-2026-70-tips-light.webp",
+        "dark": "covers/google-2026-70-tips-dark.webp"
+      }
     }
   ]
 }
