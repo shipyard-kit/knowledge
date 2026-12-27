@@ -19,3 +19,4 @@ XWorkmate 是 XWorkTech 推出的 DeepSeek Harness（DSH）AI 工作空间产品
 - **DeepSeek Harness 发行版**（`dsh-distro/`）：发行版架构总览、安装配置、插件与场景实践。
 - **A2A Agent Mesh**（`a2a-agent-mesh/`）：跨智能体通信协议、发现与协作编排。
 - **SRE Agent Loop**（`sre-agent-loop/`）：可组合插件架构、Vault KV 集成与自动化运维闭环。
+- **Agent 插件中心**：[下载中心与 Agent 插件中心指南](/docs/xworkmate/agent-plugin-center/)：介绍 [官方下载中心](https://xworktech.com/download) 与 [Agent 插件中心独立视图](https://xworktech.com/download?product=plugins)，覆盖 17 个自有 `@ai-workspace-lab/*` 插件与 7 个推荐社区 DSH 插件，以及 DSH、XWorkmate、AGY、Codex、GPT Actions、Grok Build、QMD 多宿主一键安装。

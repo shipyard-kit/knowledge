@@ -20,6 +20,7 @@ tags:
 1. 从 [欢迎页](/docs/get-started/overview) 开始。
 2. 再看 [基础认知](/docs/core-concepts/overview)。
 3. 需要规范或迁移说明时进入 [参考资料](/docs/reference/overview)。
+4. 下载客户端或安装 Agent 插件：查看 [Agent 插件中心：下载中心与多宿主插件安装指南](/docs/xworkmate/agent-plugin-center/)。
 
 ## 面向维护者
 

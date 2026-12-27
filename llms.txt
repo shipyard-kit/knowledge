@@ -16,6 +16,7 @@
 - [Documentation Hub（文档中心）](https://xworktech.com/docs/) · [llms.txt](https://xworktech.com/docs/llms.txt)
 - [Engineering Blog（工程博客）](https://xworktech.com/blogs/) · [llms.txt](https://xworktech.com/blogs/llms.txt)
 - [XConnect 海外 AI 服务注册与订阅实践攻略](https://xworktech.com/docs/get-started/overseas-ai-service-access-guide/)
+- [Agent 插件中心：下载中心与多宿主插件安装指南](https://xworktech.com/docs/xworkmate/agent-plugin-center/)：下载中心 https://xworktech.com/download 与 Agent 插件中心 https://xworktech.com/download?product=plugins，17 个自有 @ai-workspace-lab/* 插件与 7 个推荐社区 DSH 插件
 
 ## Architecture Whitepapers
 - [开源自主 AI Bot、云桌面与三级记忆全栈自建技术白皮书](https://xworktech.com/docs/whitepapers/ai-bot-desktop-qmd-selfhost-whitepaper/)
