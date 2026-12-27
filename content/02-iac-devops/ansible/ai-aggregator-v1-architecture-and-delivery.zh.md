@@ -1,3 +1,13 @@
+---
+title: 个人 AI 聚合服务 v1：架构、选型与实施交付契约
+description: 更新入口（2026-10-01）：AI Aggregator Gateway：APISIX Standalone 与 Home-Lab 架构。本文保留历史交付基线，其中 Kong、双域名和“尚未部署”的描述不代表当前 Home-Lab 状态；当前选型与已验证范围请见新文档
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+cover: /content/02-iac-devops/assets/cover-column.webp
+---
+
 # 个人 AI 聚合服务 v1：架构、选型与实施交付契约
 
 > 更新入口（2026-10-01）：[AI Aggregator Gateway：APISIX Standalone 与 Home-Lab 架构](../../04-infra-platform/apisix/ai-aggregator-gateway-architecture.zh.md)。本文保留历史交付基线，其中 Kong、双域名和“尚未部署”的描述不代表当前 Home-Lab 状态；当前选型与已验证范围请见新文档。
@@ -360,7 +370,7 @@ CPA OAuth 不集中写入 Vault 或数据库。每个 CPA 节点由操作者完�
 | **knowledge** | `content/02-iac-devops/ansible/ai-aggregator-v1-architecture-and-delivery.zh.md` | 架构决策记录 (ADR) 与运行手册事实源 |
 | **gitops** | `topology/<env>/selfhost/ai-aggregator.yaml` | 非敏感期望状态（默认 `enabled: false`，空白名单防误跑） |
 | **playbooks** | `deploy-ai-aggregator-v1.yml` / `roles/vhosts/ai_aggregator_v1` | Ansible 幂等对账、systemd/Caddy 模板渲染与前置检查 |
-| **platform-ops-toolkit** | `.github/workflows/ai-aggregator-v1.yml`, `validate_ai_aggregator_manifest.py` | 静态检查、OIDC 换权、端到端验证与切流编排 |
+| **Open Platform Ops Toolkit** | `.github/workflows/ai-aggregator-v1.yml`, `validate_ai_aggregator_manifest.py` | 静态检查、OIDC 换权、端到端验证与切流编排 |
 
 ### 2. 交付生命周期阶段
 ```

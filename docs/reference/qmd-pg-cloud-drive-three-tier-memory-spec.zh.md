@@ -1,21 +1,23 @@
 ---
 title: QMD + PG + 云盘三级任务聚合与记忆系统落地规范
 description: 面向 QMD + PostgreSQL + pgvector + 云盘三级任务聚合与记忆系统，以及完整 xworkmate-bridge + AI Workspace 拓扑的架构设计、数据流向、落地规约与多模式部署验收规范。
-slug: qmd-pg-cloud-drive-three-tier-memory-spec
+entity: open-platform
+doc_type: reference
 lang: zh
-date: 2026-10-22
-version: "1.0-release"
+slug: qmd-pg-cloud-drive-three-tier-memory-spec
 status: approved
-tags:
-  - ai-workspace
-  - xworkmate-bridge
-  - qmd
-  - postgresql
-  - pgvector
-  - three-tier-memory
-  - cloud-drive
-  - gitops
+date: 2026-10-22
 category: reference
+tags:
+- ai-workspace
+- xworkmate-bridge
+- qmd
+- postgresql
+- pgvector
+- three-tier-memory
+- cloud-drive
+- gitops
+version: 1.0-release
 ---
 
 # QMD + PG + 云盘三级任务聚合与记忆系统落地规范

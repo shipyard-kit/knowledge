@@ -1,19 +1,23 @@
 ---
-title: "XConnect Zero: Layered Design and Topology Evolution"
-description: "To solve these compounding bottlenecks, I designed and implemented a sovereign zero-trust overlay network tailored specifically for hostile…"
-slug: xconnect-zero-trust-network-02-architecture-and-topology
+cover: /content/04-infra-platform/assets/cover-xconnect-zero-overview.webp
+title: 'XConnect Zero: Layered Design and Topology Evolution'
+description: To solve these compounding bottlenecks, I designed and implemented a sovereign zero-trust overlay network tailored specifically for hostile…
+entity: xconnect-zero
+doc_type: blog
 lang: en
+slug: xconnect-zero-trust-network-02-architecture-and-topology
+status: published
 date: 2026-10-06
 author: shenlan
 category: infra-cloud
-series: xconnect-zero-trust-network
-weight: 2
 tags:
-  - xconnect
-  - zero-trust
-  - wireguard
-  - networking
-  - indie-dev
+- xconnect
+- zero-trust
+- wireguard
+- networking
+- indie-dev
+weight: 2
+series: xconnect-zero-trust-network
 ---
 
 # XConnect Zero: Layered Design and Topology Evolution
@@ -119,3 +123,13 @@ XConnect Zero adopts a **pragmatic hybrid routing model**:
 ---
 
 Previous: [Why Off-the-Shelf Mesh Networks Fall Short](01-why-mature-mesh-falls-short.en.md) · Next: [Three Real-World Operational Scenarios](03-field-scenarios.en.md) · [Back to series index](README.md)
+
+## Architecture Overview
+
+```mermaid
+flowchart LR
+  Client["Multi-Platform Clients"] --> Edge["Edge / Gateway Router"]
+  Edge --> Mesh["Zero-Trust Overlay Mesh"]
+  Control["Self-Hosted Control Plane"] -. "Policy & Identity" .-> Edge
+  Control -. "Topology Sync" .-> Mesh
+```

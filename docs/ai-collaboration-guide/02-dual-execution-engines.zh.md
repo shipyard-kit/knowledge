@@ -1,16 +1,19 @@
 ---
 title: 第 2 篇：执行双核篇 —— 别一上来就写代码！Chat 控制面与 Worker 的“1000次法则”
 description: 深度剖析 Chat 为什么是控制面而不是打字机，以及商业与开源 Worker 在高并发、低成本与本地端部署中的 1000 次执行法则。
-slug: 02-dual-execution-engines
+entity: open-platform
+doc_type: guide
 lang: zh
-date: 2026-10-07T14:00:00Z
+slug: 02-dual-execution-engines
+status: published
+date: 2026-10-07 14:00:00+00:00
 author: shenlan
-tags:
-  - ai-collaboration
-  - chat-orchestration
-  - worker-execution
-  - local-models
 category: ai-architecture
+tags:
+- ai-collaboration
+- chat-orchestration
+- worker-execution
+- local-models
 ---
 
 # 第 2 篇：执行双核篇

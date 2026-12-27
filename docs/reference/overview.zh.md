@@ -1,11 +1,14 @@
 ---
 title: 参考资料总览
 description: 参考资料：云中立 SaaS、平台工程与多云架构白皮书，以及 Proxy Server 部署形态、内容规范与覆盖矩阵。
-slug: overview
+entity: open-platform
+doc_type: reference
 lang: zh
+slug: overview
+status: published
 tags:
-  - docs
-  - reference
+- docs
+- reference
 ---
 
 # 参考资料总览

@@ -1,17 +1,20 @@
 ---
-title: "Part 3: The Engineering Backbone — Why Sub-flagships Rule and Frontier Models Adjudicate"
+title: 'Part 3: The Engineering Backbone — Why Sub-flagships Rule and Frontier Models Adjudicate'
 description: Understanding why sub-flagships like GPT-6.1 Sol, Sonnet 5.5, Grok 4.7, and DeepSeek V4-Pro power day-to-day software engineering, while frontier models excel as impartial Judges.
-slug: 03-engineering-backbone-and-judge
+entity: open-platform
+doc_type: guide
 lang: en
-date: 2026-10-07T14:00:00Z
+slug: 03-engineering-backbone-and-judge
+status: published
+date: 2026-10-07 14:00:00+00:00
 author: shenlan
-tags:
-  - ai-collaboration
-  - engineer-agent
-  - architect-judge
-  - code-review
-  - deepseek-v4
 category: ai-architecture
+tags:
+- ai-collaboration
+- engineer-agent
+- architect-judge
+- code-review
+- deepseek-v4
 ---
 
 # Part 3: The Engineering Backbone

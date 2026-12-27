@@ -1,16 +1,19 @@
 ---
-title: "Console 与 content-service 内容架构规范"
-description: "定义 console.svc.plus、content-service、knowledge.git 与 GitOps 之间的代码/内容边界、Git 同步、内存索引和发布契约。"
-slug: console-docs-content-architecture
+title: Console 与 content-service 内容架构规范
+description: 定义 console.svc.plus、content-service、knowledge.git 与 GitOps 之间的代码/内容边界、Git 同步、内存索引和发布契约。
+entity: open-platform
+doc_type: architecture
 lang: zh
-date: 2026-08-13T00:00:00Z
+slug: console-docs-content-architecture
+status: published
+date: 2026-08-13 00:00:00+00:00
 author: shenlan
 category: design
 tags:
-  - architecture
-  - docs
-  - content-service
-  - gitops
+- architecture
+- docs
+- content-service
+- gitops
 ---
 
 # Console 与 content-service 内容架构规范

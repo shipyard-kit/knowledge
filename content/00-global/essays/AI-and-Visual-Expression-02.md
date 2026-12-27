@@ -1,3 +1,13 @@
+---
+title: AI 与日常 · 我开始这样做视频
+description: 我喜欢摄影，但只想简单的拍照，很少去做视频。每一次想到“拍完之后还要剪”，就会下意识放弃：剪辑、配乐、节奏、格式，这些步骤不是很复杂，但是非常繁琐耗时，让人犹豫。直到有一天，发现制作视频这件事，正在悄悄变得不一样。不是因为我能熟练运用各类专业的视频剪辑软件了，而是对于用作日常记录的视频不再需要这一整…
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+cover: /content/00-global/assets/cover-column.webp
+---
+
 # AI 与日常 · 我开始这样做视频
 
 ## 从厌恶制作视频开始
@@ -46,3 +56,11 @@
 
 近期AI制作视频列表如下：
 
+## AI 原生工程闭环
+
+```mermaid
+flowchart LR
+  Goal["目标设定与架构边界"] --> Agents["多 AI Agent 协同执行"]
+  Agents --> Repo["Git 真相源与持久知识沉淀"]
+  Repo --> Gate["自动化构建与验收门禁"]
+```

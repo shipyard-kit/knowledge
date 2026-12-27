@@ -1,19 +1,23 @@
 ---
-title: "一个人、4台设备、5端全平台：自建 XConnect 零信任私网（系列导读 / Series Index）"
-description: "为什么成熟的 Tailscale 与纯 WireGuard 不够用，以及 XConnect Zero 的分层设计、拓扑演进、场景实战、指标对比与控制面上线，共 5 篇（英文 4 篇）。"
-slug: xconnect-zero-trust-network
+title: 一个人、4台设备、5端全平台：自建 XConnect 零信任私网（系列导读 / Series Index）
+description: 为什么成熟的 Tailscale 与纯 WireGuard 不够用，以及 XConnect Zero 的分层设计、拓扑演进、场景实战、指标对比与控制面上线，共 5 篇（英文 4 篇）。
+entity: xconnect-zero
+doc_type: blog
 lang: zh
+slug: xconnect-zero-trust-network
+status: published
 date: 2026-10-06
 author: shenlan
 category: infra-cloud
-series: xconnect-zero-trust-network
-weight: 0
 tags:
-  - xconnect
-  - zero-trust
-  - wireguard
-  - networking
-  - indie-dev
+- xconnect
+- zero-trust
+- wireguard
+- networking
+- indie-dev
+weight: 0
+series: xconnect-zero-trust-network
+cover: /content/04-infra-platform/assets/cover-column.webp
 ---
 
 # 一个人、4台设备、5端全平台：自建 XConnect 零信任私网（系列导读）
@@ -103,3 +107,13 @@ The English edition covers Parts 1–4 (the original first article); Part 5 is c
    - Scenario 3: \$15/Year Domestic Gateway + Global Compute Pool via L3 Mesh
 5. **Engineering Benchmark Comparison**
 6. **Final Reflections: Physical Compatibility Cannot Be Prompted Away**
+
+## 核心架构示意
+
+```mermaid
+flowchart LR
+  Client["多端客户端"] --> Edge["边缘入口 / Gateway 转发"]
+  Edge --> Mesh["零信任覆盖网络（Overlay Mesh）"]
+  Control["自主可控控制面"] -. "身份与策略下发" .-> Edge
+  Control -. "拓扑与健康探测" .-> Mesh
+```

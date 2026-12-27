@@ -1,79 +1,107 @@
 title: XWorkTech Documentation
-description: Documentation for XWorkmate, XConnect, XConnect Zero, and Open Platform
+description: Whitepapers, Open Platform solutions, and product documentation for XWorkmate, XConnect, and XConnect Zero
 sections:
-  - title: Get started
+  - title: Get Started
     items:
-      - title: Welcome
+      - title: Documentation Overview
         href: /docs/get-started/overview
       - title: Quickstart
         href: /docs/get-started/quickstart
-      - title: Project map
-        href: /docs/get-started/project-map
-  - title: Foundations
+      - title: Overseas AI Service Access Guide
+        href: /docs/get-started/overseas-ai-service-access-guide
+  - title: Architecture Whitepapers
     items:
-      - title: Overview
-        href: /docs/core-concepts/overview
-      - title: Information architecture
-        href: /docs/core-concepts/information-architecture
-      - title: Bilingual support
-        href: /docs/core-concepts/bilingual-support
-      - title: Publishing workflow
-        href: /docs/core-concepts/publishing-workflow
-  - title: Products & Services
+      - title: Whitepapers Overview
+        href: /docs/whitepapers/overview
+      - title: Cloud-Neutral SaaS Architecture Whitepaper
+        href: /docs/whitepapers/cloud-neutral-saas-architecture-whitepaper
+      - title: Multi-Cloud Platform Engineering Whitepaper
+        href: /docs/whitepapers/multi-cloud-platform-engineering-whitepaper
+      - title: Cloud Hub (Global Mesh) Whitepaper
+        href: /docs/whitepapers/products-global-mesh
+      - title: Shipyard Core + Edge / Fluxgate / MCP Whitepaper
+        href: /docs/whitepapers/shipyard-next-core-edge-fluxgate-mcp-whitepaper
+      - title: Autonomous AI Bot & Three-Tier Memory Whitepaper
+        href: /docs/whitepapers/ai-bot-desktop-qmd-selfhost-whitepaper
+      - title: Multi-Cloud IAM, Vault & Shared CMDB Security Whitepaper
+        href: /docs/whitepapers/multi-cloud-iam-vault-cmdb-security-whitepaper
+      - title: Full-Path Network Performance Whitepaper
+        href: /docs/whitepapers/network-full-path-performance-whitepaper
+      - title: Performance Optimization Whitepaper
+        href: /docs/whitepapers/performance-optimization-whitepaper
+      - title: Feature Environments & Traffic Lanes Whitepaper
+        href: /docs/whitepapers/feature-environments-traffic-lanes-k3s-whitepaper
+      - title: Full-Stack Three-Tier Fallback Matrix
+        href: /docs/whitepapers/full-stack-three-tier-fallback-matrix
+      - title: Hybrid Serverless Zero-Cost Failover
+        href: /docs/whitepapers/hybrid-serverless-zero-cost-failover
+  - title: XWorkmate
     items:
-      - title: Integrations overview
-        href: /docs/integrations/overview
-      - title: Console service docs
-        href: /docs/01-console/overview
-      - title: Accounts service docs
-        href: /docs/02-accounts/overview
-      - title: RAG server docs
-        href: /docs/03-rag-server/overview
-      - title: PostgreSQL docs
-        href: /docs/04-postgresql/overview
-      - title: Sync pipeline
-        href: /docs/integrations/sync-pipeline
-  - title: Architecture & Design
+      - title: XWorkmate Overview
+        href: /docs/xworkmate/overview
+      - title: AI Workspace Architecture Vision
+        href: /docs/xworkmate/ai-workspace-architecture-vision
+      - title: DSH Distro Architecture
+        href: /docs/xworkmate/xworkmate-dsh-distro-readme
+      - title: A2A Agent Mesh Overview
+        href: /docs/xworkmate/xworkmate-a2a-agent-mesh-readme
+      - title: Composable SRE Agent Loop
+        href: /docs/xworkmate/xworkmate-sre-agent-loop-readme
+      - title: Multi-Executor & Three-Tier Memory Plan
+        href: /docs/xworkmate/ai-workspace-agent-memory-whitepaper-plan
+  - title: XConnect
     items:
-      - title: Console & content-service architecture
-        href: /docs/design/console-docs-content-architecture
-      - title: AI Workspace architecture & vision
-        href: /docs/design/ai-workspace-architecture-vision
-  - title: AI Collaboration Guide
+      - title: XConnect Overview
+        href: /docs/xconnect/overview
+      - title: XConnect Client Guides
+        href: /docs/xconnect/guides
+      - title: Adaptive Mesh Relay Architecture
+        href: /docs/xconnect/docs/architecture/xconnect-adaptive-mesh-relay-design.zh-CN
+      - title: Vault Migration Runbook
+        href: /docs/xconnect/vault-migration-runbook
+  - title: XConnect Zero
     items:
-      - title: Series Overview & Index
-        href: /docs/ai-collaboration-guide/overview
-      - title: Full Multi-Channel Guide
-        href: /docs/ai-collaboration-guide/ai-collaboration-full-guide
-      - title: "Part 1: Cognitive Shift"
-        href: /docs/ai-collaboration-guide/01-cognitive-shift
-      - title: "Part 2: Dual Execution Engines"
-        href: /docs/ai-collaboration-guide/02-dual-execution-engines
-      - title: "Part 3: The Engineering Backbone"
-        href: /docs/ai-collaboration-guide/03-engineering-backbone-and-judge
-      - title: "Part 4: Research Grounding & Defense"
-        href: /docs/ai-collaboration-guide/04-research-grounding-and-specialist
-      - title: "Part 5: Closed-Loop Lifecycle"
-        href: /docs/ai-collaboration-guide/05-closed-loop-and-model-routing
-  - title: Performance & Verification
+      - title: XConnect Zero Overview
+        href: /docs/xconnect-zero/overview
+      - title: Control & Data Plane Architecture
+        href: /docs/xconnect-zero/xconnect-zero-control-data-plane-readme
+      - title: FluxGate 443 SNI Split & Swarm REALITY Whitepaper
+        href: /docs/xconnect-zero/fluxgate-443-sni-split-swarm-reality-design-whitepaper
+      - title: Release Signing & Vault Whitepaper
+        href: /docs/xconnect-zero/13-xconnect-release-signing-vault-whitepaper
+  - title: Open Platform Solutions
     items:
-      - title: Edge reverse proxy performance evolution
-        href: /docs/performance-optimization/edge-reverse-proxy-performance-and-architecture-evolution-20261116
-  - title: Reference
+      - title: Open Platform Overview
+        href: /docs/open-platform/overview
+      - title: Solutions Collection v1.1
+        href: /docs/open-platform/solutions/solutions-collection-v1-1
+      - title: Delivery Architecture
+        href: /docs/open-platform/platform-delivery/openplatform-delivery-architecture
+      - title: Multi-Cloud IaC Unified Pipeline Design
+        href: /docs/open-platform/multi-cloud-iac-unified-pipeline-design
+      - title: Vault Workload Identity Contract
+        href: /docs/open-platform/platform-delivery/vault-workload-identity-contract
+      - title: PostgreSQL Advisory Lock Audit & PG17 RFCs
+        href: /docs/open-platform/2026-12-23-pg17-batch5-architecture-rfcs
+  - title: Cross-Product Reference
     items:
-      - title: Overview
+      - title: Reference Overview
         href: /docs/reference/overview
-      - title: Multi-cloud platform engineering white paper
-        href: /docs/reference/multi-cloud-platform-engineering-whitepaper
-      - title: Proxy Server deployment profiles
-        href: /docs/reference/proxy-server-deployment-profiles
-      - title: Content schema
-        href: /docs/reference/content-schema
-      - title: Coverage matrix
-        href: /docs/reference/coverage-matrix
-      - title: Legacy docs map
-        href: /docs/reference/legacy-docs
-  - title: Company & Compliance
+      - title: QMD Distributed Sync Spec
+        href: /docs/reference/qmd-monolithic-engine-distributed-async-sync-spec
+      - title: QMD + PG + Cloud Drive Three-Tier Memory Spec
+        href: /docs/reference/qmd-pg-cloud-drive-three-tier-memory-spec
+      - title: Supabase Operations Reference
+        href: /docs/reference/supabase-operations
+      - title: Stripe Multi-Entity Architecture
+        href: /docs/reference/stripe-multi-entity-architecture
+  - title: Platform Microservices Reference
     items:
-      - title: XWork Technologies LLC product matrix & compliance specification
-        href: /docs/website/company-homepage-and-product-verification-specification
+      - title: Console Service
+        href: /docs/01-console/overview
+      - title: Accounts Service
+        href: /docs/02-accounts/overview
+      - title: RAG Server
+        href: /docs/03-rag-server/overview
+      - title: PostgreSQL Service
+        href: /docs/04-postgresql/overview

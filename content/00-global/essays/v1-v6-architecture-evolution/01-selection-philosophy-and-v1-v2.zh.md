@@ -1,12 +1,19 @@
 ---
 title: V1→V6 部署架构演进复盘（1/7）· 技术选型哲学与 V1/V2 起步
 description: 实战经验派的第一心法、2C4G 极端预算约束、V1 Docker 单体与 V2 进程守护架构演进。
-slug: v1-v6-01-selection-philosophy-and-v1-v2
+entity: open-platform
+doc_type: blog
 lang: zh
-date: 2026-11-03
+slug: v1-v6-01-selection-philosophy-and-v1-v2
 status: published
-tags: [architecture, docker, devsecops, philosophy]
+date: 2026-11-03
 category: cloud-infrastructure
+tags:
+- architecture
+- docker
+- devsecops
+- philosophy
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # 笔记-01：选型哲学与荒蛮起步——V1/V2 从手工作坊到容器化自愈

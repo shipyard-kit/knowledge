@@ -1,3 +1,12 @@
+---
+title: Fact sheet｜和AI一起运营个人SaaS一季，我还会继续用观测SaaS吗？
+description: Fact sheet｜和AI一起运营个人SaaS一季，我还会继续用观测SaaS吗？
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Fact sheet｜和AI一起运营个人SaaS一季，我还会继续用观测SaaS吗？
 
 | 项 | 内容 |

@@ -1,3 +1,13 @@
+---
+title: 09 / 10｜AI 生成依赖之后，项目为什么还能稳定运行？
+description: AI 可以一分钟生成一个 Node.js 项目，也可以顺手加入几十个依赖
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+cover: /content/00-global/assets/cover-column.webp
+---
+
 # 09 / 10｜AI 生成依赖之后，项目为什么还能稳定运行？
 
 ## 微信 / 朋友圈
@@ -180,3 +190,11 @@ The broader lesson is:
 
 > **AI can create dependencies faster than teams can review them. Reproducibility, provenance and dependency hygiene must therefore be designed into the workflow.**
 
+## AI 原生工程闭环
+
+```mermaid
+flowchart LR
+  Goal["目标设定与架构边界"] --> Agents["多 AI Agent 协同执行"]
+  Agents --> Repo["Git 真相源与持久知识沉淀"]
+  Repo --> Gate["自动化构建与验收门禁"]
+```

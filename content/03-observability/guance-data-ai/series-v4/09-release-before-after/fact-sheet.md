@@ -1,3 +1,12 @@
+---
+title: Fact sheet｜AI改完代码就发布？我用观测数据检查这一版
+description: Fact sheet｜AI改完代码就发布？我用观测数据检查这一版
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Fact sheet｜AI改完代码就发布？我用观测数据检查这一版
 
 | 项 | 内容 |

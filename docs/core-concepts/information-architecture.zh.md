@@ -1,11 +1,14 @@
 ---
 title: 信息架构
 description: 公开文档应按读者任务来组织，而不是直接暴露仓库目录树。
-slug: information-architecture
+entity: open-platform
+doc_type: architecture
 lang: zh
+slug: information-architecture
+status: published
 tags:
-  - docs
-  - ia
+- docs
+- ia
 ---
 
 # 信息架构

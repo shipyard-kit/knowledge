@@ -1,16 +1,20 @@
 ---
-title: "注册公司不是终点：内地、香港、美国，真实成本可能完全不同"
-description: "一个独立开发者研究完中国大陆、香港和美国公司后的真实选择与成本拆解。"
-slug: 2026-08-05-company-registration-real-costs-china-hong-kong-us-llc
+title: 注册公司不是终点：内地、香港、美国，真实成本可能完全不同
+description: 一个独立开发者研究完中国大陆、香港和美国公司后的真实选择与成本拆解。
+entity: open-platform
+doc_type: blog
 lang: zh
-date: 2026-08-05T00:00:00Z
+slug: 2026-08-05-company-registration-real-costs-china-hong-kong-us-llc
+status: published
+date: 2026-08-05 00:00:00+00:00
 author: shenlan
-tags:
-  - company-incorporation
-  - indie-hacker
-  - compliance
-  - global-business
 category: essays
+tags:
+- company-incorporation
+- indie-hacker
+- compliance
+- global-business
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # 注册公司不是终点：内地、香港、美国，真实成本可能完全不同

@@ -1,19 +1,23 @@
 ---
-title: "Benchmark Comparison and Final Reflections"
-description: "Under identical stress conditions (residential broadband with severe UDP packet drops + cellular tethering against a standard cloud endpoint…"
-slug: xconnect-zero-trust-network-04-benchmarks-and-reflections
+title: Benchmark Comparison and Final Reflections
+description: Under identical stress conditions (residential broadband with severe UDP packet drops + cellular tethering against a standard cloud endpoint…
+entity: xconnect-zero
+doc_type: blog
 lang: en
+slug: xconnect-zero-trust-network-04-benchmarks-and-reflections
+status: published
 date: 2026-10-06
 author: shenlan
 category: infra-cloud
-series: xconnect-zero-trust-network
-weight: 4
 tags:
-  - xconnect
-  - zero-trust
-  - wireguard
-  - networking
-  - indie-dev
+- xconnect
+- zero-trust
+- wireguard
+- networking
+- indie-dev
+weight: 4
+series: xconnect-zero-trust-network
+cover: /content/04-infra-platform/assets/cover-column.webp
 ---
 
 # Benchmark Comparison and Final Reflections
@@ -52,3 +56,13 @@ AI helps you write code faster; but delivering software reliably into the real p
 ---
 
 Previous: [Three Real-World Operational Scenarios](03-field-scenarios.en.md) · [Back to series index](README.md)
+
+## Architecture Overview
+
+```mermaid
+flowchart LR
+  Client["Multi-Platform Clients"] --> Edge["Edge / Gateway Router"]
+  Edge --> Mesh["Zero-Trust Overlay Mesh"]
+  Control["Self-Hosted Control Plane"] -. "Policy & Identity" .-> Edge
+  Control -. "Topology Sync" .-> Mesh
+```

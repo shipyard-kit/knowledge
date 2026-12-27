@@ -1,4 +1,14 @@
 ---
+title: 'Self-Hosted Zero-Trust Network in Action: No More Running Bare, XConnect + AI Agent Collaborative Production-Grade Vault Server Multi-Cloud Migration'
+description: 'title: "Self-Hosted Zero-Trust Network in Action: No More Running Bare, XConnect + AI Agent Collaborative Production-Grade Vault Server Multi-Cloud Mi…'
+entity: xconnect-zero
+doc_type: blog
+lang: en
+status: published
+cover: /content/00-global/assets/cover-column.webp
+---
+
+---
 title: "Self-Hosted Zero-Trust Network in Action: No More Running Bare, XConnect + AI Agent Collaborative Production-Grade Vault Server Multi-Cloud Migration"
 description: Continuing the foundational secrets and network fabric behind the AI Aggregator Gateway: A deep post-mortem on shielding infrastructure with self-hosted XConnect Zero Trust overlay (WireGuard over VLESS) and executing a zero-defect multi-cloud migration of a production HashiCorp Vault Raft cluster with AI Agent collaboration.
 slug: xconnect-zero-trust-vault-migration

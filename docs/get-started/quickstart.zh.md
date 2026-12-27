@@ -1,11 +1,14 @@
 ---
-title: 快速开始
+title: XWorkTech 文档快速开始：查找白皮书、解决方案与产品使用指南
 description: 使用和维护 docs.svc.plus 文档入口的最短路径。
-slug: quickstart
+entity: open-platform
+doc_type: guide
 lang: zh
+slug: quickstart
+status: published
 tags:
-  - docs
-  - quickstart
+- docs
+- quickstart
 ---
 
 # 快速开始

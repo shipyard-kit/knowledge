@@ -1,17 +1,20 @@
 ---
 title: 与 AI 协作参考指南：从 Chat 到 Worker、Engineer、Architect、Researcher、Specialist（完整版）
 description: 2026 年现代 AI 团队协作指南与模型路由全景。涵盖四大商业阵营（OpenAI、Anthropic、Google、xAI）、九大开放模型阵营（DeepSeek、Kimi、GLM、Qwen、MiniMax、Nemotron、Mistral、Gemma、Llama）、开源许可证矩阵与混合智能路由。
-slug: ai-collaboration-full-guide
+entity: open-platform
+doc_type: guide
 lang: zh
-date: 2026-10-07T14:00:00Z
+slug: ai-collaboration-full-guide
+status: published
+date: 2026-10-07 14:00:00+00:00
 author: shenlan
-tags:
-  - ai-collaboration
-  - model-routing
-  - agent-architecture
-  - open-weight-models
-  - hybrid-intelligence
 category: ai-architecture
+tags:
+- ai-collaboration
+- model-routing
+- agent-architecture
+- open-weight-models
+- hybrid-intelligence
 ---
 
 # 与 AI 协作参考指南：从 Chat 到 Worker、Engineer、Architect、Researcher、Specialist
@@ -37,7 +40,7 @@ category: ai-architecture
 
 ---
 
-# 第一部分：微信公众号·深度长文版
+## 第一部分：微信公众号·深度长文版
 
 > **建议标题**：
 > 1. 《别再纠结 GPT、Claude 谁第一了！2026 顶级开发者的 AI 团队协作范式：从 Chat 到 Specialist》
@@ -243,7 +246,7 @@ Architect 的价值不是“写得快”，而在于：
 
 ---
 
-# 第二部分：混合智能路由系统配置规范 (`model_router_policy.json`)
+## 第二部分：混合智能路由系统配置规范 (`model_router_policy.json`)
 
 在下一代 AI Workspace（如 XWorkmate）中，底层不再提供单一的模型选择框，而是基于以下 **Hybrid Intelligence Router** 自动分发：
 

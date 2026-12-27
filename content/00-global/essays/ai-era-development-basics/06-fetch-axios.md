@@ -1,3 +1,13 @@
+---
+title: 06 / 10｜AI 设计请求层时，fetch 和 Axios 到底怎么选？
+description: AI 可以很快生成一个 HTTP 请求，但“能发出去”不等于“请求层设计正确”
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+cover: /content/00-global/assets/cover-column.webp
+---
+
 # 06 / 10｜AI 设计请求层时，fetch 和 Axios 到底怎么选？
 
 ## 微信 / 朋友圈
@@ -173,3 +183,11 @@ The broader lesson is:
 
 > **AI can generate the HTTP call, but engineers still need to define the request contract, ownership model and failure policy.**
 
+## AI 原生工程闭环
+
+```mermaid
+flowchart LR
+  Goal["目标设定与架构边界"] --> Agents["多 AI Agent 协同执行"]
+  Agents --> Repo["Git 真相源与持久知识沉淀"]
+  Repo --> Gate["自动化构建与验收门禁"]
+```

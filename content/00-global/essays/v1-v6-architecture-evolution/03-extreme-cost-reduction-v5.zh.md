@@ -1,12 +1,20 @@
 ---
 title: V1→V6 部署架构演进复盘（3/7）· 2C4G 单机 K3s 极限降本实战
 description: 成本倒逼下的单机 K3s 极限压榨、净室三轮对账法、根分区混跑隐患与 V5 的物理天花板。
-slug: v1-v6-03-extreme-cost-reduction-v5
+entity: open-platform
+doc_type: blog
 lang: zh
-date: 2026-11-03
+slug: v1-v6-03-extreme-cost-reduction-v5
 status: published
-tags: [k3s, cost-reduction, gitops, flux, vault]
+date: 2026-11-03
 category: cloud-infrastructure
+tags:
+- k3s
+- cost-reduction
+- gitops
+- flux
+- vault
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # 笔记-03：极限降本大决战——V5 在 2C4G 上实现 K3s all-in-one

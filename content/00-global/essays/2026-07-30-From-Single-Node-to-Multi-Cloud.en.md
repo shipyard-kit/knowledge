@@ -1,3 +1,13 @@
+---
+title: 'From Single-Node to Multi-Cloud: Reimagining Multi-Environment Delivery with Zero-Trust GitOps & AI'
+description: As modern applications scale across multi-cloud architectures, managing secure and efficient deployments across multiple environments (UAT, Prod, etc…
+entity: open-platform
+doc_type: blog
+lang: en
+status: published
+cover: /content/00-global/assets/cover-column.webp
+---
+
 # 🚀 From Single-Node to Multi-Cloud: Reimagining Multi-Environment Delivery with Zero-Trust GitOps & AI
 
 ![Multi-Cloud Delivery](/assets/images/multi-cloud-delivery.png)
@@ -72,7 +82,7 @@ Thanks to the highly modular design of `platform-ops.yaml`, our infrastructure i
 Achieving this level of seamless delivery is only possible because of our highly decoupled, multi-repo infrastructure architecture under the `ai-workspace-infra` organization. 
 
 Instead of a monolith, we built an ecosystem of specialized, modular repositories:
-- **[platform-ops-toolkit](https://github.com/ai-workspace-infra/platform-ops-toolkit)**: The AI-driven brain for migration and platform operations.
+- **[Open Platform Ops Toolkit](https://github.com/ai-workspace-infra/platform-ops-toolkit)**: The AI-driven brain for migration and platform operations.
 - The GitOps triad: **[gitops](https://github.com/ai-workspace-infra/gitops)** (State), **[playbooks](https://github.com/ai-workspace-infra/playbooks)** (Configuration), and **[iac_modules](https://github.com/ai-workspace-infra/iac_modules)** (Multi-cloud Provisioning).
 - **[observability.svc.plus](https://github.com/ai-workspace-infra/observability.svc.plus)**: Our end-to-end observability stack integrating OpenTelemetry, Prometheus, and Loki.
 - **[postgresql.svc.plus](https://github.com/ai-workspace-infra/postgresql.svc.plus)**: A production-ready PG cluster featuring vector search, secure TLS tunneling, and HA.

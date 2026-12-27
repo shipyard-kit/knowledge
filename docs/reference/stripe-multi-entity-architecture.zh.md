@@ -1,14 +1,17 @@
 ---
 title: Stripe 多主体混合架构与平迁指南（HK + US）
 description: accounts / portal / gitops 同时挂载 HK 与 US 两个 Stripe 商户主体，按套餐层级无感知路由（Plus→HK、Pro/Custom→US）、财务对账标签、Vault/ESO 模板化与 US Stripe 接入切流向导。
-slug: stripe-multi-entity-architecture
+entity: open-platform
+doc_type: architecture
 lang: zh
+slug: stripe-multi-entity-architecture
+status: published
 tags:
-  - reference
-  - billing
-  - stripe
-  - vault
-  - multi-entity
+- reference
+- billing
+- stripe
+- vault
+- multi-entity
 ---
 
 # Stripe 多主体混合架构与平迁指南（HK + US）

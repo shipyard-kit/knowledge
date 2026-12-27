@@ -1,18 +1,22 @@
 ---
 title: 自建零信任网络应用案例：告别裸奔，XConnect + AI Agent 协同 生产级 Vault Server 跨云迁移实战
 description: 延续 AI 聚合网关背后的底层凭据与网络中枢：深度复盘如何利用自建 XConnect 零信任私网（WireGuard over VLESS）屏蔽公网扫描，并协同 AI Agent 零差错完成生产级 HashiCorp Vault Raft 集群跨云无缝迁移。
-slug: xconnect-zero-trust-vault-migration
+entity: xconnect-zero
+doc_type: blog
 lang: zh
-date: 2026-10-01T00:00:00Z
+slug: xconnect-zero-trust-vault-migration
+status: published
+date: 2026-10-01 00:00:00+00:00
 author: shenlan
-tags:
-  - xconnect
-  - zero-trust
-  - vault
-  - ai-agent
-  - migration
-  - devops
 category: essays
+tags:
+- xconnect
+- zero-trust
+- vault
+- ai-agent
+- migration
+- devops
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # 自建零信任网络应用案例：告别裸奔，XConnect + AI Agent 协同 生产级 Vault Server 跨云迁移实战

@@ -1,3 +1,13 @@
+---
+title: 10 / 10｜AI 会写代码以后，开发者还需要掌握什么？
+description: 做完这套图以后，我越来越确定一件事
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+cover: /content/00-global/assets/cover-column.webp
+---
+
 # 10 / 10｜AI 会写代码以后，开发者还需要掌握什么？
 
 ## 微信 / 朋友圈
@@ -198,3 +208,11 @@ AI is exceptionally good at accelerating implementation. Someone still needs to 
 
 **Engineering Decision Canvas — 10/10**
 
+## AI 原生工程闭环
+
+```mermaid
+flowchart LR
+  Goal["目标设定与架构边界"] --> Agents["多 AI Agent 协同执行"]
+  Agents --> Repo["Git 真相源与持久知识沉淀"]
+  Repo --> Gate["自动化构建与验收门禁"]
+```

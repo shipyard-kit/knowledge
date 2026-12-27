@@ -1,3 +1,13 @@
+---
+title: AI 与日常 · 从选题到 AI 辅助创作
+description: 几乎所有在第一次使用AI作为工具时都会思考和面对，不是担心技术，也不是纠结效率，而是隐约觉得：当文字不再完全从空白开始敲出来，表达的归属感好像发生了变化。但真正困住大多数人的，其实并不是“用 AI 写东西，算不算原创”，而是更早的一步——今天写什么、怎么开始、值不值得写。不是专业写手的我，就是在用自…
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+cover: /content/00-global/assets/cover-column.webp
+---
+
 # AI 与日常 · 从选题到 AI 辅助创作
 
 ## 开启一个创作链路
@@ -69,3 +79,12 @@
 ---
 
 - > ** 把 AI 当作辅助工具，它不会替你感受生活，更无法替你决定“为什么要写”！**
+
+## AI 原生工程闭环
+
+```mermaid
+flowchart LR
+  Goal["目标设定与架构边界"] --> Agents["多 AI Agent 协同执行"]
+  Agents --> Repo["Git 真相源与持久知识沉淀"]
+  Repo --> Gate["自动化构建与验收门禁"]
+```

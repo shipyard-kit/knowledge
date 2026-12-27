@@ -1,15 +1,17 @@
 ---
 title: Proxy Server deployment profiles and control-plane boundaries
 description: The deployment-profile note from GitOps PR 428, archived as a platform engineering white-paper reference with fixed provenance.
-slug: proxy-server-deployment-profiles
+entity: open-platform
+doc_type: reference
 lang: en
-date: 2026-10-25
+slug: proxy-server-deployment-profiles
 status: archived-design-not-runtime-acceptance
-tags:
-  - xconnect
-  - proxy-server
-  - platform-engineering
+date: 2026-10-25
 category: reference
+tags:
+- xconnect
+- proxy-server
+- platform-engineering
 ---
 
 # Proxy Server deployment profiles and control-plane boundaries

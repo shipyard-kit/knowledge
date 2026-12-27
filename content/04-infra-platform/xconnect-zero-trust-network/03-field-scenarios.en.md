@@ -1,19 +1,23 @@
 ---
-title: "Three Real-World Operational Scenarios"
-description: "This architecture is not a theoretical whitepaper exercise. It has powered months of production cross-platform development and high-stakes c…"
-slug: xconnect-zero-trust-network-03-field-scenarios
+title: Three Real-World Operational Scenarios
+description: This architecture is not a theoretical whitepaper exercise. It has powered months of production cross-platform development and high-stakes c…
+entity: xconnect-zero
+doc_type: blog
 lang: en
+slug: xconnect-zero-trust-network-03-field-scenarios
+status: published
 date: 2026-10-06
 author: shenlan
 category: infra-cloud
-series: xconnect-zero-trust-network
-weight: 3
 tags:
-  - xconnect
-  - zero-trust
-  - wireguard
-  - networking
-  - indie-dev
+- xconnect
+- zero-trust
+- wireguard
+- networking
+- indie-dev
+weight: 3
+series: xconnect-zero-trust-network
+cover: /content/04-infra-platform/assets/cover-column.webp
 ---
 
 # Three Real-World Operational Scenarios
@@ -147,3 +151,13 @@ server {
 ---
 
 Previous: [XConnect Zero: Layered Design and Topology Evolution](02-architecture-and-topology.en.md) · Next: [Benchmark Comparison and Final Reflections](04-benchmarks-and-reflections.en.md) · [Back to series index](README.md)
+
+## Architecture Overview
+
+```mermaid
+flowchart LR
+  Client["Multi-Platform Clients"] --> Edge["Edge / Gateway Router"]
+  Edge --> Mesh["Zero-Trust Overlay Mesh"]
+  Control["Self-Hosted Control Plane"] -. "Policy & Identity" .-> Edge
+  Control -. "Topology Sync" .-> Mesh
+```

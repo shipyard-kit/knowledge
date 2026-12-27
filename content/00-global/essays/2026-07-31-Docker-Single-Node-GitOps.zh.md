@@ -1,3 +1,13 @@
+---
+title: 实践验证：Docker 单机也能玩 GitOps
+description: ——零信任凭证 + 声明式状态 + AI 加速的多环境交付实录
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+cover: /content/00-global/assets/cover-column.webp
+---
+
 # 🚀 实践验证：Docker 单机也能玩 GitOps
 
 **——零信任凭证 + 声明式状态 + AI 加速的多环境交付实录**
@@ -184,7 +194,7 @@ AI 的贡献不是“帮忙写 YAML”，而是四件实打实的事：
 
 | 仓库 | 职责 |
 | --- | --- |
-| `platform-ops-toolkit` | AI 驱动的平台运维大脑（迁移与平台操作） |
+| `Open Platform Ops Toolkit` | AI 驱动的平台运维大脑（迁移与平台操作） |
 | `gitops` / `playbooks` / `iac_modules` | GitOps 三驾马车：环境清单（状态）/ Ansible（配置）/ Terraform（多云 IaC） |
 | `observability.svc.plus` | 端到端可观测性栈：OpenTelemetry + Prometheus + Loki |
 | `postgresql.svc.plus` | 生产级 PG 集群：向量搜索、TLS 隧道、高可用 |

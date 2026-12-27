@@ -1,9 +1,18 @@
 ---
-title: "Product focus: XWorkmate brings AI into real work"
-date: 2026-09-22T00:00:00Z
+cover: /content/00-global/assets/cover-xworkmate-workspace.webp
+title: 'Product focus: XWorkmate brings AI into real work'
+description: XWorkmate is XWork Technologies' AI workspace product. It brings models, agents, tools, files, and ongoing tasks into one working context. The goal is…
+entity: xworkmate
+doc_type: blog
+lang: en
+status: published
+date: 2026-09-22 00:00:00+00:00
 category: products
-tags: [XWorkmate, AI Workspace, product focus]
-excerpt: "Understand the product boundary and workflow behind XWorkmate, from context to durable delivery."
+tags:
+- XWorkmate
+- AI Workspace
+- product focus
+excerpt: Understand the product boundary and workflow behind XWorkmate, from context to durable delivery.
 ---
 
 # Product focus: XWorkmate brings AI into real work
@@ -22,3 +31,13 @@ Traditional chat windows split conversations, files, and execution results apart
 4. Review, iterate, and export or deliver the result.
 
 See the [XWorkmate product page](https://xworktech.com/products/xworkmate) for availability, source repositories, and release artifacts.
+
+## Delivery & Verification Loop
+
+```mermaid
+flowchart LR
+  Git["Git Source of Truth"] --> OIDC["OIDC Keyless CI"]
+  OIDC --> Infra["IaC & Ansible Provisioning"]
+  Infra --> Deploy["GitOps Rollout & Health Gate"]
+  Deploy --> Audit["Snapshot & Rollback Readiness"]
+```

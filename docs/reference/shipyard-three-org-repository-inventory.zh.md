@@ -1,3 +1,12 @@
+---
+title: 三组织仓库归类与迁移清单
+description: 清单取自 GitHub API，2026-12-21。当前为公开仓库快照，历史五个组织加新建 Products，共 110 个仓库。目标归类是初步建议，逐项核对代码及发布依赖后确定
+entity: open-platform
+doc_type: reference
+lang: zh
+status: published
+---
+
 # 三组织仓库归类与迁移清单
 
 清单取自 GitHub API，2026-12-21。当前为公开仓库快照，历史五个组织加新建 Products，共 110 个仓库。目标归类是初步建议，逐项核对代码及发布依赖后确定。

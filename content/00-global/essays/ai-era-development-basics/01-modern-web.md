@@ -1,3 +1,13 @@
+---
+title: 01 / 10｜一张图看懂现代 Web 开发
+description: AI 写代码越来越快，但现代 Web 开发真正难的，已经不是“语法怎么写”
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+cover: /content/00-global/assets/cover-column.webp
+---
+
 # 01 / 10｜一张图看懂现代 Web 开发
 
 ## 微信 / 朋友圈贴图文案
@@ -107,3 +117,11 @@ Once those boundaries are clear, AI becomes much more useful as an implementatio
 
 **Engineering Decision Canvas — 01/10**
 
+## AI 原生工程闭环
+
+```mermaid
+flowchart LR
+  Goal["目标设定与架构边界"] --> Agents["多 AI Agent 协同执行"]
+  Agents --> Repo["Git 真相源与持久知识沉淀"]
+  Repo --> Gate["自动化构建与验收门禁"]
+```

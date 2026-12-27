@@ -1,17 +1,21 @@
 ---
-title: "AI Aggregator Gateway (4/5) · Client Integration & GitOps Delivery"
+title: AI Aggregator Gateway (4/5) · Client Integration & GitOps Delivery
 description: Complete integration recipes for driving the OpenAI SDK, Claude Code, Anthropic SDK, and developer IDEs via a single gateway token. Unveiling cross-repository GitOps automation and Ansible infrastructure reconciliation workflows.
-slug: ai-aggregator-gateway-04-integration
+entity: open-platform
+doc_type: blog
 lang: en
-date: 2026-10-01T00:00:00Z
+slug: ai-aggregator-gateway-04-integration
+status: published
+date: 2026-10-01 00:00:00+00:00
 author: shenlan
-tags:
-  - ai-gateway
-  - gitops
-  - ansible
-  - sdk
-  - claude-code
 category: essays
+tags:
+- ai-gateway
+- gitops
+- ansible
+- sdk
+- claude-code
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # No More Multi-Account Switching: Building Your Personal All-in-One AI Aggregator Gateway (Part 4)
@@ -160,7 +164,7 @@ To guarantee reproducibility and swift disaster recovery, the infrastructure con
 gateway              # Public routing schemas, template rendering scripts, APISIX plugins
 gitops               # Environment matrices (UAT/Prod), IP topologies, account matrices, tenant ACLs
 playbooks            # Core Ansible roles, source compilation, system users, systemd services
-platform-ops-toolkit # Pre-flight validation linters, smoke tests, pipeline automation tools
+Open Platform Ops Toolkit # Pre-flight validation linters, smoke tests, pipeline automation tools
 knowledge            # Unified architectural blueprints, runbooks, and operational post-mortems
 ```
 

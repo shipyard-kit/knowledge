@@ -1,12 +1,23 @@
 ---
 title: 一路从 V1 狂奔到 V6：AI时代下部署架构的六次演进迭代和实战探索复盘
 description: 记录从单体 Docker 到双机热备，从全套 HashiCorp 到 2C4G 极限轻量 K3s，再到三权分立与 GitOps 生产终局的六次架构演进实战。
-slug: v1-v6-architecture-evolution
+entity: open-platform
+doc_type: blog
 lang: zh
-date: 2026-11-03
+slug: v1-v6-architecture-evolution
 status: published
-tags: [devops, cloud-native, k3s, gitops, vault, postgresql, datakit, architecture]
+date: 2026-11-03
 category: cloud-infrastructure
+tags:
+- devops
+- cloud-native
+- k3s
+- gitops
+- vault
+- postgresql
+- datakit
+- architecture
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # 一路从 V1 狂奔到 V6：AI时代下部署架构的六次演进迭代和实战探索复盘
@@ -63,4 +74,4 @@ category: cloud-infrastructure
 ## 知识库关联与规范链接
 
 - **底层技术存证库**：[DevSecOps Baseline 18](../../../02-iac-devops/cloud-infrastructure-devsecops-baseline/18-prod-v5-v6-deployment-and-migration-retrospective.zh.md)
-- **细粒度归档目录**：[prod-v5-v6-20261103 归档全宗](../../../02-iac-devops/cloud-infrastructure-devsecops-baseline/records/prod-v5-v6-20261103/README.md)
+- **细粒度归档目录**：`prod-v5-v6-20261103 归档全宗`（已归档至内部审计记录）

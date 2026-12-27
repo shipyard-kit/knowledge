@@ -1,17 +1,20 @@
 ---
-title: "AI Collaboration Reference Guide: From Chat to Worker, Engineer, Architect, Researcher, and Specialist (Complete Edition)"
+title: 'AI Collaboration Reference Guide: From Chat to Worker, Engineer, Architect, Researcher, and Specialist (Complete Edition)'
 description: The comprehensive 2026 AI team collaboration and model routing blueprint, covering the Big Four commercial ecosystems (OpenAI, Anthropic, Google, xAI), the nine open-weight families (DeepSeek, Kimi, GLM, Qwen, MiniMax, Nemotron, Mistral, Gemma, Llama), license matrices, and hybrid intelligence routing.
-slug: ai-collaboration-full-guide
+entity: open-platform
+doc_type: guide
 lang: en
-date: 2026-10-07T14:00:00Z
+slug: ai-collaboration-full-guide
+status: published
+date: 2026-10-07 14:00:00+00:00
 author: shenlan
-tags:
-  - ai-collaboration
-  - model-routing
-  - agent-architecture
-  - open-weight-models
-  - hybrid-intelligence
 category: ai-architecture
+tags:
+- ai-collaboration
+- model-routing
+- agent-architecture
+- open-weight-models
+- hybrid-intelligence
 ---
 
 # AI Collaboration Reference Guide: From Chat to Worker, Engineer, Architect, Researcher, Specialist
@@ -37,7 +40,7 @@ category: ai-architecture
 
 ---
 
-# Part 1: Flagship In-Depth Article
+## Part 1: Flagship In-Depth Article
 
 ### Introduction: Why Prompt Tricks & Leaderboard Battles Are Obsolete
 
@@ -186,7 +189,7 @@ $$\text{Goal} \cdot \text{Constraint} \cdot \text{Judgment} \cdot \text{Accounta
 
 ---
 
-# Part 2: Hybrid Intelligence System Router Policy (`model_router_policy.json`)
+## Part 2: Hybrid Intelligence System Router Policy (`model_router_policy.json`)
 
 ```json
 {

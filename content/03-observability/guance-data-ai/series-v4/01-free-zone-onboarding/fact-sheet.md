@@ -1,3 +1,12 @@
+---
+title: Fact sheet｜Cloudflare + Cloud Run + Supabase 之后，我给个人 SaaS 补上了观测云免费专区
+description: Fact sheet｜Cloudflare + Cloud Run + Supabase 之后，我给个人 SaaS 补上了观测云免费专区
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Fact sheet｜Cloudflare + Cloud Run + Supabase 之后，我给个人 SaaS 补上了观测云免费专区
 
 | 项 | 内容 |

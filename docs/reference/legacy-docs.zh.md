@@ -1,11 +1,14 @@
 ---
 title: 历史文档映射
 description: 说明新的文档结构如何继续承接旧的服务文档集合。
-slug: legacy-docs
+entity: open-platform
+doc_type: reference
 lang: zh
+slug: legacy-docs
+status: published
 tags:
-  - docs
-  - legacy
+- docs
+- legacy
 ---
 
 # 历史文档映射

@@ -1,11 +1,14 @@
 ---
-title: Quickstart
+title: 'Open Platform: quickstart (Quickstart)'
 description: The shortest path to using and maintaining the docs.svc.plus source tree.
-slug: quickstart
+entity: open-platform
+doc_type: guide
 lang: en
+slug: quickstart
+status: published
 tags:
-  - docs
-  - quickstart
+- docs
+- quickstart
 ---
 
 # Quickstart

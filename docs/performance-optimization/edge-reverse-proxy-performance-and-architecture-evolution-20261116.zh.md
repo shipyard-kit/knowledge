@@ -1,22 +1,24 @@
 ---
 title: 边缘反向代理演进与低延迟流式传输性能优化全景报告
 description: 深入分析边缘代理四维核心瓶颈（H2 流控、UDS 缓冲、Flush 策略与 HPACK 栈），系统复盘从 Caddy 到 HAProxy 3.0 与自研 Rust/Pingora Fluxgate 的架构演进、实测数据与生产交付。
-slug: edge-reverse-proxy-performance-and-architecture-evolution-20261116
+entity: open-platform
+doc_type: architecture
 lang: zh
-date: 2026-11-16T18:00:00+08:00
+slug: edge-reverse-proxy-performance-and-architecture-evolution-20261116
+status: published
+date: 2026-11-16 18:00:00+08:00
 author: Haitao Pan
 category: performance-optimization
-status: published
 tags:
-  - reverse-proxy
-  - performance
-  - haproxy
-  - fluxgate
-  - pingora
-  - caddy
-  - http2
-  - streaming
-  - observability
+- reverse-proxy
+- performance
+- haproxy
+- fluxgate
+- pingora
+- caddy
+- http2
+- streaming
+- observability
 ---
 
 # 边缘反向代理演进与低延迟流式传输性能优化全景报告

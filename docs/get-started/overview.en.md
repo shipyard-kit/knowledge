@@ -1,11 +1,14 @@
 ---
 title: Welcome
 description: Start here to explore documentation for XWorkmate, XConnect, XConnect Zero, and Open Platform.
-slug: overview
+entity: open-platform
+doc_type: guide
 lang: en
+slug: overview
+status: published
 tags:
-  - docs
-  - get-started
+- docs
+- get-started
 ---
 
 # Welcome

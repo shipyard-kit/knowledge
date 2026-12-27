@@ -1,16 +1,19 @@
 ---
-title: "Part 1: Cognitive Shift — Moving Beyond Model Benchmarks to a Hybrid 6-Agent Virtual Team"
+title: 'Part 1: Cognitive Shift — Moving Beyond Model Benchmarks to a Hybrid 6-Agent Virtual Team'
 description: Why prompting tricks are obsolete, the 2026 dual-track landscape (Big Four commercial giants and nine major open-weight ecosystems), and the shift from Model Selection to Model Routing.
-slug: 01-cognitive-shift
+entity: open-platform
+doc_type: guide
 lang: en
-date: 2026-10-07T14:00:00Z
+slug: 01-cognitive-shift
+status: published
+date: 2026-10-07 14:00:00+00:00
 author: shenlan
-tags:
-  - ai-collaboration
-  - cognitive-shift
-  - model-routing
-  - hybrid-ai
 category: ai-architecture
+tags:
+- ai-collaboration
+- cognitive-shift
+- model-routing
+- hybrid-ai
 ---
 
 # Part 1: Cognitive Shift

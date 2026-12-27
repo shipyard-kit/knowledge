@@ -1,3 +1,12 @@
+---
+title: 监控坏了，谁来监控监控？🤯
+description: 你以为自建 Grafana 告警会在出事时提醒你？其实它和服务可能在同一个故障域：主机、网络或入口一断，服务和告警一起沉默
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 监控坏了，谁来监控监控？🤯
 
 ![failure-domain](diagrams/gif/failure-domain-xhs.gif)

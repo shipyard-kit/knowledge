@@ -1,20 +1,24 @@
 ---
-title: "Global Mesh Ingress Hardening and Cross-Repository Orchestration"
-description: "Once multi-cloud compute nodes are provisioned, establishing secure, low-latency inter-node communication is paramount."
-slug: multi-cloud-iac-mesh-04-global-mesh-and-cross-repo-orchestration
+cover: /content/02-iac-devops/assets/cover-multi-cloud-iac-mesh.webp
+title: Global Mesh Ingress Hardening and Cross-Repository Orchestration
+description: Once multi-cloud compute nodes are provisioned, establishing secure, low-latency inter-node communication is paramount.
+entity: open-platform
+doc_type: blog
 lang: en
+slug: multi-cloud-iac-mesh-04-global-mesh-and-cross-repo-orchestration
+status: published
 date: 2026-10-06
 author: shenlan
 category: iac-devops
-series: multi-cloud-iac-mesh
-weight: 4
 tags:
-  - multi-cloud
-  - iac
-  - terraform
-  - vault
-  - finops
-  - global-mesh
+- multi-cloud
+- iac
+- terraform
+- vault
+- finops
+- global-mesh
+weight: 4
+series: multi-cloud-iac-mesh
 ---
 
 # Global Mesh Ingress Hardening and Cross-Repository Orchestration
@@ -45,7 +49,7 @@ In the [`ai-workspace-infra`](https://github.com/ai-workspace-infra) engineering
                                │ Trigger Webhook / GHA
                                ▼
               ┌───────────────────────────────────┐
-              │       platform-ops-toolkit        │ Orchestration & Routing Router
+              │       Open Platform Ops Toolkit        │ Orchestration & Routing Router
               └───────┬───────────────────┬───────┘
                       │                   │
         [Terraform Adapter]      [Existing-Resource Adapter]
@@ -69,10 +73,20 @@ In the [`ai-workspace-infra`](https://github.com/ai-workspace-infra) engineering
    resources/<project>/<env>/<provider>/*.yaml
    ```
    The `akamai` alias targets the `akamai-cloud` Terraform tree, while `ucloud` configurations record host facts without Terraform syntax.
-2. **Execution Router (`platform-ops-toolkit`)**: Dispatches tasks based on the provider registry. Terraform workloads trigger validation, lock acquisitions, and speculative plans. Non-Terraform workloads invoke Ansible modules to collect facts and update the central S3 inventory.
+2. **Execution Router (`Open Platform Ops Toolkit`)**: Dispatches tasks based on the provider registry. Terraform workloads trigger validation, lock acquisitions, and speculative plans. Non-Terraform workloads invoke Ansible modules to collect facts and update the central S3 inventory.
 3. **IaC Blueprints (`iac_modules`)**: Modular components pre-configured with stateless S3 backend definitions.
 4. **Configuration Convergence (`playbooks`)**: Consumes the S3 inventory via Ansible, ensuring bare VPS instances converge to their target state and register with Global Mesh within 30 seconds of boot.
 
 ---
 
 Previous: [The Zero-Secret Credential Brokerage Mesh](03-zero-secret-credential-mesh.en.md) · Next: [Migration Sequence, Production Verification and Conclusion](05-migration-and-verification.en.md) · [Back to series index](README.md)
+
+## Architecture Overview
+
+```mermaid
+flowchart LR
+  Client["Multi-Platform Clients"] --> Edge["Edge / Gateway Router"]
+  Edge --> Mesh["Zero-Trust Overlay Mesh"]
+  Control["Self-Hosted Control Plane"] -. "Policy & Identity" .-> Edge
+  Control -. "Topology Sync" .-> Mesh
+```

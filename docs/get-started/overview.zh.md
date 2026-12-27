@@ -1,11 +1,14 @@
 ---
-title: 欢迎页
+title: XWorkTech 文档中心：XWorkmate、XConnect、XConnect Zero 与 Open Platform 入门导航
 description: 从这里开始了解 XWorkTech 三个核心产品（XWorkmate、XConnect、XConnect Zero）与 Open Platform 开源方案的文档入口与组织方式。
-slug: overview
+entity: open-platform
+doc_type: guide
 lang: zh
+slug: overview
+status: published
 tags:
-  - docs
-  - get-started
+- docs
+- get-started
 ---
 
 # 欢迎页

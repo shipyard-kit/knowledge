@@ -1,3 +1,13 @@
+---
+title: 03 / 10｜React 和 Next.js 到底分别负责什么？
+description: React、Next.js、Node.js 经常被放在一起说
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+cover: /content/00-global/assets/cover-column.webp
+---
+
 # 03 / 10｜React 和 Next.js 到底分别负责什么？
 
 ## 微信 / 朋友圈
@@ -101,3 +111,11 @@ Then, depending on architecture:
 
 Architecture becomes much easier to reason about once every layer has an explicit responsibility.
 
+## AI 原生工程闭环
+
+```mermaid
+flowchart LR
+  Goal["目标设定与架构边界"] --> Agents["多 AI Agent 协同执行"]
+  Agents --> Repo["Git 真相源与持久知识沉淀"]
+  Repo --> Gate["自动化构建与验收门禁"]
+```

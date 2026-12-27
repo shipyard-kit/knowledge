@@ -1,11 +1,14 @@
 ---
 title: docs.svc.plus
 description: Runtime assumptions for the documentation delivery service.
-slug: docs-svc-plus
+entity: open-platform
+doc_type: reference
 lang: en
+slug: docs-svc-plus
+status: published
 tags:
-  - docs
-  - service
+- docs
+- service
 ---
 
 # docs.svc.plus

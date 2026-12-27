@@ -1,17 +1,20 @@
 ---
-title: "Part 5: Closed-Loop Lifecycle & Hybrid Routing — The Human Role and Open Licensing Governance"
+title: 'Part 5: Closed-Loop Lifecycle & Hybrid Routing — The Human Role and Open Licensing Governance'
 description: The 6-tier on-demand escalation ladder, automated software lifecycle, open-weight licensing compliance matrix, and the transition of humans from Operator to Owner.
-slug: 05-closed-loop-and-model-routing
+entity: open-platform
+doc_type: guide
 lang: en
-date: 2026-10-07T14:00:00Z
+slug: 05-closed-loop-and-model-routing
+status: published
+date: 2026-10-07 14:00:00+00:00
 author: shenlan
-tags:
-  - ai-collaboration
-  - development-loop
-  - human-in-the-loop
-  - ai-workspace
-  - model-routing
 category: ai-architecture
+tags:
+- ai-collaboration
+- development-loop
+- human-in-the-loop
+- ai-workspace
+- model-routing
 ---
 
 # Part 5: Closed-Loop Lifecycle & Hybrid Routing

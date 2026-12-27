@@ -1,20 +1,24 @@
 ---
-title: "撕破云厂高墙：多云 IaC 与 Global Mesh 系列导读 / Series Index"
-description: "把割裂的异构云拧成一股绳：FinOps 拓扑对冲、S3 统一 IaC 状态、Zero-Secret 凭据网络、Global Mesh 与跨仓库工程闭环、迁移验收，共 5 篇（中英双语）。"
-slug: multi-cloud-iac-mesh
+title: 撕破云厂高墙：多云 IaC 与 Global Mesh 系列导读 / Series Index
+description: 把割裂的异构云拧成一股绳：FinOps 拓扑对冲、S3 统一 IaC 状态、Zero-Secret 凭据网络、Global Mesh 与跨仓库工程闭环、迁移验收，共 5 篇（中英双语）。
+entity: open-platform
+doc_type: blog
 lang: zh
+slug: multi-cloud-iac-mesh
+status: published
 date: 2026-10-06
 author: shenlan
 category: iac-devops
-series: multi-cloud-iac-mesh
-weight: 0
 tags:
-  - multi-cloud
-  - iac
-  - terraform
-  - vault
-  - finops
-  - global-mesh
+- multi-cloud
+- iac
+- terraform
+- vault
+- finops
+- global-mesh
+weight: 0
+series: multi-cloud-iac-mesh
+cover: /content/02-iac-devops/assets/cover-column.webp
 ---
 
 # 撕破云厂高墙：把割裂的异构云拧成一股绳（系列导读）
@@ -23,12 +27,12 @@ tags:
 > **作者**：沈蓝（IT 基础设施架构师 / 独立开发者）  
 > **分类**：云原生架构 / 多云治理 / FinOps 实践 / DevOps  
 > **关键词**：多云架构, IaC, Terraform, OpenTofu, AWS S3 Backend, use_lockfile, HashiCorp Vault, GitHub OIDC, Global Mesh, Cloudflare, UCloud uLighthost, FinOps, 零信任  
-> **关联项目**：`ai-workspace-infra/{iac_modules, platform-ops-toolkit, gitops, playbooks, global-mesh}`  
+> **关联项目**：`ai-workspace-infra/{iac_modules, Open Platform Ops Toolkit, gitops, playbooks, global-mesh}`  
 
 > **Author**: Shen Lan (IT Infrastructure Architect / Indie Developer)  
 > **Category**: Cloud-Native Architecture / Multi-Cloud Governance / FinOps / DevOps  
 > **Keywords**: Multi-Cloud Architecture, IaC, Terraform, OpenTofu, AWS S3 Backend, use_lockfile, HashiCorp Vault, GitHub OIDC, Global Mesh, Cloudflare, UCloud uLighthost, FinOps, Zero Trust  
-> **Associated Repositories**: `ai-workspace-infra/{iac_modules, platform-ops-toolkit, gitops, playbooks, global-mesh}`  
+> **Associated Repositories**: `ai-workspace-infra/{iac_modules, Open Platform Ops Toolkit, gitops, playbooks, global-mesh}`  
 
 ## 导读 / Introduction
 
@@ -51,3 +55,13 @@ This series splits the original long-form article (Chinese and English editions)
 3. [The Zero-Secret Credential Brokerage Mesh](03-zero-secret-credential-mesh.en.md) — Storing long-lived cloud API keys (AK/SK) in repositories or CI/CD runners is an unacceptable security posture. We deploy a dynamic credenti…
 4. [Global Mesh Ingress Hardening and Cross-Repository Orchestration](04-global-mesh-and-cross-repo-orchestration.en.md) — Once multi-cloud compute nodes are provisioned, establishing secure, low-latency inter-node communication is paramount.
 5. [Migration Sequence, Production Verification and Conclusion](05-migration-and-verification.en.md) — bash terraform init -migrate-state terraform plan -detailed-exitcode # Strict verification: expects 0 to add, 0 to change, 0 to destroy
+
+## 核心架构示意
+
+```mermaid
+flowchart LR
+  Client["多端客户端"] --> Edge["边缘入口 / Gateway 转发"]
+  Edge --> Mesh["零信任覆盖网络（Overlay Mesh）"]
+  Control["自主可控控制面"] -. "身份与策略下发" .-> Edge
+  Control -. "拓扑与健康探测" .-> Mesh
+```

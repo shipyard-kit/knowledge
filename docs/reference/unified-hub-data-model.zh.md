@@ -1,18 +1,20 @@
 ---
 title: App Hub、Cloud Hub、FinOps 统一数据模型
 description: 以 GitOps 声明、Terraform state 与 Shared CMDB 为唯一事实来源，统一 App Hub、Cloud Hub、FinOps 三个多云中立视图的实体、标签、对账与分摊模型设计稿。
-slug: unified-hub-data-model
+entity: open-platform
+doc_type: reference
 lang: zh
-date: 2026-10-18
-version: "0.1"
+slug: unified-hub-data-model
 status: draft-pending-user-review
+date: 2026-10-18
 category: design
 tags:
-  - multi-cloud
-  - cmdb
-  - app-hub
-  - cloud-hub
-  - finops
+- multi-cloud
+- cmdb
+- app-hub
+- cloud-hub
+- finops
+version: '0.1'
 ---
 
 # App Hub、Cloud Hub、FinOps 统一数据模型

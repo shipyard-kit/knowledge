@@ -1,3 +1,13 @@
+---
+title: CPA 人工 OAuth TLDR：OpenAI / Anthropic / xAI / Google
+description: 核对日期：2026-10-01。以下参数已通过 Home-Lab /opt/ai-aggregator/cliproxyapi --help 实际核对；本文不执行登录或启用渠道
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+cover: /content/04-infra-platform/assets/cover-column.webp
+---
+
 # CPA 人工 OAuth TLDR：OpenAI / Anthropic / xAI / Google
 
 核对日期：2026-10-01。以下参数已通过 Home-Lab `/opt/ai-aggregator/cliproxyapi --help` 实际核对；本文不执行登录或启用渠道。
@@ -253,3 +263,12 @@ python3 /opt/ai-aggregator/bootstrap/activate-cpa.py cpa-codex-01 \
 完整验收路径为 `stage → 人工 OAuth → validate / smoke test → activate`。OAuth 登录使用 CPA，客户端随后使用 APISIX 网关凭据和约定的上游授权，不把 OAuth token 发给客户端。
 
 参考：[架构与选型](./ai-aggregator-gateway-architecture.zh.md)、[CPA 项目](https://github.com/ai-workspace-lab/CLIProxyAPI)。登录参数以已部署二进制为准。
+
+## 网关接入与路由链路
+
+```mermaid
+flowchart LR
+  Client["AI 客户端 / Agent"] --> GW["统一 AI 聚合网关（APISIX）"]
+  GW --> Auth["鉴权 / OAuth 与配额控制"]
+  Auth --> Upstream["多上游模型池与熔断回退"]
+```

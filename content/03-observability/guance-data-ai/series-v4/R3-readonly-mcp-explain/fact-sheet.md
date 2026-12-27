@@ -1,3 +1,12 @@
+---
+title: Fact sheet｜R3｜只给 AI 只读工具，它能解释异常吗？
+description: Fact sheet｜R3｜只给 AI 只读工具，它能解释异常吗？
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Fact sheet｜R3｜只给 AI 只读工具，它能解释异常吗？
 
 | 项 | 内容 |

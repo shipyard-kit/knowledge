@@ -1,3 +1,13 @@
+---
+title: Cloudflare + Cloud Run + Supabase 之后，我给个人 SaaS 补上了观测云免费专区
+description: 想薅北京免费专区的羊毛，先把账算清。个人 SaaS 跑在 Cloudflare Pages / Workers、Cloud Run 和 Supabase Free 上，基础指标由自建 Grafana / VictoriaMetrics（observability-k3s-v5.svc.plus）承担…
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+cover: /content/03-observability/assets/cover-column.webp
+---
+
 # Cloudflare + Cloud Run + Supabase 之后，我给个人 SaaS 补上了观测云免费专区
 
 ## 一、场景：栈很省，眼睛不够

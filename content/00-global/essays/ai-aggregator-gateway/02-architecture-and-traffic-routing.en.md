@@ -1,17 +1,21 @@
 ---
-title: "AI Aggregator Gateway (2/5) · Architecture & Dual-Layer Routing"
+title: AI Aggregator Gateway (2/5) · Architecture & Dual-Layer Routing
 description: A comprehensive architectural breakdown of the AI Aggregator Gateway. Covering dual-layer network topology, unified protocol path routing, single-token client decoupling, and OpenResty Real-IP zero-trust boundaries.
-slug: ai-aggregator-gateway-02-architecture
+entity: open-platform
+doc_type: blog
 lang: en
-date: 2026-10-01T00:00:00Z
+slug: ai-aggregator-gateway-02-architecture
+status: published
+date: 2026-10-01 00:00:00+00:00
 author: shenlan
-tags:
-  - ai-gateway
-  - caddy
-  - apisix
-  - architecture
-  - security
 category: essays
+tags:
+- ai-gateway
+- caddy
+- apisix
+- architecture
+- security
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # No More Multi-Account Switching: Building Your Personal All-in-One AI Aggregator Gateway (Part 2)

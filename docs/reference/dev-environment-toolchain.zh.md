@@ -1,3 +1,12 @@
+---
+title: 开发环境工具清单（macOS / Windows / Linux / Grok Bot 远程开发机）
+description: 更新日期：2026-10-26。macOS、Windows 列为常用安装方式，未核实具体版本；最后一列为 Grok Bot 远程开发机（Debian Linux）实测版本
+entity: open-platform
+doc_type: reference
+lang: zh
+status: published
+---
+
 # 开发环境工具清单（macOS / Windows / Linux / Grok Bot 远程开发机）
 
 > 更新日期：2026-10-26。macOS、Windows 列为常用安装方式，未核实具体版本；最后一列为 Grok Bot 远程开发机（Debian Linux）实测版本。

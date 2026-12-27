@@ -1,11 +1,14 @@
 ---
 title: 覆盖矩阵
 description: 双语规范文档覆盖矩阵的入口说明。
-slug: coverage-matrix
+entity: open-platform
+doc_type: reference
 lang: zh
+slug: coverage-matrix
+status: published
 tags:
-  - docs
-  - coverage
+- docs
+- coverage
 ---
 
 # 覆盖矩阵

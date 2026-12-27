@@ -1,3 +1,13 @@
+---
+title: Token花掉以后，怎样知道它有没有换来交付？
+description: 状态：大纲（证据未就绪，暂不成稿）｜模板：成本账本型
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+cover: /content/03-observability/assets/cover-column.webp
+---
+
 # Token花掉以后，怎样知道它有没有换来交付？
 
 > 状态：大纲（证据未就绪，暂不成稿）｜模板：成本账本型

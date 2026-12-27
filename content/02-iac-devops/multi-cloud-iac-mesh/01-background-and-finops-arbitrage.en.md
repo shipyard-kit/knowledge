@@ -1,20 +1,24 @@
 ---
-title: "Background and the FinOps Topology Arbitrage Model"
-description: "As the public cloud arms race enters maturity, engineering teams and solo builders often find themselves juggling fragmented resources and p…"
-slug: multi-cloud-iac-mesh-01-background-and-finops-arbitrage
+title: Background and the FinOps Topology Arbitrage Model
+description: As the public cloud arms race enters maturity, engineering teams and solo builders often find themselves juggling fragmented resources and p…
+entity: open-platform
+doc_type: blog
 lang: en
+slug: multi-cloud-iac-mesh-01-background-and-finops-arbitrage
+status: published
 date: 2026-10-06
 author: shenlan
 category: iac-devops
-series: multi-cloud-iac-mesh
-weight: 1
 tags:
-  - multi-cloud
-  - iac
-  - terraform
-  - vault
-  - finops
-  - global-mesh
+- multi-cloud
+- iac
+- terraform
+- vault
+- finops
+- global-mesh
+weight: 1
+series: multi-cloud-iac-mesh
+cover: /content/02-iac-devops/assets/cover-column.webp
 ---
 
 # Background and the FinOps Topology Arbitrage Model
@@ -70,3 +74,13 @@ FinOps is not about naive cost-cutting; it is about **decoupling compute, bandwi
 ---
 
 Next: [A Centralized IaC State Control Plane on AWS S3](02-unified-iac-state-on-s3.en.md) · [Back to series index](README.md)
+
+## Architecture Overview
+
+```mermaid
+flowchart LR
+  Client["Multi-Platform Clients"] --> Edge["Edge / Gateway Router"]
+  Edge --> Mesh["Zero-Trust Overlay Mesh"]
+  Control["Self-Hosted Control Plane"] -. "Policy & Identity" .-> Edge
+  Control -. "Topology Sync" .-> Mesh
+```

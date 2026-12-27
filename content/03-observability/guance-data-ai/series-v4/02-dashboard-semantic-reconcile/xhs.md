@@ -1,3 +1,12 @@
+---
+title: 面板搬家，最难的是查询口径对上🧐
+description: 沿用上一篇同一个观测云空间、同一条 IaC 流水线。Grafana 里的数据源是 VictoriaMetrics（PromQL）和 VictoriaLogs（LogsQL），首批只搬 3 个面板：资源健康、API 流量与错误、k6 压测延迟
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 面板搬家，最难的是查询口径对上🧐
 
 ![json-to-plan](diagrams/gif/json-to-plan-xhs.gif)

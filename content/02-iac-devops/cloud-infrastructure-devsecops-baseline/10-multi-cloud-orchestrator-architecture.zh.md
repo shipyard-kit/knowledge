@@ -1,3 +1,13 @@
+---
+title: 多云 Hybrid / Selfhost / Serverless 编排架构规划
+description: 状态：规划基线 身份和状态的操作契约：多云身份 Bootstrap 与状态契约。 适用环境：UAT；SIT、PROD 可复用同一架构，但必须使用各自的 Vault 路径、账号、状态前缀和发布策略。 关联仓库： platform-ops-toolkit、 gitops、 iacmodules
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+cover: /content/02-iac-devops/assets/cover-column.webp
+---
+
 # 多云 Hybrid / Selfhost / Serverless 编排架构规划
 
 > 状态：规划基线
@@ -7,7 +17,7 @@
 > 适用环境：UAT；SIT、PROD 可复用同一架构，但必须使用各自的 Vault 路径、账号、状态前缀和发布策略。
 >
 > 关联仓库：
-> [platform-ops-toolkit](https://github.com/ai-workspace-infra/platform-ops-toolkit)、
+> [Open Platform Ops Toolkit](https://github.com/ai-workspace-infra/platform-ops-toolkit)、
 > [gitops](https://github.com/ai-workspace-infra/gitops)、
 > [iac_modules](https://github.com/ai-workspace-infra/iac_modules)。
 
@@ -521,3 +531,13 @@ GitOps 声明
 ```
 
 最终必须同时满足：云服务商可替换、state 独立、existing 不被 Terraform 接管、AWS JP 有 bootstrap 前置、XConnect 在 IaC 就绪后建立、前端默认 selfhost-first，以及 `deploy` 永不隐式执行 `destroy`。
+
+## 声明式交付与验证闭环
+
+```mermaid
+flowchart LR
+  Git["Git 声明式真相源"] --> OIDC["OIDC 免密钥流水线"]
+  OIDC --> Infra["IaC / Ansible 基础设施编排"]
+  Infra --> Deploy["GitOps 灰度发布与健康门禁"]
+  Deploy --> Audit["快照留存与可验证回滚"]
+```

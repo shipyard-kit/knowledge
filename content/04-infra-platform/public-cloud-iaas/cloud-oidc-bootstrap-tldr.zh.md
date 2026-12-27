@@ -1,6 +1,16 @@
+---
+title: Cloud OIDC Bootstrap：操作 TLDR
+description: 身份和 state 的跨云契约见 多云身份 Bootstrap 与状态契约。以下命令在 platform-ops-toolkit 仓库根目录执行。不要把 Token、ADC 文件或 Vault Secret 写进 Git、Issue、日志或聊天
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+cover: /content/04-infra-platform/assets/cover-column.webp
+---
+
 # Cloud OIDC Bootstrap：操作 TLDR
 
-> 身份和 state 的跨云契约见 [多云身份 Bootstrap 与状态契约](../../02-iac-devops/cloud-infrastructure-devsecops-baseline/11-cloud-oidc-bootstrap-contract.zh.md)。以下命令在 `platform-ops-toolkit` 仓库根目录执行。不要把 Token、ADC 文件或 Vault Secret 写进 Git、Issue、日志或聊天。
+> 身份和 state 的跨云契约见 [多云身份 Bootstrap 与状态契约](../../02-iac-devops/cloud-infrastructure-devsecops-baseline/11-cloud-oidc-bootstrap-contract.zh.md)。以下命令在 `Open Platform Ops Toolkit` 仓库根目录执行。不要把 Token、ADC 文件或 Vault Secret 写进 Git、Issue、日志或聊天。
 
 ## 1. GCP shared 项目：本机 ADC → Vault → GitHub OIDC
 
@@ -73,3 +83,13 @@ gh workflow run daily-main-snapshot.yaml \
 所有 Terraform 云共用 `kv/data/CICD/<env>/iac_state` 的 `TF_STATE_*` 字段，以及 `terraform/<env>/<project>/<cloud>/<account>/<workspace>/terraform.tfstate` 的五级 key。账号填真实名称或 ID，不能用 `primary` 占位。
 
 参考：[Google 本机 ADC 设置](https://docs.cloud.google.com/docs/authentication/set-up-adc-local-dev-environment)、[Toolkit bootstrap 目录](https://github.com/ai-workspace-infra/platform-ops-toolkit/tree/main/scripts/cloud/bootstrap)。
+
+## 声明式交付与验证闭环
+
+```mermaid
+flowchart LR
+  Git["Git 声明式真相源"] --> OIDC["OIDC 免密钥流水线"]
+  OIDC --> Infra["IaC / Ansible 基础设施编排"]
+  Infra --> Deploy["GitOps 灰度发布与健康门禁"]
+  Deploy --> Audit["快照留存与可验证回滚"]
+```

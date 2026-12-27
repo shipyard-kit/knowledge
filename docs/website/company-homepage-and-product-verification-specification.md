@@ -1,12 +1,15 @@
 ---
 title: XWork Technologies LLC 公司主页、产品矩阵与合规审核规范
 description: 公司与合规：XWork Technologies LLC 公司主页、XWorkmate、XConnect、XConnect Zero 产品矩阵与第三方合规审核规范。
-slug: company-homepage-and-product-verification-specification
+entity: open-platform
+doc_type: reference
 lang: zh
+slug: company-homepage-and-product-verification-specification
+status: published
 tags:
-  - website
-  - branding
-  - compliance
+- website
+- branding
+- compliance
 ---
 
 # XWork Technologies LLC 公司主页、产品矩阵与合规审核规范

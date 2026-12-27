@@ -1,11 +1,14 @@
 ---
-title: 项目地图
+title: XWorkTech 文档项目地图：docs、blogs、ebooks 与 knowledge 内容源对应关系
 description: 说明本仓库里 docs.svc.plus、blogs.svc.plus 与源目录之间的边界。
-slug: project-map
+entity: open-platform
+doc_type: guide
 lang: zh
+slug: project-map
+status: published
 tags:
-  - docs
-  - map
+- docs
+- map
 ---
 
 # 项目地图

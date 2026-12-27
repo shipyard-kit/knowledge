@@ -1,11 +1,14 @@
 ---
 title: Content schema
 description: Summary of the frontmatter and navigation contract expected by docs.svc.plus.
-slug: content-schema
+entity: open-platform
+doc_type: reference
 lang: en
+slug: content-schema
+status: published
 tags:
-  - docs
-  - schema
+- docs
+- schema
 ---
 
 # Content schema

@@ -1,3 +1,13 @@
+---
+title: AI Gateway 统一入口：设计、Home-Lab 状态与实施任务
+description: 更新日期：2026-10-04（Asia/Shanghai）。本次通过 SSH 核实 Home-Lab 生效配置与 systemd 状态；未执行网关切换或真实模型推理
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+cover: /content/04-infra-platform/assets/cover-column.webp
+---
+
 # AI Gateway 统一入口：设计、Home-Lab 状态与实施任务
 
 更新日期：2026-10-04（Asia/Shanghai）。本次通过 SSH 核实 Home-Lab 生效配置与 systemd 状态；未执行网关切换或真实模型推理。
@@ -205,7 +215,7 @@ opencode run --model ai-internal/gpt-5.6-luna 'Reply exactly: hello'
 | O1 | 审计与性能验证 | 无凭据日志泄漏、SSE 正常、可比较的延迟数据 | 待执行 |
 | R1 | 发布与回滚 | PR → main → 固定版本 → 部署 → 运行验收 | 本文仅更新文档 |
 
-仓库边界：公共 gateway 组件定义契约与适配器；gitops 选择环境与 mode；playbooks 安装服务及渲染配置；platform-ops-toolkit 执行校验/部署；knowledge 保存设计与验收记录。
+仓库边界：公共 gateway 组件定义契约与适配器；gitops 选择环境与 mode；playbooks 安装服务及渲染配置；Open Platform Ops Toolkit 执行校验/部署；knowledge 保存设计与验收记录。
 
 切换流程：准备候选网关并检查 loopback 健康 → 校验候选配置 → 校验 Caddy → reload → 目录与最小推理 → 协议验收。失败时恢复已验证的 direct 片段，校验并 reload；停止候选网关。Kong 数据库 migration 和版本回滚单独评估，不把 Caddy 回滚等同于数据库回滚。
 

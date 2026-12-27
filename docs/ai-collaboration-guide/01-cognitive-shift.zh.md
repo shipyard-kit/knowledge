@@ -1,16 +1,19 @@
 ---
 title: 第 1 篇：认知重构篇 —— 告别“模型跑分”，重构你的商业与开源混合 AI 战队
 description: 为什么死磕 Prompt 技巧已经过时？从单点人机问答转向团队化角色建制，2026 四大商业巨头与九大开放模型格局深度剖析。
-slug: 01-cognitive-shift
+entity: open-platform
+doc_type: guide
 lang: zh
-date: 2026-10-07T14:00:00Z
+slug: 01-cognitive-shift
+status: published
+date: 2026-10-07 14:00:00+00:00
 author: shenlan
-tags:
-  - ai-collaboration
-  - cognitive-shift
-  - model-routing
-  - hybrid-ai
 category: ai-architecture
+tags:
+- ai-collaboration
+- cognitive-shift
+- model-routing
+- hybrid-ai
 ---
 
 # 第 1 篇：认知重构篇

@@ -1,19 +1,23 @@
 ---
-title: "Why Off-the-Shelf Mesh Networks Fall Short"
-description: "In an era where AI-assisted coding dramatically reduces the friction of writing cross-platform software, an independent developer or small a…"
-slug: xconnect-zero-trust-network-01-why-mature-mesh-falls-short
+title: Why Off-the-Shelf Mesh Networks Fall Short
+description: In an era where AI-assisted coding dramatically reduces the friction of writing cross-platform software, an independent developer or small a…
+entity: xconnect-zero
+doc_type: blog
 lang: en
+slug: xconnect-zero-trust-network-01-why-mature-mesh-falls-short
+status: published
 date: 2026-10-06
 author: shenlan
 category: infra-cloud
-series: xconnect-zero-trust-network
-weight: 1
 tags:
-  - xconnect
-  - zero-trust
-  - wireguard
-  - networking
-  - indie-dev
+- xconnect
+- zero-trust
+- wireguard
+- networking
+- indie-dev
+weight: 1
+series: xconnect-zero-trust-network
+cover: /content/04-infra-platform/assets/cover-column.webp
 ---
 
 # Why Off-the-Shelf Mesh Networks Fall Short
@@ -111,3 +115,13 @@ True Zero Trust begins with **sovereign control over the control plane**.
 ---
 
 Next: [XConnect Zero: Layered Design and Topology Evolution](02-architecture-and-topology.en.md) · [Back to series index](README.md)
+
+## Architecture Overview
+
+```mermaid
+flowchart LR
+  Client["Multi-Platform Clients"] --> Edge["Edge / Gateway Router"]
+  Edge --> Mesh["Zero-Trust Overlay Mesh"]
+  Control["Self-Hosted Control Plane"] -. "Policy & Identity" .-> Edge
+  Control -. "Topology Sync" .-> Mesh
+```

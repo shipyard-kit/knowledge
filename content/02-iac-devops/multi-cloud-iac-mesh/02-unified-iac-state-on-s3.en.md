@@ -1,20 +1,24 @@
 ---
-title: "A Centralized IaC State Control Plane on AWS S3"
-description: "Maintaining independent Terraform backends per cloud creates operational silos and prevents cross-cloud dependency orchestration. Our archit…"
-slug: multi-cloud-iac-mesh-02-unified-iac-state-on-s3
+title: A Centralized IaC State Control Plane on AWS S3
+description: Maintaining independent Terraform backends per cloud creates operational silos and prevents cross-cloud dependency orchestration. Our archit…
+entity: open-platform
+doc_type: blog
 lang: en
+slug: multi-cloud-iac-mesh-02-unified-iac-state-on-s3
+status: published
 date: 2026-10-06
 author: shenlan
 category: iac-devops
-series: multi-cloud-iac-mesh
-weight: 2
 tags:
-  - multi-cloud
-  - iac
-  - terraform
-  - vault
-  - finops
-  - global-mesh
+- multi-cloud
+- iac
+- terraform
+- vault
+- finops
+- global-mesh
+weight: 2
+series: multi-cloud-iac-mesh
+cover: /content/02-iac-devops/assets/cover-column.webp
 ---
 
 # A Centralized IaC State Control Plane on AWS S3
@@ -73,3 +77,13 @@ The CI/CD engine is strictly forbidden from executing `terraform apply` or `terr
 ---
 
 Previous: [Background and the FinOps Topology Arbitrage Model](01-background-and-finops-arbitrage.en.md) · Next: [The Zero-Secret Credential Brokerage Mesh](03-zero-secret-credential-mesh.en.md) · [Back to series index](README.md)
+
+## Architecture Overview
+
+```mermaid
+flowchart LR
+  Client["Multi-Platform Clients"] --> Edge["Edge / Gateway Router"]
+  Edge --> Mesh["Zero-Trust Overlay Mesh"]
+  Control["Self-Hosted Control Plane"] -. "Policy & Identity" .-> Edge
+  Control -. "Topology Sync" .-> Mesh
+```

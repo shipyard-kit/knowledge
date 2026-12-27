@@ -1,3 +1,13 @@
+---
+title: 十一 AI 七日乐：7 篇 AI Native 图文选题与关键词（含 XConnect 加速全景融合）
+description: 2026 年 9 月 30 日 · @Haitao Pan
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+cover: /content/00-global/assets/cover-column.webp
+---
+
 # 十一 AI 七日乐：7 篇 AI Native 图文选题与关键词（含 XConnect 加速全景融合）
 
 **2026 年 9 月 30 日 · @Haitao Pan**
@@ -22,7 +32,7 @@
 
 ---
 
-# 10.1 百模争鸣：一个月，四家换底座
+## 10.1 百模争鸣：一个月，四家换底座
 
 ### 📌 标题与导语
 * **推荐标题**：国庆第一天，先看清这张“模型排行榜”
@@ -71,7 +81,7 @@
 
 ---
 
-# 10.2 Grok Bot：给 AI 一台不关机的电脑
+## 10.2 Grok Bot：给 AI 一台不关机的电脑
 
 ### 📌 标题与导语
 * **推荐标题**：你放假，它加班——Grok Bot 是怎样的“数字员工”
@@ -112,7 +122,7 @@
 
 ---
 
-# 10.3 ChatGPT dots：每个人的“小圆点”同事
+## 10.3 ChatGPT dots：每个人的“小圆点”同事
 
 ### 📌 标题与导语
 * **推荐标题**：ChatGPT 长出了“小圆点”：它不再等你提问
@@ -155,7 +165,7 @@
 
 ---
 
-# 10.4 Manus Cue：Agent 有了邮箱、电话和钱包
+## 10.4 Manus Cue：Agent 有了邮箱、电话和钱包
 
 ### 📌 标题与导语
 * **推荐标题**：给 AI 发一张“身份证”：Manus Cue 让 Agent 自己打电话、自己付钱
@@ -196,7 +206,7 @@
 
 ---
 
-# 10.5 Meta Muse：把 AI 挂在钥匙扣上
+## 10.5 Meta Muse：把 AI 挂在钥匙扣上
 
 ### 📌 标题与导语
 * **推荐标题**：比手机更近的 AI：Meta 把 Muse 做成了一个钥匙扣
@@ -237,7 +247,7 @@
 
 ---
 
-# 10.6 热点合集：模型之外的 9 月
+## 10.6 热点合集：模型之外的 9 月
 
 ### 📌 标题与导语
 * **推荐标题**：除了模型和 Agent，9 月 AI 圈还发生了这些大事
@@ -285,7 +295,7 @@
 
 ---
 
-# 10.7 收官：Agent 元年的 10 个关键词
+## 10.7 收官：Agent 元年的 10 个关键词
 
 ### 📌 标题与导语
 * **推荐标题**：假期最后一天，用 10 个词读懂 AI 的下一站
@@ -341,7 +351,7 @@
 
 ---
 
-# 🎁 全局福利转化卡片（可直接附于每篇文末/评论区）
+## 🎁 全局福利转化卡片（可直接附于每篇文末/评论区）
 
 ```markdown
 ┌─────────────────────────────────────────────────────────────┐
@@ -409,3 +419,13 @@
   - [NBC News：特朗普与近 20 位顶尖科技掌门人闭门会谈](https://www.nbcnews.com/politics/donald-trump/trump-host-summit-top-ai-leaders-washington-rcna599853)
 * **DeepSeek V4.1 Flash**:
   - [LLM Gateway：9 月全球 25 款主力模型发布时间线全景一览](https://llmgateway.io/timeline)
+
+## 核心架构示意
+
+```mermaid
+flowchart LR
+  Client["多端客户端"] --> Edge["边缘入口 / Gateway 转发"]
+  Edge --> Mesh["零信任覆盖网络（Overlay Mesh）"]
+  Control["自主可控控制面"] -. "身份与策略下发" .-> Edge
+  Control -. "拓扑与健康探测" .-> Mesh
+```

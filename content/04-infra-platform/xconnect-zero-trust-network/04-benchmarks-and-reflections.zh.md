@@ -1,19 +1,23 @@
 ---
-title: "工程对比、指标压测与写在最后"
-description: "在相同的网络测试环境（恶劣租房宽带 + 移动 5G 热点限制，对端为普通轻量公网云节点）下，我们将 纯 WireGuard、Tailscale（官方中继模式） 与 自建 XConnect Zero 体系 进行了基准压测对比："
-slug: xconnect-zero-trust-network-04-benchmarks-and-reflections
+title: 工程对比、指标压测与写在最后
+description: 在相同的网络测试环境（恶劣租房宽带 + 移动 5G 热点限制，对端为普通轻量公网云节点）下，我们将 纯 WireGuard、Tailscale（官方中继模式） 与 自建 XConnect Zero 体系 进行了基准压测对比：
+entity: xconnect-zero
+doc_type: blog
 lang: zh
+slug: xconnect-zero-trust-network-04-benchmarks-and-reflections
+status: published
 date: 2026-10-06
 author: shenlan
 category: infra-cloud
-series: xconnect-zero-trust-network
-weight: 4
 tags:
-  - xconnect
-  - zero-trust
-  - wireguard
-  - networking
-  - indie-dev
+- xconnect
+- zero-trust
+- wireguard
+- networking
+- indie-dev
+weight: 4
+series: xconnect-zero-trust-network
+cover: /content/04-infra-platform/assets/cover-column.webp
 ---
 
 # 工程对比、指标压测与写在最后
@@ -52,3 +56,13 @@ tags:
 ---
 
 上一篇：[三大典型场景落地实战](03-field-scenarios.zh.md) · 下一篇：[XConnect 控制面上线与抗干扰落地](05-control-plane-launch.zh.md) · [返回系列目录](README.md)
+
+## 核心架构示意
+
+```mermaid
+flowchart LR
+  Client["多端客户端"] --> Edge["边缘入口 / Gateway 转发"]
+  Edge --> Mesh["零信任覆盖网络（Overlay Mesh）"]
+  Control["自主可控控制面"] -. "身份与策略下发" .-> Edge
+  Control -. "拓扑与健康探测" .-> Mesh
+```

@@ -1,3 +1,12 @@
+---
+title: Fact sheet｜AI 辅助 Grafana 面板搬家：从 JSON 到观测云配置，保留回退
+description: Fact sheet｜AI 辅助 Grafana 面板搬家：从 JSON 到观测云配置，保留回退
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Fact sheet｜AI 辅助 Grafana 面板搬家：从 JSON 到观测云配置，保留回退
 
 | 项 | 内容 |

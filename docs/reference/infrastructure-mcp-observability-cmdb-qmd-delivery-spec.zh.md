@@ -1,20 +1,22 @@
 ---
 title: Infrastructure-MCP-Server 部署、集中式可观测性、CMDB 与 QMD 记忆系统交付全景技术规范
 description: 面向 macOS/本地基座部署的 Infrastructure-MCP-Server、集中式可观测性 4-MCP、多云 CMDB 动态对账、Environment Graph 15 依赖边拓扑与 QMD 知识向量化同步的全景交付技术规范。
-slug: infrastructure-mcp-observability-cmdb-qmd-delivery-spec
+entity: open-platform
+doc_type: reference
 lang: zh
-date: 2026-10-28
-version: "1.0"
+slug: infrastructure-mcp-observability-cmdb-qmd-delivery-spec
 status: release
+date: 2026-10-28
 category: reference
 tags:
-  - infrastructure-mcp-server
-  - observability
-  - cmdb
-  - qmd
-  - graph-database
-  - multi-cloud
-  - safe-cli
+- infrastructure-mcp-server
+- observability
+- cmdb
+- qmd
+- graph-database
+- multi-cloud
+- safe-cli
+version: '1.0'
 ---
 
 # Infrastructure-MCP-Server 部署、集中式可观测性、CMDB 与 QMD 记忆系统交付全景技术规范

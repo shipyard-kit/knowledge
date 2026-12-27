@@ -1,3 +1,12 @@
+---
+title: Fact sheet｜AI生成的页面上线后变卡，我先看用户体验而不是CPU
+description: Fact sheet｜AI生成的页面上线后变卡，我先看用户体验而不是CPU
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # Fact sheet｜AI生成的页面上线后变卡，我先看用户体验而不是CPU
 
 | 项 | 内容 |

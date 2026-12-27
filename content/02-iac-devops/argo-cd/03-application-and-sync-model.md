@@ -1,3 +1,14 @@
+---
+title: Argo CD Application 与同步模型：声明式状态、比较与收敛
+description: Argo CD 是如何“接管交付控制权”的？
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+cover: /content/02-iac-devops/assets/cover-column.webp
+---
+
+# Argo CD Application 与同步模型：声明式状态、比较与收敛
 
 这一篇解决的核心问题
 
@@ -66,3 +77,13 @@ prune = 声明以外的资源视为异常
 
 Argo CD 的核心不是“部署”，
 而是持续判断：现实是否等于声明
+
+## 声明式交付与验证闭环
+
+```mermaid
+flowchart LR
+  Git["Git 声明式真相源"] --> OIDC["OIDC 免密钥流水线"]
+  OIDC --> Infra["IaC / Ansible 基础设施编排"]
+  Infra --> Deploy["GitOps 灰度发布与健康门禁"]
+  Deploy --> Audit["快照留存与可验证回滚"]
+```

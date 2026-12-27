@@ -1,11 +1,14 @@
 ---
 title: Sync pipeline
 description: How legacy service docs remain addressable inside the new docs outline.
-slug: sync-pipeline
+entity: open-platform
+doc_type: reference
 lang: en
+slug: sync-pipeline
+status: published
 tags:
-  - docs
-  - sync
+- docs
+- sync
 ---
 
 # Sync pipeline

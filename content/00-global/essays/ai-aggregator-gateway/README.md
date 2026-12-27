@@ -1,5 +1,15 @@
+---
+title: 全能 AI 聚合网关实战系列（中英双语 · 多平台兼容版）
+description: 系列主旨：面向个人与小团队，手把手教你搭建高可用、双层安全防线、多账号隔离的私有 AI 聚合网关，告别碎片化 Token 与多账号频繁切换的困扰。 本系列所有文章均已完成 首页配图 与 微信公众号、小红书、X (Twitter)、LinkedIn 等社交媒体发布矩阵的多渠道分发适配
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+cover: /content/00-global/assets/cover-column.webp
+---
+
 # 全能 AI 聚合网关实战系列（中英双语 · 多平台兼容版）
-# All-in-One AI Aggregator Gateway Series (Bilingual & Multi-Platform Ready)
+## All-in-One AI Aggregator Gateway Series (Bilingual & Multi-Platform Ready)
 
 > **系列主旨**：面向个人与小团队，手把手教你搭建高可用、双层安全防线、多账号隔离的私有 AI 聚合网关，告别碎片化 Token 与多账号频繁切换的困扰。
 > 

@@ -1,3 +1,13 @@
+---
+title: AI改完代码就发布？我用观测数据检查这一版
+description: 状态：大纲（证据未就绪，暂不成稿）｜模板：对比选型型
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+cover: /content/03-observability/assets/cover-column.webp
+---
+
 # AI改完代码就发布？我用观测数据检查这一版
 
 > 状态：大纲（证据未就绪，暂不成稿）｜模板：对比选型型

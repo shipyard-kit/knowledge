@@ -1,11 +1,14 @@
 ---
 title: Publishing workflow
 description: Minimal workflow for changing public docs without breaking the source boundaries.
-slug: publishing-workflow
+entity: open-platform
+doc_type: reference
 lang: en
+slug: publishing-workflow
+status: published
 tags:
-  - docs
-  - workflow
+- docs
+- workflow
 ---
 
 # Publishing workflow

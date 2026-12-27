@@ -1,11 +1,14 @@
 ---
 title: 发布流程
 description: 在不破坏源目录边界的前提下调整公开文档结构的最小流程。
-slug: publishing-workflow
+entity: open-platform
+doc_type: reference
 lang: zh
+slug: publishing-workflow
+status: published
 tags:
-  - docs
-  - workflow
+- docs
+- workflow
 ---
 
 # 发布流程

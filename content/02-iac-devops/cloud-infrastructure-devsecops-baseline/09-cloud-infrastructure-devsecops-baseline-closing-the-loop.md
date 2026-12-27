@@ -1,3 +1,13 @@
+---
+title: 云基础设施 DevSecOps 基线方法论
+description: 现代云系统的规模与复杂性已经远超任何单一安全工具的能力边界。真正的安全从来不是“加几条扫描规则”“多装一个防火墙”这种被动补丁，而是一条贯穿整个基础设施生命周期的隐形长线：从 IaC 被写下的那一刻，到凭证被动态颁发、到运维访问被代理、到所有日志被自动采集……
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+cover: /content/02-iac-devops/assets/cover-column.webp
+---
+
 # 云基础设施 DevSecOps 基线方法论
 
 现代云系统的规模与复杂性已经远超任何单一安全工具的能力边界。真正的安全从来不是“加几条扫描规则”“多装一个防火墙”这种被动补丁，而是一条**贯穿整个基础设施生命周期的隐形长线**：从 IaC 被写下的那一刻，到凭证被动态颁发、到运维访问被代理、到所有日志被自动采集……
@@ -230,3 +240,13 @@ IaC → 身份 → 凭证 → 运维入口 → 审计 → 持续验证
 ## 代际升级证据导航
 
 本文继续作为 DevSecOps 方法论；具体部署/迁移阶段以组织级[Selfhost 控制面部署与核心数据迁移白皮书](https://github.com/ai-workspace-services/.github/blob/main/docs/control-plane-deployment-and-migration.zh.md)为唯一流程入口。V2→V3、V3→V4、V4→V5 的运行基线、部署回执、历史故障、恢复演练和真实回归 case 汇总见 [V4→V5 基线与升级复盘](17-prod-v4-v5-baseline-and-upgrade-retrospective.zh.md)；该索引链接至逐轮事实，不复制流程或充当配置源。
+
+## 声明式交付与验证闭环
+
+```mermaid
+flowchart LR
+  Git["Git 声明式真相源"] --> OIDC["OIDC 免密钥流水线"]
+  OIDC --> Infra["IaC / Ansible 基础设施编排"]
+  Infra --> Deploy["GitOps 灰度发布与健康门禁"]
+  Deploy --> Audit["快照留存与可验证回滚"]
+```

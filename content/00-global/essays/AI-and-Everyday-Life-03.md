@@ -1,3 +1,13 @@
+---
+title: AI 与生活：一切从人类生活中来，又回到生活中去
+description: 随着这几年无处不在的大模型谈论，随着日常使用，现在的我对AI得认知不是再机房，也不是算法，而是生活本身。我们人类写过的文字、拍过的照片、走过的路线、做过的选择，早已被记录下来，变成书籍、论文、代码、影像、地图轨迹的形式，甚至是每一次无意识的点击和停留，都在被可能被大数据采集作为原始数据，然后，被清洗…
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+cover: /content/00-global/assets/cover-column.webp
+---
+
 # AI 与生活：一切从人类生活中来，又回到生活中去
 
 ## AI从哪里来
@@ -31,3 +41,12 @@
 - https://www.haha.ai/xiaohongshu-mcp
 
 **愿意动手的，可以尝试下，关于以上这些工具的真实效果，后续系列继续分享**
+
+## AI 原生工程闭环
+
+```mermaid
+flowchart LR
+  Goal["目标设定与架构边界"] --> Agents["多 AI Agent 协同执行"]
+  Agents --> Repo["Git 真相源与持久知识沉淀"]
+  Repo --> Gate["自动化构建与验收门禁"]
+```

@@ -1,3 +1,12 @@
+---
+title: 告警太多，AI能帮我筛吗？🔔
+description: 让 AI 按指标草拟告警：CPU、内存、磁盘、错误率、延迟、证书、失联……每条都合理，加起来能把一个人的夜晚切碎
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 告警太多，AI能帮我筛吗？🔔
 
 ![alert-as-code](diagrams/gif/alert-as-code-xhs.gif)

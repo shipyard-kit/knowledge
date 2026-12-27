@@ -1,3 +1,12 @@
+---
+title: 一个登录请求到底去了哪里？🧭
+description: 一次 UAT 登录失败：先翻 Workers 日志，再看 Cloud Run，最后查 Supabase。三处没有共同请求 ID，只能对时间戳。Supabase Free 没有 Log Drain，日志只留 1 天，第二天证据就不全了
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+---
+
 # 一个登录请求到底去了哪里？🧭
 
 ![evidence-chain](diagrams/gif/evidence-chain-xhs.gif)

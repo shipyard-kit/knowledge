@@ -1,4 +1,14 @@
-# 🚀 AI App 都卷成这样了，我为什么还要在 GAP 期继续做 Xworkmate？
+---
+title: AI App 都卷成这样了，我为什么还要在 GAP 期继续做 XWorkmate？
+description: 读完那份流传出来的梁文锋交流文字稿，我反而更坚定了一件事：AI 这条路，不能只用“现在赚不赚钱”来判断
+entity: xworkmate
+doc_type: blog
+lang: zh
+status: published
+cover: /content/00-global/assets/cover-column.webp
+---
+
+# 🚀 AI App 都卷成这样了，我为什么还要在 GAP 期继续做 XWorkmate？
 
 ![Cartoon IT Guy Coding with AI in Cafe](/assets/images/cartoon_it_coffee.jpg)
 
@@ -10,7 +20,7 @@
 
 聊天、写作、搜索、效率工具、Agent，满地都是产品、融资故事和同质化。更现实的是，绝大多数 AI App 现在并不赚钱，今天刚做出来，明天就可能被大模型厂商的新功能“一锅端”。
 
-但我还是想继续做。不是因为我觉得手头这款名为 **[Xworkmate](https://console.svc.plus/products/xworkmate)** 的工具一定会爆火，而是我知道，这是在训练自己进入下一代生产方式。
+但我还是想继续做。不是因为我觉得手头这款名为 **[XWorkmate](https://console.svc.plus/products/xworkmate)** 的工具一定会爆火，而是我知道，这是在训练自己进入下一代生产方式。
 
 ## 一个关键判断：AI 竞争正在变成生态之争
 

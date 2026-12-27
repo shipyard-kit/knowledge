@@ -1,3 +1,13 @@
+---
+title: 02 / 10｜JavaScript 到底运行在哪里？
+description: 很多初学 Web 的人会产生一个错觉
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+cover: /content/00-global/assets/cover-column.webp
+---
+
 # 02 / 10｜JavaScript 到底运行在哪里？
 
 ## 微信 / 朋友圈
@@ -109,3 +119,11 @@ Before debugging the syntax, ask:
 
 **Where is the code executing?**
 
+## AI 原生工程闭环
+
+```mermaid
+flowchart LR
+  Goal["目标设定与架构边界"] --> Agents["多 AI Agent 协同执行"]
+  Agents --> Repo["Git 真相源与持久知识沉淀"]
+  Repo --> Gate["自动化构建与验收门禁"]
+```

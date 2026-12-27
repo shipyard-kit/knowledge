@@ -1,11 +1,14 @@
 ---
 title: 双语支持
 description: 定义英文与中文页面、导航标签如何成对组织。
-slug: bilingual-support
+entity: open-platform
+doc_type: reference
 lang: zh
+slug: bilingual-support
+status: published
 tags:
-  - docs
-  - i18n
+- docs
+- i18n
 ---
 
 # 双语支持

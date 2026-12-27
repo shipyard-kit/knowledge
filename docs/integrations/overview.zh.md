@@ -1,11 +1,14 @@
 ---
 title: 集成总览
 description: XWorkmate、XConnect、XConnect Zero 与 Open Platform 相关服务的集成总览、服务文档接入与同步链路说明。
-slug: overview
+entity: open-platform
+doc_type: reference
 lang: zh
+slug: overview
+status: published
 tags:
-  - docs
-  - integrations
+- docs
+- integrations
 ---
 
 # 集成总览

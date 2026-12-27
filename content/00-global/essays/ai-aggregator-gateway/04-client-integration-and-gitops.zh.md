@@ -1,17 +1,21 @@
 ---
 title: 再也不用多账号切换了：手把手教你搭建个人专属全能 AI 聚合网关（四）—— 实战篇：统一客户端零心智接入与 GitOps 自动化编排交付
 description: 像 Quick Start 一样，在任意 VPS 或云主机上完成 AI 聚合网关的准备、安装、验证和回滚，并以 Home-Lab 作为实际示例。
-slug: ai-aggregator-gateway-04-integration
+entity: open-platform
+doc_type: blog
 lang: zh
-date: 2026-10-05T00:00:00Z
+slug: ai-aggregator-gateway-04-integration
+status: published
+date: 2026-10-05 00:00:00+00:00
 author: shenlan
-tags:
-  - ai-gateway
-  - gitops
-  - ansible
-  - sdk
-  - claude-code
 category: essays
+tags:
+- ai-gateway
+- gitops
+- ansible
+- sdk
+- claude-code
+cover: /content/00-global/assets/cover-column.webp
 ---
 
 # 再也不用多账号切换了：手把手教你搭建个人专属全能 AI 聚合网关（四）
@@ -264,7 +268,7 @@ curl -fsSL \
         → 额度与回滚验证 → activate
 ```
 
-GitOps 只保存域名、节点、模型和生命周期；`playbooks` 负责 systemd、Caddy、New API、LiteLLM 和 CPA；`platform-ops-toolkit` 负责 schema、secret scan、Ansible 和 UAT；Vault 保存运行时秘密。提交、合并或页面可访问都不等于真实验收，必须保留模型请求和回滚证据。
+GitOps 只保存域名、节点、模型和生命周期；`playbooks` 负责 systemd、Caddy、New API、LiteLLM 和 CPA；`Open Platform Ops Toolkit` 负责 schema、secret scan、Ansible 和 UAT；Vault 保存运行时秘密。提交、合并或页面可访问都不等于真实验收，必须保留模型请求和回滚证据。
 
 变更失败时先停止流量切换，保留当前 Caddy 配置和服务状态，恢复上一版固定 REF，再验证 `/v1/models`、Chat 和 Messages。不要手工复制 OAuth 文件或在日志中打印凭据。
 
@@ -275,3 +279,13 @@ GitOps 只保存域名、节点、模型和生命周期；`playbooks` 负责 sys
 完整的 CPA OAuth 操作可阅读：[AI Aggregator Gateway：CPA OAuth 登录与凭据隔离 TLDR](https://github.com/ai-workspace-services/knowledge/blob/main/content/04-infra-platform/apisix/ai-aggregator-cpa-oauth-tldr.zh.md)。
 
 本文的快速开始结构参考 [K3s 中文快速入门指南](https://docs.k3s.io/zh/quick-start)：先决条件、默认安装、验证结果和高级选项分开说明。
+
+## 核心架构示意
+
+```mermaid
+flowchart LR
+  Client["多端客户端"] --> Edge["边缘入口 / Gateway 转发"]
+  Edge --> Mesh["零信任覆盖网络（Overlay Mesh）"]
+  Control["自主可控控制面"] -. "身份与策略下发" .-> Edge
+  Control -. "拓扑与健康探测" .-> Mesh
+```

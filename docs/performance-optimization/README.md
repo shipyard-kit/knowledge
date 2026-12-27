@@ -1,13 +1,16 @@
 ---
 title: 性能优化归档
 description: 主机、服务与观测链路的性能优化分析、实测结果和后续验收记录。
-slug: performance-optimization
+entity: open-platform
+doc_type: reference
 lang: zh
+slug: performance-optimization
+status: published
 category: performance-optimization
 tags:
-  - performance
-  - optimization
-  - operations
+- performance
+- optimization
+- operations
 ---
 
 # 性能优化归档

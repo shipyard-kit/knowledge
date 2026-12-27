@@ -1,3 +1,13 @@
+---
+title: AI Aggregator：GitOps 声明路径与 Vault 凭据全景规格说明书
+description: 状态：正式规划规范基线 (Normative Baseline) 适用环境：uat, prod 统一入口域名：ai.onwalk.net (UAT) / ai.svc.plus (PROD)
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+cover: /content/02-iac-devops/assets/cover-column.webp
+---
+
 # AI Aggregator：GitOps 声明路径与 Vault 凭据全景规格说明书
 
 状态：正式规划规范基线 (Normative Baseline)  
@@ -374,3 +384,13 @@ path "kv/data/{{identity.entity.metadata.env}}/ai-aggregator/instances/*" {
    - 前端仅持有只读权限的 `supabase_anon_key`。
    - 在 Supabase PostgreSQL 中配置 Row Level Security (RLS) 策略，仅允许匿名客户端通过关联 Key 查询只读用量时序表（`token_usage_daily`、`model_distribution`、`cache_metrics`）。
 3. **优势**：看板查询流量完全不穿透至后端 New API 或 CPA 节点，彻底保障核心执行层的算力纯净与安全。
+
+## 声明式交付与验证闭环
+
+```mermaid
+flowchart LR
+  Git["Git 声明式真相源"] --> OIDC["OIDC 免密钥流水线"]
+  OIDC --> Infra["IaC / Ansible 基础设施编排"]
+  Infra --> Deploy["GitOps 灰度发布与健康门禁"]
+  Deploy --> Audit["快照留存与可验证回滚"]
+```

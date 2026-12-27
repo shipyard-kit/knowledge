@@ -1,17 +1,19 @@
 ---
 title: 'Supabase Operations Reference: Dedicated Read-only Role, RLS, and Controlled Connections'
 description: A credential-free procedure for preparing a dedicated Supabase PostgreSQL read-only role for audit, reporting, and controlled data operations.
-slug: supabase-operations
+entity: open-platform
+doc_type: reference
 lang: en
-date: 2026-10-07
+slug: supabase-operations
 status: review-draft
-tags:
-  - supabase
-  - postgresql
-  - rls
-  - least-privilege
-  - data-migration
+date: 2026-10-07
 category: reference
+tags:
+- supabase
+- postgresql
+- rls
+- least-privilege
+- data-migration
 ---
 
 # Supabase Operations Reference: Dedicated Read-only Role, RLS, and Controlled Connections

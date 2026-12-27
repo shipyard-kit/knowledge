@@ -1,16 +1,21 @@
 ---
-title: "XWorkmate / AI-Workspace 使用案例-06：把零碎进展，沉淀为清晰工作"
-description: "纵览全局 · 进度可视 · 智能跟进 · 告别日报周报"
-date: 2026-08-12T00:00:00Z
-author: shenlan
+title: XWorkmate / AI-Workspace 使用案例-06：把零碎进展，沉淀为清晰工作
+description: 纵览全局 · 进度可视 · 智能跟进 · 告别日报周报
+entity: xworkmate
+doc_type: blog
 lang: zh
+status: published
+date: 2026-08-12 00:00:00+00:00
+author: shenlan
 category: essays
 tags:
-  - xworkmate
-  - ai-workspace
-  - workbench
+- xworkmate
+- ai-workspace
+- workbench
+cover: /content/00-global/assets/cover-column.webp
 ---
 
+# XWorkmate / AI-Workspace 使用案例-06：把零碎进展，沉淀为清晰工作
 
 > **纵览全局 · 进度可视 · 智能跟进 · 告别日报周报**
 

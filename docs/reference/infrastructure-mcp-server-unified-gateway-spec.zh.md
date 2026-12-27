@@ -1,22 +1,24 @@
 ---
 title: Infrastructure-MCP-Server (mcp.svc.plus) 统一入口与多模态智能体接入实施方案
 description: 记录基础设施模型上下文协议聚合服务 Infrastructure-MCP-Server、mcp.svc.plus 统一入口、四种多模态智能体接入模式及下联可观测性 4-MCP 的完整落地与交付规范。
-slug: infrastructure-mcp-server-unified-gateway-spec
+entity: open-platform
+doc_type: reference
 lang: zh
-date: 2026-11-10
-version: "1.0"
+slug: infrastructure-mcp-server-unified-gateway-spec
 status: release
+date: 2026-11-10
 category: reference
 tags:
-  - infrastructure-mcp-server
-  - mcp-gateway
-  - observability
-  - ssh-mcp-server
-  - victoriametrics
-  - victorialogs
-  - victoriatraces
-  - grafana
-  - ai-agents
+- infrastructure-mcp-server
+- mcp-gateway
+- observability
+- ssh-mcp-server
+- victoriametrics
+- victorialogs
+- victoriatraces
+- grafana
+- ai-agents
+version: '1.0'
 ---
 
 # Infrastructure-MCP-Server (mcp.svc.plus) 统一入口与多模态智能体接入实施方案

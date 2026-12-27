@@ -1,10 +1,20 @@
+---
+title: 十一 AI 七日乐：7 篇独立图文专栏（每篇 1000 字内 · 配图完备版）
+description: 2026 年 9 月 30 日 · @Haitao Pan
+entity: open-platform
+doc_type: blog
+lang: zh
+status: published
+cover: /content/00-global/assets/cover-column.webp
+---
+
 # 🍂 十一 AI 七日乐：7 篇独立图文专栏（每篇 1000 字内 · 配图完备版）
 
 **2026 年 9 月 30 日 · @Haitao Pan**
 
 ---
 
-# 🟡 Day 1（10.1 · 启程）
+## 🟡 Day 1（10.1 · 启程）
 ## 国庆第一天，先看清这张“模型排行榜”
 
 ![Day 1 Four Models Race](/assets/images/day1-four-models-race.jpg)
@@ -41,7 +51,7 @@
 ---
 ---
 
-# 🔴 Day 2（10.2 · 纵深）
+## 🔴 Day 2（10.2 · 纵深）
 ## 你放假，它加班——Grok Bot 是怎样的“数字员工”
 
 ![Day 2 Grok Bot Autonomous Office](/assets/images/day2-grok-bot-autonomous.jpg)
@@ -76,7 +86,7 @@ Grok Bot 的关键词是**“资产化”**。它把 Agent 当成可以长期雇
 ---
 ---
 
-# 🟡 Day 3（10.3 · 探索）
+## 🟡 Day 3（10.3 · 探索）
 ## ChatGPT 长出了“小圆点”：它不再等你提问
 
 ![Day 3 ChatGPT Dots](/assets/images/day3-chatgpt-dots.jpg)
@@ -114,7 +124,7 @@ dots 的关键词是**“入口收编”**。ChatGPT 坐拥海量存量用户，
 ---
 ---
 
-# 💳 Day 4（10.4 · 沉思）
+## 💳 Day 4（10.4 · 沉思）
 ## 给 AI 发一张“身份证”：Manus Cue 让 Agent 自己打电话、自己付钱
 
 ![Day 4 Manus Cue ID](/assets/images/day4-manus-cue-id.jpg)
@@ -149,7 +159,7 @@ Agent 自主调用海外 API 或外呼电话订票，若底层网络 IP 脏乱�
 ---
 ---
 
-# 🔑 Day 5（10.5 · 漫步）
+## 🔑 Day 5（10.5 · 漫步）
 ## 比手机更近的 AI：Meta 把 Muse 做成了一个钥匙扣
 
 ![Day 5 Meta Muse](/assets/images/day5-meta-muse.jpg)
@@ -184,7 +194,7 @@ Muse 的关键词是**“陪伴型代理”**。其他三家的 Agent 住在云�
 ---
 ---
 
-# 📰 Day 6（10.6 · 惊蛰）
+## 📰 Day 6（10.6 · 惊蛰）
 ## 除了模型和 Agent，9 月 AI 圈还发生了这些大事
 
 ![Day 6 AI News Collage](/assets/images/day6-news-collage.jpg)
@@ -220,7 +230,7 @@ Muse 的关键词是**“陪伴型代理”**。其他三家的 Agent 住在云�
 ---
 ---
 
-# 🏁 Day 7（10.7 · 归途）
+## 🏁 Day 7（10.7 · 归途）
 ## 假期最后一天，用 10 个词读懂 AI 的下一站
 
 ![Day 7 Agent Era Closing](/assets/images/day7-agent-era-closing.jpg)
@@ -260,7 +270,7 @@ Muse 的关键词是**“陪伴型代理”**。其他三家的 Agent 住在云�
 
 ---
 
-# 🎁 全局引流福利卡片（可附于每篇文末）
+## 🎁 全局引流福利卡片（可附于每篇文末）
 
 ```markdown
 ┌─────────────────────────────────────────────────────────────┐

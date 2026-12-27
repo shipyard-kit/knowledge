@@ -1,11 +1,14 @@
 ---
 title: Project map
 description: Boundary map between docs.svc.plus, blogs.svc.plus, and the source trees in this repository.
-slug: project-map
+entity: open-platform
+doc_type: guide
 lang: en
+slug: project-map
+status: published
 tags:
-  - docs
-  - map
+- docs
+- map
 ---
 
 # Project map
