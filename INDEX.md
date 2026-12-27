@@ -3,7 +3,7 @@
 > 面向 AI Bot、搜索引擎爬虫与 QMD 知识检索的全量公开内容清单（由脚本基于 `content-sync` 实际发布结果生成）。
 
 - 公开文档（`/docs/`）：**565** 篇
-- 公开博客（`/blogs/`）：**232** 篇
+- 公开博客（`/blogs/`）：**237** 篇
 - 开源电子书（`/ebooks/`）：**14** 本
 - 内部与归档（`internal/`，不发布、不索引）：**170** 篇 Markdown（共 218 个文件）
 
@@ -701,6 +701,11 @@
 | `content/00-global/essays/v1-v6-architecture-evolution/07-acceptance-matrix-and-runbook.zh.md` | https://xworktech.com/blogs/00-global/essays/v1-v6-architecture-evolution/07-acceptance-matrix-and-runbook.zh/ | open-platform | blog | zh | published |
 | `content/00-global/essays/v1-v6-architecture-evolution/README.md` | https://xworktech.com/blogs/00-global/essays/v1-v6-architecture-evolution/README/ | open-platform | blog | zh | published |
 | `content/00-global/essays/v1-v6-architecture-evolution/index.md` | https://xworktech.com/blogs/00-global/essays/v1-v6-architecture-evolution/index/ | open-platform | blog | zh | published |
+| `content/00-global/essays/shipyard-2026-notes/01-core-boundary-and-16-endpoints.zh.md` | https://xworktech.com/blogs/00-global/essays/shipyard-2026-notes/01-core-boundary-and-16-endpoints.zh/ | open-platform | blog | zh | published |
+| `content/00-global/essays/shipyard-2026-notes/02-hybrid-vps-edge-and-fallback.zh.md` | https://xworktech.com/blogs/00-global/essays/shipyard-2026-notes/02-hybrid-vps-edge-and-fallback.zh/ | xconnect | blog | zh | published |
+| `content/00-global/essays/shipyard-2026-notes/03-strict-frontend-kernel-and-nextjs-16.zh.md` | https://xworktech.com/blogs/00-global/essays/shipyard-2026-notes/03-strict-frontend-kernel-and-nextjs-16.zh/ | open-platform | blog | zh | published |
+| `content/00-global/essays/shipyard-2026-notes/04-open-platform-and-xworkmate.zh.md` | https://xworktech.com/blogs/00-global/essays/shipyard-2026-notes/04-open-platform-and-xworkmate.zh/ | xworkmate | blog | zh | published |
+| `content/00-global/essays/shipyard-2026-notes/README.md` | https://xworktech.com/blogs/00-global/essays/shipyard-2026-notes/README/ | open-platform | blog | zh | published |
 | `content/00-global/news/Cloud-Neutral-Radar-Platform-Foundation-KVM-QEMU.md` | https://xworktech.com/blogs/00-global/news/Cloud-Neutral-Radar-Platform-Foundation-KVM-QEMU/ | open-platform | blog | zh | published |
 | `content/00-global/news/Cloud-Neutral-Radar-Platform-Foundation-k3k.md` | https://xworktech.com/blogs/00-global/news/Cloud-Neutral-Radar-Platform-Foundation-k3k/ | open-platform | blog | zh | published |
 | `content/00-global/news/Cloud-Neutral-Radar-Platform-Foundation-kubernetes.md` | https://xworktech.com/blogs/00-global/news/Cloud-Neutral-Radar-Platform-Foundation-kubernetes/ | open-platform | blog | zh | published |

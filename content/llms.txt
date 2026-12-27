@@ -1,8 +1,8 @@
 # XWorkTech Engineering Blog Index (content/llms.txt)
 
-> 共收录 232 篇公开发布的工程博客与深度专栏，公开地址：https://xworktech.com/blogs/
+> 共收录 237 篇公开发布的工程博客与深度专栏，公开地址：https://xworktech.com/blogs/
 
-## 00-global (107)
+## 00-global (112)
 - [2025 年，我已经把 AI 当成了生活的一部分](https://xworktech.com/blogs/00-global/essays/2025-Living-With-AI-Daily/)
 - [2025：在多云现实中重建工程认知体系](https://xworktech.com/blogs/00-global/essays/2025-Tech-Exploration-Reframing-Cloud-DevOps-Automation/)
 - [🚀 From Single-Node to Multi-Cloud: Reimagining Multi-Environment Delivery with Zero-Trust GitOps & AI](https://xworktech.com/blogs/00-global/essays/2026-07-30-From-Single-Node-to-Multi-Cloud.en/)
@@ -82,6 +82,11 @@
 - [V1→V6 部署架构演进复盘（7/7）· 验收大盘、SRE 铁律与迁移 Runbook](https://xworktech.com/blogs/00-global/essays/v1-v6-architecture-evolution/07-acceptance-matrix-and-runbook.zh/)
 - [一路从 V1 狂奔到 V6：AI时代下部署架构的六次演进迭代和实战探索复盘](https://xworktech.com/blogs/00-global/essays/v1-v6-architecture-evolution/README/)
 - [一路从 V1 狂奔到 V6：AI时代下部署架构的六次演进迭代和实战探索复盘](https://xworktech.com/blogs/00-global/essays/v1-v6-architecture-evolution/index/)
+- [扫完925条接口后我当场沉默了，295条后端接口里144条都在拖后腿，真正核心契约只剩16个端点](https://xworktech.com/blogs/00-global/essays/shipyard-2026-notes/01-core-boundary-and-16-endpoints.zh/)
+- [全网都在吹全量上云，我偏用一台2核3.8G小破机，把多产品发布扛了一整年](https://xworktech.com/blogs/00-global/essays/shipyard-2026-notes/02-hybrid-vps-edge-and-fallback.zh/)
+- [单测和打包全绿，一上Docker容器却直接炸了，我被Next.js 16这两个坑上了一课](https://xworktech.com/blogs/00-global/essays/shipyard-2026-notes/03-strict-frontend-kernel-and-nextjs-16.zh/)
+- [别再折腾超级大平台了，干完两年底座我终于想通，真正值钱的是让人随时能拆走](https://xworktech.com/blogs/00-global/essays/shipyard-2026-notes/04-open-platform-and-xworkmate.zh/)
+- [2026年沉淀笔记：Shipyard 云中立白皮书与三产品体系（系列导读）](https://xworktech.com/blogs/00-global/essays/shipyard-2026-notes/README/)
 - [Cloud-Neutral 资讯雷达｜平台基础设施底座 · KVM / QEMU](https://xworktech.com/blogs/00-global/news/Cloud-Neutral-Radar-Platform-Foundation-KVM-QEMU/)
 - [Cloud-Neutral 资讯雷达｜平台基础设施底座 · K3K](https://xworktech.com/blogs/00-global/news/Cloud-Neutral-Radar-Platform-Foundation-k3k/)
 - [Cloud-Neutral 资讯雷达｜基础设施与平台 · Kubernetes（控制平面）](https://xworktech.com/blogs/00-global/news/Cloud-Neutral-Radar-Platform-Foundation-kubernetes/)
