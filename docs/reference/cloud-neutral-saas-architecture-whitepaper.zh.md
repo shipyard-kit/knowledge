@@ -4,10 +4,10 @@ description: 借鉴 AWS SaaS Lens，用共享控制面、可组合的产品模�
 slug: cloud-neutral-saas-architecture-whitepaper
 lang: zh
 date: 2026-12-04
-updated: 2026-12-25
+updated: 2026-12-27
 status: published-baseline
 category: reference
-tags: [portal, accounts, billing, content-service, distribution, xconnect, xconnect-zero, xworkmate, ai-workspace, fluxgate, opentelemetry, core-api-v1, postgresql-18, cloud-run, surface-manifest, rls, static-analysis, architecture-governance]
+tags: [portal, accounts, billing, content-service, distribution, xconnect, xconnect-zero, xworkmate, ai-workspace, fluxgate, opentelemetry, core-api-v1, postgresql-18, cloud-run, surface-manifest, frontend-kernel, homepage-manifest, rls, static-analysis, architecture-governance]
 ---
 
 # 云中立 SaaS 平台架构与演进白皮书
@@ -664,6 +664,139 @@ DeepSeek Harness 基于 Cordis 用具名 Profile 组合有序的 bundles。配�
 | **缓存** | 匿名公开内容、可重建业务读取缓存、身份状态采用各自的策略。 | 先选一个公开读取缓存验证键、TTL、失效和降级。账户与账单响应走私有路径。 |
 | **队列** | 按业务任务定义入队、领取、租约、确认、重试、幂等和积压观测。 | 先封装现有邮件任务。任务会话与账单事件分别保留其交付语义。 |
 | **数据库** | 用例依赖小型仓储接口与显式事务，各模块声明支持的存储能力。 | PostgreSQL 继续承载生产账户与账务。SQLite 先用于开发或经过验证的单机模块。 |
+
+## 前端页面内核边界、历史静态页收敛与可配置主页架构
+
+围绕 `shipyard-kit/portal`（基线 `origin/main` `1eebcb73`，1,221 个文件：72 个 `page.tsx`、133 个 `/api/**/route.ts`、9 个 `/.well-known/**/route.ts`）与 [部署拓扑全量盘点](#部署拓扑全量盘点2026-12-25) 的 VPS + Cloudflare 混合交付现实，Deck（`portal`）的前端架构进一步收口为：**极简严格页面内核 + 声明式插件/导航契约 + 分阶段历史静态页退役 + 可配置 `HomepageManifest` 主页模板体系**。
+
+> **核心约束**：「去掉任一产品后仍成立的规则才进内核；内核不按产品名硬编码分支。」本节定义的目标边界、下线清单与模板契约用于指导后续小步 PR 收敛；不涉及主动删除生产有效路由，也不改变 SMTP/邮件链路钉死 VPS Go 的既有红线。
+
+### 严格前端页面内核边界（Deck / Portal）
+
+| 归属层 | 允许或必须包含的职责 | 典型实现落点 / 约束 |
+| --- | --- | --- |
+| **前端页面内核（MUST stay in Kernel）** | 应用与控制台外壳（App / Panel Shell）、认证/会话/RBAC 闸门（`resolveAccess`）、Host → 品牌/allowlist/开关解析（`surface-manifests.ts`）、扩展与插件注册表/加载器（含泛型 `FeatureToggleBinding` 解析与依赖/冲突校验）、声明式插槽渲染器（sidebar / header / footer / breadcrumb）、主题与 i18n 运行时、错误/加载/404 边界、同源 BFF 代理钩子。 | `src/app/layout.tsx`、`src/app/panel/layout.tsx`、`src/app/panel/loading.tsx`、`src/app/not-found.tsx`、`src/app/panel/[...segments]/page.tsx`、`src/middleware.ts`（策略驱动）、`src/config/surface-manifests.ts`、`src/modules/extensions/{types,loader,index,sidebar}.ts`、`PanelSidebarContent.tsx`、`Breadcrumbs.tsx`（纯注册表驱动）。 |
+| **插件 / 配置 / 边缘 Pages / VPS Go（MUST live outside Kernel）** | 业务路由与子树、产品专属文案/图标/标签、能力开关绑定与页脚 CTA 声明、静态营销与产品展示页（CF Pages）、静态路由/API 目录（改由动态盘点/运行时发现生成，替代提交大型 TS 常量表）、**SMTP 与邮件发送传输（始终钉死 VPS Go，严禁边缘化）**。 | `src/modules/extensions/builtin/**`（领域插件）、`templates/home/*.json`（主页模板）、`ai-workspace-portal-prod` / `xconnect-product-pages` / `xworktech-content-pages`（CF Pages）、`marketing-email-service` / `accounts`（VPS Go）。 |
+
+**侧边栏与扩展声明式插件化模式**（替代壳组件内硬编码特判）：
+
+- **内核零产品名/功能 ID 分支**：壳组件 `PanelSidebarContent.tsx` 与 `loader.ts` 不再识别 `gateway`、`ai-aggregator`、`ops-accounts`、`platform-operations`、`infra`、`SUBSCRIPTION_SECTIONS` 等具体功能标识；全部由插件声明驱动。
+- **五大声明式插槽字段**：
+  1. `sidebarSections`：显式声明分组元数据（`id`、`order`、`collapsible`、`defaultExpanded`、`icon`、`ariaId`、双语 `labels`/`descriptions`），顺序不再依赖路由注册先后（如 `workspace:0` → `admin:9` → `productivity:11` → `management:21` → `platform-operations:24` → `preferences:30` → `infra:100`）。
+  2. `sidebarItems`：支持独立于核心路由契约的声明式菜单项（如 `xconnect-zero` 将原硬编码的 `/panel/gateway` 移入 `sidebarItems`，通过 `insertAfter: "agents"`、`order: 9.5` 与 `guard: { requireLogin: true, roles: ["admin", "operator"] }` 声明，保持 `portal.builtin.xconnect_zero` 单路由契约不变）。
+  3. `sidebarFooterActions`：按 `priority`、`surfaceItemId` 与 `guard` 声明页脚 CTA（例如 `ops` 插件声明 `footer-account-triage`，`subscription` 插件声明 `footer-subscription`；在 `xconnect.svc.plus` allowlist 下即使管理员也收敛为「订阅方案」）。
+  4. `subNav`：声明二级导航子树、`queryParam`、`defaultKey`、`matchParams`（兼容 `?view=records`）、`hideWhenCollapsed` 与 `syncEvent`（保留 `xconnect:subscription-section-change` 事件契约）。
+  5. `activeMatch`：显式声明 `"exact" | "startsWith"`（消除 `/panel/operations` 在子路径 `/panel/operations/releases` 误高亮等历史特判）。
+- **泛型开关解析与域插件拆分**：将 `ai-aggregator` 等开关改为声明式 `featureToggle: { category, feature, envVar }`，由内核按 `envVar > feature-toggles.json` 优先级统一求值。收口方案将 `builtin/user-center/index.ts` 由单文件拆解为 6 个内聚领域插件（`workspace`、`productivity`、`subscription`、`accounts`、`preferences`、`ops`），保持与 `capabilities.generated.ts` 4 模块 33/33 路由契约完全一致（`user_center` 22、`infra` 5、`xconnect_zero` 1、`platform_operations` 5）。
+- **标签优先级与双语一致**：保留插件声明的 `labels: { zh, en }` / i18n 查找优先级，避免与生成清单漂移（如 `agents` 显示「区域入口池」vs「Agent 分组」、`apis` 显示「连接器」vs「接口集成」、`ops-tracing` 显示「链路追踪热开关」vs「链路调试」）。
+
+### 历史静态页面下线与内核收敛路线图（Phase A / B / C）
+
+结合 `fluxgate-helmrelease.yaml` 当前边缘卸载拓扑，先明确**已卸载路由**与**严禁删除/严禁边缘化的 VPS 钉死清单**，再按三阶段推进收敛：
+
+- **已由边缘承载（无需在 VPS 内核重复维护营销副本）**：
+  - CF Pages `ai-workspace-portal-prod`（weight 100，VPS 回退 weight 0）：承载 `xworktech.com` 主站 `/`、`/en`、`/about`、`/company`、`/contact`、`/prices`、`/privacy`、`/terms`、`/services`、`/support*`、`/xworkmate-suite`、`/referral`、`/products*`（含 `xconnect`、`xconnect-zero`、`xworkmate`、`open-platform`、`ai-workspace`、`cloud-hub`）、`/xconnect`、`/xscopehub`、`/xcloudflow`、`/global-mesh`、`/favicon.ico`、`/_next/static/*`，以及 `console.svc.plus/favicon.ico`。
+  - CF Pages `xconnect-product-pages`：承载 `xconnect.svc.plus` 的 `/products/xconnect` 与 `/_next/static/*`。
+  - CF Worker `content-service-edge` → `xworktech-content-pages`（兜底 VPS `content-static`）：承载 `console.svc.plus` 与 `xworktech.com` 的 `/docs*`、`/blogs*`、`/blog*`、`/ebooks*`。
+  - CF Worker `portal-public-config-edge`：承载 `/api/internal/public-overview` 与 `/api/internal/sandbox/guest`。
+- **严禁删除 / 严禁边缘化（VPS Go 钉死 SMTP 与邮件链路）**：
+  - BFF / API 路由：`src/app/api/auth/register/send/route.ts`、`src/app/api/auth/verify-email/send/route.ts`、`src/app/api/auth/verify-email/route.ts`、`src/app/api/auth/register/verify/route.ts`、`src/app/api/auth/password/forgot/send-code/route.ts`、`src/app/api/auth/email-preferences/route.ts`、`src/app/api/auth/email-unsubscribe/route.ts`（经 `src/server/account/emailPreferencesProxy.ts` 代理至 `${ACCOUNT_API_BASE}`）。
+  - 对应页面与管理 UI：`src/app/(auth)/email-verification/page.tsx`、`src/app/(auth)/account-recovery/page.tsx`、`src/app/email/{preferences,unsubscribe}/page.tsx` 及 `builtin/user-center/management/components/Email*.tsx`（Portal 源码本身不含任何 SMTP 传输逻辑，仅作同源代理与 UI 展示）。
+
+| 阶段 | 目标对象与现状证据 | 风险 | 处置动作 |
+| --- | --- | --- | --- |
+| **Phase A · 低风险立即清理** | `src/app/404/page.tsx`（20L）、`src/app/500/page.tsx`（19L）静态导出遗留页（仅被 `routesCatalog.ts` 引用，现网使用 `not-found.tsx`） | 低 | 删除遗留静态页，保留 `src/app/not-found.tsx`（按需补 `error.tsx` / `global-error.tsx`）。 |
+| **Phase A · 纯重定向收敛** | `src/app/docs/ebooks/page.tsx`（5L → `/ebooks`）、`src/app/panel/api/page.tsx`（7L → `/panel/connector`）、`src/app/panel/ops/crawler-protection/page.tsx`（5L → `/panel/ops/ai-bot-policy`）、`src/app/services/insight/page.tsx`（5L）、`src/app/services/openclaw/page.tsx`（5L）、`src/app/github/page.tsx`（16L） | 低 | 清理引用（含 `OpsAccountTriage.tsx` 旧路径判断、`DocsFooterLinks.tsx` 与 `COMPANY_GITHUB_URL`），迁移至边缘/Nginx 301 后删除 Next.js 路由。 |
+| **Phase A · 占位桩与陈旧配置** | `builtin/user-center/routes/ldp.tsx`（35L "Coming soon" 桩，默认关闭且链接 5 个死子路由 `/panel/ldp/{users,services,config,status,consent}`）；`builtin/infra/routes/placeholder.tsx`（5 条路由共用静态占位且 `getWorkspaceKind()` 漏掉 `/settings`）；`config/feature_flags.yaml`（仍列已删 `/editor*` 路径） | 低–中 | 确认 `xconnect` allowlist 移除后卸载 `ldp` 插件；修复或收口 `infra` 占位页；裁剪 `feature_flags.yaml` 过期条目或改由 `feature-toggles.json` 生成。 |
+| **Phase B · 边缘卸载与大静态资产剥离** | CF Pages 已承载的营销/文档路由；`builtin/platform-operations/data/routesCatalog.ts`（3,285L 静态路由/API 大表）；`cloud-hub` 营销展示页（3,844 LOC，经 `builtin/user-center/index.ts` `/panel/cloud-hub` 与 `/products/cloud-hub` 跨界引入）；硬编码 JSON 文案（`operations.json`、`global-mesh.json`） | 中 | 静态路由表改由 `discover-surface-inventory.mjs` / 运行时发现生成；`cloud-hub` 移出控制台扩展至外链或 CF Pages；文案收敛到插件 `labels` 与配置源。 |
+| **Phase B · 路由/导航/品牌表配置化与旁路清理** | `src/middleware.ts`（`productHostRoutes`、`NOINDEX_PATH_PREFIXES` 等）；`next.config.mjs`（`publicHtmlSources`、`CORS_ALLOWED_ORIGINS`）；`seoHostPolicy.ts`、`publicEntry.ts`、`consoleNavigation.ts`、`agentReadiness.ts`、`company.ts`（101L）；`MarketingNav.tsx`（501L）、`Footer.tsx`（236L）、`Breadcrumbs.tsx`（166L）；`panel/management/page.tsx`（`?tab=agents` 硬跳）、`panel/gateway/page.tsx`（直接 import 绕过 `resolveExtensionRouteComponent`）；`src/app/xworkmate/**`、`src/app/ai-workspace/**` 及遗留命名 API（`moltbot/chat`、`openclaw/assistant`、`askai`、`rag/query`） | 中 | 逐步改为读取 `surface-manifests.ts` 与注册表元数据；修复 `panel/gateway/page.tsx` 走扩展解析器；核实 `moltbot`/`openclaw` 等遗留接口归属并规划独立插件边界。 |
+| **Phase C · 极简严格前端内核（目标保留面）** | 仅保留 7 类核心能力：App/Panel 外壳与 `[...segments]` 捕获器、Auth/Session/RBAC 闸门、Host/Surface 清单解析、扩展注册表与泛型加载器、声明式布局插槽、主题/i18n/错误处理/协议端点（`/.well-known/**`、`robots.txt`、`sitemap.xml`、`auth.md`）、同源 BFF 与 **VPS 钉死 SMTP/邮件路由**。 | 长期目标 | 后续新增或下线产品均通过增删插件注册与配置清单完成，无需修改内核壳代码。 |
+
+### 可配置主页模板化与插件化架构（Option A · Git/JSON `HomepageManifest`）
+
+#### 1. 现状痛点与重构动机
+
+当前首页链路 `src/app/page.tsx` / `src/app/en/page.tsx` → `HomePageView.tsx`（20L）→ `GuidedHomeSections.tsx`（**1,029L**）存在四类耦合问题：
+
+1. **巨石硬编码**：Hero、产品轨道、导航目标（`#finder`）、架构分层（`#architecture`）、产品卡片（`#products`）、合规校验条、FAQ 及内联 `FAQPage` JSON-LD 全部内联在 `GuidedHomeSections.tsx`。
+2. **遗留死配置与双源漂移**：`src/data/content/home-marketing.ts`（981L）与主组件并存；`src/data/content/homepage.json`（63L，仍残留 `XCloudFlow` / `XScopeHub` / `XStream` 旧产品名）在 `src/` 中零运行时渲染引用（仅 `AiBotPolicyCenter.tsx:291` 读取键名 `raw.homepage.jsonLdTypes`）。
+3. **品牌与 Surface 脱节**：`surface-manifests.ts` 已区分 5 个 Surface，但 `HomePageView.tsx` 未接入，固定渲染默认首页与 `COMPANY_BRAND_NAME`；`layout.tsx`、`en/page.tsx` 与 `seoJsonLd.ts`（`switch (profile)`）仍存在硬编码 SEO/产品分支。
+4. **静态模式退化**：`parseHomeQuery.ts` 硬编码 4 个产品 ID 白名单，静态导出时需退化到客户端 `useSearchParams`。
+
+#### 2. 三种技术方案对比（兼顾 `prod-k3s-v6` 2 vCPU / 3.8Gi RAM 预算）
+
+| 评估维度 | **Option A（选定）：Git/JSON `HomepageManifest` + Section Registry + CF Pages SSG + VPS 自建兜底** | Option B：Headless CMS（Payload / Keystatic / Sanity）+ ISR / 重建 | Option C：可视化拖拽（`@puckeditor/core` / Builder.io）嵌入 `/panel` |
+| --- | --- | --- | --- |
+| **工程复杂度** | **低**（纯 TS/JSON + Zod 或轻量校验，完全复用 `surface-manifests` 与扩展插件心智） | 中–高（需新增 schema 同步、Webhook、Draft Mode、鉴权与 API 层） | 高（编辑器 UI、状态持久化、资产上传、权限审核与防破版约束） |
+| **VPS 内存开销** | **0 MB 新增**（纯静态产物下发 CF Pages；VPS 兜底仅复用既有 Next.js 进程） | Sanity SaaS=0；Keystatic=0（Git-backed）；**Payload 自建需额外 300–600 MB+ RAM**，挤压 `prod-k3s-v6` 3.8Gi 总预算 | `@puckeditor/core` 仅管理端加载，运行时渲染 ≈0；但需配套持久化存储与构建触发 |
+| **SEO / AEO / JSON-LD** | **最优**（构建期完整 SSR/SSG HTML + 声明式 `jsonLdExtractor` 输出 `Organization`/`WebSite`/`ItemList`/`FAQPage` JSON-LD，TTFB 极低） | 优（ISR/重建可保持静态 HTML，但需保证预览与生产 schema 一致） | 良–优（依赖服务端按 JSON 渲染；若允许任意 HTML/样式易破坏语义结构） |
+| **5 秒回滚能力** | **原生支持**（CF Pages 一键切回上一部署或 `git revert`，零状态漂移） | 中（需区分内容版本与代码版本，托管库需单独回滚数据） | 中–弱（需自建快照版本表、审批与重建触发） |
+| **运维与厂商锁定** | **最低**（Git 单一事实来源，AI Agent 也可直接提交 PR 改模板） | Sanity 存在 SaaS 锁定；Strapi/Payload 增加运维面 | Builder.io/Plasmic 存在商业锁定；Puck（MIT）无锁定但需长期维护组件 schema |
+
+#### 3. 声明式契约草图与 VPS 自建兜底原则
+
+复用与侧边栏扩展一致的「**内核渲染管线 + 声明式 Manifest + 组件注册表**」设计：
+
+```ts
+export interface LocalizedText { zh: string; en: string }
+
+export interface SectionVisibility {
+  hosts?: readonly string[];
+  locales?: readonly ('zh' | 'en')[];
+  featureToggle?: { category: string; feature: string; envVar?: string };
+}
+
+export interface HomepageSectionInstance {
+  id: string;
+  type: string;                    // e.g. 'hero.orbit' | 'product.catalog'
+  version?: string;
+  enabled: boolean;
+  visibility?: SectionVisibility;
+  props: Record<string, unknown>;
+  slotOverrides?: Record<string, unknown>;
+}
+
+export interface HomepageManifest {
+  templateId: string;
+  surfaceKey: string;              // 对应 surface-manifests.ts 的 surfaceKey
+  version: string;
+  themeTokens?: Record<string, string>;
+  seo?: Record<string, unknown>;
+  sections: HomepageSectionInstance[];
+}
+
+export interface HomepageSectionDefinition<TProps = Record<string, unknown>> {
+  type: string;
+  version?: string;
+  supportsStaticExport: boolean;   // CF Pages 静态导出与 VPS 兜底兼容性标记
+  Component: React.ComponentType<{ props: TProps; locale: 'zh' | 'en' }>;
+  jsonLdExtractor?: (props: TProps, locale: 'zh' | 'en') => Record<string, unknown> | null;
+}
+
+export function defineHomepageSection<TProps>(
+  def: HomepageSectionDefinition<TProps>,
+): HomepageSectionDefinition<TProps> {
+  return def;
+}
+```
+
+- **`PageTemplateRenderer` 内核职责**：只执行 `resolveSurfaceManifest(host)` → 匹配 `HomepageManifest` → 过滤 `enabled` 与 `visibility`（复用泛型 toggle 求值）→ 查注册表渲染原子 section → 汇总各 section `jsonLdExtractor` 产出内联 `<script type="application/ld+json">`。**内核零 `xworkmate` / `xconnect` / `open-platform` 分支。**
+- **VPS 自建兜底原则（硬性要求）**：所有 Git JSON 模板（`templates/home/*.json`）必须随代码静态导入并打包进 Next.js SSR / standalone 产物；**VPS 自建实例在完全脱离 CF Pages、Edge KV 与任何外部 CMS 的情况下仍可 100% 独立渲染全部首页**（静态构建期缺失请求头 `Host` 时默认安全回退至 `brand.json`）。
+
+#### 4. 分阶段演进路径与四条红线
+
+| 阶段 | 核心交付范围 | 进入条件 / 约束 |
+| --- | --- | --- |
+| **Phase 1（当前/下个 PR）** | 落地 `HomepageManifest` schema 与校验器、`defineHomepageSection` 注册表与 `PageTemplateRenderer`；将 `GuidedHomeSections.tsx` 拆解为 6 个原子 section（`hero.orbit`、`goal.finder`、`architecture.layers`、`product.catalog`、`verify.strip`、`faq.hairline`）；抽离 Git JSON 模板 `templates/home/brand.json` 与 `templates/home/xconnect.json`；`HomePageView` 接入 `resolveSurfaceManifest`；解耦 `AiBotPolicyCenter.tsx` 对 `raw.homepage.jsonLdTypes` 的引用后删除零运行时引用的陈旧 `src/data/content/homepage.json`。 | 视觉、双语、锚点与 JSON-LD 无退化；静态导出与 VPS standalone 均零外部依赖可独立启动；不引入重型 CMS 依赖。 |
+| **Phase 2（按需轻量编辑）** | 若非研发运营需修改文案或区块开关，优先接入 **Keystatic（Git-backed）** 或在 `/panel` 内置极简 JSON/表单编辑 + PR/CF Pages Webhook 预览；或仅用 **CF Worker + Edge KV** 覆写 `enabled` / `visibility` / 实验文案（不替代主 HTML 静态基线）。 | 不在 `prod-k3s-v6`（2 vCPU / 3.8Gi RAM）自建重型 Payload / Strapi。 |
+| **Phase 3（可选可视化编排）** | 当营销着陆页频次提高、模板超过 5–10 套时，将同一批已注册的 `defineHomepageSection` 适配至 **`@puckeditor/core`**（MIT 开源，原 `@measured/puck`），输出同一份 `HomepageManifest` JSON，经 **PR → CI Zod 校验 → CF Pages 部署**。 | 保持唯一真源为 Git JSON，零 SaaS 厂商锁定。 |
+
+**四条不可突破的架构红线**：
+
+1. **SEO / AEO 不退化**：所有可见正文与 JSON-LD（`Organization`、`WebSite`、`ItemList`、`FAQPage`）必须在 SSR / SSG 首个 HTML 响应内完整输出，严禁纯客户端异步拉取。
+2. **CF Pages 静态极速 + VPS 自建兜底**：`ai-workspace-portal-prod`、`xconnect-product-pages`、`xworktech-content-pages` 保持零 VPS 运行时开销静态产物；所有新增首页 section 须显式声明 `supportsStaticExport: true`，且全部模板随镜像打包以保障 VPS 离线/自建独立兜底。
+3. **SMTP 钉死 VPS**：任何模板、渲染器或边缘分流改造不得触碰或代理 `/api/auth/{register/send,verify-email*,password/forgot/send-code,email-*}`。
+4. **内核零产品分支**：`PageTemplateRenderer` 与 `surface-manifests` 协作时仅识别 `surfaceKey`、`type` 与 `visibility`；移除任意单个产品配置后内核仍可完整编译与运行。
 
 ## 三个产品如何验证共享边界
 
