@@ -119,6 +119,8 @@ sections:
         href: /docs/open-platform/overview
       - title: Open Platform 解决方案合集 v1.1
         href: /docs/open-platform/solutions/solutions-collection-v1-1
+      - title: Google 2026 年 70 条实用 AI 技巧与提示词
+        href: /docs/open-platform/solutions/google-2026-70-ai-tips-and-prompts
       - title: Open Platform 交付架构总览
         href: /docs/open-platform/platform-delivery/openplatform-delivery-architecture
       - title: 六云统一 IaC Pipeline 设计规范

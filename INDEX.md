@@ -4,7 +4,7 @@
 
 - 公开文档（`/docs/`）：**565** 篇
 - 公开博客（`/blogs/`）：**232** 篇
-- 开源电子书（`/ebooks/`）：**15** 本
+- 开源电子书（`/ebooks/`）：**14** 本
 - 内部与归档（`internal/`，不发布、不索引）：**170** 篇 Markdown（共 218 个文件）
 
 ## Public Documentation (`/docs/`)
@@ -475,6 +475,7 @@
 | `docs/open-platform/platform-delivery/sit-k3s-v6-host-migration-and-dns-cutover-runbook.zh.md` | https://xworktech.com/docs/open-platform/platform-delivery/sit-k3s-v6-host-migration-and-dns-cutover-runbook/ | open-platform | runbook | zh | published |
 | `docs/open-platform/platform-delivery/sit-k3s-v6-victoriametrics-guance-dual-pipeline-runbook.zh.md` | https://xworktech.com/docs/open-platform/platform-delivery/sit-k3s-v6-victoriametrics-guance-dual-pipeline-runbook/ | open-platform | runbook | zh | published |
 | `docs/open-platform/platform-delivery/vault-workload-identity-contract.zh.md` | https://xworktech.com/docs/open-platform/platform-delivery/vault-workload-identity-contract/ | open-platform | reference | zh | published |
+| `docs/open-platform/solutions/google-2026-70-ai-tips-and-prompts.zh.md` | https://xworktech.com/docs/open-platform/solutions/google-2026-70-ai-tips-and-prompts/ | open-platform | solution | zh | published |
 | `docs/open-platform/solutions/gcp-account-transition-implementation.zh.md` | https://xworktech.com/docs/open-platform/solutions/gcp-account-transition-implementation/ | open-platform | solution | zh | published |
 | `docs/open-platform/solutions/gcp-oidc-bootstrap-solution.zh.md` | https://xworktech.com/docs/open-platform/solutions/gcp-oidc-bootstrap-solution/ | open-platform | solution | zh | published |
 | `docs/open-platform/solutions/multi-cloud-finops-opencost-solution.zh.md` | https://xworktech.com/docs/open-platform/solutions/multi-cloud-finops-opencost-solution/ | open-platform | solution | zh | published |

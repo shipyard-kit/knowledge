@@ -10,8 +10,9 @@
 
 ## High-Value Content Portals
 - [Architecture Whitepapers（架构白皮书系列）](https://xworktech.com/docs/whitepapers/)
-- [Open Source E-books（开源电子书，15 本）](https://xworktech.com/ebooks/) · [llms.txt](https://xworktech.com/ebooks/llms.txt)
+- [Open Source E-books（开源电子书，14 本）](https://xworktech.com/ebooks/) · [llms.txt](https://xworktech.com/ebooks/llms.txt)
 - [Open Platform Solutions（解决方案系列）](https://xworktech.com/docs/open-platform/)
+- [Google 2026 年 70 条实用 AI 技巧与提示词：单篇解决方案](https://xworktech.com/docs/open-platform/solutions/google-2026-70-ai-tips-and-prompts/)
 - [Documentation Hub（文档中心）](https://xworktech.com/docs/) · [llms.txt](https://xworktech.com/docs/llms.txt)
 - [Engineering Blog（工程博客）](https://xworktech.com/blogs/) · [llms.txt](https://xworktech.com/blogs/llms.txt)
 - [XConnect 海外 AI 服务注册与订阅实践攻略](https://xworktech.com/docs/get-started/overseas-ai-service-access-guide/)

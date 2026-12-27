@@ -1,6 +1,6 @@
 # XWorkTech 开源电子书
 
-本栏目收录 **XWorkTech（XWork Technologies LLC）** 围绕**三个核心产品与一套开源解决方案**持续沉淀的 15 本开源电子书、架构白皮书与工程实战手册，全部支持在线章节阅读与 SHA-256 校验的离线 PDF 打包下载。
+本栏目收录 **XWorkTech（XWork Technologies LLC）** 围绕**三个核心产品与一套开源解决方案**持续沉淀的 14 本开源电子书、架构白皮书与工程实战手册，全部支持在线章节阅读与 SHA-256 校验的离线 PDF 打包下载。
 
 - **AI 工作空间与智能体实践（XWorkmate）**：涵盖 Agent Skills 工程规范、AI Agent 原理解析、9 宫格多智能体流水线与 AI-Native 超级个体方法论。
 - **平台工程与云中立基础设施（Open Platform · XConnect · XConnect Zero）**：涵盖图解 IT 简史、图解平台工程、数据基础设施、云中立 SaaS 架构、DevOps IaC/GitOps 解决方案与 AI 可观测 SaaS 实战。

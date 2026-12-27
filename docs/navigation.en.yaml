@@ -75,6 +75,8 @@ sections:
         href: /docs/open-platform/overview
       - title: Solutions Collection v1.1
         href: /docs/open-platform/solutions/solutions-collection-v1-1
+      - title: "Google 2026: 70 Practical AI Tips and Prompts (ZH)"
+        href: /docs/open-platform/solutions/google-2026-70-ai-tips-and-prompts
       - title: Delivery Architecture
         href: /docs/open-platform/platform-delivery/openplatform-delivery-architecture
       - title: Multi-Cloud IaC Unified Pipeline Design

@@ -27,7 +27,7 @@
 | 主线 / 实体 | 定位 | 公开入口（推荐） | 仓库源目录 |
 | --- | --- | --- | --- |
 | **架构白皮书系列** | 云中立 SaaS、多云平台工程、Global Mesh、Fluxgate 网关、可观测性与开源 AI Bot 自建 | [xworktech.com/docs/whitepapers/](https://xworktech.com/docs/whitepapers/) | [docs/whitepapers/](docs/whitepapers/overview.zh.md) |
-| **开源电子书（15 本）** | AI Native、DevOps 解决方案、出海指南、平台工程与独立开发观察者系列 | [xworktech.com/ebooks/](https://xworktech.com/ebooks/) | [ebooks/](ebooks/README.md) |
+| **开源电子书（14 本）** | AI Native、DevOps 解决方案、出海指南、平台工程与独立开发观察者系列 | [xworktech.com/ebooks/](https://xworktech.com/ebooks/) | [ebooks/](ebooks/README.md) |
 | **Open Platform 解决方案** | 开源解决方案合集 v1.0/v1.1、可观测数据与 FinOps、多云 IaC/GitOps 与平台交付 | [xworktech.com/docs/open-platform/](https://xworktech.com/docs/open-platform/) · [产品页](https://xworktech.com/products/open-platform/) | [docs/open-platform/](docs/open-platform/overview.zh.md) |
 | **XWorkmate** | DeepSeek Harness 发行版、AI Workspace 顶层架构、A2A Agent Mesh 与 SRE 闭环 | [xworktech.com/docs/xworkmate/](https://xworktech.com/docs/xworkmate/) · [产品页](https://xworktech.com/products/xworkmate/) | [docs/xworkmate/](docs/xworkmate/overview.zh.md) |
 | **XConnect** | 跨平台 AI 联网与诊断客户端：安装配置、海外 AI 使用攻略、分流与排障 | [xworktech.com/docs/xconnect/](https://xworktech.com/docs/xconnect/) · [使用攻略](https://xworktech.com/docs/get-started/overseas-ai-service-access-guide/) | [docs/xconnect/](docs/xconnect/overview.zh.md) |
@@ -42,7 +42,7 @@
 | --- | --- | --- | --- | --- |
 | **公开可索引知识** | `docs/` | 842 / 741（发布 **565** 页） | `https://xworktech.com/docs/` | 默认公开，进入 sitemap 与 `llms.txt` |
 | **公开可索引知识** | `content/`（除 `website/`） | 936 / 400（发布 **232** 篇） | `https://xworktech.com/blogs/` | 默认公开，路径保持稳定 |
-| **公开可索引知识** | `ebooks/` | 38 / 1（15 本书目与封面） | `https://xworktech.com/ebooks/` | 公开电子书目录与封面资产 |
+| **公开可索引知识** | `ebooks/` | 36 / 1（14 本书目与封面） | `https://xworktech.com/ebooks/` | 公开电子书目录与封面资产 |
 | **官网 CMS 源数据** | `content/website/` | 54 / 42 | `portal`（`sync-content.sh`） | **路径冻结**，不进入 `/blogs` |
 | **内部工程与归档** | `internal/` | 218 / 170 | **不发布** | 由 [IGNORE.md](IGNORE.md) 统一排除，不进 sitemap |
 
@@ -84,6 +84,7 @@
 - [products/solution — 产品解决方案](https://xworktech.com/docs/open-platform/solutions/overview/)
 - [Open Platform 开源解决方案合集 v1.0：云中立平台工程全景](https://xworktech.com/docs/open-platform/solutions/solutions-collection-v1-0/)
 - [Open Platform 开源解决方案合集 v1.1：DevOps、多云治理与 IaC/GitOps](https://xworktech.com/docs/open-platform/solutions/solutions-collection-v1-1/)
+- [Google 2026 年 70 条实用 AI 技巧与提示词：单篇解决方案](https://xworktech.com/docs/open-platform/solutions/google-2026-70-ai-tips-and-prompts/)
 
 ---
 
