@@ -1,5 +1,5 @@
 ---
-title: Windows DNS 缓存清理与修复完整指南（小白版）
+title: "XConnect 排障指南：Windows DNS 缓存清理与解析修复"
 description: 你电脑默认用的是运营商（电信 / 联通 / 移动）的 DNS，它经常会缓存错误或过期的海外域名地址。即使你换了网络或开了代理，Windows 系统和浏览器里还记着旧的错误结果，所以需要做两件事：换掉运营商 DNS + 清掉旧缓存
 entity: xconnect
 doc_type: guide
@@ -7,7 +7,7 @@ lang: zh
 status: published
 ---
 
-# Windows DNS 缓存清理与修复完整指南（小白版）
+# XConnect 排障指南：Windows DNS 缓存清理与解析修复
 
 ## 为什么会出现海外域名打不开？
 

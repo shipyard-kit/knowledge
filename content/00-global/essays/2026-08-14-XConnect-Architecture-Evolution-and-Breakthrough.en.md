@@ -1,6 +1,6 @@
 ---
 cover: /content/00-global/assets/cover-xconnect-evolution.webp
-title: 'From a Humble Script to a Rock-Solid Multi-Platform System: The Architectural Evolution of XConnect'
+title: "XConnect Architectural Evolution: From Automation Script to Multi-Platform Acceleration Network"
 description: —A 14-Month Journey Across 5 OS Platforms, Native Packet Tunnel, and Cellular DNS Deadlock Breakthroughs
 entity: xconnect
 doc_type: blog
@@ -8,7 +8,7 @@ lang: en
 status: published
 ---
 
-# 🚀 From a Humble Script to a Rock-Solid Multi-Platform System: The Architectural Evolution of XConnect
+# XConnect Architectural Evolution: From Automation Script to Multi-Platform Acceleration Network
 
 **—A 14-Month Journey Across 5 OS Platforms, Native Packet Tunnel, and Cellular DNS Deadlock Breakthroughs**
 

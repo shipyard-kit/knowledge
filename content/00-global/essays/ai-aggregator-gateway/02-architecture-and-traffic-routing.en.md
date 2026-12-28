@@ -1,5 +1,5 @@
 ---
-title: AI Aggregator Gateway (2/5) · Architecture & Dual-Layer Routing
+title: "AI Aggregator Gateway (2/5) · Architecture & Dual-Layer Routing"
 description: A comprehensive architectural breakdown of the AI Aggregator Gateway. Covering dual-layer network topology, unified protocol path routing, single-token client decoupling, and OpenResty Real-IP zero-trust boundaries.
 entity: open-platform
 doc_type: blog
@@ -18,7 +18,7 @@ tags:
 cover: /content/00-global/assets/cover-column.webp
 ---
 
-# No More Multi-Account Switching: Building Your Personal All-in-One AI Aggregator Gateway (Part 2)
+# AI Aggregator Gateway (2/5) · Architecture & Dual-Layer Routing
 
 > **Editor's Note**: Well-designed AI infrastructure should function like utility electricity—invisible, dependable, and accessible via a single URL and a single token to invoke any foundation model. As the second installment in the "All-in-One AI Aggregator Gateway" guide, this article examines the end-to-end traffic flow, core route mapping, and the decoupled client-to-upstream authentication contract.
 

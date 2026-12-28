@@ -1,5 +1,5 @@
 ---
-title: 05 / 10｜AI 写 SSR 页面时，为什么按钮还点不了？
+title: "AI 时代开发基础（05/10）：SSR 水合（Hydration）机制与交互延迟分析"
 description: AI 可以很快生成一个 SSR 页面，但页面“看得见”，不代表它已经“能交互”
 entity: open-platform
 doc_type: blog
@@ -8,7 +8,7 @@ status: published
 cover: /content/00-global/assets/cover-column.webp
 ---
 
-# 05 / 10｜AI 写 SSR 页面时，为什么按钮还点不了？
+# AI 时代开发基础（05/10）：SSR 水合（Hydration）机制与交互延迟分析
 
 ## 微信 / 朋友圈
 

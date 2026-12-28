@@ -1,5 +1,5 @@
 ---
-title: V1→V6 部署架构演进复盘（2/7）· 跨机容灾与 V3/V4 演进
+title: "V1→V6 部署架构演进复盘（2/7）· 跨机容灾与 V3/V4 演进"
 description: 业务膨胀下的跨主机容灾演练、Vector 流量阻断排雷、品牌域名接流与双链路 OTel 方案。
 entity: open-platform
 doc_type: blog
@@ -16,7 +16,7 @@ tags:
 cover: /content/00-global/assets/cover-column.webp
 ---
 
-# 笔记-02：跨机容灾与品牌接流——V3/V4 异机恢复演练与双链路 OTel 防线
+# V1→V6 部署架构演进复盘（2/7）· 跨机容灾与 V3/V4 演进
 
 > **作者**：海涛 (Haitao Pan) / 平台架构与 DevSecOps 实践小组
 > **专栏定位**：公众号【一路从 V1 狂奔到 V6】系列实战笔记（第二篇，共七篇）

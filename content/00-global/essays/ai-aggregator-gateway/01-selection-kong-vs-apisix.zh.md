@@ -1,5 +1,5 @@
 ---
-title: 再也不用多账号切换了：手把手教你搭建个人专属全能 AI 聚合网关（一）—— 选型篇：告别割裂，个人网关与 Kong/APISIX 深度抉择
+title: "AI 聚合网关工程实践（1/5）：架构选型与 Kong / APISIX 对比"
 description: 面向个人与小团队的 AI 聚合网关选型全景剖析，深度对比 Kong 与 APISIX Standalone 在 GitOps、控制面依赖、AI 插件生态与运维复杂度上的权衡考量。
 entity: open-platform
 doc_type: blog
@@ -18,7 +18,7 @@ tags:
 cover: /content/00-global/assets/cover-column.webp
 ---
 
-# 再也不用多账号切换了：手把手教你搭建个人专属全能 AI 聚合网关（一）
+# AI 聚合网关工程实践（1/5）：架构选型与 Kong / APISIX 对比
 
 > **导读**：在各类 AI 辅助工具井喷的今天，开发者每天都在多个订阅账号、API Key、不同的 Base URL 和异构的协议端点之间来回切换。本文作为“全能 AI 聚合网关”实战系列的开篇，将深入剖析这套架构的产生背景、核心组件分工，以及在 API 网关选型中为何最终选择 Apache APISIX Standalone 而非 Kong。
 

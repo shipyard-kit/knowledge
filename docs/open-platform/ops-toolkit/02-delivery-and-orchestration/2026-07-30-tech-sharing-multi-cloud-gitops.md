@@ -1,5 +1,5 @@
 ---
-title: 🚀 多云多环境下的 Docker + GitOps + Vault 自动化工程实践
+title: "多云多环境 Docker + GitOps + Vault 自动化交付工程实践"
 description: 随着现代应用在多云架构中的规模不断扩大，如何高效且安全地管理**多环境（UAT、Prod 等）**的发布流程成为了一个巨大挑战。在近期的工程重构中，我们依托
   GitHub Actions 构建了一套高度自动化、强安全约束的体系。
 entity: open-platform
@@ -9,7 +9,7 @@ status: published
 slug: 2026-07-30-tech-sharing-multi-cloud-gitops
 ---
 
-# 🚀 多云多环境下的 Docker + GitOps + Vault 自动化工程实践
+# 多云多环境 Docker + GitOps + Vault 自动化交付工程实践
 
 随着现代应用在多云架构中的规模不断扩大，如何高效且安全地管理**多环境（UAT、Prod 等）**的发布流程成为了一个巨大挑战。在近期的工程重构中，我们依托 GitHub Actions 构建了一套高度自动化、强安全约束的体系。
 

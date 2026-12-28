@@ -1,5 +1,5 @@
 ---
-title: 'Self-Hosted Zero-Trust Network in Action: No More Running Bare, XConnect + AI Agent Collaborative Production-Grade Vault Server Multi-Cloud Migration'
+title: "Self-Hosted Zero-Trust Network Practice: Multi-Cloud Production Vault Migration with XConnect and AI Agents"
 description: 'title: "Self-Hosted Zero-Trust Network in Action: No More Running Bare, XConnect + AI Agent Collaborative Production-Grade Vault Server Multi-Cloud Mi…'
 entity: xconnect-zero
 doc_type: blog
@@ -25,7 +25,7 @@ tags:
 category: essays
 ---
 
-# Self-Hosted Zero-Trust Network in Action: No More Running Bare, XConnect + AI Agent Collaborative Production-Grade Vault Server Multi-Cloud Migration
+# Self-Hosted Zero-Trust Network Practice: Multi-Cloud Production Vault Migration with XConnect and AI Agents
 
 > **Editor's Note**: Throughout our five-part *All-in-One AI Aggregator Gateway* series, we emphasized that all core operational credentials (database DSNs, gateway bootstrap keys, commercial provider API tokens) must be centralized within HashiCorp Vault and injected into volatile tmpfs memory at runtime. Yet an unresolved architectural dilemma remained: **Where does the Vault Server itself reside? How does it avoid running "bare" on the public internet in a multi-cloud topology? And during a high-stakes cross-cloud migration, how can human engineers collaborate with autonomous AI Agents to achieve verified state parity without risking credential leaks?**
 > 

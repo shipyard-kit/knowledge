@@ -1,5 +1,5 @@
 ---
-title: "全网都在吹全量上云，我偏用一台2核3.8G小破机，把多产品发布扛了一整年"
+title: "Shipyard 2026 架构笔记（2/4）：2C4G 主机与边缘混合部署的多产品稳定运行实践"
 description: "2026 年沉淀笔记第 2 篇：在 2 vCPU / 3.8Gi 内存主集群上坚持静动分离、5.4 MiB Rust 薄网关 Fluxgate、Cloud Run Mode A 阅后即焚灰度与 SMTP 钉死 VPS。"
 entity: xconnect
 doc_type: blog
@@ -23,7 +23,7 @@ tags:
   - xconnect-zero
 ---
 
-# 全网都在吹全量上云，我偏用一台2核3.8G小破机，把多产品发布扛了一整年
+# Shipyard 2026 架构笔记（2/4）：2C4G 主机与边缘混合部署的多产品稳定运行实践
 
 > **作者**：潘海涛  
 > **系列**：《2026年沉淀笔记：Shipyard 云中立白皮书与三产品体系》（第 2 篇，共 4 篇） · [系列导读](README.md)

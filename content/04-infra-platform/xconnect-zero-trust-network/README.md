@@ -1,5 +1,5 @@
 ---
-title: 一个人、4台设备、5端全平台：自建 XConnect 零信任私网（系列导读 / Series Index）
+title: "XConnect 零信任覆盖网络自建实践系列导读"
 description: 为什么成熟的 Tailscale 与纯 WireGuard 不够用，以及 XConnect Zero 的分层设计、拓扑演进、场景实战、指标对比与控制面上线，共 5 篇（英文 4 篇）。
 entity: xconnect-zero
 doc_type: blog
@@ -20,7 +20,7 @@ series: xconnect-zero-trust-network
 cover: /content/04-infra-platform/assets/cover-column.webp
 ---
 
-# 一个人、4台设备、5端全平台：自建 XConnect 零信任私网（系列导读）
+# XConnect 零信任覆盖网络自建实践系列导读
 **One Person, Four Devices, Five Platforms: Building the XConnect Zero-Trust Private Network (Series Index)**
 
 ## 原（一）篇信息

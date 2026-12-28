@@ -1,5 +1,5 @@
 ---
-title: Agent没有报错，为什么我的任务一直跑不完？
+title: "独立开发观察者计划（08/12）：无报错场景下 Agent 任务死循环的观测定位"
 description: 状态：大纲（证据未就绪，暂不成稿）｜模板：故障复盘型
 entity: open-platform
 doc_type: blog
@@ -8,7 +8,7 @@ status: published
 cover: /content/03-observability/assets/cover-column.webp
 ---
 
-# Agent没有报错，为什么我的任务一直跑不完？
+# 独立开发观察者计划（08/12）：无报错场景下 Agent 任务死循环的观测定位
 
 > 状态：大纲（证据未就绪，暂不成稿）｜模板：故障复盘型
 

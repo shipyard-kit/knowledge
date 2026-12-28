@@ -1,5 +1,5 @@
 ---
-title: 01 / 10｜一张图看懂现代 Web 开发
+title: "AI 时代开发基础（01/10）：现代 Web 应用架构全景"
 description: AI 写代码越来越快，但现代 Web 开发真正难的，已经不是“语法怎么写”
 entity: open-platform
 doc_type: blog
@@ -8,7 +8,7 @@ status: published
 cover: /content/00-global/assets/cover-column.webp
 ---
 
-# 01 / 10｜一张图看懂现代 Web 开发
+# AI 时代开发基础（01/10）：现代 Web 应用架构全景
 
 ## 微信 / 朋友圈贴图文案
 

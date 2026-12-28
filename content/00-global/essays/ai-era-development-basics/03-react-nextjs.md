@@ -1,5 +1,5 @@
 ---
-title: 03 / 10｜React 和 Next.js 到底分别负责什么？
+title: "AI 时代开发基础（03/10）：React 与 Next.js 的职责划分"
 description: React、Next.js、Node.js 经常被放在一起说
 entity: open-platform
 doc_type: blog
@@ -8,7 +8,7 @@ status: published
 cover: /content/00-global/assets/cover-column.webp
 ---
 
-# 03 / 10｜React 和 Next.js 到底分别负责什么？
+# AI 时代开发基础（03/10）：React 与 Next.js 的职责划分
 
 ## 微信 / 朋友圈
 

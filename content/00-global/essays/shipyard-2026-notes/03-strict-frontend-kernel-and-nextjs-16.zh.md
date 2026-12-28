@@ -1,5 +1,5 @@
 ---
-title: "单测和打包全绿，一上Docker容器却直接炸了，我被Next.js 16这两个坑上了一课"
+title: "Shipyard 2026 架构笔记（3/4）：Next.js 16 严格前端内核与 Docker 容器化排障复盘"
 description: "2026 年沉淀笔记第 3 篇：portal#696/#697/#698 三连收官实录，拆光侧边栏硬编码、落地 Git/JSON HomepageManifest 与 VPS 兜底，以及两个真实踩到的 Next.js 16 边界坑。"
 entity: open-platform
 doc_type: blog
@@ -22,7 +22,7 @@ tags:
   - plugin-system
 ---
 
-# 单测和打包全绿，一上Docker容器却直接炸了，我被Next.js 16这两个坑上了一课
+# Shipyard 2026 架构笔记（3/4）：Next.js 16 严格前端内核与 Docker 容器化排障复盘
 
 > **作者**：潘海涛  
 > **系列**：《2026年沉淀笔记：Shipyard 云中立白皮书与三产品体系》（第 3 篇，共 4 篇） · [系列导读](README.md)

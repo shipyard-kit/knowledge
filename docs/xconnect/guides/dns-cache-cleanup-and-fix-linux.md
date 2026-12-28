@@ -1,5 +1,5 @@
 ---
-title: Linux（GNOME / KDE 最新版）DNS 缓存清理与修复指南（小白版）
+title: "XConnect 排障指南：Linux（GNOME / KDE）DNS 缓存清理与解析修复"
 description: Linux 桌面发行版（如 Ubuntu、Fedora、Debian、Arch 等）默认通过路由器或运营商获取 DNS，国内运营商 DNS 经常缓存错误或过期的海外域名地址。即使切换网络或开启代理，系统的 systemd-resolved 和浏览器里仍可能保留旧缓存，因此需要：修改系统 DNS +…
 entity: xconnect
 doc_type: guide
@@ -7,7 +7,7 @@ lang: zh
 status: published
 ---
 
-# Linux（GNOME / KDE 最新版）DNS 缓存清理与修复指南（小白版）
+# XConnect 排障指南：Linux（GNOME / KDE）DNS 缓存清理与解析修复
 
 ## 为什么会出现海外域名打不开？
 

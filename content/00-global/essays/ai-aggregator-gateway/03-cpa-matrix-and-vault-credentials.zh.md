@@ -1,5 +1,5 @@
 ---
-title: 再也不用多账号切换了：手把手教你搭建个人专属全能 AI 聚合网关（三）—— 凭据篇：CPA 账号矩阵隔离与 Vault 敏感凭据注入落地
+title: "AI 聚合网关工程实践（3/5）：CPA 账号矩阵隔离与 Vault 凭据注入"
 description: 详解 CLIProxyAPI 单账号物理隔离矩阵设计、OAuth 凭据 0700 存储铁律、四大主流大模型平台交互式登录与 SSH 隧道回调技巧，以及 HashiCorp Vault 动态 tmpfs 注入实践。
 entity: open-platform
 doc_type: blog
@@ -18,7 +18,7 @@ tags:
 cover: /content/00-global/assets/cover-column.webp
 ---
 
-# 再也不用多账号切换了：手把手教你搭建个人专属全能 AI 聚合网关（三）
+# AI 聚合网关工程实践（3/5）：CPA 账号矩阵隔离与 Vault 凭据注入
 
 > **导读**：在将多平台的个人订阅账号接入网关时，最棘手的问题往往不是网络连通，而是“账号风控与凭据安全”。若多账号混跑在同一用户或进程中，一个账号被限流或风控将直接导致全局雪崩。本文作为“全能 AI 聚合网关”实战系列的第三篇，将全景揭秘单账号物理隔离矩阵、平台 OAuth 登录技巧，以及通过 Vault 注入内存 tmpfs 的敏感凭据防泄漏规范。
 

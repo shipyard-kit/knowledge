@@ -1,5 +1,5 @@
 ---
-title: 一个登录请求经过几朵云？用Trace把它接起来
+title: "独立开发观察者计划（04/12）：跨云登录请求的全链路 Distributed Tracing 实践"
 description: 以一次 UAT 登录失败为样本复盘：先翻 Cloudflare Workers 日志，再看 Cloud Run 日志与指标，最后查 Supabase 日志。三处没有共同的请求 ID，只能按时间戳人工对齐；Supabase Free 不含 Log Drain 与 Metrics endpoint，AP…
 entity: open-platform
 doc_type: blog
@@ -8,7 +8,7 @@ status: published
 cover: /content/03-observability/assets/cover-column.webp
 ---
 
-# 一个登录请求经过几朵云？用Trace把它接起来
+# 独立开发观察者计划（04/12）：跨云登录请求的全链路 Distributed Tracing 实践
 
 ## 一、场景：一次登录失败的复盘
 

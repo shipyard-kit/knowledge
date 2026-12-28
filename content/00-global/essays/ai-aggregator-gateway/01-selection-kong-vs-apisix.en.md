@@ -1,5 +1,5 @@
 ---
-title: 'AI Aggregator Gateway (1/5) · Selection: Kong vs APISIX'
+title: "AI Aggregator Gateway (1/5) · Selection: Kong vs APISIX"
 description: An in-depth evaluation of architectural trade-offs for personal and small-team AI aggregator gateways. Comparing Kong vs APISIX Standalone across GitOps workflows, control plane dependencies, AI proxy plugin ecosystems, and operational overhead.
 entity: open-platform
 doc_type: blog
@@ -18,7 +18,7 @@ tags:
 cover: /content/00-global/assets/cover-column.webp
 ---
 
-# No More Multi-Account Switching: Building Your Personal All-in-One AI Aggregator Gateway (Part 1)
+# AI Aggregator Gateway (1/5) · Selection: Kong vs APISIX
 
 > **Editor's Note**: In today's flourishing ecosystem of AI developer tools, engineers constantly juggle multiple subscription accounts, API keys, distinct base URLs, and divergent protocol endpoints. As the opening piece of the "All-in-One AI Aggregator Gateway" practical guide, this article explores the architectural background, component responsibilities, and why Apache APISIX Standalone was selected over Kong for this deployment.
 

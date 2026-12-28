@@ -1,5 +1,5 @@
 ---
-title: 一路从 V1 狂奔到 V6：AI时代下部署架构的六次演进迭代和实战探索复盘
+title: "V1→V6 部署架构演进复盘总览：AI 时代基础设施六代迭代实践"
 description: 记录从单体 Docker 到双机热备，从全套 HashiCorp 到 2C4G 极限轻量 K3s，再到三权分立与 GitOps 生产终局的六次架构演进实战。
 entity: open-platform
 doc_type: blog
@@ -20,7 +20,7 @@ tags:
 cover: /content/00-global/assets/cover-column.webp
 ---
 
-# 一路从 V1 狂奔到 V6：AI时代下部署架构的六次演进迭代和实战探索复盘
+# V1→V6 部署架构演进复盘总览：AI 时代基础设施六代迭代实践
 
 > **作者**：海涛 (Haitao Pan) / 平台架构与 DevSecOps 实践小组
 > **专栏定位**：公众号【一路从 V1 狂奔到 V6】系列实战笔记专栏（共七篇）

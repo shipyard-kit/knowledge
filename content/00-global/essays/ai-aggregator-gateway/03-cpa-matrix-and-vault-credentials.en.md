@@ -1,5 +1,5 @@
 ---
-title: AI Aggregator Gateway (3/5) · Account Matrix & Vault Injection
+title: "AI Aggregator Gateway (3/5) · Account Matrix & Vault Injection"
 description: A practical deep dive into CLIProxyAPI single-account physical isolation matrices, strict 0700 OAuth credential security boundaries, interactive CLI login workflows with SSH tunnels, and dynamic tmpfs injection from HashiCorp Vault.
 entity: open-platform
 doc_type: blog
@@ -18,7 +18,7 @@ tags:
 cover: /content/00-global/assets/cover-column.webp
 ---
 
-# No More Multi-Account Switching: Building Your Personal All-in-One AI Aggregator Gateway (Part 3)
+# AI Aggregator Gateway (3/5) · Account Matrix & Vault Injection
 
 > **Editor's Note**: When integrating personal subscription accounts across multiple AI providers, the most formidable obstacle is rarely network connectivity—it is risk management and credential isolation. Running multiple accounts within shared processes or unsegmented user environments invites catastrophic cascading failures. As the third installment in the "All-in-One AI Aggregator Gateway" series, this article explores single-account physical isolation matrices, interactive OAuth procedures, and secure tmpfs injection powered by HashiCorp Vault.
 

@@ -1,5 +1,5 @@
 ---
-title: 07 / 10｜AI 写状态管理前，先问：这份数据是谁的？
+title: "AI 时代开发基础（07/10）：前端状态归属与数据流分层设计"
 description: AI 可以很快生成 Redux、Zustand 或 React Query 代码，但状态管理最容易犯的错误仍然是
 entity: open-platform
 doc_type: blog
@@ -8,7 +8,7 @@ status: published
 cover: /content/00-global/assets/cover-column.webp
 ---
 
-# 07 / 10｜AI 写状态管理前，先问：这份数据是谁的？
+# AI 时代开发基础（07/10）：前端状态归属与数据流分层设计
 
 ## 微信 / 朋友圈
 

@@ -1,5 +1,5 @@
 ---
-title: 自建零信任网络应用案例：告别裸奔，XConnect + AI Agent 协同 生产级 Vault Server 跨云迁移实战
+title: "自建零信任网络实践：基于 XConnect 与 AI Agent 的生产级 Vault 跨云迁移"
 description: 延续 AI 聚合网关背后的底层凭据与网络中枢：深度复盘如何利用自建 XConnect 零信任私网（WireGuard over VLESS）屏蔽公网扫描，并协同 AI Agent 零差错完成生产级 HashiCorp Vault Raft 集群跨云无缝迁移。
 entity: xconnect-zero
 doc_type: blog
@@ -19,7 +19,7 @@ tags:
 cover: /content/00-global/assets/cover-column.webp
 ---
 
-# 自建零信任网络应用案例：告别裸奔，XConnect + AI Agent 协同 生产级 Vault Server 跨云迁移实战
+# 自建零信任网络实践：基于 XConnect 与 AI Agent 的生产级 Vault 跨云迁移
 
 > **导读**：在前五篇《全能 AI 聚合网关》系列中，我们多次强调核心凭据（数据库 DSN、网关 Key、官方大模型 API 密钥）必须统一托管在 HashiCorp Vault 中，并在运行时动态注入内存 tmpfs。然而，一个悬而未决的“阿喀琉斯之踵”始终存在：**托管着全站最核心命脉的 Vault Server 本身，究竟运行在哪里？它如何在跨云环境下避免公网“裸奔”？在面对复杂的跨云迁移时，又如何让人类工程师与 AI Agent 协同完成高难度的状态对账？**
 > 

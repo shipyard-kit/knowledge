@@ -1,5 +1,5 @@
 ---
-title: iOS（iPhone / iPad）DNS 缓存清理与修复指南（小白版）
+title: "XConnect 排障指南：iOS DNS 缓存清理与解析修复"
 description: iPhone / iPad 在连接 Wi-Fi 或蜂窝网络时，默认使用运营商（电信 / 联通 / 移动）的 DNS。运营商缓存错误或过期的海外域名地址后，即使你开了代理或切换了节点，iOS 系统和浏览器里仍可能残留旧缓存，导致打不开网页
 entity: xconnect
 doc_type: guide
@@ -7,7 +7,7 @@ lang: zh
 status: published
 ---
 
-# iOS（iPhone / iPad）DNS 缓存清理与修复指南（小白版）
+# XConnect 排障指南：iOS DNS 缓存清理与解析修复
 
 ## 为什么会出现海外域名打不开？
 

@@ -1,5 +1,5 @@
 ---
-title: Android（安卓）DNS 缓存清理与修复指南（小白版）
+title: "XConnect 排障指南：Android DNS 缓存清理与解析修复"
 description: 安卓手机默认使用运营商（电信 / 联通 / 移动）的 DNS，它经常缓存错误或过期的海外域名地址。即使切换了网络或开启了代理，安卓系统和手机浏览器里仍可能保留旧缓存，导致网页无法打开
 entity: xconnect
 doc_type: guide
@@ -7,7 +7,7 @@ lang: zh
 status: published
 ---
 
-# Android（安卓）DNS 缓存清理与修复指南（小白版）
+# XConnect 排障指南：Android DNS 缓存清理与解析修复
 
 ## 为什么会出现海外域名打不开？
 

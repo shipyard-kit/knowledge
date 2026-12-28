@@ -1,5 +1,5 @@
 ---
-title: 02 / 10｜JavaScript 到底运行在哪里？
+title: "AI 时代开发基础（02/10）：JavaScript 运行时环境与执行边界"
 description: 很多初学 Web 的人会产生一个错觉
 entity: open-platform
 doc_type: blog
@@ -8,7 +8,7 @@ status: published
 cover: /content/00-global/assets/cover-column.webp
 ---
 
-# 02 / 10｜JavaScript 到底运行在哪里？
+# AI 时代开发基础（02/10）：JavaScript 运行时环境与执行边界
 
 ## 微信 / 朋友圈
 
