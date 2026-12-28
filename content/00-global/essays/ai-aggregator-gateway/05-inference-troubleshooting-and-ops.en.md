@@ -1,5 +1,5 @@
 ---
-title: AI Aggregator Gateway (5/5) · Inference Troubleshooting & Ops
+title: "AI Aggregator Gateway (5/5) · Inference Troubleshooting & Ops"
 description: Navigating the operational trenches of AI Aggregator Gateways. Diagnosing real-world 504 timeouts, 403 provider rejections, and abnormal connection resets, paired with automated verification scripts and maintenance runbooks.
 entity: open-platform
 doc_type: blog
@@ -18,7 +18,7 @@ tags:
 cover: /content/00-global/assets/cover-column.webp
 ---
 
-# No More Multi-Account Switching: Building Your Personal All-in-One AI Aggregator Gateway (Part 5)
+# AI Aggregator Gateway (5/5) · Inference Troubleshooting & Ops
 
 > **Editor's Note**: The most dangerous pitfall in AI infrastructure is premature satisfaction—daemons are running, ports are listening, and `/v1/models` returns HTTP 200, yet real user prompts encounter unexpected timeouts or upstream rejections. As the concluding installment of the "All-in-One AI Aggregator Gateway" series, this article explores real-world troubleshooting, analyzes common failure modes, and shares automated health verification scripts and operational maintenance practices.
 

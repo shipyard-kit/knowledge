@@ -1,5 +1,5 @@
 ---
-title: 场景
+title: "场景白皮书（data）：开源 PostgreSQL DBA 工具矩阵审计与优化闭环（pg-dba-audit-optimization）"
 description: 基于标准 PostgreSQL 开源 DBA 工具矩阵（zero Supabase Cloud 依赖）执行只读健康诊断、锁/慢 SQL 定位、索引膨胀与容量治理、迁移 DDL 阻断与人工审批闭环。
 entity: xworkmate
 doc_type: reference
@@ -16,7 +16,7 @@ tags:
 - open-source
 ---
 
-# 场景 #11：开源 PostgreSQL DBA 工具矩阵审计与优化闭环
+# 场景白皮书（`data`）：开源 PostgreSQL DBA 工具矩阵审计与优化闭环（`pg-dba-audit-optimization`）
 
 > **定位**：面向标准 PostgreSQL **最近三个主版本（PG 17 / PG 18 / PG 19，滚动跟进策略）**的 4-Bot 只读诊断与安全优化闭环。**100% 开源、零专有托管锁定（不依赖 Supabase Cloud 等商业托管平台）**，生产变更、索引删除与 `ALTER SYSTEM` 严格停在人工审批闸门。
 

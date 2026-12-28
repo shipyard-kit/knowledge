@@ -1,5 +1,5 @@
 ---
-title: AI生成的页面上线后变卡，我先看用户体验而不是CPU
+title: "独立开发观察者计划（03/12）：基于 RUM 真实用户体验指标诊断 AI 生成页面性能瓶颈"
 description: 状态：大纲（证据未就绪，暂不成稿）｜模板：误区纠偏型
 entity: open-platform
 doc_type: blog
@@ -8,7 +8,7 @@ status: published
 cover: /content/03-observability/assets/cover-column.webp
 ---
 
-# AI生成的页面上线后变卡，我先看用户体验而不是CPU
+# 独立开发观察者计划（03/12）：基于 RUM 真实用户体验指标诊断 AI 生成页面性能瓶颈
 
 > 状态：大纲（证据未就绪，暂不成稿）｜模板：误区纠偏型
 

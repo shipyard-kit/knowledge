@@ -1,5 +1,5 @@
 ---
-title: 和AI一起运营个人SaaS一季，我还会继续用观测SaaS吗？
+title: "独立开发观察者计划（12/12）：个人 SaaS 可观测 SaaS 季度运行复盘与退出评估"
 description: 这一季里，AI 起草了接入声明、面板映射、告警规则和排障线索，观测云免费空间承接了一条 UAT 链路。季末要回答的不是“好不好用”，而是三选一：继续免费、升级商业版，还是退出回到自建
 entity: open-platform
 doc_type: blog
@@ -8,7 +8,7 @@ status: published
 cover: /content/03-observability/assets/cover-column.webp
 ---
 
-# 和AI一起运营个人SaaS一季，我还会继续用观测SaaS吗？
+# 独立开发观察者计划（12/12）：个人 SaaS 可观测 SaaS 季度运行复盘与退出评估
 
 ## 一、场景：一季过去，该对账了
 

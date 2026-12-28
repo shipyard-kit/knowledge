@@ -1,5 +1,5 @@
 ---
-title: Codex的一次任务，到底调用了多少次工具？
+title: "独立开发观察者计划（06/12）：Codex 任务工具调用链路观测与行为审计"
 description: 状态：大纲（证据未就绪，暂不成稿）｜模板：动手实操型
 entity: open-platform
 doc_type: blog
@@ -8,7 +8,7 @@ status: published
 cover: /content/03-observability/assets/cover-column.webp
 ---
 
-# Codex的一次任务，到底调用了多少次工具？
+# 独立开发观察者计划（06/12）：Codex 任务工具调用链路观测与行为审计
 
 > 状态：大纲（证据未就绪，暂不成稿）｜模板：动手实操型
 

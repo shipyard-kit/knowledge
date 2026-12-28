@@ -1,5 +1,5 @@
 ---
-title: 08 / 10｜AI 设计 API 时，不能只画一条调用线
+title: "AI 时代开发基础（08/10）：API 契约设计与全链路请求模型"
 description: AI 可以很快生成一个 GET /api/user，但一个 API 请求真正重要的，不是“能不能调通”，而是
 entity: open-platform
 doc_type: blog
@@ -8,7 +8,7 @@ status: published
 cover: /content/00-global/assets/cover-column.webp
 ---
 
-# 08 / 10｜AI 设计 API 时，不能只画一条调用线
+# AI 时代开发基础（08/10）：API 契约设计与全链路请求模型
 
 ## 微信 / 朋友圈
 

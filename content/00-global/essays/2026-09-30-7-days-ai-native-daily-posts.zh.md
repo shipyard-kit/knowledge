@@ -1,5 +1,5 @@
 ---
-title: 十一 AI 七日乐：7 篇独立图文专栏（每篇 1000 字内 · 配图完备版）
+title: "AI Native 工程实践七日专栏合集（7 篇图文专题）"
 description: 2026 年 9 月 30 日 · @Haitao Pan
 entity: open-platform
 doc_type: blog
@@ -8,7 +8,7 @@ status: published
 cover: /content/00-global/assets/cover-column.webp
 ---
 
-# 🍂 十一 AI 七日乐：7 篇独立图文专栏（每篇 1000 字内 · 配图完备版）
+# AI Native 工程实践七日专栏合集（7 篇图文专题）
 
 **2026 年 9 月 30 日 · @Haitao Pan**
 

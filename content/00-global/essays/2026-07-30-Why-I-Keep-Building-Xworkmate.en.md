@@ -1,5 +1,5 @@
 ---
-title: AI Apps Are Incredibly Competitive. Why Am I Still Building XWorkmate During My Gap Year?
+title: "XWorkmate Engineering Rationale: Building a Composable AI Workspace in a Crowded Market"
 description: 'After reading the leaked transcript of the conversation with Liang Wenfeng, I became even more convinced of one thing: The path of AI cannot be judged…'
 entity: xworkmate
 doc_type: blog
@@ -8,7 +8,7 @@ status: published
 cover: /content/00-global/assets/cover-column.webp
 ---
 
-# 🚀 AI Apps Are Incredibly Competitive. Why Am I Still Building XWorkmate During My Gap Year?
+# XWorkmate Engineering Rationale: Building a Composable AI Workspace in a Crowded Market
 
 ![Cartoon IT Guy Coding with AI in Cafe](/assets/images/cartoon_it_coffee.jpg)
 

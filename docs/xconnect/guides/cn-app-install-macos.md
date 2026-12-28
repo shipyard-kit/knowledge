@@ -1,5 +1,5 @@
 ---
-title: CN 环境 macOS 海外软件下载与安装指南（小白版）
+title: "XConnect 指南：macOS 客户端下载与安装配置"
 description: 在国内网络环境下，Mac 用户安装海外软件常遇到：App Store 搜不到应用、官网/GitHub 下载缓慢、Homebrew 卡死、打开软件提示“已损坏”或“无法验证开发者”。本文提供一站式解决办法
 entity: xconnect
 doc_type: guide
@@ -7,7 +7,7 @@ lang: zh
 status: published
 ---
 
-# CN 环境 macOS 海外软件下载与安装指南（小白版）
+# XConnect 指南：macOS 客户端下载与安装配置
 
 在国内网络环境下，Mac 用户安装海外软件常遇到：**App Store 搜不到应用、官网/GitHub 下载缓慢、Homebrew 卡死、打开软件提示“已损坏”或“无法验证开发者”**。本文提供一站式解决办法。
 

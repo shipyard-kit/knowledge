@@ -1,5 +1,5 @@
 ---
-title: 09 / 10｜AI 生成依赖之后，项目为什么还能稳定运行？
+title: "AI 时代开发基础（09/10）：npm、pnpm 与依赖锁定的可复现构建"
 description: AI 可以一分钟生成一个 Node.js 项目，也可以顺手加入几十个依赖
 entity: open-platform
 doc_type: blog
@@ -8,7 +8,7 @@ status: published
 cover: /content/00-global/assets/cover-column.webp
 ---
 
-# 09 / 10｜AI 生成依赖之后，项目为什么还能稳定运行？
+# AI 时代开发基础（09/10）：npm、pnpm 与依赖锁定的可复现构建
 
 ## 微信 / 朋友圈
 

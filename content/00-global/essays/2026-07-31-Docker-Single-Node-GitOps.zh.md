@@ -1,5 +1,5 @@
 ---
-title: 实践验证：Docker 单机也能玩 GitOps
+title: "单机 Docker GitOps 实践验证：轻量级声明式交付方案"
 description: ——零信任凭证 + 声明式状态 + AI 加速的多环境交付实录
 entity: open-platform
 doc_type: blog
@@ -8,7 +8,7 @@ status: published
 cover: /content/00-global/assets/cover-column.webp
 ---
 
-# 🚀 实践验证：Docker 单机也能玩 GitOps
+# 单机 Docker GitOps 实践验证：轻量级声明式交付方案
 
 **——零信任凭证 + 声明式状态 + AI 加速的多环境交付实录**
 

@@ -1,5 +1,5 @@
 ---
-title: AI 辅助 Grafana 面板搬家：从 JSON 到观测云配置，保留回退
+title: "独立开发观察者计划（02/12）：AI 辅助 Grafana 面板迁移至观测云与回退方案"
 description: 沿用上一篇的同一个观测云空间和同一条 IaC 流水线。自建 Grafana 的数据源是 VictoriaMetrics（PromQL）和 VictoriaLogs（LogsQL），首批要搬三个面板：资源健康、API 流量与错误、k6 压测延迟。真正的难点不是语法，而是口径：曲线“看起来差不多”最危险…
 entity: open-platform
 doc_type: blog
@@ -8,7 +8,7 @@ status: published
 cover: /content/03-observability/assets/cover-column.webp
 ---
 
-# AI 辅助 Grafana 面板搬家：从 JSON 到观测云配置，保留回退
+# 独立开发观察者计划（02/12）：AI 辅助 Grafana 面板迁移至观测云与回退方案
 
 ## 一、场景：数据进来了，面板还在 Grafana
 

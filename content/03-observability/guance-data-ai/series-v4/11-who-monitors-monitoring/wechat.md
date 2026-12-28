@@ -1,5 +1,5 @@
 ---
-title: 自建监控自己挂了，谁来提醒我？
+title: "独立开发观察者计划（11/12）：自建监控体系的高可用互监与外部拨测方案"
 description: 你以为自建 Grafana 的告警会在出事时提醒你，其实它和被监控的服务可能在同一个故障域：主机、网络或入口一断，服务和告警一起沉默。自建侧还有 Blackbox Exporter 做探测，但它同样跑在自己的环境里
 entity: open-platform
 doc_type: blog
@@ -8,7 +8,7 @@ status: published
 cover: /content/03-observability/assets/cover-column.webp
 ---
 
-# 自建监控自己挂了，谁来提醒我？
+# 独立开发观察者计划（11/12）：自建监控体系的高可用互监与外部拨测方案
 
 ## 一、场景：你以为告警会响，其实它也挂了
 

@@ -1,5 +1,5 @@
 ---
-title: 凌晨收到告警，让AI先帮我整理排障线索
+title: "独立开发观察者计划（10/12）：基于可观测数据的 AI 自动化告警初诊与线索聚合"
 description: 状态：大纲（证据未就绪，暂不成稿）｜模板：问答拆解型
 entity: open-platform
 doc_type: blog
@@ -8,7 +8,7 @@ status: published
 cover: /content/03-observability/assets/cover-column.webp
 ---
 
-# 凌晨收到告警，让AI先帮我整理排障线索
+# 独立开发观察者计划（10/12）：基于可观测数据的 AI 自动化告警初诊与线索聚合
 
 > 状态：大纲（证据未就绪，暂不成稿）｜模板：问答拆解型
 

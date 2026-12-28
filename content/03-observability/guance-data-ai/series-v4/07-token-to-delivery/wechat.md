@@ -1,5 +1,5 @@
 ---
-title: Token花掉以后，怎样知道它有没有换来交付？
+title: "独立开发观察者计划（07/12）：从 Token 消耗到工程交付的 ROI 量化观测"
 description: 状态：大纲（证据未就绪，暂不成稿）｜模板：成本账本型
 entity: open-platform
 doc_type: blog
@@ -8,7 +8,7 @@ status: published
 cover: /content/03-observability/assets/cover-column.webp
 ---
 
-# Token花掉以后，怎样知道它有没有换来交付？
+# 独立开发观察者计划（07/12）：从 Token 消耗到工程交付的 ROI 量化观测
 
 > 状态：大纲（证据未就绪，暂不成稿）｜模板：成本账本型
 

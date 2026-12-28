@@ -1,5 +1,5 @@
 ---
-title: CN 环境 Windows 海外软件下载与安装指南（小白版）
+title: "XConnect 指南：Windows 客户端下载与安装配置"
 description: 在国内网络环境下，Windows 用户安装海外软件常遇到：官网打不开、GitHub 下载极慢或断流、微软商店（Microsoft Store）搜不到海外应用、安装后提示 SmartScreen 拦截或缺少运行库。本文按常见痛点给出最稳妥的解决办法
 entity: xconnect
 doc_type: guide
@@ -7,7 +7,7 @@ lang: zh
 status: published
 ---
 
-# CN 环境 Windows 海外软件下载与安装指南（小白版）
+# XConnect 指南：Windows 客户端下载与安装配置
 
 在国内网络环境下，Windows 用户安装海外软件常遇到：**官网打不开、GitHub 下载极慢或断流、微软商店（Microsoft Store）搜不到海外应用、安装后提示 SmartScreen 拦截或缺少运行库**。本文按常见痛点给出最稳妥的解决办法。
 

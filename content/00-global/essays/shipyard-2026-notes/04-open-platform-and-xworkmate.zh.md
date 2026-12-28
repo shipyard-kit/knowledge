@@ -1,5 +1,5 @@
 ---
-title: "别再折腾超级大平台了，干完两年底座我终于想通，真正值钱的是让人随时能拆走"
+title: "Shipyard 2026 架构笔记（4/4）：云中立底座解耦设计与 Open Platform / XWorkmate 边界"
 description: "2026 年沉淀笔记第 4 篇：从一次团队周报协作出发，讲清 XWorkMate、XConnect/Zero 与不单设账户与订阅的 Open Platform 开放方案，以及 2027 年去厂商绑定与 MCP 双暴露路线。"
 entity: xworkmate
 doc_type: blog
@@ -22,7 +22,7 @@ tags:
   - open-source
 ---
 
-# 别再折腾超级大平台了，干完两年底座我终于想通，真正值钱的是让人随时能拆走
+# Shipyard 2026 架构笔记（4/4）：云中立底座解耦设计与 Open Platform / XWorkmate 边界
 
 > **作者**：潘海涛  
 > **系列**：《2026年沉淀笔记：Shipyard 云中立白皮书与三产品体系》（第 4 篇，共 4 篇） · [系列导读](README.md)

@@ -1,5 +1,5 @@
 ---
-title: 【秋日奥德赛 · AI Native 假期漫游手记】
+title: "AI Native 工程观察笔记：国庆专题合集"
 description: 策划寄语 2026 年的深秋，世界正被两股强大的力量同时浸染： 一股是大自然打翻调色盘带来的金黄、赤红与苍茫；另一股是硅谷与全球 AI 实验室里疯狂爆发的算力巨浪与产品迭代。 从 Grok Bot 走向泥泞荒野，到 ChatGPT dots 锚定物理空间；从 Manus Cue 变身随身自主 Age…
 entity: open-platform
 doc_type: blog
@@ -8,7 +8,7 @@ status: published
 cover: /content/00-global/assets/cover-column.webp
 ---
 
-# 🍂【秋日奥德赛 · AI Native 假期漫游手记】
+# AI Native 工程观察笔记：国庆专题合集
 ### 迎战十一黄金周：7 天 7 种秋色，解锁海外 AI 圈最前沿的诸神之战
 
 ---

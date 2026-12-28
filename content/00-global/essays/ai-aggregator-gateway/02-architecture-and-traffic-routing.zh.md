@@ -1,5 +1,5 @@
 ---
-title: 再也不用多账号切换了：手把手教你搭建个人专属全能 AI 聚合网关（二）—— 架构篇：双层分流与安全契约，从 Caddy 到 APISIX 的流量中枢设计
+title: "AI 聚合网关工程实践（2/5）：Caddy 与 APISIX 双层流量路由架构"
 description: 深入解析 AI 聚合网关的双层网络拓扑、统一协议路径分流规划、客户端单一 Token 鉴权解耦契约，以及基于 OpenResty Real-IP 的内网零信任防线设计。
 entity: open-platform
 doc_type: blog
@@ -18,7 +18,7 @@ tags:
 cover: /content/00-global/assets/cover-column.webp
 ---
 
-# 再也不用多账号切换了：手把手教你搭建个人专属全能 AI 聚合网关（二）
+# AI 聚合网关工程实践（2/5）：Caddy 与 APISIX 双层流量路由架构
 
 > **导读**：一个优秀的 AI 基础设施，对外部使用者而言应当如水和电一样自然——只需一个 URL、一个 Token，即可随心调用所有底座模型。本文是“全能 AI 聚合网关”实战系列的第二篇，我们将重点拆解系统的流量流向图谱、核心路由规划、以及关键的“网关鉴权与内部业务 Token 解耦”契约设计。
 

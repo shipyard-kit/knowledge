@@ -1,5 +1,5 @@
 ---
-title: V1→V6 部署架构演进复盘（7/7）· 验收大盘、SRE 铁律与迁移 Runbook
+title: "V1→V6 部署架构演进复盘（7/7）· 验收大盘、SRE 铁律与迁移 Runbook"
 description: 客观存证验收大盘、用户现场确认凭证、SRE 七大生存铁律与标准化 7 阶段代际迁移 Runbook。
 entity: open-platform
 doc_type: blog
@@ -17,7 +17,7 @@ tags:
 cover: /content/00-global/assets/cover-column.webp
 ---
 
-# 笔记-07：客观存证大盘、SRE 七大生存铁律与代际迁移 7 阶段标准 Runbook
+# V1→V6 部署架构演进复盘（7/7）· 验收大盘、SRE 铁律与迁移 Runbook
 
 > **作者**：海涛 (Haitao Pan) / 平台架构与 DevSecOps 实践小组
 > **专栏定位**：公众号【一路从 V1 狂奔到 V6】系列实战笔记（第七篇·终结篇，共七篇）

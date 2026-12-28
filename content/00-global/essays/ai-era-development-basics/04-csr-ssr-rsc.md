@@ -1,5 +1,5 @@
 ---
-title: 04 / 10｜CSR、SSR、RSC 怎么选？
+title: "AI 时代开发基础（04/10）：CSR、SSR 与 RSC 渲染模式选型"
 description: CSR、SSR、RSC 没有谁天然更高级
 entity: open-platform
 doc_type: blog
@@ -8,7 +8,7 @@ status: published
 cover: /content/00-global/assets/cover-column.webp
 ---
 
-# 04 / 10｜CSR、SSR、RSC 怎么选？
+# AI 时代开发基础（04/10）：CSR、SSR 与 RSC 渲染模式选型
 
 ## 微信 / 朋友圈
 

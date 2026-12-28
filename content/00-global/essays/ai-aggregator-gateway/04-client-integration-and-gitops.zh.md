@@ -1,5 +1,5 @@
 ---
-title: 再也不用多账号切换了：手把手教你搭建个人专属全能 AI 聚合网关（四）—— 实战篇：统一客户端零心智接入与 GitOps 自动化编排交付
+title: "AI 聚合网关工程实践（4/5）：多客户端统一接入与 GitOps 自动化交付"
 description: 像 Quick Start 一样，在任意 VPS 或云主机上完成 AI 聚合网关的准备、安装、验证和回滚，并以 Home-Lab 作为实际示例。
 entity: open-platform
 doc_type: blog
@@ -18,7 +18,7 @@ tags:
 cover: /content/00-global/assets/cover-column.webp
 ---
 
-# 再也不用多账号切换了：手把手教你搭建个人专属全能 AI 聚合网关（四）
+# AI 聚合网关工程实践（4/5）：多客户端统一接入与 GitOps 自动化交付
 
 前几篇完成了架构、路由和凭据隔离。本篇只做一件事：把已经设计好的网关真正接起来。结构参考 K3s Quick Start：先确认条件，再执行一条默认命令，接着验证结果；需要特殊网络或自定义清单时，再进入高级模式。
 

@@ -1,5 +1,5 @@
 ---
-title: V1→V6 部署架构演进复盘（1/7）· 技术选型哲学与 V1/V2 起步
+title: "V1→V6 部署架构演进复盘（1/7）· 技术选型哲学与 V1/V2 起步"
 description: 实战经验派的第一心法、2C4G 极端预算约束、V1 Docker 单体与 V2 进程守护架构演进。
 entity: open-platform
 doc_type: blog
@@ -16,7 +16,7 @@ tags:
 cover: /content/00-global/assets/cover-column.webp
 ---
 
-# 笔记-01：选型哲学与荒蛮起步——V1/V2 从手工作坊到容器化自愈
+# V1→V6 部署架构演进复盘（1/7）· 技术选型哲学与 V1/V2 起步
 
 > **作者**：海涛 (Haitao Pan) / 平台架构与 DevSecOps 实践小组
 > **专栏定位**：公众号【一路从 V1 狂奔到 V6】系列实战笔记（第一篇，共七篇）

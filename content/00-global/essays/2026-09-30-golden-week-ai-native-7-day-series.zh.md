@@ -1,5 +1,5 @@
 ---
-title: 十一 AI 七日乐：7 篇 AI Native 图文选题与关键词（含 XConnect 加速全景融合）
+title: "AI Native 工程实践七日专栏选题与关键词索引"
 description: 2026 年 9 月 30 日 · @Haitao Pan
 entity: open-platform
 doc_type: blog
@@ -8,7 +8,7 @@ status: published
 cover: /content/00-global/assets/cover-column.webp
 ---
 
-# 十一 AI 七日乐：7 篇 AI Native 图文选题与关键词（含 XConnect 加速全景融合）
+# AI Native 工程实践七日专栏选题与关键词索引
 
 **2026 年 9 月 30 日 · @Haitao Pan**
 

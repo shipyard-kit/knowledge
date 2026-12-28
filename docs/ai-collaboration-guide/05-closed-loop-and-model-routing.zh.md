@@ -1,5 +1,5 @@
 ---
-title: 第 5 篇：闭环与未来篇 —— 商业与开源混合调度！完整研发闭环与系统级 Model Routing
+title: "AI 协作参考指南（5/5）：研发闭环与系统级混合 Model Routing"
 description: 六级动态按需升级阶梯、AI 研发全生命周期闭环、开源许可证合规审查，以及人类从 Operator 升维到 Owner 的定位跃迁。
 entity: open-platform
 doc_type: guide
@@ -17,7 +17,7 @@ tags:
 - model-routing
 ---
 
-# 第 5 篇：闭环与未来篇
+# AI 协作参考指南（5/5）：研发闭环与系统级混合 Model Routing
 ## 商业与开源混合调度！完整研发闭环与系统级 Model Routing
 
 > **字数统计**：约 1,480 字  

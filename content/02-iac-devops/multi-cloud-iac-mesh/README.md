@@ -1,5 +1,5 @@
 ---
-title: 撕破云厂高墙：多云 IaC 与 Global Mesh 系列导读 / Series Index
+title: "多云 IaC 与 Global Mesh 架构实践系列导读"
 description: 把割裂的异构云拧成一股绳：FinOps 拓扑对冲、S3 统一 IaC 状态、Zero-Secret 凭据网络、Global Mesh 与跨仓库工程闭环、迁移验收，共 5 篇（中英双语）。
 entity: open-platform
 doc_type: blog
@@ -21,7 +21,7 @@ series: multi-cloud-iac-mesh
 cover: /content/02-iac-devops/assets/cover-column.webp
 ---
 
-# 撕破云厂高墙：把割裂的异构云拧成一股绳（系列导读）
+# 多云 IaC 与 Global Mesh 架构实践系列导读
 **Tearing Down Cloud Walls: Unifying Heterogeneous Multi-Cloud with IaC and Global Mesh (Series Index)**
 
 > **作者**：沈蓝（IT 基础设施架构师 / 独立开发者）  

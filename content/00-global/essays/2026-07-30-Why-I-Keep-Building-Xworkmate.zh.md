@@ -1,5 +1,5 @@
 ---
-title: AI App 都卷成这样了，我为什么还要在 GAP 期继续做 XWorkmate？
+title: "XWorkmate 工程定位：在高度竞争的 AI 应用生态中构建可组合工作台"
 description: 读完那份流传出来的梁文锋交流文字稿，我反而更坚定了一件事：AI 这条路，不能只用“现在赚不赚钱”来判断
 entity: xworkmate
 doc_type: blog
@@ -8,7 +8,7 @@ status: published
 cover: /content/00-global/assets/cover-column.webp
 ---
 
-# 🚀 AI App 都卷成这样了，我为什么还要在 GAP 期继续做 XWorkmate？
+# XWorkmate 工程定位：在高度竞争的 AI 应用生态中构建可组合工作台
 
 ![Cartoon IT Guy Coding with AI in Cafe](/assets/images/cartoon_it_coffee.jpg)
 

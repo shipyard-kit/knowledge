@@ -2,10 +2,10 @@
 
 > 面向 AI Bot、搜索引擎爬虫与 QMD 知识检索的全量公开内容清单（由脚本基于 `content-sync` 实际发布结果生成）。
 
-- 公开文档（`/docs/`）：**566** 篇
+- 公开文档（`/docs/`）：**609** 篇
 - 公开博客（`/blogs/`）：**237** 篇
 - 开源电子书（`/ebooks/`）：**14** 本
-- 内部与归档（`internal/`，不发布、不索引）：**170** 篇 Markdown（共 218 个文件）
+- 内部与归档（`internal/`，不发布、不索引）：**368** 篇 Markdown（共 778 个文件）
 
 ## Public Documentation (`/docs/`)
 
@@ -535,6 +535,8 @@
 | `docs/whitepapers/overview.zh.md` | https://xworktech.com/docs/whitepapers/overview/ | open-platform | whitepaper | zh | published |
 | `docs/whitepapers/performance-optimization-whitepaper.zh.md` | https://xworktech.com/docs/whitepapers/performance-optimization-whitepaper/ | open-platform | whitepaper | zh | review-draft |
 | `docs/whitepapers/shipyard-next-core-edge-fluxgate-mcp-whitepaper.zh.md` | https://xworktech.com/docs/whitepapers/shipyard-next-core-edge-fluxgate-mcp-whitepaper/ | open-platform | whitepaper | zh | target-roadmap |
+| `docs/whitepapers/openfeature-ofrep-feature-flag-gateway-whitepaper.zh.md` | https://xworktech.com/docs/whitepapers/openfeature-ofrep-feature-flag-gateway-whitepaper/ | open-platform | whitepaper | zh | published |
+| `docs/whitepapers/vendor-neutral-sdk-boundary-and-observability-whitepaper.zh.md` | https://xworktech.com/docs/whitepapers/vendor-neutral-sdk-boundary-and-observability-whitepaper/ | open-platform | whitepaper | zh | published |
 | `docs/whitepapers/web-console-routes-and-microservices-api-whitepaper.zh.md` | https://xworktech.com/docs/whitepapers/web-console-routes-and-microservices-api-whitepaper/ | open-platform | whitepaper | zh | published |
 | `docs/whitepapers/xconnect-vps-cloudflare-hybrid-whitepaper.zh.md` | https://xworktech.com/docs/whitepapers/xconnect-vps-cloudflare-hybrid-whitepaper/ | xconnect | whitepaper | zh | review-draft |
 | `docs/xconnect-zero/01-architecture-and-hybrid-deployment.md` | https://xworktech.com/docs/xconnect-zero/xconnect-zero-architecture-and-hybrid-deployment/ | xconnect-zero | architecture | zh | published |

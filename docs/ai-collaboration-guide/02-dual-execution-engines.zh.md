@@ -1,5 +1,5 @@
 ---
-title: 第 2 篇：执行双核篇 —— 别一上来就写代码！Chat 控制面与 Worker 的“1000次法则”
+title: "AI 协作参考指南（2/5）：执行双核——Chat 控制面与 Worker 批量执行机制"
 description: 深度剖析 Chat 为什么是控制面而不是打字机，以及商业与开源 Worker 在高并发、低成本与本地端部署中的 1000 次执行法则。
 entity: open-platform
 doc_type: guide
@@ -16,7 +16,7 @@ tags:
 - local-models
 ---
 
-# 第 2 篇：执行双核篇
+# AI 协作参考指南（2/5）：执行双核——Chat 控制面与 Worker 批量执行机制
 ## 别一上来就写代码！Chat 控制面与 Worker 的“1000次法则”
 
 > **字数统计**：约 1,320 字  

@@ -1,5 +1,5 @@
 ---
-title: 10 / 10｜AI 会写代码以后，开发者还需要掌握什么？
+title: "AI 时代开发基础（10/10）：AI 编程时代的开发者核心工程能力"
 description: 做完这套图以后，我越来越确定一件事
 entity: open-platform
 doc_type: blog
@@ -8,7 +8,7 @@ status: published
 cover: /content/00-global/assets/cover-column.webp
 ---
 
-# 10 / 10｜AI 会写代码以后，开发者还需要掌握什么？
+# AI 时代开发基础（10/10）：AI 编程时代的开发者核心工程能力
 
 ## 微信 / 朋友圈
 

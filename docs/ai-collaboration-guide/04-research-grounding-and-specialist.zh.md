@@ -1,5 +1,5 @@
 ---
-title: 第 4 篇：事实与壁垒篇 —— “知道”不等于“查到证据”！Researcher 与 Specialist 的垂直防线
+title: "AI 协作参考指南（4/5）：事实核验与垂直壁垒——Researcher 与 Specialist 角色设计"
 description: 为什么必须区分逻辑推理与事实检索？全平台 Researcher 证据链条，以及 Specialist 在网安漏洞、极限数学与 Computer Use 领域的专业壁垒。
 entity: open-platform
 doc_type: guide
@@ -17,7 +17,7 @@ tags:
 - kimi-k3
 ---
 
-# 第 4 篇：事实与壁垒篇
+# AI 协作参考指南（4/5）：事实核验与垂直壁垒——Researcher 与 Specialist 角色设计
 ## “知道”不等于“查到证据”！Researcher 与 Specialist 的垂直防线
 
 > **字数统计**：约 1,350 字  

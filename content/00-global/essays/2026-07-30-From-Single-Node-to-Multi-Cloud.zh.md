@@ -1,5 +1,5 @@
 ---
-title: 从单机到多云：Zero-Trust GitOps & AI 重塑多环境交付
+title: "从单机到多云：基于零信任 GitOps 与 AI 的多环境交付架构"
 description: 随着现代应用在多云架构中的规模不断扩大，如何高效且安全地管理多环境（UAT、Prod 等）的发布流程成为了一个巨大挑战。在近期的工程重构中，我们依托 GitHub Actions 构建了一套高度自动化、强安全约束的体系
 entity: open-platform
 doc_type: blog
@@ -8,7 +8,7 @@ status: published
 cover: /content/00-global/assets/cover-column.webp
 ---
 
-# 🚀 从单机到多云：Zero-Trust GitOps & AI 重塑多环境交付
+# 从单机到多云：基于零信任 GitOps 与 AI 的多环境交付架构
 
 ![Multi-Cloud Delivery](/assets/images/multi-cloud-delivery.png)
 

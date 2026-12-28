@@ -1,5 +1,5 @@
 ---
-title: AI帮我生成的告警，怎样才能真的值得打断我？
+title: "独立开发观察者计划（05/12）：高信噪比可行动告警（Actionable Alerts）设计与降噪"
 description: 让 AI 按现有指标草拟告警，它会给出 CPU、内存、磁盘、错误率、延迟、证书、失联……每条都“合理”，加起来却会把一个人的夜晚切碎。自建 Grafana 里原有规则覆盖主机资源、失联、站点证书和 Vector 管道自监控
 entity: open-platform
 doc_type: blog
@@ -8,7 +8,7 @@ status: published
 cover: /content/03-observability/assets/cover-column.webp
 ---
 
-# AI帮我生成的告警，怎样才能真的值得打断我？
+# 独立开发观察者计划（05/12）：高信噪比可行动告警（Actionable Alerts）设计与降噪
 
 ## 一、场景：AI 一口气写了一堆规则
 

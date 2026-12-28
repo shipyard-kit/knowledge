@@ -1,5 +1,5 @@
 ---
-title: V1→V6 部署架构演进复盘（5/7）· Vault 流式恢复与 92 万级账本迁移
+title: "V1→V6 部署架构演进复盘（5/7）· Vault 流式恢复与 92 万级账本迁移"
 description: 零秘密外泄、Vault Raft 状态全量内存流替换、PostgreSQL 42 表 370 用户与 921,430 笔账本单向迁移实战。
 entity: open-platform
 doc_type: blog
@@ -17,7 +17,7 @@ tags:
 cover: /content/00-global/assets/cover-column.webp
 ---
 
-# 笔记-05：无缝换心手术——Vault 流式恢复与 92 万级账本原子晋级
+# V1→V6 部署架构演进复盘（5/7）· Vault 流式恢复与 92 万级账本迁移
 
 > **作者**：海涛 (Haitao Pan) / 平台架构与 DevSecOps 实践小组
 > **专栏定位**：公众号【一路从 V1 狂奔到 V6】系列实战笔记（第五篇，共七篇）

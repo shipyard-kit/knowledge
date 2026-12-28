@@ -1,5 +1,5 @@
 ---
-title: V1→V6 部署架构演进复盘（6/7）· 冷启动 72 小时 9 场排障复盘
+title: "V1→V6 部署架构演进复盘（6/7）· 冷启动 72 小时 9 场排障复盘"
 description: 冷启动 72 小时极限攻坚、DevSecOps 八步复盘法、9 场典型生产排障战斗全景剖析。
 entity: open-platform
 doc_type: blog
@@ -17,7 +17,7 @@ tags:
 cover: /content/00-global/assets/cover-column.webp
 ---
 
-# 笔记-06：72 小时拆弹实录——新集群落地 9 场排障暗战与根因复盘
+# V1→V6 部署架构演进复盘（6/7）· 冷启动 72 小时 9 场排障复盘
 
 > **作者**：海涛 (Haitao Pan) / 平台架构与 DevSecOps 实践小组
 > **专栏定位**：公众号【一路从 V1 狂奔到 V6】系列实战笔记（第六篇，共七篇）

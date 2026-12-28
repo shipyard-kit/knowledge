@@ -1,5 +1,5 @@
 ---
-title: V1→V6 部署架构演进复盘（4/7）· V6 四大支柱与轻量三权分立
+title: "V1→V6 部署架构演进复盘（4/7）· V6 四大支柱与轻量三权分立"
 description: V6 物理重构、轻量三权分立、100GB 独立云盘挂载 /data、FluxCD GitOps 与外部观测云 SaaS 架构。
 entity: open-platform
 doc_type: blog
@@ -18,7 +18,7 @@ tags:
 cover: /content/00-global/assets/cover-column.webp
 ---
 
-# 笔记-04：生产终局——V6 四大核心支柱与轻量三权分立
+# V1→V6 部署架构演进复盘（4/7）· V6 四大支柱与轻量三权分立
 
 > **作者**：海涛 (Haitao Pan) / 平台架构与 DevSecOps 实践小组
 > **专栏定位**：公众号【一路从 V1 狂奔到 V6】系列实战笔记（第四篇，共七篇）

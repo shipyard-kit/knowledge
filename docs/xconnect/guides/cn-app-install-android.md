@@ -1,5 +1,5 @@
 ---
-title: CN 环境 Android（安卓）海外软件安装指南（解决国产系统阉割版痛点）
+title: "XConnect 指南：Android 跨区应用安装与环境配置"
 description: 在国内网络环境下，安卓用户安装海外软件面临两大痛点：1. 手机内置应用商店搜不到海外软件；2. 国产定制系统（小米/澎湃、OPPO、vivo 等）移除了 Google Play 商店和 GMS 服务，且安装第三方 APK 时各种拦截弹窗、诱导装回国内版
 entity: xconnect
 doc_type: guide
@@ -7,7 +7,7 @@ lang: zh
 status: published
 ---
 
-# CN 环境 Android（安卓）海外软件安装指南（解决国产系统阉割版痛点）
+# XConnect 指南：Android 跨区应用安装与环境配置
 
 在国内网络环境下，安卓用户安装海外软件面临两大痛点：**1. 手机内置应用商店搜不到海外软件；2. 国产定制系统（小米/澎湃、OPPO、vivo 等）移除了 Google Play 商店和 GMS 服务，且安装第三方 APK 时各种拦截弹窗、诱导装回国内版**。
 

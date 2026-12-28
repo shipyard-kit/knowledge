@@ -96,11 +96,11 @@
 - [Flux / Flagger Canary 外部弹性卸载白皮书（Cloud Run + 15–60 min TTL 自动清理）](https://xworktech.com/docs/xconnect/docs/runbooks/2026-12-25-flux-canary-cloudrun-offloading/)
 - [Shipyard 首期 · XConnect 个人首次订阅与开通](https://xworktech.com/docs/xconnect/first-subscription/)
 - [XConnect 客户端安装、使用与网络排障指南](https://xworktech.com/docs/xconnect/guides/)
-- [CN 环境 Android（安卓）海外软件安装指南（解决国产系统阉割版痛点）](https://xworktech.com/docs/xconnect/guides/cn-app-install-android/)
+- [XConnect 指南：Android 跨区应用安装与环境配置](https://xworktech.com/docs/xconnect/guides/cn-app-install-android/)
 - [CN 环境 iOS（iPhone / iPad）海外软件安装指南（切换海外 Apple ID）](https://xworktech.com/docs/xconnect/guides/cn-app-install-ios/)
 - [CN 环境 Linux 海外软件安装与镜像源（Mirrors / Repo）配置指南](https://xworktech.com/docs/xconnect/guides/cn-app-install-linux/)
 - [CN 环境 LoongArch（龙芯架构）海外软件安装与仓库扩展指南（预留）](https://xworktech.com/docs/xconnect/guides/cn-app-install-loongarch/)
-- [CN 环境 macOS 海外软件下载与安装指南（小白版）](https://xworktech.com/docs/xconnect/guides/cn-app-install-macos/)
+- [XConnect 指南：macOS 客户端下载与安装配置](https://xworktech.com/docs/xconnect/guides/cn-app-install-macos/)
 ### XConnect Zero
 - [XConnect 发布证书与 Vault 管理白皮书](https://xworktech.com/docs/xconnect-zero/13-xconnect-release-signing-vault-whitepaper/)
 - [FluxGate 扩展设计白皮书：443 端口 SNI 分流与蜂群模式下的 REALITY 调度](https://xworktech.com/docs/xconnect-zero/fluxgate-443-sni-split-swarm-reality-design-whitepaper/)
