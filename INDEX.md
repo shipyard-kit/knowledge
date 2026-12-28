@@ -701,7 +701,7 @@
 | `content/00-global/essays/v1-v6-architecture-evolution/06-72h-nine-battles-postmortem.zh.md` | https://xworktech.com/blogs/00-global/essays/v1-v6-architecture-evolution/06-72h-nine-battles-postmortem.zh/ | open-platform | blog | zh | published |
 | `content/00-global/essays/v1-v6-architecture-evolution/07-acceptance-matrix-and-runbook.zh.md` | https://xworktech.com/blogs/00-global/essays/v1-v6-architecture-evolution/07-acceptance-matrix-and-runbook.zh/ | open-platform | blog | zh | published |
 | `content/00-global/essays/v1-v6-architecture-evolution/README.md` | https://xworktech.com/blogs/00-global/essays/v1-v6-architecture-evolution/README/ | open-platform | blog | zh | published |
-| `content/00-global/essays/v1-v6-architecture-evolution/index.md` | https://xworktech.com/blogs/00-global/essays/v1-v6-architecture-evolution/index/ | open-platform | blog | zh | published |
+| `content/00-global/essays/v1-v6-architecture-evolution/overview.md` | https://xworktech.com/blogs/00-global/essays/v1-v6-architecture-evolution/overview/ | open-platform | blog | zh | published |
 | `content/00-global/essays/shipyard-2026-notes/01-core-boundary-and-16-endpoints.zh.md` | https://xworktech.com/blogs/00-global/essays/shipyard-2026-notes/01-core-boundary-and-16-endpoints.zh/ | open-platform | blog | zh | published |
 | `content/00-global/essays/shipyard-2026-notes/02-hybrid-vps-edge-and-fallback.zh.md` | https://xworktech.com/blogs/00-global/essays/shipyard-2026-notes/02-hybrid-vps-edge-and-fallback.zh/ | xconnect | blog | zh | published |
 | `content/00-global/essays/shipyard-2026-notes/03-strict-frontend-kernel-and-nextjs-16.zh.md` | https://xworktech.com/blogs/00-global/essays/shipyard-2026-notes/03-strict-frontend-kernel-and-nextjs-16.zh/ | open-platform | blog | zh | published |
@@ -836,7 +836,7 @@
 | `content/03-observability/guance-data-ai/series-v4/10-ai-triage-clues/wechat.md` | https://xworktech.com/blogs/03-observability/guance-data-ai/series-v4/10-ai-triage-clues/wechat/ | open-platform | blog | zh | published |
 | `content/03-observability/guance-data-ai/series-v4/11-who-monitors-monitoring/wechat.md` | https://xworktech.com/blogs/03-observability/guance-data-ai/series-v4/11-who-monitors-monitoring/wechat/ | open-platform | blog | zh | published |
 | `content/03-observability/guance-data-ai/series-v4/12-season-review-exit/wechat.md` | https://xworktech.com/blogs/03-observability/guance-data-ai/series-v4/12-season-review-exit/wechat/ | open-platform | blog | zh | published |
-| `content/03-observability/guance-data-ai/series-v4/index.md` | https://xworktech.com/blogs/03-observability/guance-data-ai/series-v4/index/ | open-platform | blog | zh | published |
+| `content/03-observability/guance-data-ai/series-v4/overview.md` | https://xworktech.com/blogs/03-observability/guance-data-ai/series-v4/overview/ | open-platform | blog | zh | published |
 | `content/03-observability/observability-server-core.en.md` | https://xworktech.com/blogs/03-observability/observability-server-core.en/ | open-platform | blog | en | published |
 | `content/03-observability/observability-server-core.zh.md` | https://xworktech.com/blogs/03-observability/observability-server-core.zh/ | open-platform | blog | zh | published |
 | `content/03-observability/vector/observability-agent-architecture.en.md` | https://xworktech.com/blogs/03-observability/vector/observability-agent-architecture.en/ | open-platform | blog | en | published |
