@@ -43,6 +43,8 @@ sections:
         href: /docs/whitepapers/datakit-multi-cloud-observability-otel-gateway-whitepaper
       - title: 可观测数据接入、归档与存算分离白皮书
         href: /docs/whitepapers/observability-data-ingestion-archiving-whitepaper
+      - title: 厂商中立 SDK 边界、统一可观测性与特性开关架构白皮书
+        href: /docs/whitepapers/vendor-neutral-sdk-boundary-and-observability-whitepaper
       - title: 多集群网络互联与全局 CIDR 架构白皮书
         href: /docs/whitepapers/multi-cluster-network-global-cidr-whitepaper
       - title: Web Console 全量路由与微服务 API 白皮书
