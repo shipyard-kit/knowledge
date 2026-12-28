@@ -34,7 +34,7 @@ tags:
 
 | 维度 | 拟定选型（待确认） | 现有仓库与设施对齐 |
 |---|---|---|
-| **网关运行形态** | **主入口**：Cloudflare Workers (TypeScript, `shipyard-kit/frontend-router`)<br>**源站/内网网关（可选共用契约）**：Node.js BFF (`shipyard-kit/portal`) / Go (`shipyard-kit/accounts` 或独立服务) | 边缘就近处理 `ETag/304` 与原生 `env.FLAGSHIP` Binding（零 Token），源站共享同一份 `flags.schema.yaml` |
+| **网关运行形态（云中立 Core + Edge）** | **权威主入口（Core 源站/内网网关）**：Node.js BFF (`shipyard-kit/portal`) / Go (`shipyard-kit/accounts` 或独立 OFREP 服务，共用同一份 `flags.schema.yaml` 契约)<br>**降级边缘服务（Edge 可选加速层）**：Cloudflare Workers (TypeScript, `shipyard-kit/frontend-router`) | 源站掌握权威身份真值、上下文清洗与多后端路由（DNS-only 直连或跨云切换均 100% 可用）；CF Worker 仅做薄边缘透传、`ETag/304` 协商缓存加速与可选边缘 `env.FLAGSHIP` 代理 |
 | **接入客户端** | Web (`shipyard-kit/portal`, `xworkmate-ui` React/Next.js) + Flutter 五端 (`ai-workspace-lab/xworkmate-app` iOS/Android/macOS/Windows/Linux) | 替换/演进 Flutter 现有静态 `config/feature_flags.yaml` 与 Portal 局部开关接口 |
 | **当前默认后端** | 默认落地 **`SelfHostedAdapter`**（GitOps 规则 + 单调确定性哈希分桶 / `flagd`），同步提供 **`GuanceAdapter`**（复用 `cn6-openway.guance.com`）与 **`CloudflareFlagshipAdapter`**（`env.FLAGSHIP`） | 凭据统一托管于 Vault `kv/<env>/services/feature-flags/*`（三权分立 ACL 已就绪） |
 | **可观测平台** | OpenTelemetry (`delta` Metrics + Span Events) + 结构化 JSON 日志 → 观测云 DataWay (`https://cn6-openway.guance.com`) & RUM 关联 | 切换任意开关后端不改变指标名与 RUM 关联维度 |
@@ -50,37 +50,42 @@ flowchart TB
     FlutterClient["Flutter 五端客户端 (OfrepFeatureFlagClient + 本地持久化缓存)"]
   end
 
+  subgraph EdgeLayer["降级边缘服务域 (可选薄边缘层: Cloudflare Worker frontend-router)"]
+    EdgePass["边缘透传与限流 / ETag 304 协商缓存加速 (不持有核心身份真值, DNS-only 可直连绕过)"]
+  end
+
   subgraph SchemaTruth["GitOps 单一契约真相源"]
     SchemaYAML["flags.schema.yaml (key / type / defaultValue / exposure / owner / expiresAt)"]
   end
 
-  subgraph Gateway["可信自有网关域: OFREP v1 Facade (Cloudflare Worker / API Gateway)"]
-    RateLimit["1. 速率限制与背压守卫 (429 + Retry-After)"]
-    AuthExtractor["2. 身份鉴权提取器 (校验 xc_session / Bearer JWT 或生成稳定匿名 ID)"]
+  subgraph Gateway["权威主入口: 源站 / 内网 OFREP v1 Facade 网关 (Node.js Portal BFF / Go Accounts 或独立服务)"]
+    RateLimit["1. 源站速率限制与背压守卫 (429 + Retry-After)"]
+    AuthExtractor["2. 权威身份提取器 (源站内网校验 xc_session / Bearer JWT 或签发稳定匿名 ID)"]
     CtxSanitizer["3. 上下文清洗器 (限制体积与深度 + 服务端可信属性强制覆盖客户端输入)"]
     ExposureFilter["4. 公私白名单过滤器 (公网仅允许求值 exposure == public 的 Flag)"]
-    ETagCache["5. 协商缓存层 (计算 SchemaRev + ContextHash -> ETag / If-None-Match 304)"]
+    ETagCache["5. 源站协商缓存层 (计算 SchemaRev + ContextHash -> ETag / If-None-Match 304)"]
     ObsHook["6. 统一观测中间件 (OTel Metrics & Span Event + 脱敏结构化日志 + RUM 标签)"]
     StaticRouter["7. 静态路由器 (全局 FLAG_BACKEND + 环境 + Flag 前缀映射 / 严禁隐式级联兜底)"]
-    FailSafe["8. Fail-Safe 降级器 (超时 500ms 或后端异常 -> 回退 Schema defaultValue)"]
+    FailSafe["8. Fail-Safe 降级器 (超时 450ms 或后端异常 -> 回退 Schema defaultValue)"]
   end
 
-  subgraph Backends["可插拔后端域 (服务端隔离网络 / Secret Store & Binding)"]
-    SelfHosted["SelfHostedAdapter (自建 flagd HTTP-OFREP 或 KV-DB 单调哈希规则引擎)"]
-    CFFlagship["CloudflareFlagshipAdapter (Workers 原生 env.FLAGSHIP Binding 零 Token)"]
+  subgraph Backends["可插拔后端域 (服务端内网 / Vault Secret Store)"]
+    SelfHosted["SelfHostedAdapter (自建 flagd gRPC-HTTP-OFREP 或 DB-KV 单调哈希规则引擎)"]
     Guance["GuanceAdapter (观测云 DataWay cn6-openway.guance.com / Remote OFREP)"]
+    CFFlagship["CloudflareFlagshipAdapter (源站 Server Evaluate Token 或边缘内部代理 Binding)"]
   end
 
   subgraph Telemetry["统一可观测与审计平面"]
     OTelCollector["OpenTelemetry / DataWay (flag_key, variant, reason, backend, latency_ms, cache_status)"]
   end
 
-  WebClient -->|"POST /ofrep/v1/evaluate/flags (Cookie / JWT + If-None-Match)"| RateLimit
-  FlutterClient -->|"POST /ofrep/v1/evaluate/flags (Bearer JWT + If-None-Match)"| RateLimit
+  WebClient -->|"POST /ofrep/v1/evaluate/flags (经边缘或直连源站)"| EdgePass
+  FlutterClient -->|"POST /ofrep/v1/evaluate/flags (经边缘或直连源站)"| EdgePass
+  EdgePass -->|"透传 Cookie / Authorization / If-None-Match"| RateLimit
 
   RateLimit --> AuthExtractor
   AuthExtractor --> CtxSanitizer
-  SchemaYAML -.->|"编译期打包 / KV 热同步"| ExposureFilter
+  SchemaYAML -.->|"编译期挂载 / GitOps 热同步"| ExposureFilter
   SchemaYAML -.->|"提供安全 defaultValue"| FailSafe
   CtxSanitizer --> ExposureFilter
   ExposureFilter --> ETagCache
@@ -88,12 +93,12 @@ flowchart TB
   ObsHook --> StaticRouter
 
   StaticRouter -->|"ops.* 或 FLAG_BACKEND=selfhosted"| SelfHosted
-  StaticRouter -->|"ui.* 或 FLAG_BACKEND=cloudflare"| CFFlagship
   StaticRouter -->|"exp.* 或 FLAG_BACKEND=guance"| Guance
+  StaticRouter -->|"ui.* 或 FLAG_BACKEND=cloudflare"| CFFlagship
 
   SelfHosted -.->|"超时 / 5xx"| FailSafe
-  CFFlagship -.->|"errorCode / 异常"| FailSafe
   Guance -.->|"超时 / 5xx"| FailSafe
+  CFFlagship -.->|"errorCode / 异常"| FailSafe
 
   ObsHook -->|"异步非阻塞上报 (零 PII / 零密钥)"| OTelCollector
 ```
@@ -105,35 +110,25 @@ flowchart TB
 ### 2.1 推荐仓库与目录结构
 
 ```text
-packages/ofrep-gateway/                        # 可嵌入 shipyard-kit/frontend-router 或独立 Worker/服务
+# 1) 权威主入口（源站 / 内网网关：shipyard-kit/portal Node.js BFF 或 shipyard-kit/accounts Go 服务，共用同一 schema）
+services/ofrep-core-gateway/
 ├── schema/
-│   ├── flags.schema.yaml                      # 单一开关契约真相源（CI 强校验类型、默认安全值、过期时间）
+│   ├── flags.schema.yaml                      # 单一开关契约真相源（Node.js 与 Go 双端共用）
 │   ├── flags.rules.yaml                       # SelfHosted 规则引擎配置（Kill Switch / 顺序规则 / 百分比分桶）
 │   └── validate-schema.ts                     # CI 校验器（禁止无 owner/expiresAt、校验单调分桶与类型匹配）
-├── src/
-│   ├── index.ts                               # HTTP 路由入口 (/ofrep/v1/evaluate/flags & /ofrep/v1/evaluate/flags/:key)
-│   ├── types/
-│   │   ├── ofrep.ts                           # OFREP v1 标准请求/响应/错误码类型
-│   │   └── adapter.ts                         # FlagBackendAdapter 统一接口与 TrustedEvaluationContext
-│   ├── security/
-│   │   ├── auth-context.ts                    # Session Cookie / JWT 验签提取 userId, tenantId, role, plan, isInternal
-│   │   ├── context-sanitizer.ts               # 客户端 context 白名单、体积(<=4KB)、深度(<=2)与服务端强制覆盖
-│   │   └── exposure-guard.ts                  # 基于 flags.schema.yaml 拦截 exposure: internal 的公网访问
-│   ├── cache/
-│   │   └── etag.ts                            # 弱 ETag 生成 (W/"<rev>-<ctxHash>") 与 If-None-Match 304 判定
-│   ├── router/
-│   │   └── static-router.ts                   # 全局 FLAG_BACKEND + Flag 前缀静态路由 + 超时 Fail-Safe 包装器
-│   ├── adapters/
-│   │   ├── self-hosted.ts                     # 自建适配器 (支持远程 flagd OFREP 或内置确定性 Murmur3/SHA-256 引擎)
-│   │   ├── cloudflare-flagship.ts             # Cloudflare Flagship (优先 env.FLAGSHIP Binding *Details，外部走 API)
-│   │   └── guance.ts                          # 观测云 GFeature DataWay / OFREP 代理适配器
-│   └── telemetry/
-│       └── otel-hook.ts                       # 统一求值观测中间件 (OTel Metrics/SpanEvent + 结构化脱敏 JSON 日志)
+├── src/                                       # Node.js BFF (portal/src/server/ofrep/) 或 Go (accounts/internal/ofrep/)
+│   ├── handler.ts                             # 权威路由入口 (/ofrep/v1/evaluate/flags & /ofrep/v1/evaluate/flags/:key)
+│   ├── types/{ofrep,adapter}.ts               # OFREP v1 标准请求/响应与 FlagBackendAdapter 统一接口
+│   ├── security/{auth-context,context-sanitizer,exposure-guard}.ts
+│   ├── cache/etag.ts                          # 弱 ETag 生成 (W/"<rev>-<ctxHash>") 与 If-None-Match 304 判定
+│   ├── router/static-router.ts                # 全局 FLAG_BACKEND + Flag 前缀静态路由 + 超时 Fail-Safe 包装器
+│   ├── adapters/{self-hosted,guance,cloudflare-flagship}.ts
+│   └── telemetry/otel-hook.ts                 # 统一求值观测中间件 (OTel Metrics/SpanEvent + 结构化脱敏 JSON 日志)
 └── test/
-    ├── ofrep-conformance.test.ts              # 官方 @openfeature/ofrep-web-provider 协议兼容性测试
-    ├── security-boundary.test.ts              # internal 隐藏、context 伪造覆盖、零 Token 泄漏测试
-    ├── bucketing-monotonicity.test.ts         # 10% -> 30% -> 100% 单调不回跳与缺失 key 稳定性测试
-    └── failsafe-degradation.test.ts           # 上游超时/500 降级默认值与告警测试
+    └── {ofrep-conformance,security-boundary,bucketing-monotonicity,failsafe-degradation}.test.ts
+
+# 2) 降级边缘服务（可选薄边缘层：shipyard-kit/frontend-router Cloudflare Worker）
+frontend-router/src/ofrep-edge-proxy.ts        # 仅做薄透传、外层限流、ETag/304 边缘缓存加速（无状态、可随时旁路）
 ```
 
 ### 2.2 单一契约文件 `flags.schema.yaml` 完整示例
@@ -767,7 +762,7 @@ class OfrepFeatureFlagClient {
 
 | 阶段 | 范围与核心交付物 | 验收标准 | 回滚方式 |
 |---|---|---|---|
-| **Phase 1：契约、OFREP v1 核心网关与自建后端** | 1. 建立 `flags.schema.yaml`、`flags.rules.yaml` 与 CI Schema 校验脚本；<br>2. 在自有网关实现 `/ofrep/v1/evaluate/flags` 与 `/{key}`、Session/JWT 上下文清洗、`exposure: public` 过滤、`ETag/304`、`429 Retry-After`；<br>3. 实现 `SelfHostedAdapter`（内置单调 SHA-256 规则引擎 + 可选对接 `flagd`）与统一 OTel 观测钩子。 | `TC-OFREP-01~04`、`TC-SEC-01~03`、`TC-BKT-01~02`、`TC-FAIL-01` 单元测试与集成测试 100% 通过；`wrangler deploy --dry-run` / 本地构建零告警。 | 网关路由切回静态默认响应或关闭 OFREP 路由，客户端自动落回本地 `defaultValue`。 |
+| **Phase 1：契约、源站权威 OFREP v1 核心网关与自建后端** | 1. 建立 `flags.schema.yaml`、`flags.rules.yaml` 与 CI Schema 校验脚本；<br>2. 在**源站/内网权威网关**（`shipyard-kit/portal` Node.js BFF 与/或 `shipyard-kit/accounts` Go 服务，共用同一契约）实现 `/ofrep/v1/evaluate/flags` 与 `/{key}`、内网权威 Session/JWT 上下文清洗、`exposure: public` 过滤、`ETag/304`、`429 Retry-After`；<br>3. 实现 `SelfHostedAdapter`（内置单调 SHA-256 规则引擎 + 可选对接内网 `flagd`）与统一 OTel 观测钩子；`shipyard-kit/frontend-router` CF Worker 仅作为薄边缘透传与 `304` 加速层（DNS-only 直连源站同样完整可用）。 | `TC-OFREP-01~04`、`TC-SEC-01~03`、`TC-BKT-01~02`、`TC-FAIL-01` 单元测试与集成测试 100% 通过；源站直连与经边缘转发双路径契约一致。 | 旁路边缘 Worker 或将源站 OFREP 路由切回静态默认响应，客户端自动落回本地 `defaultValue`。 |
 | **Phase 2：Web 与 Flutter 客户端标准接入** | 1. Web (`portal` / `xworkmate-ui`) 接入 `@openfeature/web-sdk` + `@openfeature/ofrep-web-provider`；<br>2. Flutter (`xworkmate-app`) 落地 `OfrepFeatureFlagClient`（冷启动磁盘缓存 + `ETag/304` + 账号切换缓存清理），桥接现有 `AppCapabilities`。 | Web 与 Flutter 真机/模拟器实测：冷启动 0 阻塞、抓包确认零第三方 Token、第二次刷新命中 `304`、账号登出立即清除旧开关缓存。 | 客户端环境变量切回本地静态配置模式，无需后端改动。 |
 | **Phase 3：Cloudflare Flagship & 观测云双适配器** | 1. 实现 `CloudflareFlagshipAdapter`（Workers 原生 `env.FLAGSHIP` Binding `*Details` + 本地 `wrangler flagship flags pull` 开发流）；<br>2. 实现 `GuanceAdapter`（服务端代理 `https://cn6-openway.guance.com` + RUM 上下文关联，读取 Vault `runtime/gfeature`）；<br>3. 打通 `FLAG_BACKEND` 全局切换与前缀静态路由（`ui.*`、`exp.*`、`ops.*`）。 | 三后端切换一致性测试（`TC-FAIL-02`）全绿；观测云 OTel 看板可按 `flag_key` + `variant` + `backend` 下钻查看求值量与耗时。 | 将 `FLAG_BACKEND` 一键改回 `selfhosted`（秒级环境变量切换）。 |
 | **Phase 4：运营控制面联动与生命周期巡检** | 1. 将网关状态与 `flags.schema.yaml` 接入 `/panel/ops/feature-flags` 运营管理面（只读巡检、后端健康检查、紧急 Kill Switch）；<br>2. 增加 GitHub Actions `expiresAt` 僵尸开关巡检与灰度放量演练 SOP。 | 完成一次完整 `0% -> 内部白名单 -> 10% -> 模拟超时自动降级 -> 一键 Kill Switch 回滚` 端到端演练并归档证据。 | 运营面插件可通过自身开关独立停用，不影响网关数据面求值。 |
