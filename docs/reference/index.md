@@ -239,3 +239,4 @@ GitHub 组织入口：[ai-workspace-infra](https://github.com/ai-workspace-infra
 - [XConnect 项目文档归并索引（架构 / 规划 / 需求 / 故障复盘 / 运行手册）](xconnect-docs/README.md)
 - [EXPORTER_NODE_ID 唯一性约束与重复标识引发账单乒乓循环处置](platform-delivery/observability/2026-11-23-exporter-node-id-uniqueness-and-billing-pingpong.md)
 - [XWorkmate Remote Desktop 多租户交付与 AI Gateway 归档记录](xworkmate-remote-desktop-multitenant-delivery.zh.md)
+- [统一 OpenFeature (OFREP v1) 特性开关网关与多后端路由架构白皮书](../whitepapers/openfeature-ofrep-feature-flag-gateway-whitepaper.zh.md)
