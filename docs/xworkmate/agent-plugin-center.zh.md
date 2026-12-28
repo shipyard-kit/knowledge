@@ -1,5 +1,5 @@
 ---
-title: Agent 插件中心：下载中心、17 个自有 @ai-workspace-lab 插件、7 个推荐社区 DSH 插件与多宿主一键安装指南
+title: Agent 插件中心：下载中心与多宿主插件安装指南
 description: 介绍 XWorkTech 下载中心 https://xworktech.com/download 与 Agent 插件中心独立视图 https://xworktech.com/download?product=plugins，完整列出 shipyard-products 自有 17 个 @ai-workspace-lab/* 插件与官方 npm 推荐的 7 个社区 DSH 插件，标注 DSH、XWorkmate、AGY (Antigravity)、Codex、GPT Actions、Grok Build 与 QMD 宿主支持，并给出三种一键安装方式与多端客户端系统支持说明。
 entity: xworkmate
 doc_type: guide
@@ -20,7 +20,6 @@ tags:
 - codex
 ---
 
-# Agent 插件中心：下载中心与多宿主插件安装指南
 
 > [!NOTE]
 > 本文以 2026-12-27 线上 [下载中心](https://xworktech.com/download) 与 [Agent 插件中心](https://xworktech.com/download?product=plugins) 展示的数据为准。插件版本号会随 npm 发布更新，最新版本、安装命令与宿主接入链接请以插件中心页面为准。

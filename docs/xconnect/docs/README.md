@@ -1,6 +1,6 @@
 ---
 title: XConnect 项目文档归并索引（架构 / 规划 / 需求 / 故障复盘 / 运行手册）
-description: '![License: Apache-2.0](../../../LICENSE) ![Addendum: NO CLAUDE (MITNC-1.0)-red.svg)](../../../LICENSE-MITNC-1.0)'
+description: 'XConnect 项目文档归并索引（架构 / 规划 / 需求 / 故障复盘 / 运行手册）'
 entity: xconnect
 doc_type: reference
 lang: zh

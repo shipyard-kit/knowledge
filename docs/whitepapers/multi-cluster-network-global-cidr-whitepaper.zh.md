@@ -136,9 +136,9 @@ flowchart TB
         IC_SB["IC-Southbound DB (动态下发全局逻辑流表)"]
     end
 
-    CTRL_A <-->|同步本地路由 / 抓取全局端点| Central_DB
-    CTRL_B <-->|同步本地路由 / 抓取全局端点| Central_DB
-    GWA <===>|Geneve 跨网络封装隧道 (仅限 L3 Pod 直连)| GWB
+    CTRL_A <-->|"同步本地路由 / 抓取全局端点"| Central_DB
+    CTRL_B <-->|"同步本地路由 / 抓取全局端点"| Central_DB
+    GWA <===>|"Geneve 跨网络封装隧道 (仅限 L3 Pod 直连)"| GWB
 ```
 
 1. **OVN-IC 的核心优势特性（面向大型数据中心）**：

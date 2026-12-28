@@ -280,12 +280,12 @@ flowchart TD
     Browser -->|手动接管| DataChannelInput
     DataChannelInput -->|注入| Xdotool
 
-    AIAgent -->|MCP 工具调用 / REST| MCP
-    MCP -->|Bearer Token / API| Router
+    AIAgent -->|"MCP 工具调用 / REST"| MCP
+    MCP -->|"Bearer Token / API"| Router
     Router --> AuthLayer
     AuthLayer --> AgentCtrl
 
-    AgentCtrl -->|截图抓取 (image/png / base64)| X11
+    AgentCtrl -->|"截图抓取 (image/png / base64)"| X11
     AgentCtrl -->|原子/批处理动作| Xdotool
     AgentCtrl -->|剪贴板同步| X11
     AgentCtrl -->|窗口检索与聚焦| WindowManager

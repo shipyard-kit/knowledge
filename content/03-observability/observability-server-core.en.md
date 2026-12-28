@@ -201,7 +201,7 @@ sequenceDiagram
 
     Note over AI,GF: Phase 1: Quantitative Anomaly Isolation
     AI->>VM: Step 1: MetricsQL Tool Call (Network eth0 + Disk /dev/sda + Process Attribution)
-    VM-->>AI: Returns: postgres = 82% Disk Read; vector/backup = 75% Write + 85% Egress
+    VM-->>AI: Returns: postgres = 82% Disk Read — vector/backup = 75% Write + 85% Egress
 
     Note over AI,GF: Phase 2: Contextual Log Alignment
     AI->>VL: Step 2: LogsQL Tool Call (_stream:console-uat AND status>=500 OR backup)

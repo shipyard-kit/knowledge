@@ -24,21 +24,21 @@ status: published
 graph TD
     Playbook[deploy_observability.yml] --> Check{observability_mode 变量}
 
-    Check -->|self_hosted <默认>| Mode1[模式 1: 完整自建 Self-Hosted]
+    Check -->|"self_hosted <默认>"| Mode1[模式 1: 完整自建 Self-Hosted]
     Check -->|grafana_cloud| Mode2[模式 2: Grafana Cloud 托管]
     Check -->|victoria_cloud| Mode3[模式 3: Victoria Cloud 托管]
 
-    subgraph 模式 1: Self-Hosted (原方案 100% 保留)
-        Mode1 --> Server1[deploy_observability_server.yml<br/>拉起 Prometheus / VictoriaLogs / Grafana 容器]
-        Mode1 --> Agent1[deploy_observability_agent.yml<br/>推送遥测数据至本地 Server IP]
+    subgraph sg1_1_Self_Hosted_100 ["模式 1: Self-Hosted (原方案 100% 保留)"]
+        Mode1 --> Server1["deploy_observability_server.yml<br/>拉起 Prometheus / VictoriaLogs / Grafana 容器"]
+        Mode1 --> Agent1["deploy_observability_agent.yml<br/>推送遥测数据至本地 Server IP"]
     end
 
-    subgraph 模式 2 & 3: 云端托管模式
-        Mode2 --> Server2[deploy_observability_server.yml<br/>自动跳过/输出提示]
-        Mode2 --> Agent2[deploy_observability_agent.yml<br/>根据 Cloud 凭据推送至 Grafana OTLP/Loki]
+    subgraph sg2_2_3 ["模式 2 & 3: 云端托管模式"]
+        Mode2 --> Server2["deploy_observability_server.yml<br/>自动跳过/输出提示"]
+        Mode2 --> Agent2["deploy_observability_agent.yml<br/>根据 Cloud 凭据推送至 Grafana OTLP/Loki"]
 
-        Mode3 --> Server3[deploy_observability_server.yml<br/>自动跳过/输出提示]
-        Mode3 --> Agent3[deploy_observability_agent.yml<br/>推送至 VictoriaMetrics/Logs Cloud API]
+        Mode3 --> Server3["deploy_observability_server.yml<br/>自动跳过/输出提示"]
+        Mode3 --> Agent3["deploy_observability_agent.yml<br/>推送至 VictoriaMetrics/Logs Cloud API"]
     end
 ```
 

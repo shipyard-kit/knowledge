@@ -1,6 +1,6 @@
 ---
 title: Flux / Flagger Canary 外部弹性卸载白皮书（Cloud Run + 15–60 min TTL 自动清理）
-description: '![License: Apache-2.0](../../../../LICENSE) ![Addendum: NO CLAUDE (MITNC-1.0)-red.svg)](../../../../LICENSE-MITNC-1.0)'
+description: 'Flux / Flagger Canary 外部弹性卸载白皮书（Cloud Run + 15–60 min TTL 自动清理）'
 entity: xconnect
 doc_type: runbook
 lang: zh

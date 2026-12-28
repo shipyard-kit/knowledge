@@ -32,13 +32,13 @@ status: published
 
 ```mermaid
 graph LR
-    subgraph 控制面 (ai-workspace-service)
-        User[用户] -->|1. 登录/鉴权/查权益 (日均 1~2次)| CP[控制面 API: accounts / billing]
-        CP -->|纯元数据读写 < 100MB| DB[(Supabase Free / Postgres)]
+    subgraph sg1 ["控制面 (ai-workspace-service)"]
+        User[用户] -->|"1. 登录/鉴权/查权益 (日均 1~2次)"| CP[控制面 API: accounts / billing]
+        CP -->|"纯元数据读写 < 100MB"| DB[(Supabase Free / Postgres)]
     end
 
-    subgraph 数据面 (独立承载)
-        User -.->|2. 高频 AI 聊天/向量检索/文件流 (高频大吞吐)| DP[独立数据面: Agent/LLM/Gateway]
+    subgraph sg2 ["数据面 (独立承载)"]
+        User -.->|"2. 高频 AI 聊天/向量检索/文件流 (高频大吞吐)"| DP[独立数据面: Agent/LLM/Gateway]
     end
 ```
 
@@ -57,22 +57,22 @@ graph LR
 graph TD
     User[全球终端用户] --> Ingress[Cloudflare 全球边缘网络]
 
-    subgraph 1. 接入与智能路由层 (Edge Tier)
-        Ingress -->|静态资源请求 (HTML/JS/CSS)| CFP[Cloudflare Pages / Vercel<br/>💰 $0/月 无限带宽 CDN]
-        Ingress -->|动态 API 请求 (/api/*)| CFW{CF Worker 边缘网关 / 前端拦截器<br/>• 0ms 冷启动 / JWT 验签<br/>• 零成本实时故障转移}
+    subgraph EdgeTier ["1. 接入与智能路由层 (Edge Tier)"]
+        Ingress -->|"静态资源请求 (HTML/JS/CSS)"| CFP["Cloudflare Pages / Vercel<br/>💰 $0/月 无限带宽 CDN"]
+        Ingress -->|"动态 API 请求 (/api/*)"| CFW{CF Worker 边缘网关 / 前端拦截器<br/>• 0ms 冷启动 / JWT 验签<br/>• 零成本实时故障转移}
     end
 
-    subgraph 2. 双轨计算层 (Dual Compute Tier)
-        CFW -->|常态主路由 (99% 平稳流量)| VPS[主节点: 廉价 VPS ($5/月)<br/>• Docker Compose 部署 Go 微服务<br/>• 0 冷启动、无公网流量计费焦虑]
-        CFW -->|故障降级 / 突发溢出 (秒级激活)| CloudRun[弹性节点: GCP Cloud Run<br/>• Go 原生容器 (平时 0 实例，💰 $0/月)<br/>• 探测到故障时 ~200ms 自动拉起]
+    subgraph DualCompute ["2. 双轨计算层 (Dual Compute Tier)"]
+        CFW -->|"常态主路由 (99% 平稳流量)"| VPS["主节点: 廉价 VPS ($5/月)<br/>• Docker Compose 部署 Go 微服务<br/>• 0 冷启动、无公网流量计费焦虑"]
+        CFW -->|"故障降级 / 突发溢出 (秒级激活)"| CloudRun["弹性节点: GCP Cloud Run<br/>• Go 原生容器 (平时 0 实例，💰 $0/月)<br/>• 探测到故障时 ~200ms 自动拉起"]
     end
 
-    subgraph 3. 统一数据状态层 (State & DB Tier)
-        VPS -->|Supavisor 连接池 6543| SupaDB[(Supabase Cloud PostgreSQL<br/>• 唯一真实数据源 Single Source of Truth<br/>• 500MB 元数据永久免费 / 免运维备份)]
+    subgraph StateDB ["3. 统一数据状态层 (State & DB Tier)"]
+        VPS -->|Supavisor 连接池 6543| SupaDB["(Supabase Cloud PostgreSQL<br/>• 唯一真实数据源 Single Source of Truth<br/>• 500MB 元数据永久免费 / 免运维备份)"]
         CloudRun -->|Supavisor 连接池 6543| SupaDB
     end
 
-    subgraph 4. 统一可观测性 (Observability Tier)
+    subgraph Observability ["4. 统一可观测性 (Observability Tier)"]
         VPS -.->|OTLP gRPC 4317| Obs[observability.svc.plus / Grafana Cloud]
         CloudRun -.->|OTLP gRPC 4317| Obs
     end

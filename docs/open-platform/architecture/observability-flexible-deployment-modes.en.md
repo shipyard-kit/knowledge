@@ -22,21 +22,21 @@ In Ansible Playbooks, deployment behavior is controlled via the global variable 
 graph TD
     Playbook[deploy_observability.yml] --> Check{observability_mode Variable}
 
-    Check -->|self_hosted <Default>| Mode1[Mode 1: Full Self-Hosted]
+    Check -->|"self_hosted <Default>"| Mode1[Mode 1: Full Self-Hosted]
     Check -->|grafana_cloud| Mode2[Mode 2: Grafana Cloud Managed]
     Check -->|victoria_cloud| Mode3[Mode 3: Victoria Cloud Managed]
 
-    subgraph Mode 1: Self-Hosted (100% Preserved)
-        Mode1 --> Server1[deploy_observability_server.yml<br/>Launches Prometheus / VictoriaLogs / Grafana Containers]
-        Mode1 --> Agent1[deploy_observability_agent.yml<br/>Pushes telemetry data to local server IP]
+    subgraph Mode ["1: Self-Hosted (100% Preserved)"]
+        Mode1 --> Server1["deploy_observability_server.yml<br/>Launches Prometheus / VictoriaLogs / Grafana Containers"]
+        Mode1 --> Agent1["deploy_observability_agent.yml<br/>Pushes telemetry data to local server IP"]
     end
 
-    subgraph Mode 2 & 3: Managed Cloud Modes
-        Mode2 --> Server2[deploy_observability_server.yml<br/>Automatically skips with notice]
-        Mode2 --> Agent2[deploy_observability_agent.yml<br/>Pushes telemetry to Grafana OTLP/Loki]
+    subgraph Mode1 ["2 & 3: Managed Cloud Modes"]
+        Mode2 --> Server2["deploy_observability_server.yml<br/>Automatically skips with notice"]
+        Mode2 --> Agent2["deploy_observability_agent.yml<br/>Pushes telemetry to Grafana OTLP/Loki"]
 
-        Mode3 --> Server3[deploy_observability_server.yml<br/>Automatically skips with notice]
-        Mode3 --> Agent3[deploy_observability_agent.yml<br/>Pushes telemetry to VictoriaMetrics/Logs Cloud API]
+        Mode3 --> Server3["deploy_observability_server.yml<br/>Automatically skips with notice"]
+        Mode3 --> Agent3["deploy_observability_agent.yml<br/>Pushes telemetry to VictoriaMetrics/Logs Cloud API"]
     end
 ```
 

@@ -274,7 +274,7 @@ Flagger 在 Kubernetes 中通过 Prometheus Exporter 暴露核心状态指标 `f
 
 ```mermaid
 flowchart LR
-    VM[VictoriaMetrics 时序集群<br/>https://observability.svc.plus] -->|PromQL 查询 API| NextAPI[Next.js BFF 端点<br/>/api/operations/progressive-release]
+    VM["VictoriaMetrics 时序集群<br/>https://observability.svc.plus"] -->|PromQL 查询 API| NextAPI["Next.js BFF 端点<br/>/api/operations/progressive-release"]
     NextAPI -->|数据融合与补全| Client[Web Console 前端看板]
     
     subgraph PromQLQueries [核心 PromQL 探测查询]
@@ -633,8 +633,8 @@ flowchart LR
     SITGate -->|阻断| DevRollback["PR 拒绝合并 / 修复代码"]
     PRODCanary --> PRODProbe["181 项资产实盘探测<br/>(PROD SLA: 100ms)"]
     PRODProbe --> PRODGate{"PROD 生产门禁"}
-    PRODGate -->|通过 (Allowed)| Promotion["100% 流量全量晋升 (Succeeded)"]
-    PRODGate -->|阻断 (Blocked)| AutoRollback["Flagger 自动熔断回滚 (Failed)"]
+    PRODGate -->|"通过 (Allowed)"| Promotion["100% 流量全量晋升 (Succeeded)"]
+    PRODGate -->|"阻断 (Blocked)"| AutoRollback["Flagger 自动熔断回滚 (Failed)"]
 ```
 
 ### 7.1 SIT vs PROD 关键遥测参数对比矩阵
