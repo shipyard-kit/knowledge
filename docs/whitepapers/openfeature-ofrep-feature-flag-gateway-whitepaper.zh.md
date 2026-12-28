@@ -30,6 +30,25 @@ tags:
 
 ---
 
+## 背景与替代目标（控制面与客户端模块化演进）
+
+本方案用于**替代**早期分散、静态的特性开关实现：
+
+- **早期现状（待替代）**：早期 `xworkmate` 与 `svc.plus` 客户端依赖 Flutter 静态 `config/feature_flags.yaml`，Web 依赖 `portal` 局部开关，服务端仅靠简单内测分组灰度。
+- **多端扩展痛点**：扩展到 **Web 与 Flutter 五端（iOS / Android / macOS / Windows / Linux）** 后，出现三类结构性问题：
+  1. **改开关要重发版本**：静态配置与构建绑定，无法秒级动态放量或紧急 Kill Switch；
+  2. **规则不统一**：Flutter、Web 与服务端各自维护开关定义与判定逻辑，同名能力跨端行为漂移；
+  3. **灰度与监控割裂**：内测分组、路由分桶与可观测性指标分散在不同层，无法按统一的 `flag_key` / `variant` / `backend` 关联排查。
+
+| 维度 | 早期方案（待替代） | 统一 OFREP v1 目标架构 |
+| --- | --- | --- |
+| **开关真源** | Flutter `config/feature_flags.yaml` + Portal 局部开关 + 服务端内测分组 | 单一 GitOps 契约 `flags.schema.yaml`（`key` / `type` / `defaultValue` / `exposure` / `owner` / `expiresAt`） |
+| **变更生效** | 需重新打包 / 重发客户端版本 | 秒级动态下发 + `ETag / 304` 协商缓存；静态 `config/feature_flags.yaml` 仅退化为离线安全 `defaultValue` 种子 |
+| **灰度与分桶** | 服务端简单内测分组，跨端规则不一致 | 统一单调 SHA-256 确定性哈希分桶（`10% → 30% → 50%` 严格不回跳）+ 可信服务端身份覆盖 |
+| **观测与回滚** | 灰度与监控割裂，排查链路断层 | 统一 OpenTelemetry `ofrep_*` 指标/日志/SpanEvent（可接观测云/Prometheus/VictoriaStack）+ 一键 Kill Switch 与超时 Fail-Safe |
+
+---
+
 ## 0. 项目上下文基线（已确认架构边界）
 
 | 维度 | 已确认选型 | 现有仓库与设施对齐 |
