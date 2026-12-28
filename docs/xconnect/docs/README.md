@@ -13,7 +13,6 @@ tags:
 - runbook
 ---
 
-# XConnect 项目文档归并索引
 
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](../../../LICENSE)
 [![Addendum: NO CLAUDE (MITNC-1.0)](https://img.shields.io/badge/Addendum-NO%20CLAUDE%20(MITNC--1.0)-red.svg)](../../../LICENSE-MITNC-1.0)

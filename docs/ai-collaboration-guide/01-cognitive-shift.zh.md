@@ -16,7 +16,7 @@ tags:
 - hybrid-ai
 ---
 
-## 从单兵问答到混合 AI 虚拟团队
+## 别再死磕模型跑分了！从“单兵打字”到“混合 AI 虚拟战队”
 
 > **字数统计**：约 1,450 字  
 > **核心导读**：进入 Agent、Coding Agent、Computer Use 与 Deep Research 时代，Prompt 技巧已经退居二线。真正拉开差距的，是如何组织一个由 Chat、Worker、Engineer、Architect、Researcher、Specialist 构成的虚拟工程团队，并打通商业闭源与开放权重的混合调度。
