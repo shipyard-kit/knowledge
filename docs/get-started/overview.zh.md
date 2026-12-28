@@ -33,3 +33,4 @@ tags:
 1. 先看 [快速开始](/docs/get-started/quickstart)。
 2. 再看 [项目地图](/docs/get-started/project-map)。
 3. 然后进入 [信息架构](/docs/core-concepts/information-architecture)。
+4. 需要下载客户端或安装 Agent 插件时，查看 [Agent 插件中心：下载中心与多宿主插件安装指南](/docs/xworkmate/agent-plugin-center/)（对应 [下载中心](https://xworktech.com/download) 与 [插件中心独立视图](https://xworktech.com/download?product=plugins)）。

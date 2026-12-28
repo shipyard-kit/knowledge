@@ -2,7 +2,7 @@
 
 > 面向 AI Bot、搜索引擎爬虫与 QMD 知识检索的全量公开内容清单（由脚本基于 `content-sync` 实际发布结果生成）。
 
-- 公开文档（`/docs/`）：**565** 篇
+- 公开文档（`/docs/`）：**566** 篇
 - 公开博客（`/blogs/`）：**237** 篇
 - 开源电子书（`/ebooks/`）：**14** 本
 - 内部与归档（`internal/`，不发布、不索引）：**170** 篇 Markdown（共 218 个文件）
@@ -579,6 +579,7 @@
 | `docs/xconnect/technology-selection-easytier-tailscale-netbird.zh.md` | https://xworktech.com/docs/xconnect/xconnect-vs-easytier-tailscale-netbird-technology-selection-20261026/ | xconnect | reference | zh | reconstructed-draft-original-transcript-pending |
 | `docs/xconnect/vault-migration-runbook.en.md` | https://xworktech.com/docs/xconnect/vault-migration-runbook/ | xconnect | runbook | en | published |
 | `docs/xconnect/vault-migration-runbook.zh.md` | https://xworktech.com/docs/xconnect/vault-migration-runbook/ | xconnect | runbook | zh | published |
+| `docs/xworkmate/agent-plugin-center.zh.md` | https://xworktech.com/docs/xworkmate/agent-plugin-center/ | xworkmate | guide | zh | published |
 | `docs/xworkmate/a2a-agent-mesh/00-local-baseline-audit-and-selection.md` | https://xworktech.com/docs/xworkmate/xworkmate-a2a-agent-mesh-00-baseline-audit/ | xworkmate | reference | zh | proposed-not-applied |
 | `docs/xworkmate/a2a-agent-mesh/01-protocol-contracts-and-dual-mcp-bridge.md` | https://xworktech.com/docs/xworkmate/xworkmate-a2a-agent-mesh-01-protocol-bridge/ | xworkmate | reference | zh | proposed-not-applied |
 | `docs/xworkmate/a2a-agent-mesh/02-dsh-plugin-integration-and-headless-worker.md` | https://xworktech.com/docs/xworkmate/xworkmate-a2a-agent-mesh-02-dsh-integration/ | xworkmate | reference | zh | proposed-not-applied |

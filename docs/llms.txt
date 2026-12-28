@@ -25,7 +25,7 @@
 - [Web Console 前端全量路由与后端微服务 API 目录统计白皮书](https://xworktech.com/docs/whitepapers/web-console-routes-and-microservices-api-whitepaper/)
 - [XConnect VPS 与 Cloudflare 混合流量调度白皮书](https://xworktech.com/docs/whitepapers/xconnect-vps-cloudflare-hybrid-whitepaper/)
 
-## XWorkmate 核心产品文档 (38)
+## XWorkmate 核心产品文档 (39)
 - [AI Workspace 顶层架构与远景项目设计：系列导读与目录](https://xworktech.com/docs/xworkmate/ai-workspace-architecture-vision/)
 - [愿景与四个组织的长期边界](https://xworktech.com/docs/xworkmate/ai-workspace-architecture-vision/01-vision-and-org-boundaries/)
 - [总体架构与 Workspace Specification 声明式契约](https://xworktech.com/docs/xworkmate/ai-workspace-architecture-vision/02-architecture-and-workspace-spec/)
@@ -33,6 +33,7 @@
 - [Services 层、Lab 生命周期、XConnect 与 Infra](https://xworktech.com/docs/xworkmate/ai-workspace-architecture-vision/04-services-lab-xconnect-infra/)
 - [架构治理、Roadmap 与 North Star（附术语速查）](https://xworktech.com/docs/xworkmate/ai-workspace-architecture-vision/05-governance-roadmap-north-star/)
 - [XWorkmate 产品文档总览：DeepSeek Harness 发行版、A2A Mesh 与 AI Workspace 架构](https://xworktech.com/docs/xworkmate/overview/)
+- [Agent 插件中心：下载中心、17 个自有 @ai-workspace-lab 插件、7 个推荐社区 DSH 插件与多宿主一键安装](https://xworktech.com/docs/xworkmate/agent-plugin-center/)
 - [本地现状核验摘要与技术选型决策依据（只读审计基线）](https://xworktech.com/docs/xworkmate/xworkmate-a2a-agent-mesh-00-baseline-audit/)
 - [A2A 协议契约、双语言 MCP Bridge 与 QMD 协作时序规范](https://xworktech.com/docs/xworkmate/xworkmate-a2a-agent-mesh-01-protocol-bridge/)
 - [DSH 插件集成、社区 A2A 方案评估与 DSH Headless Worker 设计](https://xworktech.com/docs/xworkmate/xworkmate-a2a-agent-mesh-02-dsh-integration/)

@@ -39,6 +39,8 @@ sections:
     items:
       - title: XWorkmate Overview
         href: /docs/xworkmate/overview
+      - title: Agent Plugin Center & Download Guide (Chinese)
+        href: /docs/xworkmate/agent-plugin-center
       - title: AI Workspace Architecture Vision
         href: /docs/xworkmate/ai-workspace-architecture-vision
       - title: DSH Distro Architecture

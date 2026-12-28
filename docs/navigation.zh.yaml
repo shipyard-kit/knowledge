@@ -59,6 +59,8 @@ sections:
     items:
       - title: XWorkmate 文档总览
         href: /docs/xworkmate/overview
+      - title: Agent 插件中心：下载中心与多宿主插件安装指南
+        href: /docs/xworkmate/agent-plugin-center
       - title: AI Workspace 顶层架构系列
         href: /docs/xworkmate/ai-workspace-architecture-vision
       - title: XWorkmate DSH 发行版架构总览
