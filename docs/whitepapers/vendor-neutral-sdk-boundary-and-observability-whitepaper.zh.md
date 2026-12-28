@@ -1,12 +1,15 @@
 ---
 title: 厂商中立 SDK 边界、统一可观测性与特性开关架构白皮书
-description: 面向 Shipyard 核心项目（Accounts、Portal、FluxGate 等）的厂商中立技术基线、强制依赖边界、OpenTelemetry/OFREP 架构规范、PR 合并记录、自动化制品检查与观测云接入路线图。
+description: 规定业务内核、客户端与网关的 SDK 依赖边界，说明如何用 OpenTelemetry 采集遥测、用 OpenFeature 远程求值，并分别验证字段转换和灰度回滚。
+entity: open-platform
+doc_type: whitepaper
 slug: vendor-neutral-sdk-boundary-and-observability-whitepaper
 lang: zh
 date: 2026-12-28T00:00:00+08:00
-author: shenlan
+author: 潘海涛
 category: architecture-standard
-status: local-verified-pending-prod
+status: published
+updated: 2026-12-28
 tags:
   - whitepaper
   - architecture-standard
@@ -22,7 +25,7 @@ tags:
 
 # 厂商中立 SDK 边界、统一可观测性与特性开关架构白皮书
 
-> **文档状态**：规范基线与阶段性落地复盘（截至 2026-12-28，Asia/Shanghai）。本轮已完成四个核心仓库 PR 合并、`AGENTS.md` 主干回读确认、Skill 沉淀及本地验证；**尚未将新制品晋级至生产环境**。观测云生产图表验收仍待补齐指标维度并部署 Collector 出口后执行。
+> 第 2 至 4 节给出通用规范。第 5 至 7 节保留截至 2026-12-28 的项目合并记录、本地验证和接入示例。第 8 节列出验收步骤。生产部署、实际收数和回滚结果均需按目标环境另行核验。
 
 ---
 
@@ -45,7 +48,7 @@ tags:
 2. 明确**零厂商 SDK 入核**的硬性边界，以及确需厂商 SDK 时的唯一合法落点。
 3. 规范应用内埋点、双构建模式（编译期裁剪）与运行时安全降级契约。
 4. 归档本轮 PR 合并证据、Skill 规范、自动化制品校验工具与本地验证结果。
-5. 客观记录观测云指标接入现状、技术差距及后续生产晋级验收路线图。
+5. 以观测云为例，说明如何分别验证中立信号、厂商字段转换和目标看板。
 
 ### 1.3 适用范围
 
@@ -61,23 +64,23 @@ tags:
 
 ## 2. 统一技术标准基线
 
-建议将以下规范作为所有核心项目的默认技术基线。除 **OTel Collector** 与 **FluxGate** 是项目选定的实现载体外，其余协议、语义和接口契约均保持开放且厂商中立。
+以下 13 项按职责选用。**OTel Collector 和 FluxGate 是项目选定的实现**，分别负责遥测处理和流量治理。更换实现时，业务侧的开放协议和字段语义应保持不变。
 
 | 技术领域 | 默认标准 | 职责与边界说明 |
 | --- | --- | --- |
-| 应用遥测 | OpenTelemetry SDK | HTTP、Gin、SQL、出站请求与异步链路进程内采集 |
-| 遥测传输 | [OTLP](https://opentelemetry.io/docs/specs/otlp/) | Metrics、Logs、Traces 三类信号统一传输 |
-| 遥测语义 | [Semantic Conventions](https://opentelemetry.io/docs/specs/semconv/) | 统一字段、属性、资源标签与指标命名 |
-| 链路传播 | [W3C Trace Context](https://www.w3.org/TR/trace-context/) | 跨进程、跨服务分布式追踪上下文传播 |
-| 特性开关 | [OpenFeature + OFREP](https://openfeature.dev/specification/appendix-c/) | 统一求值接口、强类型默认值与安全降级 |
-| 遥测集中处理 | OTel Collector | 接收、过滤、脱敏、转换、聚合与多路导出（项目选定实现） |
-| 代理与流量治理 | FluxGate 可选插件 | 代理、调度、灰度分流与可选厂商适配（项目选定实现） |
-| 指标兼容 | OpenMetrics | 兼容 Prometheus 及自建时序监控生态 |
-| HTTP API | OpenAPI | 标准化 REST 接口契约与跨端对齐 |
-| RPC | gRPC + Protobuf | 跨语言、强类型服务间通信 |
-| 异步事件 | CloudEvents | 统一异步事件信封与上下文携带规范 |
-| 身份认证 | OIDC + OAuth 2.0 | 统一身份认证与委托授权协议 |
-| 传输安全 | TLS / mTLS | 服务间传输加密与双向身份校验 |
+| 应用遥测 | OpenTelemetry SDK | 在进程内采集入站 HTTP（如 Gin）、SQL、出站 HTTP 和异步任务的调用信息 |
+| 遥测传输 | [OTLP](https://opentelemetry.io/docs/specs/otlp/) | 统一传输指标（metrics）、日志（logs）和追踪（traces） |
+| 遥测语义 | [Semantic Conventions](https://opentelemetry.io/docs/specs/semconv/) | 统一资源属性、Span 名称、指标名称与单位 |
+| 链路传播 | [W3C Trace Context](https://www.w3.org/TR/trace-context/) | 通过 `traceparent` 和可选的 `tracestate` 传播跨服务追踪上下文 |
+| 特性开关 | [OpenFeature + OFREP](https://openfeature.dev/specification/appendix-c/) | OpenFeature SDK 提供类型化求值接口和默认值，Provider 通过 OFREP 请求远程求值 |
+| 遥测集中处理 | OTel Collector | 接收、过滤、脱敏、聚合并分路导出，仅在厂商分支声明字段转换 |
+| 代理与流量治理 | FluxGate 可选插件 | FluxGate 负责代理、调度与灰度分流，厂商适配插件独立打包、按需启用 |
+| 指标兼容 | OpenMetrics | 以开放格式暴露指标，供 Prometheus 等系统抓取 |
+| HTTP API | OpenAPI | 描述 HTTP 路径、操作、请求与响应，供客户端和服务端核对契约 |
+| RPC | gRPC + Protobuf | 用 Protobuf 定义消息与服务，用 gRPC 执行跨语言调用 |
+| 异步事件 | CloudEvents | 统一事件信封，标识事件来源、类型和 ID，追踪上下文按传输绑定传播 |
+| 身份与授权 | OIDC + OAuth 2.0 | OIDC 验证用户身份，OAuth 2.0 约束委托访问的权限范围 |
+| 传输安全 | TLS / mTLS | TLS 加密传输并验证服务端身份，需要双向身份校验时使用 mTLS |
 
 ---
 
@@ -93,19 +96,18 @@ flowchart TB
     B -->|OTLP| D[OTel Collector]
     C -->|OFREP| E[FluxGate]
     D --> F[中立遥测存储]
-    D --> G[可选厂商字段转换]
+    D --> G["可选厂商字段转换（Collector 声明式配置）"]
     G --> H[观测云 / 其他平台]
     E --> I[流量调度与灰度分流]
-    E --> J[可选厂商插件]
+    E -.-> J["可选厂商插件（独立制品）"]
     J --> K[GFeature / Flagship / 其他后端]
     I --> L[Stable]
     I --> M[Canary]
 ```
 
-**数据流与控制流职责分离：**
+**遥测链路**只从应用接收中立信号。Collector 将脱敏后的信号写入中立存储，按需在独立出口执行[声明式字段转换](https://opentelemetry.io/docs/collector/transforming-telemetry/)。停用该出口后，中立存储仍应持续收数。
 
-- **遥测链路**：业务应用内核仅依赖 OpenTelemetry SDK，以 OTLP 协议将信号发往 OTel Collector。Collector 作为集中处理层，一侧直写中立遥测存储（如 Victoria 全家桶），另一侧通过独立的声明式字段转换分支导出至观测云或其他商业平台。
-- **特性开关与灰度链路**：业务应用内核仅依赖 OpenFeature SDK，通过标准 OFREP 协议向 FluxGate 请求求值结果。FluxGate 默认构建负责流量调度、灰度分流（Stable / Canary）及标准协议转发；确需对接特定厂商私有 SDK 时，仅通过独立打包的可选厂商插件对接后端（GFeature / Flagship / 其他后端）。
+**特性求值与流量治理**分别由求值接口和路由策略控制。OpenFeature SDK 通过 Provider 发起 OFREP 求值请求，Stable / Canary 是路由目标。源站负责验证身份和授权，FluxGate 可按策略使用求值结果分流。只有标准协议无法满足需求时，才通过虚线所示的独立扩展接入厂商 SDK。
 
 ### 3.2 五条强制约束（不可豁免）
 
@@ -152,6 +154,8 @@ flowchart LR
 | `exporter-fail`（导出目标不可达） | 包含 OTel SDK | 采集启用 | 有界超时与失败丢弃，不阻塞业务请求，不影响特性求值与路由 |
 | `enabled-healthy`（正常运行） | 包含 OTel SDK | 采集启用 | 跨 HTTP / SQL / 异步任务维持 Span 父子或 Link 连续性，无敏感信息泄漏 |
 
+OpenFeature SDK 与 OFREP Provider 也要分别验证编译期裁剪和运行时关闭。两种模式下，业务调用都应取得约定类型的安全默认值，且不发起远程求值请求。关闭遥测时，已启用的求值功能应继续工作。
+
 ### 4.3 OpenFeature + OFREP 安全与求值规范
 
 - **协议而非厂商 SDK**：客户端与业务服务仅使用 OpenFeature 客户端 + OFREP Provider，并显式声明强类型默认值。
@@ -162,9 +166,9 @@ flowchart LR
 
 ---
 
-## 5. 本轮 PR 合并与仓库治理结果
+## 5. 项目 PR 合并与仓库治理记录
 
-本轮针对业务服务、前端门户、边缘网关与工程规范仓库完成四项 PR 合并，三个业务仓库的 `AGENTS.md` 均已回读主干确认：
+下表沿用 [白皮书初版 #547](https://github.com/shipyard-kit/knowledge/pull/547) 记录的四项源码变更和主干核对结果。
 
 | 仓库与 PR | 合并 SHA | 核心交付内容 | 状态 |
 | --- | --- | --- | --- |
@@ -184,7 +188,7 @@ flowchart LR
 - [通用 SDK 边界 Skill (`vendor-neutral-sdk-boundary/SKILL.md`)](https://github.com/shipyard-products/xworkspace-core-skills/blob/main/skills/engineering-standards/vendor-neutral-sdk-boundary/SKILL.md)
 - [项目约束模板 (`references/vendor-neutral-sdk-boundary.md`)](https://github.com/shipyard-products/xworkspace-core-skills/blob/main/skills/engineering-standards/references/vendor-neutral-sdk-boundary.md)
 - [OTel Collector 观测云转换配置示例 (`gfeature-metrics.yaml`)](https://github.com/shipyard-products/xworkspace-core-skills/blob/main/skills/operations-management/unified-observability-architecture/examples/gfeature-metrics.yaml)
-- 本机环境已完成该 Skill 安装，可直接用于后续 PR 评审、新增依赖审查与构建产物审计。
+- 该 Skill 可用于 PR 评审、新增依赖审查与构建产物审计。
 
 ### 6.2 分语言依赖与制品核查规程
 
@@ -205,7 +209,7 @@ python3 scripts/check_go_builds.py /path/to/otel-on /path/to/otel-off --deny exa
 
 > **能力边界提示**：该脚本校验 Go 构建元数据、OTel SDK 模块边界及已知禁用厂商前缀列表（可通过重复 `--deny` 扩展）。它不能穷举所有厂商、改名包、外部 Agent 注入或元数据被剥离的二进制，也不能单独证明运行时行为；证据缺失一律视为校验失败，需结合源码与运行时抓包补充核验。
 
-### 6.4 本轮本地验证结果
+### 6.4 初版归档的本地验证结果
 
 | 验证项 | 验证结果 | 说明 |
 | --- | --- | --- |
@@ -216,56 +220,53 @@ python3 scripts/check_go_builds.py /path/to/otel-on /path/to/otel-off --deny exa
 
 ---
 
-## 7. 观测云指标接入状态与差距分析
+## 7. 接入示例与证据范围（观测云）
 
 ### 7.1 已验证指标转换能力
 
-通过本地 OTel Collector `0.167.0` 连续三次 OTLP 转换验证，可选转换配置已支持以下特性开关指标与聚合语义：
+初版记录了 OTel Collector `0.167.0` 的三次本地 OTLP 转换测试。下列厂商名称仅用于观测云出口。业务埋点和中立存储都应保留中立命名。
 
 - `gfeature.evaluations`（求值次数）
 - `gfeature.evaluation.duration`（求值耗时）
 - `gfeature.outcome`（求值结果分类）
-- `delta` 聚合时序语义
+
+该示例使用 `delta` 聚合时序，按时间窗记录增量。
 
 ### 7.2 观测云官方关联要求
 
-根据[观测云官方说明（Feature Flags / Flag Details）](https://docs.guance.com/en/feature-flags/flag-details/)，若要在看板中完整计算与展示特性开关对应的**错误率**与**业务延迟**，除基础计数指标外，还需要关联：
+按[观测云服务端图表说明](https://docs.guance.com/en/feature-flags/flag-details/)，求值量可按计数增量汇总。分析业务错误率和延迟时，还要从同一条 Trace 的 `gfeature.evaluate` Span 沿父子关系找到业务入口 Span。求值耗时与入口请求耗时应分别核对。
 
-- `gfeature.evaluate` 评估信号
-- 对应的业务入口 Span 上下文
+业务侧创建中立的求值 Span，并保留与入口 Span 的父子关系。Collector 仅在厂商出口映射 Span 名称及属性。缺少入口 Span 或关联信息时，应先补齐中立埋点，不能靠重命名指标推断调用关系。
 
-### 7.3 生产接入现状与待补齐差距
+### 7.3 从本地记录到目标环境验收
 
-| 维度 | 当前状态 | 距生产验收的差距 / 待办 |
+| 对象 | 已有证据 | 目标环境仍需核验 |
 | --- | --- | --- |
-| 源码与 `AGENTS.md` | 已合并并回读主干 | 无需重复改写，后续新增依赖按 Skill 门禁拦截 |
-| 本地转换验证 | 已通过（Collector `0.167.0` × 3） | 尚未部署至生产 Collector 实例 |
-| 业务制品晋级 | **尚未晋级生产** | 需按既有发布流水线将 Accounts / Portal / FluxGate 新制品晋级生产 |
-| Accounts 指标覆盖 | 本地双构建已验证 | 需补齐 **Accounts 求值指标** 输出 |
-| Portal 指标维度 | 已移除浏览器厂商 SDK | 需补齐 **Portal 逐 Flag 耗时维度** |
-| 观测云图表与出口 | 未验收 | 部署 Collector 出口后，逐项验收观测云图表（错误率、业务延迟与关联 Span） |
-
----
+| 源码与制品 | 第 5 节的合并记录 | 将运行制品摘要与构建提交对应，核对实际加载的依赖 |
+| 服务与客户端 | Accounts 双构建检查、Portal 浏览器依赖变更 | 对同一次求值核对服务端计数、结果分类和客户端逐 Flag 耗时 |
+| Collector | 本地声明式转换测试 | 核对运行配置版本、中立存储与可选出口的同批样本 |
+| 目标看板 | 平台定义的关联条件 | 核对入库记录、求值量、错误率、入口请求延迟和对应 Trace |
 
 ## 8. 生产晋级路线图与验收清单
 
 ```mermaid
 flowchart LR
-    P1["阶段 1：代码与本地基线<br/>（已完成）"]
-    P2["阶段 2：补齐指标与维度<br/>Accounts 求值指标 + Portal 逐 Flag 耗时"]
+    P1["阶段 1：核对源码与本地制品"]
+    P2["阶段 2：补齐指标与维度<br/>中立求值指标与逐 Flag 耗时"]
     P3["阶段 3：部署 Collector 出口<br/>声明式转换分支上线"]
-    P4["阶段 4：新制品晋级与验收<br/>观测云图表 + 独立回滚演练"]
+    P4["阶段 4：新制品晋级与验收<br/>目标看板与独立回滚演练"]
     P1 --> P2 --> P3 --> P4
 ```
 
 ### 生产验收门禁清单（Gate Checklist）
 
-- [ ] **制品依赖门禁**：Accounts 双构建（`otel-on` / `otel-off`）、Portal 浏览器 Bundle、FluxGate 默认镜像均无禁止厂商 SDK。
-- [ ] **指标补齐**：Accounts 输出 `gfeature.evaluations` / `gfeature.outcome` 等求值指标；Portal 补齐逐 Flag 耗时维度。
-- [ ] **Span 关联**：验证 `gfeature.evaluate` 与业务入口 Span 在 OTLP 链路中正确关联，字段无敏感信息与高基数泄漏。
-- [ ] **Collector 出口**：声明式厂商字段转换分支独立部署并健康运行，不影响中立遥测存储写入。
-- [ ] **观测云图表验收**：在观测云目标看板确认错误率、业务延迟与求值量均真实收数，区分“求值成功”与“遥测入库成功”。
-- [ ] **独立回滚演练**：分别验证禁用遥测导出、关闭/超时 OFREP Provider、回滚前端导航开关、回滚泳道分流至 `Stable`，确认彼此互不阻塞。
+选取一次可追踪的求值，记录环境、制品摘要、配置版本和时间窗。在同一时间窗内比对以下证据，缺少证据的项目保留未勾选状态。
+
+- [ ] **制品与开关**。检查业务内核、共享库、各端发行包和 FluxGate 默认制品的依赖与运行时加载记录，确认无厂商 SDK。分别测试中立 SDK 的完整构建、裁剪构建和运行时关闭。
+- [ ] **核心只发中立信号**。在 Collector 入口检查 OTLP 样本。服务与客户端按职责记录求值次数、结果、逐 Flag 耗时和求值 Span，保留入口 Span 关联。排除厂商字段、敏感值和无界维度。
+- [ ] **Collector 转换**。对比同一批数据的中立存储和厂商出口。仅后者出现厂商字段（如 `gfeature.*`），且 Trace ID、Span ID 和父子关系保持一致。关闭转换分支后复查中立写入。
+- [ ] **目标平台**。分别核对求值结果、遥测入库和图表展示。检查求值量、错误率和入口请求延迟，不能仅凭求值成功判定看板已收数。
+- [ ] **独立回滚**。逐次只改变一项，分别停用遥测出口、关闭 OFREP Provider 并核对安全默认值、恢复原导航跳转、将泳道切回 Stable。每次核对另外三项仍可独立控制，记录恢复结果。
 
 ---
 
@@ -285,6 +286,7 @@ flowchart LR
 - [Portal PR #727](https://github.com/shipyard-kit/portal/pull/727)（`704ee0e0`）
 - [FluxGate PR #33](https://github.com/shipyard-platform/fluxgate/pull/33)（`cda416cc`）
 - [Core Skills PR #91](https://github.com/shipyard-products/xworkspace-core-skills/pull/91)（`fd0f7d0e`）
+- [OpenFeature 与 OFREP 网关白皮书](openfeature-ofrep-feature-flag-gateway-whitepaper.zh.md)（可信上下文、后端路由和客户端降级）
 - [K3s 基础与核心业务监控白皮书](k3s-core-observability-whitepaper.zh.md)
 - [轻量全栈系统的特性环境、全链路泳道与渐进发布](feature-environments-traffic-lanes-k3s-whitepaper.zh.md)
 
