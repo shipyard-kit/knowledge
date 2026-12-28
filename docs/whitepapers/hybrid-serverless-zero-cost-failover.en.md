@@ -32,13 +32,13 @@ When evaluating whether an architecture can support tens of thousands of Daily A
 
 ```mermaid
 graph LR
-    subgraph Control Plane (ai-workspace-service)
-        User[User] -->|1. Auth / Permissions / Billing Check (1~2 req/day)| CP[Control Plane API: accounts / billing]
-        CP -->|Pure Metadata < 100MB| DB[(Supabase Free / Postgres)]
+    subgraph Control ["Control Plane (ai-workspace-service)"]
+        User[User] -->|"1. Auth / Permissions / Billing Check (1~2 req/day)"| CP[Control Plane API: accounts / billing]
+        CP -->|"Pure Metadata < 100MB"| DB[(Supabase Free / Postgres)]
     end
 
-    subgraph Data Plane (Independent)
-        User -.->|2. High-Frequency AI Chat / Vector Search / Stream (High Volume)| DP[Data Plane: Agent/LLM/Gateway]
+    subgraph Data ["Data Plane (Independent)"]
+        User -.->|"2. High-Frequency AI Chat / Vector Search / Stream (High Volume)"| DP[Data Plane: Agent/LLM/Gateway]
     end
 ```
 
@@ -57,22 +57,22 @@ graph LR
 graph TD
     User[Global Users] --> Ingress[Cloudflare Global Edge Network]
 
-    subgraph 1. Ingress & Edge Routing Tier
-        Ingress -->|Static Asset Requests (HTML/JS/CSS)| CFP[Cloudflare Pages / Vercel<br/>💰 $0/mo Unlimited Bandwidth CDN]
-        Ingress -->|Dynamic API Requests (/api/*)| CFW{CF Worker Edge Gateway / Client Interceptor<br/>• 0ms Cold Start / JWT Validation<br/>• Zero-Cost In-Flight Failover}
+    subgraph sg1_1_Ingress_Edge_Routing_Tier ["1. Ingress & Edge Routing Tier"]
+        Ingress -->|"Static Asset Requests (HTML/JS/CSS)"| CFP["Cloudflare Pages / Vercel<br/>💰 $0/mo Unlimited Bandwidth CDN"]
+        Ingress -->|"Dynamic API Requests (/api/*)"| CFW{CF Worker Edge Gateway / Client Interceptor<br/>• 0ms Cold Start / JWT Validation<br/>• Zero-Cost In-Flight Failover}
     end
 
-    subgraph 2. Dual-Compute Tier
-        CFW -->|Primary Steady Route (99% Traffic)| VPS[Primary Node: Low-Cost VPS ($5/mo)<br/>• Docker Compose Go Microservices<br/>• Zero Cold Start, Predictable Cost]
-        CFW -->|Failover / Burst Route (Active-on-Demand)| CloudRun[Elastic Node: GCP Cloud Run<br/>• Go Native Container (Scale-to-0, 💰 $0/mo)<br/>• Auto-Activated in ~200ms upon Failure]
+    subgraph sg2_2_Dual_Compute_Tier ["2. Dual-Compute Tier"]
+        CFW -->|"Primary Steady Route (99% Traffic)"| VPS["Primary Node: Low-Cost VPS ($5/mo)<br/>• Docker Compose Go Microservices<br/>• Zero Cold Start, Predictable Cost"]
+        CFW -->|"Failover / Burst Route (Active-on-Demand)"| CloudRun["Elastic Node: GCP Cloud Run<br/>• Go Native Container (Scale-to-0, 💰 $0/mo)<br/>• Auto-Activated in ~200ms upon Failure"]
     end
 
-    subgraph 3. Unified State & Storage Tier
-        VPS -->|Supavisor Connection Pooler 6543| SupaDB[(Supabase Cloud PostgreSQL<br/>• Single Source of Truth<br/>• 500MB Free Metadata / Automated Backups)]
+    subgraph sg3_3_Unified_State_Storage_Tier ["3. Unified State & Storage Tier"]
+        VPS -->|Supavisor Connection Pooler 6543| SupaDB["(Supabase Cloud PostgreSQL<br/>• Single Source of Truth<br/>• 500MB Free Metadata / Automated Backups)"]
         CloudRun -->|Supavisor Connection Pooler 6543| SupaDB
     end
 
-    subgraph 4. Unified Observability Tier
+    subgraph sg4_4_Unified_Observability_Tier ["4. Unified Observability Tier"]
         VPS -.->|OTLP gRPC 4317| Obs[observability.svc.plus / Grafana Cloud]
         CloudRun -.->|OTLP gRPC 4317| Obs
     end

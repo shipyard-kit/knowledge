@@ -33,22 +33,22 @@ This document presents the **"Full-Stack 3-Tier End-to-End Fallback Matrix"**:
 
 ```mermaid
 graph TD
-    Client[Client / Console Web] --> Edge[edge-gateway: Cloudflare Worker<br/>⚡ Intelligent Traffic Steering & Deep Health Probing]
+    Client[Client / Console Web] --> Edge["edge-gateway: Cloudflare Worker<br/>⚡ Intelligent Traffic Steering & Deep Health Probing"]
 
-    subgraph 【Tier 1: Frontend & Static Asset Layer】
-        Edge -->|Primary Route (99% Traffic)| Front_Primary[Primary: VPS Caddy / Nginx Static Hosting<br/>console.svc.plus]
-        Edge -.->|Instant Failover if Host Unreachable| Front_Fallback[Fallback: Cloudflare Pages / Vercel<br/>Global Edge CDN 0ms Delivery ($0)]
+    subgraph Tier_1_Frontend_Static_Asset_Layer ["【Tier 1: Frontend & Static Asset Layer】"]
+        Edge -->|"Primary Route (99% Traffic)"| Front_Primary["Primary: VPS Caddy / Nginx Static Hosting<br/>console.svc.plus"]
+        Edge -.->|Instant Failover if Host Unreachable| Front_Fallback["Fallback: Cloudflare Pages / Vercel<br/>Global Edge CDN 0ms Delivery ($0)"]
     end
 
-    subgraph 【Tier 2: API Compute & Microservices Layer】
-        Edge -->|Primary Route (99% Traffic)| App_Primary[Primary: VPS Docker Compose / k3s / Sealos<br/>Go microservices (accounts / billing)]
-        Edge -.->|Failover on Timeout/5xx Error| App_Fallback[Fallback: GCP Cloud Run (Scale-to-0)<br/>Standby 💰 $0/mo, Auto-Boot ~200ms]
+    subgraph Tier_2_API_Compute_Microservices_Layer ["【Tier 2: API Compute & Microservices Layer】"]
+        Edge -->|"Primary Route (99% Traffic)"| App_Primary["Primary: VPS Docker Compose / k3s / Sealos<br/>Go microservices (accounts / billing)"]
+        Edge -.->|"Failover on Timeout/5xx Error"| App_Fallback["Fallback: GCP Cloud Run (Scale-to-0)<br/>Standby 💰 $0/mo, Auto-Boot ~200ms"]
     end
 
-    subgraph 【Tier 3: Database & State Persistence Layer】
-        App_Primary -->|Primary Read/Write (Direct)| DB_Primary[(Primary: Local postgresql.svc.plus<br/>Full pgvector / C-Extension Support)]
-        App_Fallback -->|Fallback Read/Write (Supavisor 6543)| DB_Fallback[(Fallback: Supabase Cloud PostgreSQL<br/>Managed Cloud DB / Automated Daily Backup)]
-        DB_Primary -.->|PG Logical Replication (wal_level=logical) Real-time Sync| DB_Fallback
+    subgraph Tier_3_Database_State_Persistence_Layer ["【Tier 3: Database & State Persistence Layer】"]
+        App_Primary -->|"Primary Read/Write (Direct)"| DB_Primary["(Primary: Local postgresql.svc.plus<br/>Full pgvector / C-Extension Support)"]
+        App_Fallback -->|"Fallback Read/Write (Supavisor 6543)"| DB_Fallback["(Fallback: Supabase Cloud PostgreSQL<br/>Managed Cloud DB / Automated Daily Backup)"]
+        DB_Primary -.->|"PG Logical Replication (wal_level=logical) Real-time Sync"| DB_Fallback
     end
 ```
 
@@ -91,13 +91,13 @@ Data consistency is preserved through **"Local Master, Cloud Hot Standby"** incr
 
 ```mermaid
 graph LR
-    subgraph Steady-State Workflow (99% of time)
-        LocalApp[VPS Go Microservices] -->|Read/Write Local| LocalDB[(Master: VPS postgresql.svc.plus<br/>wal_level = logical)]
-        LocalDB -->|PG Logical Replication pgoutput (ms-level)| SupaDB[(Hot Standby: Supabase Cloud PostgreSQL)]
+    subgraph Steady_State ["Steady-State Workflow (99% of time)"]
+        LocalApp[VPS Go Microservices] -->|"Read/Write Local"| LocalDB["(Master: VPS postgresql.svc.plus<br/>wal_level = logical)"]
+        LocalDB -->|"PG Logical Replication pgoutput (ms-level)"| SupaDB[(Hot Standby: Supabase Cloud PostgreSQL)]
     end
 
-    subgraph Disaster Recovery Workflow (VPS Outage)
-        CloudRun[GCP Cloud Run Standby] -->|Active Read/Write (Supavisor 6543)| SupaDB
+    subgraph Disaster ["Disaster Recovery Workflow (VPS Outage)"]
+        CloudRun[GCP Cloud Run Standby] -->|"Active Read/Write (Supavisor 6543)"| SupaDB
     end
 ```
 

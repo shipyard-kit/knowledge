@@ -1,6 +1,6 @@
 ---
 title: XConnect GitOps + Flagger Canary 晋级发布核心 API 检查点白皮书
-description: '![License: Apache-2.0](../../../../LICENSE) ![Addendum: NO CLAUDE (MITNC-1.0)-red.svg)](../../../../LICENSE-MITNC-1.0)'
+description: 'XConnect GitOps + Flagger Canary 晋级发布核心 API 检查点白皮书'
 entity: xconnect
 doc_type: runbook
 lang: zh

@@ -20,7 +20,6 @@ tags:
 - codex
 ---
 
-# Agent 插件中心：下载中心与多宿主插件安装指南
 
 > [!NOTE]
 > 本文以 2026-12-27 线上 [下载中心](https://xworktech.com/download) 与 [Agent 插件中心](https://xworktech.com/download?product=plugins) 展示的数据为准。插件版本号会随 npm 发布更新，最新版本、安装命令与宿主接入链接请以插件中心页面为准。

@@ -18,15 +18,15 @@ graph TD
     Driver -->|模式 2: 自建 Supabase| SelfSupa[自建 Supabase Stack<br/>postgresql.svc.plus + Gateway]
     Driver -->|模式 3: postgresql.svc.plus| Native[原自建单机方案<br/>Stunnel 5443 / PG 5432]
 
-    subgraph 云端 Serverless (零运维)
+    subgraph "云端 Serverless (零运维)"
         Cloud --- C_Ext[pgvector + pg_trgm + pg_cron]
     end
 
-    subgraph 自建全家桶 (私有部署)
+    subgraph "自建全家桶 (私有部署)"
         SelfSupa --- S_Ext[pgvector + pg_jieba + pgmq + Studio/Auth API]
     end
 
-    subgraph 原生极轻量 (单机部署)
+    subgraph "原生极轻量 (单机部署)"
         Native --- N_Ext[pgvector + pg_jieba + pgmq]
     end
 ```

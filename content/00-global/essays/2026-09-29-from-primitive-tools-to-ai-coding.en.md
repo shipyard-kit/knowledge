@@ -118,7 +118,7 @@ sequenceDiagram
     Note over Browser: User sees text & layout, but buttons are non-functional (Tough Screen)
     Server->>Browser: 2. Stream client JS bundle
     Note over Browser: Browser parses scripts and executes Hydration
-    Note over Browser: Event listeners attach to real DOM nodes; interactive lifecycle begins
+    Note over Browser: Event listeners attach to real DOM nodes — interactive lifecycle begins
     Browser->>Browser: 3. User clicks trigger live event handlers
 ```
 

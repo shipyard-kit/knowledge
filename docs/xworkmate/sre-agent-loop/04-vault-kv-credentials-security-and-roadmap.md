@@ -48,14 +48,14 @@ tags:
 
 ```mermaid
 flowchart LR
-  User["工程师 / DSH Desktop"] -->|OAuth / X-Vault-Token (短期)| VaultConn["dsh-connectors · vault-server"]
-  CI["CI / Server Bot (OIDC JWT)"] -->|Vault OIDC / JWT Role| VaultSrv["Vault Server (KV v2)"]
-  VaultConn -->|Host 内存读取 kv/data/<scope>/svc.plus/...| HostCache["Host 受控内存会话\n(永不进 browser / localStorage / 磁盘缓存)"]
+  User["工程师 / DSH Desktop"] -->|"OAuth / X-Vault-Token (短期)"| VaultConn["dsh-connectors · vault-server"]
+  CI["CI / Server Bot (OIDC JWT)"] -->|"Vault OIDC / JWT Role"| VaultSrv["Vault Server (KV v2)"]
+  VaultConn -->|"Host 内存读取 kv/data/<scope>/svc.plus/..."| HostCache["Host 受控内存会话\n(永不进 browser / localStorage / 磁盘缓存)"]
   VaultSrv --> VaultConn
   VaultSrv --> CI
   HostCache -->|按角色裁剪最小凭据| OwlAdapter["dsh-connector-owl / otel-prom"]
   HostCache -->|注入单次命令 env + 立即清洗| AcpSpawn["dsh-subagent-acp (git worktree)"]
-  HostCache -->|仅传 Issue/PR API Header| GitSync["dsh-workbench-analytics / GitHub"]
+  HostCache -->|"仅传 Issue/PR API Header"| GitSync["dsh-workbench-analytics / GitHub"]
 ```
 
 ### 运行时安全交付 5 项硬规则

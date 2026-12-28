@@ -33,22 +33,22 @@ status: published
 
 ```mermaid
 graph TD
-    Client[用户端浏览器 / 控制台] --> Edge[edge-gateway: Cloudflare Worker<br/>⚡ 智能流量调度与全链路健康探测]
+    Client[用户端浏览器 / 控制台] --> Edge["edge-gateway: Cloudflare Worker<br/>⚡ 智能流量调度与全链路健康探测"]
 
-    subgraph 【第一层: 前端与静态资源层】
-        Edge -->|主链路 (99% 流量)| Front_Primary[主: VPS Caddy / Nginx 静态托管<br/>console.svc.plus]
-        Edge -.->|主节点不可达时秒级降级| Front_Fallback[备: Cloudflare Pages / Vercel<br/>全球边缘 CDN 0 延迟秒开 ($0)]
+    subgraph sg1 ["【第一层: 前端与静态资源层】"]
+        Edge -->|"主链路 (99% 流量)"| Front_Primary["主: VPS Caddy / Nginx 静态托管<br/>console.svc.plus"]
+        Edge -.->|主节点不可达时秒级降级| Front_Fallback["备: Cloudflare Pages / Vercel<br/>全球边缘 CDN 0 延迟秒开 ($0)"]
     end
 
-    subgraph 【第二层: 业务计算与微服务层】
-        Edge -->|主链路 (99% 流量)| App_Primary[主: VPS Docker Compose / k3s / Sealos<br/>Go microservices (accounts / billing)]
-        Edge -.->|主节点超时/5xx 秒级降级| App_Fallback[备: GCP Cloud Run (缩容至 0 实例)<br/>平时 💰 $0/月，故障时 ~200ms 拉起]
+    subgraph sg2 ["【第二层: 业务计算与微服务层】"]
+        Edge -->|"主链路 (99% 流量)"| App_Primary["主: VPS Docker Compose / k3s / Sealos<br/>Go microservices (accounts / billing)"]
+        Edge -.->|"主节点超时/5xx 秒级降级"| App_Fallback["备: GCP Cloud Run (缩容至 0 实例)<br/>平时 💰 $0/月，故障时 ~200ms 拉起"]
     end
 
-    subgraph 【第三层: 数据库与状态持久层】
-        App_Primary -->|主写入/主读取 (直连)| DB_Primary[(主: 本地 postgresql.svc.plus<br/>支持 pgvector / pg_jieba 全量扩展)]
-        App_Fallback -->|故障时备用读写 (Supavisor 6543)| DB_Fallback[(备: Supabase Cloud PostgreSQL<br/>云端全托管 / 每日自动备份)]
-        DB_Primary -.->|PG 逻辑复制 (wal_level=logical) 实时增量同步| DB_Fallback
+    subgraph sg3 ["【第三层: 数据库与状态持久层】"]
+        App_Primary -->|"主写入/主读取 (直连)"| DB_Primary["(主: 本地 postgresql.svc.plus<br/>支持 pgvector / pg_jieba 全量扩展)"]
+        App_Fallback -->|"故障时备用读写 (Supavisor 6543)"| DB_Fallback["(备: Supabase Cloud PostgreSQL<br/>云端全托管 / 每日自动备份)"]
+        DB_Primary -.->|"PG 逻辑复制 (wal_level=logical) 实时增量同步"| DB_Fallback
     end
 ```
 
@@ -91,13 +91,13 @@ graph TD
 
 ```mermaid
 graph LR
-    subgraph 稳态工作流 (99% 时间)
-        LocalApp[VPS Go 业务微服务] -->|读写本地| LocalDB[(主库: VPS postgresql.svc.plus<br/>wal_level = logical)]
-        LocalDB -->|PG 逻辑复制 pgoutput (毫秒级)| SupaDB[(热备: Supabase Cloud PostgreSQL)]
+    subgraph sg1 ["稳态工作流 (99% 时间)"]
+        LocalApp[VPS Go 业务微服务] -->|读写本地| LocalDB["(主库: VPS postgresql.svc.plus<br/>wal_level = logical)"]
+        LocalDB -->|"PG 逻辑复制 pgoutput (毫秒级)"| SupaDB[(热备: Supabase Cloud PostgreSQL)]
     end
 
-    subgraph 容灾工作流 (VPS 宕机故障期间)
-        CloudRun[GCP Cloud Run 弹性实例] -->|接管读写 (Supavisor 6543)| SupaDB
+    subgraph sg2 ["容灾工作流 (VPS 宕机故障期间)"]
+        CloudRun[GCP Cloud Run 弹性实例] -->|"接管读写 (Supavisor 6543)"| SupaDB
     end
 ```
 
