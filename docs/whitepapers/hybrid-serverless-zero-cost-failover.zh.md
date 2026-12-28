@@ -199,3 +199,41 @@ apiClient.interceptors.response.use(
 - [ ] **GCP 预算预警机制**：在 GCP Console 设置一条 **$1 美元消费预警**，防范出站流量与镜像存储产生意外开销。
 - [ ] **前端 Token 缓存**：控制台前端对有效 JWT 进行 localStorage 缓存（有效时间 1~2 小时），将控制面日均访问请求严格控制在 10 万次以内。
 - [ ] **可观测性统一上报**：VPS 与 Cloud Run 注入统一的 `OTEL_EXPORTER_OTLP_ENDPOINT`，确保跨环境 Trace 追踪完全贯通。
+
+---
+
+## Cloudflare Workers Paid（$5/月）80% / 95% 默认配额预警与 Fluxgate 分级回退基线
+
+为防止边缘无服务器资源在突发流量或异常循环下突破套餐包含额度并产生不可控超额账单，控制面与 Fluxgate 混合调度默认采用 **80% 预警、95% 熔断回退** 的双阈值护栏策略。
+
+### 1. 80% 默认配额预警基线表
+
+| 资源项 | 套餐包含额度（Paid $5/月） | 80% 默认预警阈值 | 超额单价 |
+| :--- | :--- | :--- | :--- |
+| Workers Requests | 10M / 月 | **8M / 月** | +$0.30 / M |
+| Workers CPU Time | 30M ms / 月 | **24M ms / 月** | +$0.02 / M ms |
+| Build Minutes | 6,000 min / 月 | **4,800 min / 月** | +$0.005 / min |
+| DO Requests | 1M / 月 | **800K / 月** | +$0.15 / M |
+| DO Duration | 400K GB-s / 月 | **320K GB-s / 月** | **+$12.50 / M GB-s** |
+| KV Reads | 10M / 月 | **8M / 月** | +$0.50 / M |
+| KV Writes / Deletes / Lists | 1M / 月（各项） | **800K / 月（各项）** | **+$5 / M** |
+| KV Storage | 1 GB | **0.8 GB** | +$0.50 / GB-月 |
+| D1 Rows Read | 25B / 月 | **20B / 月** | +$0.001 / M 行 |
+| D1 Rows Written | 50M / 月 | **40M / 月** | +$1.00 / M 行 |
+| Queues | 1M / 月 | **800K / 月** | +$0.40 / M 操作 |
+| Containers Memory | 25 GiB-h / 月 | **20 GiB-h / 月** | +$0.0000025 / GiB-s |
+| Containers CPU | 375 vCPU-min / 月 | **300 vCPU-min / 月** | +$0.000020 / vCPU-s |
+| Containers Egress | 500 GB / 月 | **400 GB / 月** | +$0.025 / GB |
+| Observability Events | 20M / 月 | **16M / 月** | +$0.60 / M |
+| Hyperdrive | Unlimited | —（不设硬阈值） | $0 |
+| Workers Assets | 10M / 月 | **8M / 月** | 按静态资产/请求策略计费（视套餐细则） |
+
+> **重点盯防项**：`KV Writes / Deletes / Lists`（**+$5 / M**）与 `DO Duration`（**+$12.50 / M GB-s**）为超额单价最高的两类资源，一旦出现热点写入、重试风暴或长驻 Durable Object 未及时休眠，会迅速推高月度账单。
+
+### 2. Fluxgate 分级响应与回退策略
+
+| 用量区间 | 状态级别 | Fluxgate 边缘权重策略 | 动作说明 |
+| :--- | :--- | :--- | :--- |
+| `< 80%` | **Normal** | 保持默认（`100`） | 正常由 Cloudflare Workers 边缘承载，定期采集配额使用率。 |
+| `80% - 94%` | **Warn** | 阶梯降权（`100 -> 50 -> 10`） | 触发预警通知，逐级将可回源流量切往 VPS/自建后端，抑制高单价资源消耗。 |
+| `>= 95%` | **Cap** | 边缘归零（`0` / 100% VPS fallback） | 立即熔断边缘动态请求，100% 回退至 VPS 节点兜底，直至下一个计费周期重置或人工解除。 |
