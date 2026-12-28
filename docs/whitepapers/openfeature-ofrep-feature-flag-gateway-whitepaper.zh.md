@@ -1,11 +1,11 @@
 ---
 title: 统一 OpenFeature (OFREP v1) 特性开关网关与多后端路由架构白皮书
-description: 定义零第三方 SDK、零供应商 Token 暴露的统一 OFREP v1 Facade 网关架构，涵盖 flags.schema.yaml 单一契约、三大可插拔后端适配器、ETag/304 协商缓存、Web/Flutter 客户端接入、11 项自动化验收矩阵与四阶段演进路线。
+description: 定义零厂商 SDK、零供应商 Token 暴露的统一 OFREP v1 Facade 网关架构，涵盖 flags.schema.yaml 单一契约、三大可插拔后端适配器、ETag/304 协商缓存、Web/Flutter 客户端接入、11 项自动化验收矩阵与四阶段演进路线。
 entity: open-platform
 doc_type: whitepaper
 lang: zh
 slug: openfeature-ofrep-feature-flag-gateway-whitepaper
-status: published-baseline
+status: published
 updated: 2026-12-28
 date: 2026-12-28
 category: reference
@@ -26,11 +26,13 @@ tags:
 
 # 统一 OpenFeature (OFREP v1) 特性开关网关与多后端路由架构方案
 
-> **核心架构原则**：公网客户端（Web / Flutter Desktop & Mobile）**零第三方 SDK、零供应商 Token、零内部开关暴露**；所有公网开关求值统一经由自有 **OFREP v1 Facade 网关** 完成会话鉴权、上下文防伪造清洗、`flags.schema.yaml` 公私白名单过滤、`ETag / 304` 协商缓存与统一 OpenTelemetry 观测埋点，再静态路由至可插拔后端（自建 `flagd`/规则引擎、Cloudflare Flagship Binding、观测云 GFeature）。
+> **核心架构原则**：公网客户端（Web / Flutter Desktop & Mobile）**零厂商 SDK、零供应商 Token、零内部开关暴露**；所有公网开关求值统一经由自有 **OFREP v1 Facade 网关** 完成会话鉴权、上下文防伪造清洗、`flags.schema.yaml` 公私白名单过滤、`ETag / 304` 协商缓存与统一 OpenTelemetry 观测埋点，再静态路由至可插拔后端（自建 `flagd`/规则引擎、Cloudflare Flagship Binding、观测云 GFeature）。
 
 ---
 
 ## 背景与替代目标（控制面与客户端模块化演进）
+
+有关依赖和制品边界，参见[厂商中立 SDK 边界白皮书](vendor-neutral-sdk-boundary-and-observability-whitepaper.zh.md)第 2 至 4 节。下文的后端适配器描述协议调用。确需厂商 SDK 时，仅允许通过独立打包的可选 FluxGate 扩展接入。核心只发送中立遥测，厂商字段由 Collector 在独立出口转换。
 
 本方案用于**替代**早期分散、静态的特性开关实现：
 
@@ -53,9 +55,9 @@ tags:
 
 | 维度 | 已确认选型 | 现有仓库与设施对齐 |
 |---|---|---|
-| **网关运行形态（云中立 Core + Edge）** | **权威主入口（Core 源站/内网网关）**：Node.js BFF (`shipyard-kit/portal`) / Go (`shipyard-kit/accounts` 或独立 OFREP 服务，共用同一份 `flags.schema.yaml` 契约)<br>**降级边缘服务（Edge 可选加速层）**：Cloudflare Workers (TypeScript, `shipyard-kit/frontend-router`) | 源站掌握权威身份真值、上下文清洗与多后端路由（DNS-only 直连或跨云切换均 100% 可用）；CF Worker 仅做薄边缘透传、`ETag/304` 协商缓存加速与可选边缘代理 |
+| **网关运行形态（云中立 Core + Edge）** | **权威主入口（Core 源站/内网网关）**：Node.js BFF (`shipyard-kit/portal`) / Go (`shipyard-kit/accounts` 或独立 OFREP 服务，共用同一份 `flags.schema.yaml` 契约)<br>**降级边缘服务（Edge 可选加速层）**：Cloudflare Workers (TypeScript, `shipyard-kit/frontend-router`) | 源站掌握权威身份真值、上下文清洗与多后端路由（需单独验证 DNS-only 直连及跨云切换）；CF Worker 仅做薄边缘透传、`ETag/304` 协商缓存加速与可选边缘代理 |
 | **接入客户端（全端统一演进）** | **已确认**：Web (`shipyard-kit/portal`, `xworkmate-ui` React/Next.js) + Flutter 五端 (`ai-workspace-lab/xworkmate-app` iOS/Android/macOS/Windows/Linux) | **统一替换/演进** Flutter 现有静态 `config/feature_flags.yaml`（保留为编译期离线安全 `defaultValue` 种子）与 Portal 局部开关接口 |
-| **当前默认后端** | 默认落地 **`SelfHostedAdapter`**（GitOps 规则 + 单调确定性哈希分桶 / `flagd`），按需可插拔切换 **`GuanceAdapter`**（`cn6-openway.guance.com`）与 **`CloudflareFlagshipAdapter`** | 凭据统一托管于 Vault `kv/<env>/services/feature-flags/*`（三权分立 ACL 已就绪） |
+| **设计默认后端** | 默认选用 **`SelfHostedAdapter`**（GitOps 规则 + 单调确定性哈希分桶 / `flagd`），按需可插拔切换 **`GuanceAdapter`**（`cn6-openway.guance.com`）与 **`CloudflareFlagshipAdapter`** | 凭据应统一托管于 Vault `kv/<env>/services/feature-flags/*`（三权分立 ACL 需按环境验证） |
 | **可观测性基座（OTel Core Only）** | **已确认**：**OpenTelemetry SDK 为唯一核心 APM / 遥测 SDK**（标准 OTel API + OTLP Metrics/Traces/Logs + 结构化 JSON 日志）；观测云 DataWay/RUM、Prometheus、VictoriaStack 等**全部作为可选的 OTLP 下游对接目标（Optional Sinks）** | 核心代码零专有 APM SDK 绑定（不硬编码 `dd-trace` 或厂商私有埋点 SDK），通过标准 OTLP Endpoint/Collector 按需分发 |
 
 ---
@@ -450,7 +452,7 @@ $$\text{bucket} = \frac{\text{uint32\_be}\left(\text{SHA256}(\text{flagKey} + \t
 | `FLAGD_OFREP_URL` | 内网配置 | `http://flagd.internal:8016` | 自建 `flagd` 后端地址（使用内置 KV 引擎时可留空） |
 | `env.FLAGSHIP` | **Worker Binding** | Wrangler `flagship` binding (`app_id`) | Workers 内零 Token 调用 Cloudflare Flagship |
 | `CLOUDFLARE_FLAGSHIP_EVAL_TOKEN` | **Secret** | Vault `backends/cloudflare-flagship` | 仅非 Workers 环境调用 Flagship Evaluation API 时使用 |
-| `GFEATURE_ENDPOINT` | 内网/网关配置 | `https://cn6-openway.guance.com` | 观测云 DataWay 地址（Vault `runtime/gfeature` 已就绪） |
+| `GFEATURE_ENDPOINT` | 内网/网关配置 | `https://cn6-openway.guance.com` | 观测云 DataWay 地址（按环境核对 Vault `runtime/gfeature`） |
 | `GFEATURE_CLIENT_TOKEN` | **Secret** | Vault `runtime/gfeature` | 观测云服务端 Token（严禁出网关） |
 | `GFEATURE_ENVIRONMENT` | 公开配置 | `xworkmate_web_canary_cohort` / `prod` | 观测云已发布环境 Key |
 
