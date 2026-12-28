@@ -30,14 +30,14 @@ tags:
 
 ---
 
-## 0. 项目上下文基线（结合现有 Shipyard / XWorkmate 体系拟定）
+## 0. 项目上下文基线（已确认架构边界）
 
-| 维度 | 拟定选型（待确认） | 现有仓库与设施对齐 |
+| 维度 | 已确认选型 | 现有仓库与设施对齐 |
 |---|---|---|
-| **网关运行形态（云中立 Core + Edge）** | **权威主入口（Core 源站/内网网关）**：Node.js BFF (`shipyard-kit/portal`) / Go (`shipyard-kit/accounts` 或独立 OFREP 服务，共用同一份 `flags.schema.yaml` 契约)<br>**降级边缘服务（Edge 可选加速层）**：Cloudflare Workers (TypeScript, `shipyard-kit/frontend-router`) | 源站掌握权威身份真值、上下文清洗与多后端路由（DNS-only 直连或跨云切换均 100% 可用）；CF Worker 仅做薄边缘透传、`ETag/304` 协商缓存加速与可选边缘 `env.FLAGSHIP` 代理 |
-| **接入客户端** | Web (`shipyard-kit/portal`, `xworkmate-ui` React/Next.js) + Flutter 五端 (`ai-workspace-lab/xworkmate-app` iOS/Android/macOS/Windows/Linux) | 替换/演进 Flutter 现有静态 `config/feature_flags.yaml` 与 Portal 局部开关接口 |
-| **当前默认后端** | 默认落地 **`SelfHostedAdapter`**（GitOps 规则 + 单调确定性哈希分桶 / `flagd`），同步提供 **`GuanceAdapter`**（复用 `cn6-openway.guance.com`）与 **`CloudflareFlagshipAdapter`**（`env.FLAGSHIP`） | 凭据统一托管于 Vault `kv/<env>/services/feature-flags/*`（三权分立 ACL 已就绪） |
-| **可观测平台** | OpenTelemetry (`delta` Metrics + Span Events) + 结构化 JSON 日志 → 观测云 DataWay (`https://cn6-openway.guance.com`) & RUM 关联 | 切换任意开关后端不改变指标名与 RUM 关联维度 |
+| **网关运行形态（云中立 Core + Edge）** | **权威主入口（Core 源站/内网网关）**：Node.js BFF (`shipyard-kit/portal`) / Go (`shipyard-kit/accounts` 或独立 OFREP 服务，共用同一份 `flags.schema.yaml` 契约)<br>**降级边缘服务（Edge 可选加速层）**：Cloudflare Workers (TypeScript, `shipyard-kit/frontend-router`) | 源站掌握权威身份真值、上下文清洗与多后端路由（DNS-only 直连或跨云切换均 100% 可用）；CF Worker 仅做薄边缘透传、`ETag/304` 协商缓存加速与可选边缘代理 |
+| **接入客户端（全端统一演进）** | **已确认**：Web (`shipyard-kit/portal`, `xworkmate-ui` React/Next.js) + Flutter 五端 (`ai-workspace-lab/xworkmate-app` iOS/Android/macOS/Windows/Linux) | **统一替换/演进** Flutter 现有静态 `config/feature_flags.yaml`（保留为编译期离线安全 `defaultValue` 种子）与 Portal 局部开关接口 |
+| **当前默认后端** | 默认落地 **`SelfHostedAdapter`**（GitOps 规则 + 单调确定性哈希分桶 / `flagd`），按需可插拔切换 **`GuanceAdapter`**（`cn6-openway.guance.com`）与 **`CloudflareFlagshipAdapter`** | 凭据统一托管于 Vault `kv/<env>/services/feature-flags/*`（三权分立 ACL 已就绪） |
+| **可观测性基座（OTel Core Only）** | **已确认**：**OpenTelemetry SDK 为唯一核心 APM / 遥测 SDK**（标准 OTel API + OTLP Metrics/Traces/Logs + 结构化 JSON 日志）；观测云 DataWay/RUM、Prometheus、VictoriaStack 等**全部作为可选的 OTLP 下游对接目标（Optional Sinks）** | 核心代码零专有 APM SDK 绑定（不硬编码 `dd-trace` 或厂商私有埋点 SDK），通过标准 OTLP Endpoint/Collector 按需分发 |
 
 ---
 
@@ -75,8 +75,9 @@ flowchart TB
     CFFlagship["CloudflareFlagshipAdapter (源站 Server Evaluate Token 或边缘内部代理 Binding)"]
   end
 
-  subgraph Telemetry["统一可观测与审计平面"]
-    OTelCollector["OpenTelemetry / DataWay (flag_key, variant, reason, backend, latency_ms, cache_status)"]
+  subgraph Telemetry["统一可观测核心与可选下游平面 (OpenTelemetry SDK Core Only)"]
+    OTelCore["核心: 标准 OpenTelemetry SDK / OTLP Collector (feature_flag.*, latency_ms, cache_status)"]
+    OptionalSinks["可选下游对接 (观测云 DataWay / Prometheus / VictoriaStack / 结构化日志归档)"]
   end
 
   WebClient -->|"POST /ofrep/v1/evaluate/flags (经边缘或直连源站)"| EdgePass
@@ -100,7 +101,8 @@ flowchart TB
   Guance -.->|"超时 / 5xx"| FailSafe
   CFFlagship -.->|"errorCode / 异常"| FailSafe
 
-  ObsHook -->|"异步非阻塞上报 (零 PII / 零密钥)"| OTelCollector
+  ObsHook -->|"标准 OTLP 异步非阻塞上报 (零厂商 SDK 侵入 / 零 PII)"| OTelCore
+  OTelCore -.->|"按需可插拔导出"| OptionalSinks
 ```
 
 ---
