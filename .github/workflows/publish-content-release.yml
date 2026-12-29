@@ -1,8 +1,9 @@
 name: Publish Content Release
 
-# GitOps event trigger: whenever content/**, docs/**, or ebooks/** changes land on main,
+# GitOps event trigger: whenever CN/**, EN/**, or ebooks/** changes land on main,
 # dispatch a `content-updated` event to shipyard-kit/content-service so it rebuilds and
 # deploys the static Cloudflare Pages bundle (/docs/, /blogs/, /ebooks/) and Worker.
+# (content/website/** is frozen for shipyard-kit/portal and intentionally excluded here.)
 #
 # Required repository secret:
 #   CONTENT_EDGE_DISPATCH_TOKEN   GitHub token with `contents: write` (or repo dispatch)
@@ -14,8 +15,8 @@ on:
     branches:
       - main
     paths:
-      - 'content/**'
-      - 'docs/**'
+      - 'CN/**'
+      - 'EN/**'
       - 'ebooks/**'
   workflow_dispatch:
     inputs:
