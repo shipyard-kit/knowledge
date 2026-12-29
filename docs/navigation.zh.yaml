@@ -57,6 +57,8 @@ sections:
         href: /docs/whitepapers/hybrid-serverless-zero-cost-failover
       - title: 邮件营销混合调度架构设计白皮书
         href: /docs/whitepapers/marketing-email-hybrid-dispatch-whitepaper
+      - title: XWorkmate 双向环境感知、Ansible Pull 对齐与 PQC 存储白皮书
+        href: /docs/whitepapers/xworkmate-bidirectional-env-sync-and-pqc-storage-whitepaper
   - title: XWorkmate
     items:
       - title: XWorkmate 文档总览
