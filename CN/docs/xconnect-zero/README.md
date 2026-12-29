@@ -105,8 +105,8 @@ tags:
 | 组件 | GitHub 仓库 | 核心职责 |
 | :--- | :--- | :--- |
 | `xconnect-edge-agent` | `https://github.com/ai-workspace-xstream/xconnect-edge-agent` | Agent Proxy 用户同步、Gateway 配置控制面、Gateway/One 运行时遥测采集与上报 |
-| `XConnect-Gateway` | `https://github.com/ai-workspace-xstream/XConnect-Gateway` | 纯数据面节点（WireGuard + 独立 Xray 后端 + Peer Relay）与本地状态导出 |
-| `XConnect-One` | `https://github.com/ai-workspace-xstream/XConnect-One` | 客户端 CLI / `app-bridge`、`accounts.svc.plus` 登录与 Gateway Endpoint 选择、本地隧道与路径管理 |
+| `xconnect-gateway` | `https://github.com/ai-workspace-xstream/xconnect-gateway` | 纯数据面节点（WireGuard + 独立 Xray 后端 + Peer Relay）与本地状态导出（原名 `XConnect-Gateway`） |
+| `xconnect-one` | `https://github.com/shipyard-products/xconnect-one` | 客户端 CLI / `app-bridge`、`accounts.svc.plus` 登录与 Gateway Endpoint 选择、本地隧道与路径管理（已自 `ai-workspace-xstream/XConnect-One` 迁移） |
 | `accounts` | `accounts.svc.plus` 控制面后端 | 统一用户认证、Overlay v1 签名控制面、Edge Agent 状态接收与遥测持久化聚合 |
 | `portal` | `console.svc.plus/panel/xconnect-zero` | Zero Trust 控制台 BFF 与前端页面（保持现有 UI 布局点亮功能） |
 

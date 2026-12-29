@@ -109,8 +109,8 @@ This plan adopts a **Clean Cut (no backward compatibility required)** principle 
 | Component | GitHub Repository | Core Responsibility |
 | :--- | :--- | :--- |
 | `xconnect-edge-agent` | `https://github.com/ai-workspace-xstream/xconnect-edge-agent` | Agent Proxy user sync, Gateway config control plane, Gateway/One runtime telemetry collection and reporting |
-| `XConnect-Gateway` | `https://github.com/ai-workspace-xstream/XConnect-Gateway` | Pure data-plane node (WireGuard + independent Xray backend + Peer Relay) and local status export |
-| `XConnect-One` | `https://github.com/ai-workspace-xstream/XConnect-One` | Client CLI / `app-bridge`, `accounts.svc.plus` login and Gateway Endpoint selection, local tunnel and path management |
+| `xconnect-gateway` | `https://github.com/ai-workspace-xstream/xconnect-gateway` | Pure data-plane node (WireGuard + independent Xray backend + Peer Relay) and local status export (formerly `XConnect-Gateway`) |
+| `xconnect-one` | `https://github.com/shipyard-products/xconnect-one` | Client CLI / `app-bridge`, `accounts.svc.plus` login and Gateway Endpoint selection, local tunnel and path management (transferred from `ai-workspace-xstream/XConnect-One`) |
 | `accounts` | `accounts.svc.plus` control-plane backend | Unified user auth, Overlay v1 signed control plane, Edge Agent status ingestion and telemetry persistence/aggregation |
 | `portal` | `console.svc.plus/panel/xconnect-zero` | Zero Trust console BFF and frontend pages (lighting up features while preserving existing UI layout) |
 

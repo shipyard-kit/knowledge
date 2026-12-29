@@ -838,8 +838,8 @@ echo "==========================================================================
 | **`ai-workspace-lab/dsh-session-superagent`** | 智能体自主轮询与状态总线 | MIT | [MYCF711/dsh-session-superagent](https://github.com/MYCF711/dsh-session-superagent) | 全面融入 XWorkmate 生态规范；新增 QMD TaskBoard 状态看板长轮询与无锁竞争抢占（`qmd-watch`） |
 | **`ai-workspace-lab/deepseek-harness`** | 智能体微内核与生命周期编排 | Apache-2.0 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 提供 Cordis 插件规范、工具管道上下文与 `@deepseek-ai/dsh-llm-pi-ai` 聚合网关路由 |
 | **`ai-workspace-lab/xworkmate-app`** | 跨平台多模态交互客户端 | GPL-3.0 | 原创研发 (Original) | 消费 Bridge Catalog，聚合 QMD 任务列表，提供原生 WebRTC 远程视讯与扫码会话建立 |
-| **`ai-workspace-xstream/XConnect-Gateway`** | 零信任跨网穿透服务端 | MPL-2.0 | 原创研发 (Original) | 提供 VLESS/XHTTP 443 传输中继与设备签名配对 |
-| **`ai-workspace-xstream/XConnect-One`** | 终端受控轻量级守护客户端 | MPL-2.0 | 原创研发 (Original) | 维护本地 WireGuard 虚拟网卡与单向安全出站长连接 |
+| **`ai-workspace-xstream/xconnect-gateway`** | 零信任跨网穿透服务端 | MPL-2.0 | 原创研发 (Original) | 提供 VLESS/XHTTP 443 传输中继与设备签名配对 |
+| **`shipyard-products/xconnect-one`** | 终端受控轻量级守护客户端 | MPL-2.0 | 原创研发 (Original) | 维护本地 WireGuard 虚拟网卡与单向安全出站长连接（已自 `ai-workspace-xstream/XConnect-One` 迁移） |
 
 ### 5.2 未来演进路线 (Future Roadmap)
 

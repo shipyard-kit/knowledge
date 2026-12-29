@@ -108,7 +108,7 @@ Drawing on modular decoupling practices from modern SaaS starter projects (such 
 | Product Slug | Product Name | Positioning | Public GitHub Repositories | Latest Release Download Entry |
 | :--- | :--- | :--- | :--- | :--- |
 | `xworkmate` | XWorkMate | Unified AI workbench and multi-agent collaboration | `ai-workspace-lab/xworkmate-app`<br/>`ai-workspace-lab/xworkmate-bridge`<br/>`ai-workspace-lab/xworkspace-core-skills`<br/>`ai-workspace-lab/openclaw-multi-session-plugins` | `xworkmate-app` Release (macOS/Win/Linux)<br/>`xworkmate-bridge` Release |
-| `xconnect` | XConnect | Zero-trust connector for AI workspaces | `ai-workspace-xstream/xconnect-app`<br/>`ai-workspace-xstream/xconnect-one`<br/>`ai-workspace-xstream/xconnect-gateway`<br/>`ai-workspace-xstream/xconnect-edge-agent` | `xconnect-app` Release<br/>`xconnect-one` Release |
+| `xconnect` | XConnect | Zero-trust connector for AI workspaces | `ai-workspace-xstream/xconnect-app`<br/>`shipyard-products/xconnect-one`<br/>`ai-workspace-xstream/xconnect-gateway`<br/>`ai-workspace-xstream/xconnect-edge-agent` | `xconnect-app` Release<br/>`xconnect-one` Release |
 | `ai-workspace` | AI Workspace | Unified enterprise agent runtime platform | `ai-workspace-services/portal`<br/>`ai-workspace-services/accounts`<br/>`ai-workspace-services/gateway` | Latest `portal` release artifact |
 | `open-platform`| Open Platform | Open-source, cloud-neutral infrastructure foundation | `ai-workspace-services/portal`<br/>`ai-workspace-infra/platform-ops-toolkit`<br/>`ai-workspace-infra/iac_modules` | `platform-ops-toolkit` Release |
 | `global-mesh`  | Global Mesh | Global non-business out-of-band zero-trust management network | `ai-workspace-infra/global-mesh` | GitHub Releases |
