@@ -6,4 +6,4 @@
 
 ## Notes
 
-- [Quota and plan API contract](quota-plan-api-contract.md)
+- [Quota and plan API contract](./quota-plan-api-contract.md)

@@ -15,11 +15,11 @@ The actual startup chain is centered in `cmd/accountsvc/main.go`, where the serv
 
 ## Read In This Order
 
-1. [Architecture overview](../../../../CN/docs/02-accounts/architecture/overview.md)
+1. [Architecture overview](../architecture/overview.md)
    This is the main runtime story: startup, request flow, session ownership, agent reporting, and Xray config generation.
-2. [Components](../../../../CN/docs/02-accounts/architecture/components.md)
+2. [Components](../architecture/components.md)
    Use this when you need the ownership map by package and dependency direction.
-3. [Design decisions](../../../../CN/docs/02-accounts/architecture/design-decisions.md)
+3. [Design decisions](../architecture/design-decisions.md)
    Use this when you need the current tradeoffs, not just the shape of the system.
 
 ## Key Architecture Themes
@@ -34,4 +34,4 @@ The actual startup chain is centered in `cmd/accountsvc/main.go`, where the serv
 
 - [Design](design.md)
 - [Developer Guide](developer-guide.md)
-- [API overview](../../../../CN/docs/02-accounts/api/overview.md)
+- [API overview](../api/overview.md)

@@ -1,6 +1,6 @@
 # 非管理员用户中心：开始使用
 
-![普通用户中心终稿](user-center-getting-started-reference.png)
+![普通用户中心终稿](./user-center-getting-started-reference.png)
 
 ## 交互与数据约束
 

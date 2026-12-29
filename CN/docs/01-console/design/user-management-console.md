@@ -1,6 +1,6 @@
 # 用户管理控制台参考
 
-![用户管理控制台目标稿](user-management-console-reference.png)
+![用户管理控制台目标稿](./user-management-console-reference.png)
 
 ## 实施原则
 

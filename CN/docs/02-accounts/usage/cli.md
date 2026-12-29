@@ -64,7 +64,7 @@ reads only the checked-in embedded `sql/migrations/*.up.sql` files, selects one
 file by `--target-version`, requires its exact SHA-256, and reads its DSN only
 from `ACCOUNTS_MIGRATION_DSN`. It requires the exact current version and the
 immediate next checked-in migration; it never forces dirty state, skips steps,
-or downgrades. See [the controlled migration runbook](../../../../EN/docs/02-accounts/migrations/controlled-migrate.md).
+or downgrades. See [the controlled migration runbook](../migrations/controlled-migrate.md).
 
 migratectl reset is disabled because it would remove retained account and
 billing history. Use forward-only migratectl migrate upgrades. sql/schema.sql

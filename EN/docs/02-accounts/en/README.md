@@ -13,23 +13,23 @@ This documentation set now covers the current engineering reality of `accounts.s
 ### For architecture readers
 
 1. [Architecture](architecture.md)
-2. [Detailed startup and runtime flow](../../../../CN/docs/02-accounts/architecture/overview.md)
-3. [Component ownership map](../../../../CN/docs/02-accounts/architecture/components.md)
-4. [Design decisions](../../../../CN/docs/02-accounts/architecture/design-decisions.md)
+2. [Detailed startup and runtime flow](../architecture/overview.md)
+3. [Component ownership map](../architecture/components.md)
+4. [Design decisions](../architecture/design-decisions.md)
 
 ### For API and integration readers
 
 1. [Developer Guide](developer-guide.md)
-2. [API overview](../../../../CN/docs/02-accounts/api/overview.md)
-3. [Authentication and authorization](../../../../CN/docs/02-accounts/api/auth.md)
-4. [Endpoint matrix](../../../../CN/docs/02-accounts/api/endpoints.md)
-5. [Error conventions](../../../../CN/docs/02-accounts/api/errors.md)
+2. [API overview](../api/overview.md)
+3. [Authentication and authorization](../api/auth.md)
+4. [Endpoint matrix](../api/endpoints.md)
+5. [Error conventions](../api/errors.md)
 
 ### For codebase readers
 
 1. [Developer Guide](developer-guide.md)
-2. [Code structure reference](../../../../CN/docs/02-accounts/development/code-structure.md)
-3. [Testing baseline](../../../../CN/docs/02-accounts/development/testing.md)
+2. [Code structure reference](../development/code-structure.md)
+3. [Testing baseline](../development/testing.md)
 
 ## Canonical Entry Pages
 
@@ -43,4 +43,4 @@ This documentation set now covers the current engineering reality of `accounts.s
 ## Notes
 
 - Detailed subsystem pages are intentionally shared instead of duplicated into `docs/en/api/*` or `docs/en/architecture/*`.
-- The validation baseline for the current docs set is `go test ./...`; see [testing](../../../../CN/docs/02-accounts/development/testing.md).
+- The validation baseline for the current docs set is `go test ./...`; see [testing](../development/testing.md).

@@ -4,7 +4,7 @@ Use this page as the English entry point for the current design tradeoffs behind
 
 ## Primary Decision Record
 
-The main design record is [architecture/design-decisions.md](../../../../CN/docs/02-accounts/architecture/design-decisions.md). It captures the implementation choices that are actually true in the current codebase, including:
+The main design record is [architecture/design-decisions.md](../architecture/design-decisions.md). It captures the implementation choices that are actually true in the current codebase, including:
 
 - session-first authentication instead of a JWT-only control plane,
 - `store.Store` as the boundary around primary business persistence,
@@ -15,9 +15,9 @@ The main design record is [architecture/design-decisions.md](../../../../CN/docs
 
 ## Suggested Reading Order
 
-1. [Design decisions](../../../../CN/docs/02-accounts/architecture/design-decisions.md)
-2. [Architecture overview](../../../../CN/docs/02-accounts/architecture/overview.md)
-3. [Authentication details](../../../../CN/docs/02-accounts/api/auth.md)
+1. [Design decisions](../architecture/design-decisions.md)
+2. [Architecture overview](../architecture/overview.md)
+3. [Authentication details](../api/auth.md)
 
 ## Design Snapshot
 
