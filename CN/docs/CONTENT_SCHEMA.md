@@ -59,3 +59,14 @@ tags:
 2. **唯一 H1**：每篇文档有且仅有一个 `# H1` 标题，且与 frontmatter `title` 保持语义一致。
 3. **过滤清单**：发布与索引排除规则统一维护在仓库根目录 [IGNORE.md](../../IGNORE.md)，由 `content-service` 在同步期解析执行。
 4. **镜像服务目录**：`{CN,EN}/docs/01-console`、`{CN,EN}/docs/02-accounts`、`{CN,EN}/docs/03-rag-server`、`{CN,EN}/docs/04-postgresql` 每日由 `scripts/sync-service-docs.sh` 从上游服务仓库自动拉取并按语言拆分覆盖（非 Markdown 资源集中于 `CN/docs/<mirror>/`），其展示标题前缀与集合摘要在 `content-service/cmd/content-sync` 映射层维护。
+
+## 自然融入与 GEO 写作规范（非营销原则）
+
+为确保博客、文档与电子书在被搜索引擎与生成式 AI 引用时准确、克制且可核验，新增或修订核心内容时遵循以下准则：
+
+1. **正确填写 `entity` 字段**：`content-sync` 会将 `entity`、`doc_type` 与 `updated` 透传至静态站点并自动绑定 JSON-LD `about` 实体（`XWorkmate` / `XConnect` / `XConnect Zero` / `Open Platform`）；正文无需重复堆砌产品名或硬性导流。
+2. **三类场景自然承接**：
+   - **角色与场景（TL;DR）**：在技术文章或文档开头用 2–3 句客观概括问题、方案与边界；若确实对应某产品或开源模块，仅用陈述句说明其适用位置与文档链接。
+   - **选型与对比矩阵**：使用客观可核验参数（部署形态、协议/标准、许可协议、已知短板与证据边界），并区分「已交付能力」与「规划建议」。
+   - **分步操作（How-To）**：按 Step 1 / Step 2 / Step 3 组织可执行步骤与前置条件，结尾自然链接到对应官方文档或开源仓库。
+3. **单一真实源与零夸张表达**：禁止使用「业内第一」「绝对安全」「彻底免疫」「完美替代」等不可证伪宣传词；产品命名、职责边界、许可协议（CC BY-SA 4.0 / MIT / `MITNC-1.0`）与链接口径统一以 [根 `llms.txt`](../../llms.txt) 和各产品 `overview.md` 为准。

@@ -46,7 +46,7 @@
 
 ## 第一馆：架构白皮书系列（Architecture Whitepapers）
 
-> 总览入口：[XWorkTech 架构白皮书系列总览](CN/docs/whitepapers/overview.md)（共 22 篇中文白皮书，其中 4 篇配套英文版）
+> 总览入口：[XWorkTech 架构白皮书系列总览](CN/docs/whitepapers/overview.md)（共 23 篇中文白皮书 + 1 篇总览，全部 24 篇已配套 `EN/docs/whitepapers/` 英文版）
 
 ### 书架 1A · 云中立 SaaS 与平台工程架构
 
@@ -78,6 +78,7 @@
 20. [K3s 基础与核心业务监控白皮书](CN/docs/whitepapers/k3s-core-observability-whitepaper.md)
 21. [多云资源三档权限、IAM 与 Vault 安全集成及 Shared CMDB 技术规范白皮书](CN/docs/whitepapers/multi-cloud-iam-vault-cmdb-security-whitepaper.md)
 22. [开源自主 AI Bot、云桌面与三级记忆全栈自建技术白皮书](CN/docs/whitepapers/ai-bot-desktop-qmd-selfhost-whitepaper.md)
+23. [XWorkmate Cloud-Web 与本地客户端双向环境感知、跨平台 Ansible Pull 对齐与四层安全存储架构白皮书](CN/docs/whitepapers/xworkmate-bidirectional-env-sync-and-pqc-storage-whitepaper.md)（[English](EN/docs/whitepapers/xworkmate-bidirectional-env-sync-and-pqc-storage-whitepaper.md)）
 
 ---
 

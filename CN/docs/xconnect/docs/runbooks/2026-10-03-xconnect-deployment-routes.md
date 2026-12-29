@@ -374,7 +374,7 @@ curl -fsSL https://install.svc.plus/xconnect-gateway | \
 | --- | --- |
 | [xconnect-edge-agent](https://github.com/ai-workspace-xstream/xconnect-edge-agent) | Proxy-Server 节点侧 Agent 和组合式安装脚本 |
 | [xconnect-gateway](https://github.com/ai-workspace-xstream/xconnect-gateway) | XConnect Zero Linux Gateway |
-| [xconnect-one](https://github.com/ai-workspace-xstream/xconnect-one) | XConnect Zero 跨平台受控客户端 CLI |
+| [xconnect-one](https://github.com/shipyard-products/xconnect-one) | XConnect Zero 跨平台受控客户端 CLI（已自 `ai-workspace-xstream/xconnect-one` 迁移） |
 | [xconnect-app](https://github.com/ai-workspace-xstream/xconnect-app) | 桌面和移动客户端 |
 | [xray-exporter](https://github.com/ai-workspace-xstream/xray-exporter) | Xray/V2Ray Prometheus exporter |
 | [accounts](https://github.com/ai-workspace-services/accounts) | Proxy-Server/Zero 相关控制面 API 参考实现 |

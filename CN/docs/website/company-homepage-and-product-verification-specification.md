@@ -105,7 +105,7 @@ graph TD
 | 产品标识 (Slug) | 中文名称 | 定位 | 公开 GitHub 仓库 | 最新 Release 下载入口 |
 | :--- | :--- | :--- | :--- | :--- |
 | `xworkmate` | XWorkmate | 统一 AI 工作台与多智能体协同 | `ai-workspace-lab/xworkmate-app`<br/>`ai-workspace-lab/xworkmate-bridge`<br/>`ai-workspace-lab/xworkspace-core-skills`<br/>`ai-workspace-lab/openclaw-multi-session-plugins` | `xworkmate-app` Release (macOS/Win/Linux)<br/>`xworkmate-bridge` Release |
-| `xconnect` | XConnect | AI 工作空间零信任连接器 | `ai-workspace-xstream/xconnect-app`<br/>`ai-workspace-xstream/xconnect-one`<br/>`ai-workspace-xstream/xconnect-gateway`<br/>`ai-workspace-xstream/xconnect-edge-agent` | `xconnect-app` Release<br/>`xconnect-one` Release |
+| `xconnect` | XConnect | AI 工作空间零信任连接器 | `ai-workspace-xstream/xconnect-app`<br/>`shipyard-products/xconnect-one`<br/>`ai-workspace-xstream/xconnect-gateway`<br/>`ai-workspace-xstream/xconnect-edge-agent` | `xconnect-app` Release<br/>`xconnect-one` Release |
 | `ai-workspace` | AI Workspace | 统一企业级智能体运行平台 | `ai-workspace-services/portal`<br/>`ai-workspace-services/accounts`<br/>`ai-workspace-services/gateway` | `portal` 最新发布制品 |
 | `open-platform`| Open Platform | 开源、云中立基础设施底座 | `ai-workspace-services/portal`<br/>`ai-workspace-infra/platform-ops-toolkit`<br/>`ai-workspace-infra/iac_modules` | `platform-ops-toolkit` Release |
 | `global-mesh`  | Global Mesh | 全球非业务带外零信任管理网络 | `ai-workspace-infra/global-mesh` | GitHub Releases |

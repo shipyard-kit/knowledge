@@ -184,7 +184,7 @@ dsh plugin add @ai-workspace-lab/dsh-profile-backup-rollback-and-cloud-sync
 | 多列任务看板 UI | [`@linxin666/dsh-client-ui-task-board`](https://www.npmjs.com/package/@linxin666/dsh-client-ui-task-board) | 0.4.40 | DSH、XWorkmate | DSH Web 侧边栏多列任务看板，卡片直接交给真实智能体会话与定时任务执行 | [zhu1090093659/dsh-web](https://github.com/zhu1090093659/dsh-web) |
 | DSH 移动端接入插件 | [`dsh-mobile-plugin`](https://www.npmjs.com/package/dsh-mobile-plugin) | 0.5.226 | DSH | 提供 `/api/mobile/v1` 与中继客户端，连接桌面端 DSH 配置与移动伴侣应用 | [WNLUO/dsh-mobile-plugin](https://github.com/WNLUO/dsh-mobile-plugin) |
 | 会话级仓库监听代理 | [`dsh-session-superagent`](https://www.npmjs.com/package/dsh-session-superagent) | 2.0.136 | DSH | 监听 GitHub 仓库动态并在有待办事项时自动唤醒 DSH 会话的超级代理 | [MYCF711/dsh-session-superagent](https://github.com/MYCF711/dsh-session-superagent) |
-| macOS Computer Use 能力包 | [`@deepseek-ai/dsh-cua-bundle`](https://www.npmjs.com/package/@deepseek-ai/dsh-cua-bundle) | 0.2.2-alpha.2 | DSH | 官方可选的 macOS Computer Use 与系统权限配置能力包。页面备注：macOS 可选 · 安装前请核对 dsh 版本兼容性 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) |
+| macOS Computer Use 能力包 | [`@deepseek-ai/dsh-cua-bundle`](https://www.npmjs.com/package/@deepseek-ai/dsh-cua-bundle) | 0.2.2-alpha.2（快照；以 npm 实时版本为准） | DSH | 官方可选的 macOS Computer Use 与系统权限配置能力包。页面备注：macOS 可选 · 安装前请核对 dsh 版本兼容性（另见 DSH `0.2.2-rc.5` 发行版构建契约） | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) |
 
 安装命令（页面同样支持切换为 `npm i -g <包名>` 或 `npx -y <包名>`）：
 

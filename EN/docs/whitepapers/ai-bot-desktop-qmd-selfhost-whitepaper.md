@@ -837,8 +837,8 @@ This solution builds on strong open-source projects and community contributions.
 | **`ai-workspace-lab/dsh-session-superagent`** | Autonomous Agent polling & state bus | MIT | [MYCF711/dsh-session-superagent](https://github.com/MYCF711/dsh-session-superagent) | Aligned with XWorkmate ecosystem specs; added QMD TaskBoard long-polling and lock-free claiming (`qmd-watch`) |
 | **`ai-workspace-lab/deepseek-harness`** | Agent microkernel & lifecycle orchestration | Apache-2.0 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | Provides Cordis plugin spec, tool pipeline context, and `@deepseek-ai/dsh-llm-pi-ai` aggregator gateway routing |
 | **`ai-workspace-lab/xworkmate-app`** | Cross-platform multimodal interactive client | GPL-3.0 | Original | Consumes Bridge Catalog, aggregates QMD task lists, and provides native WebRTC remote video and QR pairing |
-| **`ai-workspace-xstream/XConnect-Gateway`** | Zero-trust cross-network traversal server | MPL-2.0 | Original | Provides VLESS/XHTTP 443 transport relay and signed device pairing |
-| **`ai-workspace-xstream/XConnect-One`** | Lightweight endpoint daemon client | MPL-2.0 | Original | Maintains local WireGuard virtual NIC and outbound-only persistent encrypted link |
+| **`ai-workspace-xstream/xconnect-gateway`** | Zero-trust cross-network traversal server | MPL-2.0 | Original | Provides VLESS/XHTTP 443 transport relay and signed device pairing |
+| **`shipyard-products/xconnect-one`** | Lightweight endpoint daemon client | MPL-2.0 | Original | Maintains local WireGuard virtual NIC and outbound-only persistent encrypted link (transferred from `ai-workspace-xstream/XConnect-One`) |
 
 ### 5.2 Future Roadmap
 

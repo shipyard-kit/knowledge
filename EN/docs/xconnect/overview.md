@@ -16,6 +16,6 @@ XConnect is a cross-platform AI connectivity and network diagnostics client from
 ## Key Documentation Entry Points
 
 - **User Guides & Troubleshooting** (`guides/`): Installation walkthroughs, smart split routing, encrypted DNS, three-step network self-checks, and subscription management.
-- **Global AI Service Playbook**: [XConnect Overseas AI Service Registration and Subscription Guide](/docs/get-started/overseas-ai-service-access-guide/).
+- **Global AI Service Playbook**: [XConnect Overseas AI Service Registration and Subscription Guide](/docs/en/get-started/overseas-ai-service-access-guide/).
 - **Project & Operations Docs** (`docs/`): Releases, GitOps canary checkpoints, and operational runbooks.
 - **Selection & Special Topics**: First personal subscription setup, EasyTier / Tailscale / NetBird technology comparison, Team Proxy node enrollment, and Vault migration runbooks.
