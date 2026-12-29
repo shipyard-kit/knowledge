@@ -1,6 +1,6 @@
 ---
 title: "Where Did One Login Request Actually Go? 🧭"
-description: One failed UAT login: check Workers logs first, then Cloud Run, then Supabase. None share a request ID, so you're stuck aligning timestamps. Supabase Free has no Log Drain and retains logs for 1 day—by tomorrow the evidence is incomplete.
+description: "One failed UAT login: check Workers logs first, then Cloud Run, then Supabase. None share a request ID, so you're stuck aligning timestamps. Supabase Free has no Log Drain and retains logs for 1 day—by tomorrow the evidence is incomplete."
 entity: open-platform
 doc_type: blog
 lang: en

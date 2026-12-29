@@ -1,6 +1,6 @@
 ---
 title: "AI, Monitoring, Bills: Was This Quarter Worth It? 💰"
-description: This quarter AI drafted onboarding declarations, dashboard mappings, alert rules, and triage clues while the Guance Cloud free workspace took one UAT flow. Now decide: stay free, upgrade to Commercial, or return to self-hosted.
+description: "This quarter AI drafted onboarding declarations, dashboard mappings, alert rules, and triage clues while the Guance Cloud free workspace took one UAT flow. Now decide: stay free, upgrade to Commercial, or return to self-hosted."
 entity: open-platform
 doc_type: blog
 lang: en

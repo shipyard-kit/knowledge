@@ -1,6 +1,6 @@
 ---
 title: "Indie Developer Observer Program (12/12): Quarterly Review and Exit Evaluation for Solo SaaS Observability"
-description: Over this quarter, AI drafted onboarding declarations, dashboard mappings, alert rules, and triage clues while the Guance Cloud free workspace hosted one UAT flow. At quarter end, the question isn't "is it nice?"—it's a three-way choice: stay free, upgrade to Commercial, or exit back to self-hosted.
+description: "Over this quarter, AI drafted onboarding declarations, dashboard mappings, alert rules, and triage clues while the Guance Cloud free workspace hosted one UAT flow. At quarter end, the question isn't \"is it nice?\"—it's a three-way choice: stay free, upgrade to Commercial, or exit back to self-hosted."
 entity: open-platform
 doc_type: blog
 lang: en

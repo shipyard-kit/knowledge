@@ -1,6 +1,6 @@
 ---
 title: "Indie Developer Observer Program (02/12): AI-Assisted Grafana Dashboard Migration to Guance Cloud with Rollback"
-description: Reusing the same Guance Cloud workspace and IaC pipeline from the previous post. Self-hosted Grafana reads from VictoriaMetrics (PromQL) and VictoriaLogs (LogsQL), and the first batch covers three dashboards: resource health, API traffic & errors, and k6 load-test latency. The hard part isn't syntax—it's semantics: curves that "look roughly the same" are the most dangerous...
+description: "Reusing the same Guance Cloud workspace and IaC pipeline from the previous post. Self-hosted Grafana reads from VictoriaMetrics (PromQL) and VictoriaLogs (LogsQL), and the first batch covers three dashboards: resource health, API traffic & errors, and k6 load-test latency. The hard part isn't syntax—it's semantics: curves that \"look roughly the same\" are the most dangerous..."
 entity: open-platform
 doc_type: blog
 lang: en

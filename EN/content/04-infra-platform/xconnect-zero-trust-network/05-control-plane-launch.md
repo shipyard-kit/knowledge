@@ -1,6 +1,6 @@
 ---
 title: "XConnect Control Plane Launch and Anti-Interference Rollout"
-description: In Part 1 ("One Person, Four Devices, Five Platforms (1): Why Off-the-Shelf Solutions Fall Short"), I analyzed why mature commercial mesh tools (Tailscale, ZeroTier) and plain WireGuard repeatedly stumbled on real-world networks—raw UDP is heavily penalized or blocked by carrier QoS, public relay latency is unpredictable, and...
+description: "In Part 1 (\"One Person, Four Devices, Five Platforms (1): Why Off-the-Shelf Solutions Fall Short\"), I analyzed why mature commercial mesh tools (Tailscale, ZeroTier) and plain WireGuard repeatedly stumbled on real-world networks—raw UDP is heavily penalized or blocked by carrier QoS, public relay latency is unpredictable, and..."
 entity: xconnect-zero
 doc_type: blog
 lang: en

@@ -1,6 +1,6 @@
 ---
 title: "Migrating Dashboards: The Hardest Part Is Matching Query Semantics 🧐"
-description: Reusing the same Guance Cloud workspace and IaC pipeline from the previous post. Grafana pulls from VictoriaMetrics (PromQL) and VictoriaLogs (LogsQL), and the first batch only moves 3 dashboards: resource health, API traffic & errors, and k6 load-test latency.
+description: "Reusing the same Guance Cloud workspace and IaC pipeline from the previous post. Grafana pulls from VictoriaMetrics (PromQL) and VictoriaLogs (LogsQL), and the first batch only moves 3 dashboards: resource health, API traffic & errors, and k6 load-test latency."
 entity: open-platform
 doc_type: blog
 lang: en

@@ -1,6 +1,6 @@
 ---
 title: "Indie Developer Observer Program (04/12): End-to-End Distributed Tracing for Cross-Cloud Login Requests"
-description: Reviewing a failed UAT login as a sample case: check Cloudflare Workers logs first, then Cloud Run logs and metrics, and finally Supabase logs. The three share no common request ID, forcing manual timestamp alignment; Supabase Free excludes Log Drain and Metrics endpoint, and API...
+description: "Reviewing a failed UAT login as a sample case: check Cloudflare Workers logs first, then Cloud Run logs and metrics, and finally Supabase logs. The three share no common request ID, forcing manual timestamp alignment; Supabase Free excludes Log Drain and Metrics endpoint, and API..."
 entity: open-platform
 doc_type: blog
 lang: en
