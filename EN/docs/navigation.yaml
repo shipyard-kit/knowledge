@@ -35,6 +35,8 @@ sections:
         href: /docs/whitepapers/full-stack-three-tier-fallback-matrix
       - title: Hybrid Serverless Zero-Cost Failover
         href: /docs/whitepapers/hybrid-serverless-zero-cost-failover
+      - title: XWorkmate Bidirectional Env Sync & PQC Storage Whitepaper
+        href: /docs/whitepapers/xworkmate-bidirectional-env-sync-and-pqc-storage-whitepaper
   - title: XWorkmate
     items:
       - title: XWorkmate Overview

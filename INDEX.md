@@ -539,6 +539,8 @@
 | `docs/whitepapers/vendor-neutral-sdk-boundary-and-observability-whitepaper.zh.md` | https://xworktech.com/docs/whitepapers/vendor-neutral-sdk-boundary-and-observability-whitepaper/ | open-platform | whitepaper | zh | published |
 | `docs/whitepapers/web-console-routes-and-microservices-api-whitepaper.zh.md` | https://xworktech.com/docs/whitepapers/web-console-routes-and-microservices-api-whitepaper/ | open-platform | whitepaper | zh | published |
 | `docs/whitepapers/xconnect-vps-cloudflare-hybrid-whitepaper.zh.md` | https://xworktech.com/docs/whitepapers/xconnect-vps-cloudflare-hybrid-whitepaper/ | xconnect | whitepaper | zh | review-draft |
+| `docs/whitepapers/xworkmate-bidirectional-env-sync-and-pqc-storage-whitepaper.en.md` | https://xworktech.com/docs/whitepapers/xworkmate-bidirectional-env-sync-and-pqc-storage-whitepaper/ | open-platform | whitepaper | en | published |
+| `docs/whitepapers/xworkmate-bidirectional-env-sync-and-pqc-storage-whitepaper.zh.md` | https://xworktech.com/docs/whitepapers/xworkmate-bidirectional-env-sync-and-pqc-storage-whitepaper/ | open-platform | whitepaper | zh | published |
 | `docs/xconnect-zero/01-architecture-and-hybrid-deployment.md` | https://xworktech.com/docs/xconnect-zero/xconnect-zero-architecture-and-hybrid-deployment/ | xconnect-zero | architecture | zh | published |
 | `docs/xconnect-zero/02-wire-contracts-and-apis.md` | https://xworktech.com/docs/xconnect-zero/xconnect-zero-wire-contracts-and-apis/ | xconnect-zero | reference | zh | published |
 | `docs/xconnect-zero/03-task-breakdown-and-roadmap.md` | https://xworktech.com/docs/xconnect-zero/xconnect-zero-task-breakdown-and-roadmap/ | xconnect-zero | reference | zh | published |
