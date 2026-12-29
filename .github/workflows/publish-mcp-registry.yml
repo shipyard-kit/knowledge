@@ -1,0 +1,174 @@
+name: Publish MCP Registry
+
+# Reusable & manually dispatchable workflow for validating and publishing an
+# MCP server manifest (`server.json`) to the Official MCP Registry
+# (`registry.modelcontextprotocol.io`) using GitHub OIDC (`id-token: write`).
+#
+# Intended callers include `shipyard-products/dsh-release-orchestrator` and
+# other MCP server repositories:
+#   uses: shipyard-kit/knowledge/.github/workflows/publish-mcp-registry.yml@main
+#
+# Security & safety:
+#   - `dry_run` defaults to `true`: always runs `mcp-publisher validate` and
+#     skips OIDC login + `mcp-publisher publish` until explicitly disabled.
+#   - All workflow inputs are passed via job-level `env:` — never interpolated
+#     directly into shell commands.
+#   - `mcp_publisher_version` is pinned to an explicit release tag (default
+#     `v1.3.8`) rather than a mutable `latest` pointer.
+
+on:
+  workflow_call:
+    inputs:
+      server_json_path:
+        description: Path to the MCP server manifest JSON file relative to repository root
+        required: false
+        type: string
+        default: server.json
+      mcp_publisher_version:
+        description: Pinned release tag of modelcontextprotocol/registry mcp-publisher CLI
+        required: false
+        type: string
+        default: v1.3.8
+      dry_run:
+        description: Validate server.json only; skip OIDC login and registry publish when true
+        required: false
+        type: boolean
+        default: true
+  workflow_dispatch:
+    inputs:
+      server_json_path:
+        description: Path to the MCP server manifest JSON file relative to repository root
+        required: false
+        type: string
+        default: server.json
+      mcp_publisher_version:
+        description: Pinned release tag of modelcontextprotocol/registry mcp-publisher CLI
+        required: false
+        type: string
+        default: v1.3.8
+      dry_run:
+        description: Validate server.json only; skip OIDC login and registry publish when true
+        required: false
+        type: boolean
+        default: true
+
+permissions:
+  id-token: write
+  contents: read
+
+concurrency:
+  group: publish-mcp-registry-${{ github.repository }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  publish-mcp-registry:
+    name: Validate and publish MCP server.json
+    runs-on: ubuntu-latest
+    env:
+      SERVER_JSON_PATH: ${{ inputs.server_json_path }}
+      MCP_PUBLISHER_VERSION: ${{ inputs.mcp_publisher_version }}
+      DRY_RUN: ${{ inputs.dry_run }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Install mcp-publisher CLI
+        id: install
+        run: |
+          set -euo pipefail
+
+          # Inputs come from job-level env (never interpolated directly into shell).
+          if [[ ! "${MCP_PUBLISHER_VERSION}" =~ ^v[0-9]+\.[0-9]+\.[0-9]+([.-][0-9A-Za-z.-]+)?$ ]]; then
+            echo "::error::Invalid mcp_publisher_version '${MCP_PUBLISHER_VERSION}' (expected pinned SemVer tag like v1.3.8)" >&2
+            exit 1
+          fi
+
+          asset="mcp-publisher_linux_amd64.tar.gz"
+          base_url="https://github.com/modelcontextprotocol/registry/releases/download/${MCP_PUBLISHER_VERSION}"
+          workdir="$(mktemp -d)"
+          trap 'rm -rf "${workdir}"' EXIT
+
+          curl --fail --silent --show-error --location --max-time 60 \
+            --output "${workdir}/${asset}" \
+            "${base_url}/${asset}"
+
+          archive_sha256="$(sha256sum "${workdir}/${asset}" | awk '{print $1}')"
+          echo "archive_sha256=${archive_sha256}" >> "$GITHUB_OUTPUT"
+
+          # Verify upstream checksums.txt when published alongside the release;
+          # otherwise log the computed archive SHA-256 for auditability.
+          if curl --fail --silent --location --max-time 30 \
+            --output "${workdir}/checksums.txt" \
+            "${base_url}/checksums.txt"; then
+            (cd "${workdir}" && sha256sum --check --ignore-missing checksums.txt)
+            echo "checksum_status=verified" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::Release ${MCP_PUBLISHER_VERSION} did not expose checksums.txt; recorded archive SHA-256 ${archive_sha256}"
+            echo "checksum_status=recorded-no-upstream-file" >> "$GITHUB_OUTPUT"
+          fi
+
+          mkdir -p "${HOME}/.local/bin"
+          tar -xzf "${workdir}/${asset}" -C "${workdir}" mcp-publisher
+          install -m 0755 "${workdir}/mcp-publisher" "${HOME}/.local/bin/mcp-publisher"
+          echo "${HOME}/.local/bin" >> "$GITHUB_PATH"
+
+          "${HOME}/.local/bin/mcp-publisher" --version || true
+
+      - name: Validate server.json manifest
+        id: validate
+        run: |
+          set -euo pipefail
+
+          if [[ -z "${SERVER_JSON_PATH}" || ! -f "${SERVER_JSON_PATH}" ]]; then
+            echo "::error::MCP manifest not found at '${SERVER_JSON_PATH}'" >&2
+            exit 1
+          fi
+
+          mcp-publisher validate "${SERVER_JSON_PATH}"
+          echo "status=passed" >> "$GITHUB_OUTPUT"
+
+      - name: Authenticate via GitHub OIDC and publish to MCP Registry
+        id: publish
+        if: ${{ !inputs.dry_run }}
+        run: |
+          set -euo pipefail
+
+          if [[ "${DRY_RUN}" == "true" ]]; then
+            echo "Dry-run guard active; skipping OIDC login and publish."
+            exit 0
+          fi
+
+          mcp-publisher login github-oidc
+          mcp-publisher publish "${SERVER_JSON_PATH}"
+          echo "status=published" >> "$GITHUB_OUTPUT"
+
+      - name: Write workflow summary
+        if: always()
+        env:
+          VALIDATE_OUTCOME: ${{ steps.validate.outcome }}
+          PUBLISH_OUTCOME: ${{ steps.publish.outcome }}
+          ARCHIVE_SHA256: ${{ steps.install.outputs.archive_sha256 }}
+          CHECKSUM_STATUS: ${{ steps.install.outputs.checksum_status }}
+        run: |
+          set -euo pipefail
+
+          mode="live"
+          if [[ "${DRY_RUN}" == "true" ]]; then
+            mode="dry-run"
+          fi
+
+          {
+            echo "## MCP Registry Publish Summary"
+            echo ""
+            echo "| Field | Value |"
+            echo "| --- | --- |"
+            echo "| Repository | \`${GITHUB_REPOSITORY}\` |"
+            echo "| Ref | \`${GITHUB_REF}\` |"
+            echo "| Manifest | \`${SERVER_JSON_PATH}\` |"
+            echo "| CLI Version | \`${MCP_PUBLISHER_VERSION}\` (checksum: \`${CHECKSUM_STATUS:-unknown}\`, sha256: \`${ARCHIVE_SHA256:-n/a}\`) |"
+            echo "| Mode | \`${mode}\` |"
+            echo "| Validate | \`${VALIDATE_OUTCOME:-not-run}\` |"
+            echo "| Publish (OIDC) | \`${PUBLISH_OUTCOME:-skipped}\` |"
+          } >> "$GITHUB_STEP_SUMMARY"
