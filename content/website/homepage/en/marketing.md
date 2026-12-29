@@ -32,9 +32,6 @@ nav:
         - label: Support Center
           description: Help, FAQs & contact
           href: /support
-        - label: Community
-          description: Share tips & best practices
-          href: /support/discussions
   links:
     - label: Pricing
       href: /prices
