@@ -3,7 +3,7 @@
 本文件约束所有 AI Agent 与人工贡献者对 `shipyard-kit/knowledge` 的目录结构、内容归类与写入更新方式，确保后续写入严格符合当前规划：**`/docs/` 左侧边栏 = `快速入门` + 四大主线（三个产品 / 一套解决方案 / 专栏 · 电子书 / 解决方案合集）**。
 
 - 适用对象：在本仓库新增、修改、移动、删除内容的所有 Agent 与人工。
-- 优先级：本文件与 [docs/CONTENT_SCHEMA.md](docs/CONTENT_SCHEMA.md)、[IGNORE.md](IGNORE.md) 共同构成写入契约；三者冲突时，以**更严格**的一条为准，并在 PR 描述中说明冲突。
+- 优先级：本文件与 [CN/docs/CONTENT_SCHEMA.md](CN/docs/CONTENT_SCHEMA.md)、[IGNORE.md](IGNORE.md) 共同构成写入契约；三者冲突时，以**更严格**的一条为准，并在 PR 描述中说明冲突。
 - 实现依据：路径映射、侧边栏分组、忽略规则与 MCP 工具以 `shipyard-kit/content-service` `main` 的现行代码为准（`cmd/content-sync/docs.go`、`cmd/content-sync/docs_sidebar.go`、`cmd/content-sync/blogs.go`、`internal/content/indexer.go`、`internal/content/ignore.go`、`internal/mcp/`、`docs/MCP_SERVER.md`）。实现变更后应同步修订本文件。
 - 本文件位于仓库根目录，`content-sync` 不会把它发布为站点页面（见第七节）。
 
@@ -14,11 +14,11 @@
 | 仓库 | 职责 | 在本仓库中的对应内容 | 禁止事项 |
 | --- | --- | --- | --- |
 | `shipyard-kit/knowledge`（本仓库） | 内容源：`/docs/` 文档与解决方案、`/blogs/` 博客与专栏、`/ebooks/` 书目目录与封面、官网 CMS 源数据、内部归档 | 全部 | 不在本仓库写站点构建、侧边栏渲染、301 跳转逻辑 |
-| `shipyard-kit/ebooks` | 多章节成书电子书的 Markdown 书稿与 PDF 构建；线上 `/ebooks/` 按 `ebooks/catalog.json` 中 `source.commit` 固定的提交读取书稿 | `ebooks/catalog.json`、`ebooks/covers/`、`ebooks/README.md` | 不把整本书稿复制进 `knowledge`；不擅自改 `catalog.json` 的冻结契约 |
+| `shipyard-kit/ebooks` | 多章节成书电子书的 Markdown 书稿与 PDF 构建；线上 `/ebooks/` 按 `{CN,EN}/ebooks/catalog.json` 中 `source.commit` 固定的提交读取书稿 | `CN/ebooks/catalog.json`、`EN/ebooks/catalog.json`、`CN/ebooks/README.md`、`EN/ebooks/README.md`、共享根 `ebooks/covers/` | 不把整本书稿复制进 `knowledge`；不擅自改 `catalog.json` 的冻结契约 |
 | `shipyard-kit/content-service` | `content-sync` 同步构建 `/docs/`、`/blogs/`、`/ebooks/`；`/docs/` 四大主线侧边栏映射与短标题；边缘 301 重定向（`workers/content-edge/redirects-map.json`、`workers/content-edge/src/redirects.ts`）；MCP Server（边缘只读 `/mcp` + 本机 `content-mcp`） | — | 侧边栏分组、镜像目录展示前缀只在这里维护，不在 `knowledge` 里用目录搬迁去“调整侧边栏” |
 | `shipyard-kit/portal` | 产品落地页与官网页面，通过 `sync-content.sh` 读取 `content/website/` | `content/website/` | `content/website/` 目录结构与 `content-manifest.yaml` 冻结，不通过内容写入改动 |
 
-发布链路：`knowledge` 的 `content/**`、`docs/**`、`ebooks/**` 合入 `main` 后，`Publish Content Release` 工作流向 `content-service` 发送 `content-updated` 事件，由 `Deploy Content Edge` 重建并部署静态站点。
+发布链路：`knowledge` 的 `CN/**`、`EN/**`、`ebooks/**` 合入 `main` 后，`Publish Content Release` 工作流向 `content-service` 发送 `content-updated` 事件，由 `Deploy Content Edge` 重建并部署静态站点（`content/website/**` 专供 `portal`，不触发 `content-service`）。
 
 ---
 
@@ -28,20 +28,21 @@
 
 | 路径 | 性质 | 公开去向 |
 | --- | --- | --- |
-| `docs/` | 公开文档与解决方案 | `https://xworktech.com/docs/` |
-| `content/`（除 `content/website/`） | 公开博客与专栏，**博客源目录是 `content/`，仓库中没有顶层 `blogs/`** | `https://xworktech.com/blogs/` |
-| `content/website/` | 官网 CMS 源数据（portal） | 官网 / 产品站，**不进入 `/blogs/`** |
-| `ebooks/` | 电子书目录 `catalog.json`、封面 `covers/`、`README.md` | `https://xworktech.com/ebooks/` |
+| `CN/docs/`、`EN/docs/` | 公开文档与解决方案（中 / 英顶层隔离） | `https://xworktech.com/docs/`、`https://xworktech.com/docs/en/` |
+| `CN/content/`、`EN/content/` | 公开博客与专栏（非 Markdown 媒体集中存放在 `CN/content/`，**无顶层 `blogs/`**） | `https://xworktech.com/blogs/`、`https://xworktech.com/blogs/en/` |
+| `content/website/` | 官网 CMS 源数据（portal，**根路径冻结**） | 官网 / 产品站，**不进入 `/blogs/`** |
+| `CN/ebooks/`、`EN/ebooks/` | 电子书目录 `catalog.json`（含 `lang: zh\|en`）与 `README.md` | `https://xworktech.com/ebooks/`、`https://xworktech.com/ebooks/en/` |
+| `ebooks/covers/` | 共享电子书封面（34 张 `.webp`，**根路径共享不复制**） | 由 `{CN,EN}/ebooks/catalog.json` 通过 `covers/<slug>-{light,dark}.webp` 引用 |
 | `internal/` | 内部工程、规划、交接、技能、社交短帖与归档（`internal/ops/`、`internal/skills/`、`internal/social/`、`internal/archive/`） | 不发布（`IGNORE.md` 的 `internal/**`） |
 | `design/` | 品牌与设计素材 | 不发布（`IGNORE.md` 的 `design/**`） |
 | `scripts/` | 同步、PDF、封面等脚本 | 不发布（`IGNORE.md` 的 `scripts/**`） |
 | `assets/` | 全局图片素材 | 仅作为被引用的素材 |
 | 根目录元文件 | `README.md`、`IGNORE.md`、`INDEX.md`、`llms.txt`、`LICENSE`、`LICENSE-MITNC-1.0`、`AGENTS.md` | 不作为站点页面发布 |
 
-`docs/` 下的一级目录（即 `content-sync` 识别的文档集合）：
+`CN/docs/` 与 `EN/docs/` 下的一级目录（即 `content-sync` 识别的文档集合，不再有根 `docs/`）：
 
 ```text
-docs/
+{CN,EN}/docs/
 ├── get-started/                 快速入门
 ├── xworkmate/                   三个产品
 ├── xconnect/
@@ -53,7 +54,7 @@ docs/
 ├── integrations/
 ├── website/
 ├── design/
-├── 01-console/                  服务镜像（只读）
+├── 01-console/                  服务镜像（只读，sync-service-docs.sh 自动按语言拆分）
 ├── 02-accounts/                 服务镜像（只读）
 ├── 03-rag-server/               服务镜像（只读）
 ├── 04-postgresql/               服务镜像（只读）
@@ -64,12 +65,13 @@ docs/
 │   ├── platform-delivery/
 │   ├── ops-toolkit/
 │   └── app-store-registration/
-├── assets/                      文档图片（复制到 /docs/doc-assets/）
-├── index.md  llms.txt  README.md  CONTENT_SCHEMA.md  DOC_COVERAGE.md
-└── navigation.zh.yaml  navigation.en.yaml
+├── assets/                      文档图片（集中在 CN/docs/assets/）
+├── index.md                     中/英文文档中心首页（不被 sync-service-docs.sh 覆盖）
+├── navigation.yaml              语言专属导航清单（原 docs/navigation.{zh,en}.yaml）
+└── llms.txt  README.md  CONTENT_SCHEMA.md  DOC_COVERAGE.md  (位于 CN/docs/)
 ```
 
-`content/` 下的博客分类目录：`00-global/`、`01-id-security/`、`02-iac-devops/`、`03-observability/`、`04-infra-platform/`、`05-data-ai/`、`06-workshops/`，以及 `website/`（冻结）和 `content/llms.txt`。
+`{CN,EN}/content/` 下的博客分类目录：`00-global/`、`01-id-security/`、`02-iac-devops/`、`03-observability/`、`04-infra-platform/`、`05-data-ai/`、`06-workshops/`（以及 `CN/content/llms.txt`）；官网 CMS `content/website/` 保持在仓库根目录且冻结。
 
 ### 2.2 `/docs/` 左侧边栏映射（由 `content-service/cmd/content-sync/docs_sidebar.go` 在构建期完成）
 
@@ -133,13 +135,13 @@ docs/
 
 ## 四、只读目录与不可触碰红线
 
-1. **服务镜像目录只读**：`docs/01-console/`、`docs/02-accounts/`、`docs/03-rag-server/`、`docs/04-postgresql/` 每日由 `Sync Service Documentation` 工作流（`scripts/sync-service-docs.sh`）从上游服务仓库覆盖同步：
-   - `cloud-neutral-toolkit/console.svc.plus` → `docs/01-console/`
-   - `cloud-neutral-toolkit/accounts.svc.plus` → `docs/02-accounts/`
-   - `cloud-neutral-toolkit/rag-server.svc.plus` → `docs/03-rag-server/`
-   - `cloud-neutral-toolkit/postgresql.svc.plus` → `docs/04-postgresql/`
+1. **服务镜像目录只读**：`{CN,EN}/docs/01-console/`、`{CN,EN}/docs/02-accounts/`、`{CN,EN}/docs/03-rag-server/`、`{CN,EN}/docs/04-postgresql/` 每日由 `Sync Service Documentation` 工作流（`scripts/sync-service-docs.sh`）从上游服务仓库覆盖同步并按语言自动拆分：
+   - `cloud-neutral-toolkit/console.svc.plus` → `{CN,EN}/docs/01-console/`
+   - `cloud-neutral-toolkit/accounts.svc.plus` → `{CN,EN}/docs/02-accounts/`
+   - `cloud-neutral-toolkit/rag-server.svc.plus` → `{CN,EN}/docs/03-rag-server/`
+   - `cloud-neutral-toolkit/postgresql.svc.plus` → `{CN,EN}/docs/04-postgresql/`
 
-   在这里的手工修改会在下次同步时被覆盖。需要修改时回到对应上游仓库；展示标题前缀与排序在 `content-service/cmd/content-sync` 映射层维护。其中的 `AGENTS.md`（如 `docs/03-rag-server/AGENTS.md`）属于上游镜像内容，不是本规范，也不要修改。
+   非 Markdown 资源统一放置在 `CN/docs/<mirror>/` 下。脚本**不再**覆盖 `CN/docs/index.md` 或 `EN/docs/index.md`。在这里的手工修改会在下次同步时被覆盖；需要修改时回到对应上游仓库。
 2. **尊重 `IGNORE.md`**：`internal/**`、`design/**`、`scripts/**`、`**/sources/**`、`**/*-draft.md`、`**/*template*.md` 等为 `exclude`（完全不发布）；`**/AGENTS.md`、`**/DOC_COVERAGE.md`、`**/COMPLETION_REPORT*.md`、`**/SEO-AUDIT-REPORT*.md`、`**/SEO-WORK-SUMMARY*.md` 为 `noindex`。此外 `content-sync` 内置排除 `docs/` 下名为 `tasks`、`plans`、`issues`、`audits`、`incidents`、`10-tasks-archive` 的目录，以及文件名含 `-xhs` 的文档。不得把内部评审、临时文件、验证报告挪到公开目录以绕过这些规则；不得为发布某文件而删除忽略规则。
 3. **冻结路径**：`content/website/` 与 `content/website/content-manifest.yaml` 冻结；`/docs/get-started/overseas-ai-service-access-guide/` 永久冻结。`ebooks/catalog.json` 与 `ebooks/covers/` 契约冻结，仅在电子书上架/下架的明确需求下修改。
 4. **许可证声明**：保留 `README.md` 顶部的许可声明（`Apache-2.0 AND LicenseRef-MITNC-1.0 (NO CLAUDE)`）及 `LICENSE`、`LICENSE-MITNC-1.0`，不得删除、改写或移动。
@@ -152,7 +154,7 @@ docs/
 
 ### 5.1 Frontmatter
 
-以 [docs/CONTENT_SCHEMA.md](docs/CONTENT_SCHEMA.md) 为准。
+以 [CN/docs/CONTENT_SCHEMA.md](CN/docs/CONTENT_SCHEMA.md) 为准。
 
 | 字段 | 要求 | 取值 / 说明 |
 | --- | --- | --- |
@@ -190,10 +192,10 @@ docs/
 
 ### 5.4 命名与正文
 
-1. 文件名使用英文小写 kebab-case 加语言后缀：`<topic>.zh.md` / `<topic>.en.md`；公开目录禁止中文文件名。
+1. 文件名使用英文小写 kebab-case（`<topic>.md`），中文放入 `CN/`、英文放入 `EN/`，不再使用 `.zh.md` / `.en.md` 后缀；公开目录禁止中文文件名。历史未配对的博客使用 `legacy_suffix: zh` 保持原有 `/blogs/<stem>.zh/` URL。
 2. 每篇文档有且仅有一个 `# H1`，与 `title` 语义一致。
-3. 双语内容成对维护（`.zh.md` 与 `.en.md`），只改一种语言时在 PR 中说明另一种语言是否需要跟进。
-4. 文档图片放在 `docs/assets/` 或所属目录的 `assets/` 下，使用相对路径引用；博客封面使用 WebP。
+3. 双语内容成对维护（`CN/<path>.md` 与 `EN/<path>.md` 共享同一相对路径与 `translationKey`），只改一种语言时在 PR 中说明另一种语言是否需要跟进。
+4. 文档图片放在 `CN/docs/assets/` 或所属目录的 `assets/` 下，使用相对路径引用；博客非 Markdown 媒体集中保存在 `CN/content/<category>/...` 避免重复，博客封面使用 WebP。
 
 ### 5.5 URL 零断链原则
 
@@ -257,7 +259,7 @@ docs/
 
 ### 6.3 发布生效
 
-1. `knowledge` 的 PR 合并到 `main` 且改动涉及 `content/**`、`docs/**`、`ebooks/**` 时，`Publish Content Release` 会向 `content-service` 发送 `content-updated`，触发 `Deploy Content Edge`。
+1. `knowledge` 的 PR 合并到 `main` 且改动涉及 `CN/**`、`EN/**`、`ebooks/**` 时，`Publish Content Release` 会向 `content-service` 发送 `content-updated`，触发 `Deploy Content Edge`。
 2. 若需要立即生效而自动触发未发生（例如只改了其他路径、dispatch token 未配置或触发失败），在 `shipyard-kit/content-service` 手动触发 `Deploy Content Edge` 工作流（`workflow_dispatch`）。
 3. 涉及路径变更的 301 必须随 `content-service` 一起部署后才生效。
 4. 部署后抽查目标页面返回 200、侧边栏归属正确、旧 URL（如有）301 到新 URL。
