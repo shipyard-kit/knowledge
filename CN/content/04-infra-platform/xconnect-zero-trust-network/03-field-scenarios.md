@@ -18,6 +18,7 @@ tags:
 weight: 3
 series: xconnect-zero-trust-network
 cover: /content/04-infra-platform/assets/cover-column.webp
+legacy_suffix: zh
 ---
 
 # 三大典型场景落地实战

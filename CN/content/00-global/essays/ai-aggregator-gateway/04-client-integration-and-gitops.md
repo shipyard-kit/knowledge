@@ -16,6 +16,7 @@ tags:
 - sdk
 - claude-code
 cover: /content/00-global/assets/cover-column.webp
+legacy_suffix: zh
 ---
 
 # AI 聚合网关工程实践（4/5）：多客户端统一接入与 GitOps 自动化交付

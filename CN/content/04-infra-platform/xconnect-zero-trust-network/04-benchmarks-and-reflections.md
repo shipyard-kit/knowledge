@@ -18,6 +18,7 @@ tags:
 weight: 4
 series: xconnect-zero-trust-network
 cover: /content/04-infra-platform/assets/cover-column.webp
+legacy_suffix: zh
 ---
 
 # 工程对比、指标压测与写在最后

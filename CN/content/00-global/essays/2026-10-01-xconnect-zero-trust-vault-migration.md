@@ -17,6 +17,7 @@ tags:
 - migration
 - devops
 cover: /content/00-global/assets/cover-column.webp
+legacy_suffix: zh
 ---
 
 # 自建零信任网络实践：基于 XConnect 与 AI Agent 的生产级 Vault 跨云迁移

@@ -6,6 +6,7 @@ doc_type: blog
 lang: zh
 status: published
 cover: /content/00-global/assets/cover-column.webp
+legacy_suffix: zh
 ---
 
 # 平台工程的核心命题：开发环境 ≠ 构建环境 ≠ 运行环境，隔离与收敛

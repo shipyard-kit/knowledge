@@ -39,7 +39,7 @@ sections:
     items:
       - title: XWorkmate Overview
         href: /docs/xworkmate/overview
-      - title: Agent Plugin Center & Download Guide (Chinese)
+      - title: Agent Plugin Center & Download Guide
         href: /docs/xworkmate/agent-plugin-center
       - title: AI Workspace Architecture Vision
         href: /docs/xworkmate/ai-workspace-architecture-vision
@@ -77,7 +77,7 @@ sections:
         href: /docs/open-platform/overview
       - title: Solutions Collection v1.1
         href: /docs/open-platform/solutions/solutions-collection-v1-1
-      - title: "Google 2026: 70 Practical AI Tips and Prompts (ZH)"
+      - title: "Google 2026: 70 Practical AI Tips and Prompts"
         href: /docs/open-platform/solutions/google-2026-70-ai-tips-and-prompts
       - title: Delivery Architecture
         href: /docs/open-platform/platform-delivery/openplatform-delivery-architecture

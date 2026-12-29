@@ -19,6 +19,7 @@ tags:
 weight: 5
 series: multi-cloud-iac-mesh
 cover: /content/02-iac-devops/assets/cover-column.webp
+legacy_suffix: zh
 ---
 
 # 迁移指南、生产验收清单与结语

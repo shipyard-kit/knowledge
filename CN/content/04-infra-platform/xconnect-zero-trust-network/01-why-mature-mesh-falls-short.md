@@ -18,6 +18,7 @@ tags:
 weight: 1
 series: xconnect-zero-trust-network
 cover: /content/04-infra-platform/assets/cover-column.webp
+legacy_suffix: zh
 ---
 
 # 成熟组网方案为何在物理世界失灵

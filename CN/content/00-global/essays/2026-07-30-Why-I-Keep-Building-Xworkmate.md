@@ -6,6 +6,7 @@ doc_type: blog
 lang: zh
 status: published
 cover: /content/00-global/assets/cover-column.webp
+legacy_suffix: zh
 ---
 
 # XWorkmate 工程定位：在高度竞争的 AI 应用生态中构建可组合工作台

@@ -13,6 +13,7 @@ tags:
 - 产品专题
 excerpt: AI Workspace 如何把对话、任务、工具调用和成果交付组织成连续流程。
 cover: /content/00-global/assets/cover-column.webp
+legacy_suffix: zh
 ---
 
 # 产品专题：AI Workspace 从对话走向交付

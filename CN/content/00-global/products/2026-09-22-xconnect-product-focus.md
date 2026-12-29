@@ -13,6 +13,7 @@ tags:
   - XConnect Zero
   - 零信任网络
   - 产品路线
+legacy_suffix: zh
 ---
 
 ## 为什么拆分为 XConnect 与 XConnect Zero 两条产品线？

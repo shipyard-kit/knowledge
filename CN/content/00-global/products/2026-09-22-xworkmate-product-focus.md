@@ -13,6 +13,7 @@ tags:
   - Agent Workspace
   - A2A
   - QMD
+legacy_suffix: zh
 ---
 
 ## 为什么“聊天窗口”承接不了真实工程交付？

@@ -16,6 +16,7 @@ tags:
 - security
 - cpa
 cover: /content/00-global/assets/cover-column.webp
+legacy_suffix: zh
 ---
 
 # AI 聚合网关工程实践（3/5）：CPA 账号矩阵隔离与 Vault 凭据注入

@@ -19,6 +19,7 @@ tags:
 weight: 1
 series: multi-cloud-iac-mesh
 cover: /content/02-iac-devops/assets/cover-column.webp
+legacy_suffix: zh
 ---
 
 # 问题背景与 FinOps 拓扑对冲模型

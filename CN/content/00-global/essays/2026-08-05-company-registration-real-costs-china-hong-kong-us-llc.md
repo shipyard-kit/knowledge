@@ -15,6 +15,7 @@ tags:
 - compliance
 - global-business
 cover: /content/00-global/assets/cover-column.webp
+legacy_suffix: zh
 ---
 
 # 注册公司不是终点：内地、香港、美国，真实成本可能完全不同

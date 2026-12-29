@@ -6,6 +6,7 @@ doc_type: blog
 lang: zh
 status: published
 cover: /content/00-global/assets/cover-column.webp
+legacy_suffix: zh
 ---
 
 # 从单机到多云：基于零信任 GitOps 与 AI 的多环境交付架构

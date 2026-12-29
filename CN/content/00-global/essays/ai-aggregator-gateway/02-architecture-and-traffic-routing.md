@@ -16,6 +16,7 @@ tags:
 - architecture
 - security
 cover: /content/00-global/assets/cover-column.webp
+legacy_suffix: zh
 ---
 
 # AI 聚合网关工程实践（2/5）：Caddy 与 APISIX 双层流量路由架构

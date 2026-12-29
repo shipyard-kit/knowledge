@@ -13,6 +13,7 @@ tags:
   - VictoriaMetrics
   - VictoriaLogs
   - OpenTelemetry
+legacy_suffix: zh
 ---
 
 ## 为什么传统监控栈在中小团队手里“跑不起、养不住”？

@@ -13,6 +13,7 @@ tags:
 - ai-workspace
 - content-matrix
 cover: /content/00-global/assets/cover-column.webp
+legacy_suffix: zh
 ---
 
 # XWorkmate 使用案例 01：多平台内容矩阵自动化生成工作流

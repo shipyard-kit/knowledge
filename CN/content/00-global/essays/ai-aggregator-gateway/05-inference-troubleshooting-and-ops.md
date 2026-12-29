@@ -16,6 +16,7 @@ tags:
 - homelab
 - monitoring
 cover: /content/00-global/assets/cover-column.webp
+legacy_suffix: zh
 ---
 
 # AI 聚合网关工程实践（5/5）：推理链路排障与 Home-Lab 运维巡检

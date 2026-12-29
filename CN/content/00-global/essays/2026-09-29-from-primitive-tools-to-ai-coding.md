@@ -13,6 +13,7 @@ tags:
   - Multi-Agent
   - 工程协作
   - 工作方式
+legacy_suffix: zh
 ---
 
 ## 从“自己写每一行代码”到“调度一支虚拟工程团队”

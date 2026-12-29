@@ -14,6 +14,7 @@ tags:
   - Terraform
   - FinOps
   - 跨仓编排
+legacy_suffix: zh
 ---
 
 ## 多云架构的最大陷阱：每多一家云，就多一套孤岛流水线

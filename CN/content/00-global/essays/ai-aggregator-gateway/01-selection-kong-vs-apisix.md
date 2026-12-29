@@ -16,6 +16,7 @@ tags:
 - home-lab
 - architecture
 cover: /content/00-global/assets/cover-column.webp
+legacy_suffix: zh
 ---
 
 # AI 聚合网关工程实践（1/5）：架构选型与 Kong / APISIX 对比

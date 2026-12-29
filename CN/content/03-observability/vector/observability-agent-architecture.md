@@ -13,6 +13,7 @@ tags:
   - OpenTelemetry
   - 数据管道
   - 日志治理
+legacy_suffix: zh
 ---
 
 ## 为什么应用代码不该直接硬连监控后端？

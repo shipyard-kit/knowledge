@@ -6,6 +6,7 @@ doc_type: blog
 lang: zh
 status: published
 cover: /content/00-global/assets/cover-column.webp
+legacy_suffix: zh
 ---
 
 # 单机 Docker GitOps 实践验证：轻量级声明式交付方案

@@ -19,6 +19,7 @@ tags:
 weight: 3
 series: multi-cloud-iac-mesh
 cover: /content/02-iac-devops/assets/cover-column.webp
+legacy_suffix: zh
 ---
 
 # 全链路零信任凭据网络（Zero-Secret）

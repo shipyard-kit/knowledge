@@ -13,6 +13,7 @@ tags:
   - Cloudflare Workers
   - FinOps
   - 独立开发
+legacy_suffix: zh
 ---
 
 ## 为什么独立开发者不该一上来就买高配云主机？

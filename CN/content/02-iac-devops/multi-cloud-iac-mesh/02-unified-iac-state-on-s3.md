@@ -19,6 +19,7 @@ tags:
 weight: 2
 series: multi-cloud-iac-mesh
 cover: /content/02-iac-devops/assets/cover-column.webp
+legacy_suffix: zh
 ---
 
 # 以 AWS S3 为中央控制面的统一 IaC 状态中枢
