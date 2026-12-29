@@ -155,3 +155,14 @@ flowchart LR
 2. **源仓只读隔离**：`xworkmate-app` 等工程源码仓在内容采编全过程中保持 `readOnly: true`，只允许向 `docs` 目录写入成稿与配图描述。
 3. **敏感信息脱敏门禁**：发布前必须完成自动化与人工双重检查，确认无本机宿主路径（如用户主目录绝对路径）、内网 IP、Token、Cookie 或未脱敏截图残留。
 4. **人工终审闸门（`hasHumanGate: true`）**：`fact-checker` 输出核对清单后必须等待人工明确确认，才视为场景闭环交付完成。
+
+---
+
+## 九、下游 Stage 4：GitHub Actions 多渠道 API 自动分发
+
+通过本场景 Stage 1–3 产出的成稿在完成 `hasHumanGate: true` 人工终审、将 Frontmatter 更新为 `status: published` 并合入主干后，可交由仓库内 Stage 4 工作流（`.github/workflows/syndicate-content.yml`）通过手动 `workflow_dispatch` 按 `dry-run -> draft -> live` 顺序分发至 Dev.to、Hashnode、X 与 GitHub Releases/Discussions/Topics；官方 MCP Registry 发布则复用 `.github/workflows/publish-mcp-registry.yml`（GitHub OIDC，无静态密钥）。
+
+完整渠道矩阵、Secrets 清单、SOP 与 `dsh-release-orchestrator` 调用模板见：
+
+- 中文指南：[XWorkmate 内容工厂与 GitHub Actions 多渠道 API 自动发布指南](/docs/reference/api-auto-publishing-guide/)（`CN/docs/reference/api-auto-publishing-guide.md`）
+- 英文指南：[XWorkmate Content Factory and GitHub Actions Multi-Channel API Auto-Publishing Guide](/docs/en/reference/api-auto-publishing-guide/)（`EN/docs/reference/api-auto-publishing-guide.md`）

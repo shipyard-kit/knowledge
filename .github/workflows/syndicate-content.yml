@@ -1,0 +1,267 @@
+name: Syndicate Content (Stage 4 API Distribution)
+
+# Stage 4 (post-human-gate) API distribution executor for the XWorkmate
+# `indie-content-factory` pipeline:
+#   Stage 1 (evidence-miner) -> Stage 2 (tech-writer / social-editor)
+#   -> Stage 3 (fact-checker + human gate) -> Stage 4 (this workflow)
+#
+# Execution is strictly manual (`workflow_dispatch`) and defaults to
+# `dry_run: true` + `publish_mode: draft` so operators can verify payloads
+# before creating drafts or publishing live. Each Python script under
+# `scripts/syndicate/` also enforces the frontmatter human-gate status guard
+# and exits 0 cleanly (no-op) when a channel's credentials are unset.
+#
+# Optional repository secrets (configure only the channels you use):
+#   DEVTO_API_KEY              Dev.to Forem API key
+#   HASHNODE_TOKEN             Hashnode Personal Access Token
+#   HASHNODE_PUBLICATION_ID    Hashnode Publication ID
+#   X_BEARER_USER_TOKEN        X API v2 OAuth 2.0 User Context token (or use OAuth 1.0a below)
+#   X_API_KEY                  X API OAuth 1.0a consumer key
+#   X_API_SECRET               X API OAuth 1.0a consumer secret
+#   X_ACCESS_TOKEN             X API OAuth 2.0 token (without X_API_KEY) or OAuth 1.0a access token
+#   X_ACCESS_TOKEN_SECRET      X API OAuth 1.0a access token secret
+#   GITHUB_TOKEN               Provided automatically by GitHub Actions
+
+on:
+  workflow_dispatch:
+    inputs:
+      file_path:
+        description: Markdown file path to syndicate (e.g. EN/docs/xworkmate/agent-plugin-center.md)
+        required: true
+        type: string
+      channels:
+        description: Comma-separated channels (devto,hashnode,x,github_discussion,github_topics,github_release)
+        required: false
+        type: string
+        default: devto,hashnode
+      publish_mode:
+        description: Publication mode for channels that support drafts (draft creates drafts; live publishes)
+        required: false
+        type: choice
+        default: draft
+        options:
+          - draft
+          - live
+      dry_run:
+        description: Preview payloads without making external API mutations when true
+        required: false
+        type: boolean
+        default: true
+      x_custom_text:
+        description: Optional custom text override for X (<= 280 chars counting URLs as 23 chars)
+        required: false
+        type: string
+        default: ''
+      github_discussion_category:
+        description: Target GitHub Discussion category name for github_discussion
+        required: false
+        type: string
+        default: Show and tell
+      release_tag:
+        description: Release tag name (required when channels includes github_release, e.g. v2026.04.1)
+        required: false
+        type: string
+        default: ''
+      ebooks_catalog:
+        description: Optional ebooks catalog JSON path for SHA-256 checksum table in github_release
+        required: false
+        type: string
+        default: CN/ebooks/catalog.json
+
+# Minimal permissions required across supported channels:
+#   - `contents: write` is required ONLY for `github_topics` and `github_release`
+#     (`contents: read` suffices if those two channels are never used).
+#   - `discussions: write` is required ONLY for `github_discussion`.
+permissions:
+  contents: write
+  discussions: write
+
+concurrency:
+  group: syndicate-content-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  syndicate:
+    name: Execute Stage 4 API syndication
+    runs-on: ubuntu-latest
+    env:
+      # All workflow inputs are passed via env — never interpolated directly into shell commands.
+      INPUT_FILE_PATH: ${{ inputs.file_path }}
+      INPUT_CHANNELS: ${{ inputs.channels }}
+      INPUT_PUBLISH_MODE: ${{ inputs.publish_mode }}
+      INPUT_DRY_RUN: ${{ inputs.dry_run }}
+      INPUT_X_CUSTOM_TEXT: ${{ inputs.x_custom_text }}
+      INPUT_GITHUB_DISCUSSION_CATEGORY: ${{ inputs.github_discussion_category }}
+      INPUT_RELEASE_TAG: ${{ inputs.release_tag }}
+      INPUT_EBOOKS_CATALOG: ${{ inputs.ebooks_catalog }}
+    steps:
+      - name: Checkout knowledge repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python 3
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Validate inputs and dispatch requested channels
+        id: dispatch
+        env:
+          DEVTO_API_KEY: ${{ secrets.DEVTO_API_KEY }}
+          HASHNODE_TOKEN: ${{ secrets.HASHNODE_TOKEN }}
+          HASHNODE_PUBLICATION_ID: ${{ secrets.HASHNODE_PUBLICATION_ID }}
+          X_BEARER_USER_TOKEN: ${{ secrets.X_BEARER_USER_TOKEN }}
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+
+          if [[ -z "${INPUT_FILE_PATH}" || ! -f "${INPUT_FILE_PATH}" ]]; then
+            echo "::error::Target markdown file not found: '${INPUT_FILE_PATH}'" >&2
+            exit 1
+          fi
+
+          if [[ -z "${INPUT_CHANNELS// /}" ]]; then
+            echo "::error::No channels specified in inputs.channels" >&2
+            exit 1
+          fi
+
+          results_file="${RUNNER_TEMP}/syndicate-results.tsv"
+          : > "${results_file}"
+          echo "results_file=${results_file}" >> "$GITHUB_OUTPUT"
+
+          any_failed=0
+          processed=0
+
+          IFS=',' read -r -a raw_channels <<< "${INPUT_CHANNELS}"
+          for raw in "${raw_channels[@]}"; do
+            channel="$(printf '%s' "${raw}" | tr '[:upper:]' '[:lower:]' | sed 's/^[[:space:]]*//;s/[[:space:]]*$//')"
+            if [[ -z "${channel}" ]]; then
+              continue
+            fi
+            processed=$((processed + 1))
+
+            cmd=()
+            case "${channel}" in
+              devto)
+                cmd=(python3 scripts/syndicate/publish_devto.py --file "${INPUT_FILE_PATH}")
+                if [[ "${INPUT_PUBLISH_MODE}" == "live" ]]; then
+                  cmd+=(--publish)
+                fi
+                ;;
+              hashnode)
+                cmd=(python3 scripts/syndicate/publish_hashnode.py --file "${INPUT_FILE_PATH}")
+                if [[ "${INPUT_PUBLISH_MODE}" == "live" ]]; then
+                  cmd+=(--publish)
+                fi
+                ;;
+              x)
+                cmd=(python3 scripts/syndicate/publish_x.py --file "${INPUT_FILE_PATH}")
+                if [[ -n "${INPUT_X_CUSTOM_TEXT}" ]]; then
+                  cmd+=(--text "${INPUT_X_CUSTOM_TEXT}")
+                fi
+                ;;
+              github_discussion)
+                cmd=(python3 scripts/syndicate/sync_github_meta.py discussion
+                  --repo "${GITHUB_REPOSITORY}"
+                  --file "${INPUT_FILE_PATH}"
+                  --category "${INPUT_GITHUB_DISCUSSION_CATEGORY}")
+                ;;
+              github_topics)
+                cmd=(python3 scripts/syndicate/sync_github_meta.py topics
+                  --repo "${GITHUB_REPOSITORY}"
+                  --file "${INPUT_FILE_PATH}")
+                ;;
+              github_release)
+                if [[ -z "${INPUT_RELEASE_TAG}" ]]; then
+                  echo "::error::Channel 'github_release' requires non-empty release_tag input" >&2
+                  printf '%s\t%s\t%s\n' "${channel}" "error" "missing required release_tag input" >> "${results_file}"
+                  any_failed=1
+                  continue
+                fi
+                cmd=(python3 scripts/syndicate/sync_github_meta.py release
+                  --repo "${GITHUB_REPOSITORY}"
+                  --tag "${INPUT_RELEASE_TAG}"
+                  --file "${INPUT_FILE_PATH}")
+                if [[ -n "${INPUT_EBOOKS_CATALOG}" && -f "${INPUT_EBOOKS_CATALOG}" ]]; then
+                  cmd+=(--ebooks-catalog "${INPUT_EBOOKS_CATALOG}")
+                fi
+                if [[ "${INPUT_PUBLISH_MODE}" != "live" ]]; then
+                  cmd+=(--draft)
+                fi
+                ;;
+              *)
+                echo "::error::Unsupported channel '${channel}'" >&2
+                printf '%s\t%s\t%s\n' "${channel}" "error" "unsupported channel name" >> "${results_file}"
+                any_failed=1
+                continue
+                ;;
+            esac
+
+            if [[ "${INPUT_DRY_RUN}" == "true" ]]; then
+              cmd+=(--dry-run)
+            fi
+
+            echo "::group::Syndicate channel: ${channel}"
+            out_file="${RUNNER_TEMP}/out-${channel}.json"
+            err_file="${RUNNER_TEMP}/err-${channel}.log"
+            set +e
+            "${cmd[@]}" > "${out_file}" 2> "${err_file}"
+            rc=$?
+            set -e
+
+            cat "${out_file}"
+            if [[ -s "${err_file}" ]]; then
+              cat "${err_file}" >&2
+            fi
+            echo "::endgroup::"
+
+            if [[ ${rc} -ne 0 ]]; then
+              detail="$(tr '\n\t' '  ' < "${err_file}" | cut -c1-180)"
+              printf '%s\t%s\t%s\n' "${channel}" "failed (exit ${rc})" "${detail:-command failed}" >> "${results_file}"
+              any_failed=1
+              continue
+            fi
+
+            status="$(jq -r '.status // .action // "ok"' "${out_file}" 2>/dev/null || echo "ok")"
+            detail="$(jq -r '(.url // .reason // .message // .canonical_url // "-") | tostring | gsub("[\r\n\t|]+"; " ")' "${out_file}" 2>/dev/null || echo "-")"
+            printf '%s\t%s\t%s\n' "${channel}" "${status}" "${detail}" >> "${results_file}"
+          done
+
+          if [[ ${processed} -eq 0 ]]; then
+            echo "::error::No valid channels were parsed from '${INPUT_CHANNELS}'" >&2
+            exit 1
+          fi
+
+          if [[ ${any_failed} -ne 0 ]]; then
+            exit 1
+          fi
+
+      - name: Write per-channel syndication summary
+        if: always()
+        env:
+          RESULTS_FILE: ${{ steps.dispatch.outputs.results_file }}
+        run: |
+          set -euo pipefail
+
+          {
+            echo "## Stage 4 Content Syndication Summary"
+            echo ""
+            echo "- **File:** \`${INPUT_FILE_PATH}\`"
+            echo "- **Publish mode:** \`${INPUT_PUBLISH_MODE}\`"
+            echo "- **Dry run:** \`${INPUT_DRY_RUN}\`"
+            echo ""
+            echo "| Channel | Status | Detail |"
+            echo "| --- | --- | --- |"
+            if [[ -n "${RESULTS_FILE:-}" && -f "${RESULTS_FILE}" ]]; then
+              while IFS=$'\t' read -r ch st dt; do
+                echo "| \`${ch}\` | \`${st}\` | ${dt} |"
+              done < "${RESULTS_FILE}"
+            else
+              echo "| _none_ | \`not-run\` | Dispatch step did not produce channel results |"
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
