@@ -711,6 +711,8 @@
 | `content/00-global/essays/shipyard-2026-notes/03-strict-frontend-kernel-and-nextjs-16.zh.md` | https://xworktech.com/blogs/00-global/essays/shipyard-2026-notes/03-strict-frontend-kernel-and-nextjs-16.zh/ | open-platform | blog | zh | published |
 | `content/00-global/essays/shipyard-2026-notes/04-open-platform-and-xworkmate.zh.md` | https://xworktech.com/blogs/00-global/essays/shipyard-2026-notes/04-open-platform-and-xworkmate.zh/ | xworkmate | blog | zh | published |
 | `content/00-global/essays/shipyard-2026-notes/README.md` | https://xworktech.com/blogs/00-global/essays/shipyard-2026-notes/README/ | open-platform | blog | zh | published |
+| `CN/content/00-global/essays/2026-12-29-grok-bot-three-months-retrospective.md` | https://xworktech.com/blogs/00-global/essays/2026-12-29-grok-bot-three-months-retrospective/ | xworkmate | blog | zh | published |
+| `EN/content/00-global/essays/2026-12-29-grok-bot-three-months-retrospective.md` | https://xworktech.com/blogs/en/00-global/essays/2026-12-29-grok-bot-three-months-retrospective/ | xworkmate | blog | en | published |
 | `content/00-global/news/Cloud-Neutral-Radar-Platform-Foundation-KVM-QEMU.md` | https://xworktech.com/blogs/00-global/news/Cloud-Neutral-Radar-Platform-Foundation-KVM-QEMU/ | open-platform | blog | zh | published |
 | `content/00-global/news/Cloud-Neutral-Radar-Platform-Foundation-k3k.md` | https://xworktech.com/blogs/00-global/news/Cloud-Neutral-Radar-Platform-Foundation-k3k/ | open-platform | blog | zh | published |
 | `content/00-global/news/Cloud-Neutral-Radar-Platform-Foundation-kubernetes.md` | https://xworktech.com/blogs/00-global/news/Cloud-Neutral-Radar-Platform-Foundation-kubernetes/ | open-platform | blog | zh | published |

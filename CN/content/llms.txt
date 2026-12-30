@@ -87,6 +87,8 @@
 - [Shipyard 2026 架构笔记（3/4）：Next.js 16 严格前端内核与 Docker 容器化排障复盘](https://xworktech.com/blogs/00-global/essays/shipyard-2026-notes/03-strict-frontend-kernel-and-nextjs-16.zh/)
 - [Shipyard 2026 架构笔记（4/4）：云中立底座解耦设计与 Open Platform / XWorkmate 边界](https://xworktech.com/blogs/00-global/essays/shipyard-2026-notes/04-open-platform-and-xworkmate.zh/)
 - [2026年沉淀笔记：Shipyard 云中立白皮书与三产品体系（系列导读）](https://xworktech.com/blogs/00-global/essays/shipyard-2026-notes/README/)
+- [Grok 系列除了写代码不怎样，其他都挺好：三个月实测 Grok Bot](https://xworktech.com/blogs/00-global/essays/2026-12-29-grok-bot-three-months-retrospective/)
+- [Grok Is Weak at Coding, Good at Everything Else: Three Months with Grok Bot](https://xworktech.com/blogs/en/00-global/essays/2026-12-29-grok-bot-three-months-retrospective/)
 - [Cloud-Neutral 资讯雷达｜平台基础设施底座 · KVM / QEMU](https://xworktech.com/blogs/00-global/news/Cloud-Neutral-Radar-Platform-Foundation-KVM-QEMU/)
 - [Cloud-Neutral 资讯雷达｜平台基础设施底座 · K3K](https://xworktech.com/blogs/00-global/news/Cloud-Neutral-Radar-Platform-Foundation-k3k/)
 - [Cloud-Neutral 资讯雷达｜基础设施与平台 · Kubernetes（控制平面）](https://xworktech.com/blogs/00-global/news/Cloud-Neutral-Radar-Platform-Foundation-kubernetes/)
