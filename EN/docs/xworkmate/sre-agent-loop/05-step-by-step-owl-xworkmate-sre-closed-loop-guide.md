@@ -25,7 +25,7 @@ tags:
 # Guance Owl + XWorkmate Virtual AI Operations Team (4-Bot SRE Closed Loop) Step-by-Step Implementation, Deployment, and Agent Teams Verification Guide
 
 > [!IMPORTANT]
-> **Document nature**: Unlike planning drafts [01](01-composable-plugin-architecture.md)–[04](04-vault-kv-credentials-security-and-roadmap.md), this document is an **implementation and acceptance manual validated against shipped code and live hosts**, covering end-to-end deployment and configuration for **Guance Owl CLI (`v1.10.0`)**, **XWorkmate (`@deepseek-ai/dsh@0.2.2-rc.5` distribution)**, the **unified Vault Server KV v2 credential plane**, **4 independent optional plugins (`builtIn: false`)**, and **10 end-to-end test cases (`TC-01`–`TC-10`)** targeting the `@nanmicoder/dsh-agent-teams@0.1.31` workflow.  
+> **Document nature**: Unlike planning drafts [01](01-composable-plugin-architecture.md)–[04](04-vault-kv-credentials-security-and-roadmap.md), this document is an **implementation and acceptance manual validated against shipped code and live hosts**, covering end-to-end deployment and configuration for **Guance Owl CLI (`v1.10.0`)**, **XWorkmate (`@deepseek-ai/dsh@0.4.0-rc.1` distribution)**, the **unified Vault Server KV v2 credential plane**, **4 independent optional plugins (`builtIn: false`)**, and **10 end-to-end test cases (`TC-01`–`TC-10`)** targeting the `@nanmicoder/dsh-agent-teams@0.1.34` workflow.
 > All secrets, tokens, and keys in commands and examples are replaced with `<...>` placeholders. **Never commit real credentials to documentation or Git repositories.**
 
 ---
@@ -34,7 +34,7 @@ tags:
 
 This solution combines **Guance Cloud Owl CLI + `owl-diagnostics` Skill**, **OpenTelemetry / Prometheus observability queries**, **local ACP Code Agents (Codex / Gemini / Grok-build CLI; Claude Code CLI strictly prohibited)**, and **XWorkmate 4-Bot SRE closed-loop orchestration** into a **freely pluggable, zero-hardcoded-kernel (`builtIn: false`)** desktop AI operations closed loop:
 
-1. **Zero hardcoding in the host shell**: `@ai-workspace-lab/xworkmate-ui-layout` in XWorkmate (`ai-workspace-lab/xworkmate-app`) exposes only generic UI slots `bot-team.status-cards` and `bot-team.sections`, with zero coupling to concrete connectors or SRE business logic;
+1. **Zero hardcoding in the host shell**: `@ai-workspace-lab/xworkmate-ui` (formerly `xworkmate-ui-layout`) in XWorkmate (`shipyard-products/xworkmate-app`) exposes only generic UI slots `bot-team.status-cards` and `bot-team.sections`, with zero coupling to concrete connectors or SRE business logic;
 2. **Independently delivered capability base**: `dsh-subagent-acp`, `dsh-connector-owl`, `dsh-connector-otel-prom`, and `dsh-sre-agent-loop` each live in a separate Git repository, binding optional host services (`connectors`, `credentials`, `tools`, `webServer`, `slots`, `layout`, `uiWorkspace`, `schedule`) on demand via Cordis `ctx.inject(...)` and gracefully degrading if any plugin is absent;
 3. **Unified Vault KV v2 credential control plane**: Guance Owl and OTel/Prom share the Vault KV v2 logical path `kv/observability/datakit/hk-commercial` (API: `/v1/kv/data/observability/datakit/hk-commercial`). Host `dsh-connectors` (`vault-server`) paired with `dsh-credentials` handles encrypted reads, in-memory injection, and full redaction of logs and responses;
 4. **Separation of powers + human merge gate**: Alert triage (read-only) ≠ OPS root cause analysis (read-only + Markdown RCA) ≠ CodeAgent isolated repair (edits strictly inside temporary `git worktree`, runs checks, opens Draft PR) ≠ human merge confirmation (`awaiting_human_review`) and delayed post-deploy verification (`sre_schedule_post_verify`).
@@ -43,7 +43,7 @@ This solution combines **Guance Cloud Owl CLI + `owl-diagnostics` Skill**, **Ope
 
 ```mermaid
 flowchart TB
-  subgraph HostShell["XWorkmate Desktop Shell (dsh@0.2.2-rc.5)"]
+  subgraph HostShell["XWorkmate Desktop Shell (dsh@0.4.0-rc.1)"]
     UILayout["xworkmate-ui-layout\n(bot-team.status-cards & bot-team.sections)"]
     Connectors["@ai-workspace-lab/dsh-connectors\n(vault-server connector + dsh-credentials)"]
     TeamsCore["@nanmicoder/dsh-agent-teams@0.1.31\n(Staged Plan / DAG Scheduler / Quality Gates)"]
@@ -83,7 +83,7 @@ flowchart TB
 
 | Repository | Verified Baseline Commits | Core Role (`builtIn`) | UI Slot Registration (`bot-team.*`) | Registered Tools (`tools`) / Skills | Desktop HTTP Routes (`verifyDesktop`) |
 | --- | --- | --- | --- | --- | --- |
-| `ai-workspace-lab/xworkmate-app` | `cf2ab944`, `38faf8b7` | Distribution shell (generic slots + `dsh-connectors` sync) | Host provides `bot-team.status-cards` & `bot-team.sections` | — | `/plugins/connectors/test`, `/plugins/connectors/vault/local-token` |
+| `shipyard-products/xworkmate-app` | `cf2ab944`, `38faf8b7` | Distribution shell (generic slots + `dsh-connectors` sync) | Host provides `bot-team.status-cards` & `bot-team.sections` | — | `/plugins/connectors/test`, `/plugins/connectors/vault/local-token` |
 | `ai-workspace-lab/dsh-connectors` | `b279ef3` | Connector & credential infrastructure | Mounted under Settings → Connectors | `mcp-bridge` dynamic tools | `POST /plugins/connectors/test`, `POST /plugins/connectors/vault/local-token` |
 | `ai-workspace-lab/dsh-subagent-acp` | `f3743ee` | ACP stdio subagent & isolated `git worktree` repair (`builtIn: false`; **Claude Code CLI strictly prohibited**) | `bot-team.status-cards` (`id: subagent-acp-status`, `order: 10`) | `acp_readonly_run`, `acp_worktree_repair`; Providers: `codex-acp`, `gemini-acp`, `grok-build-acp` (`grok agent stdio`) | `GET /plugins/subagent-acp/status` |
 | `ai-workspace-lab/dsh-connector-owl` | `ad5055f` | Guance Owl CLI adapter, inline config panel & stdio MCP bridge (`builtIn: false`) | `bot-team.status-cards` (`id: connector-owl-status`, `order: 20`) | `owl_sync`, `owl_show`, `owl_exec_readonly`, `owl_data_show` (also registered under `guance-owl` connector) | `GET /plugins/connector-owl/status`, `POST /plugins/connector-owl/sync`, `GET`/`POST /plugins/connector-owl/config` |
@@ -860,13 +860,13 @@ Investigation target: <insert live symptom, e.g.: edge gateway 502/504 error spi
 #### Prompt 3: Build and Integrate a New DSH Plugin Following the Same Spec (e.g., `@ai-workspace-lab/dsh-chaos-mesh`)
 
 ```text
-Follow the engineering conventions of the existing independent XWorkmate (DeepSeek Harness `dsh@0.2.2-rc.5`) plugins to build and integrate a new plugin `<package-name, e.g. @ai-workspace-lab/dsh-chaos-mesh>`:
+Follow the engineering conventions of the existing independent XWorkmate (DeepSeek Harness `dsh@0.4.0-rc.1`) plugins to build and integrate a new plugin `<package-name, e.g. @ai-workspace-lab/dsh-chaos-mesh>`:
 
 1. Required reference implementations (read before writing):
-   - Plugin architecture & deployment spec: `~/workspaces/ai-workspace-services/knowledge/docs/reference/xworkmate-sre-agent-loop/05-step-by-step-owl-xworkmate-sre-closed-loop-guide.md`
+   - Plugin architecture & deployment spec: `shipyard-kit/knowledge` -> `EN/docs/xworkmate/sre-agent-loop/05-step-by-step-owl-xworkmate-sre-closed-loop-guide.md`
    - Status card + config panel reference: `~/workspaces/ai-workspace-lab/dsh-connector-owl`
    - Orchestration section & Slot registration reference: `~/workspaces/ai-workspace-lab/dsh-sre-agent-loop`
-   - Host generic slot definitions: `~/workspaces/ai-workspace-lab/xworkmate-app/dsh-distro/packages/xworkmate-ui-layout/src/client.tsx`
+   - Host generic slot definitions: `shipyard-products/xworkmate-app` -> `dsh-distro/packages/xworkmate-ui/src/client.tsx`
 2. Mandatory architectural constraints:
    - Independent repo; `package.json` must declare `"dsh": { "builtIn": false, "bundle": { "patch": "./cordis.patch.yml" } }`; never hardcode into the `xworkmate-app` core shell.
    - Zero strong `package.json` dependencies on other optional plugins; bind and degrade gracefully via Cordis `ctx.inject(['connectors', 'credentials', 'tools', 'webServer', 'slots'])`.

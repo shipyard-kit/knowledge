@@ -6,6 +6,7 @@ doc_type: architecture
 lang: zh
 slug: xworkmate-dsh-distro-01-architecture-and-thin-shell
 status: published
+updated: 2026-12-30
 tags:
 - xworkmate
 - flutter
@@ -32,7 +33,8 @@ tags:
 
 | 平台 | 运行时来源 | 传输安全边界 | 未配置时行为 |
 | :--- | :--- | :--- | :--- |
-| **桌面端**（macOS / Linux / Windows） | 应用包内置 `Contents/Resources/dsh-runtime/`（自包含 Node `v24.20.0` + `dist/host.mjs` + `profile/`） | 严格绑定 `127.0.0.1:<ephemeral_port>`（仅回环允许 HTTP） | 找不到内嵌运行时直接进入 `error` 态，绝不静默降级到外部地址 |
+| **桌面端**（macOS / Windows 10/11 / Linux：Debian 13 / Ubuntu 26.04 LTS / Fedora 44） | 应用包内置 `Contents/Resources/dsh-runtime/`（自包含 Node `v24.20.0` + `dist/host.mjs` + `profile/`，28 个内置默认插件） | 严格绑定 `127.0.0.1:<ephemeral_port>`（仅回环允许 HTTP） | 找不到内嵌运行时直接进入 `error` 态，绝不静默降级到外部地址 |
+| **Cloud-Web 多租户版**（[`https://xworkmate-cloud.svc.plus/`](https://xworkmate-cloud.svc.plus/)） | 零 Docker 轻量 `cloud-web .tar.gz` 托管包（20 个轻量默认插件，无本地 GUI/CUA） | 同源 `/space-proxy/`（HTTP + WS `/api/remote.mux` + stale-cookie 重鉴权 + `scopeKey` SHA-256 隔离） | 未通过 SSO/RBAC 校验一律拒绝访问 |
 | **移动端**（iOS / Android） | 不拉起本地 Node，连接配置的远端 HTTPS 节点（如 `https://ai-desktop.svc.plus`） | 强制 `https://` 且禁止 URL 内嵌凭据，拒绝任何非 TLS 降级 | 未配置时处于 `disconnected` 态 |
 
 ---
@@ -50,7 +52,7 @@ tags:
 
 1. 监督器分配临时空闲回环端口并生成 256-bit 随机 `DSH_AUTH_TOKEN`（仅通过子进程环境变量传递，严禁出现在 CLI 参数中）。
 2. 启动 `node <runtimeDir>/dist/host.mjs --host 127.0.0.1 --port <port> --home <userHomeDir>`。
-3. `@deepseek-ai/dsh-web-app@0.2.2-rc.5` 启动后在 stdout 打印：
+3. `@deepseek-ai/dsh-web-app@0.4.0-rc.1` 启动后在 stdout 打印：
    ```text
    dsh web: http://127.0.0.1:<port>/?token=<process_token>
    ```

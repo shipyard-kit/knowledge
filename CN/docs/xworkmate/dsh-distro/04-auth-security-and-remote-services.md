@@ -6,6 +6,7 @@ doc_type: reference
 lang: zh
 slug: xworkmate-dsh-distro-04-auth-security-and-remote-services
 status: published
+updated: 2026-12-30
 tags:
 - xworkmate
 - accounts
@@ -20,12 +21,15 @@ tags:
 
 ## 一、`accounts.svc.plus` 统一身份认证与同步链路
 
-发行版通过 `@ai-workspace-lab/dsh-svcplus-account` 完全替代上游 DeepSeek 官方登录（`cordis.patch.yml` 中显式禁用 `deepseek-account`、`ui-settings-account` 与 `ui-account-notifications`）：
+发行版通过 `@ai-workspace-lab/dsh-xworkmate-account` 完全替代上游 DeepSeek 官方登录（`cordis.patch.yml` 中显式禁用 `deepseek-account`、`ui-settings-account` 与 `ui-account-notifications`）：
+
+> [!NOTE]
+> 在 Cloud-Web 多租户版（`https://xworkmate-cloud.svc.plus/`）中，运行时额外启用 **SSO + RBAC + Vault KV 零落盘凭据注入**，并通过 `dsh-isolated-workspaces` 提供同源 `/space-proxy/` 代理（覆盖 HTTP 与 WebSocket `/api/remote.mux`、尾斜杠归一化 `302`、过期子 Cookie 自动重签 `303` 及 `scopeKey` SHA-256 隔离）。
 
 ```mermaid
 sequenceDiagram
     participant UI as "Settings Account UI"
-    participant Acct as "dsh-svcplus-account (Host)"
+    participant Acct as "dsh-xworkmate-account (Host)"
     participant Store as "Encrypted Host Credential Store"
     participant Remote as "accounts.svc.plus"
     participant Bridge as "dsh-bridge-connector"

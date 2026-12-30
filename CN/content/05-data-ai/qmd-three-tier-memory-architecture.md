@@ -58,5 +58,5 @@ flowchart TB
 ## 延伸阅读（白皮书与架构规划）
 
 - [开源自主 AI Bot 与三级记忆全栈自建白皮书](/docs/whitepapers/ai-bot-desktop-qmd-selfhost-whitepaper/)
-- [多执行器与三级记忆技术白皮书规划](/docs/xworkmate/ai-workspace-agent-memory-whitepaper-plan/)
+- [AI Workspace 三套架构版本与迁移索引](/docs/xworkmate/ai-workspace-agent-memory-variants/)
 - [XWorkmate：从对话到可交付的智能体工作空间](/blogs/00-global/products/2026-09-22-xworkmate-product-focus/)

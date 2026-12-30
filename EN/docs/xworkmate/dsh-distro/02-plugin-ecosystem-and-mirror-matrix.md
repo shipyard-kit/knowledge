@@ -1,107 +1,121 @@
 ---
-title: "XWorkmate DSH Distribution: Layered Plugin Governance, 17 Built-In Curated Extensions, and GitHub Mirror Matrix"
-description: Documents the 5 first-party distribution plugins, 17 default-enabled non-removable built-in curated extensions, standalone optional plugin dsh-workbench-analytics, the ai-workspace-lab mirror repository inventory, and DSH 0.2.2-rc.5 plugin build contracts.
+title: "XWorkmate DSH Distribution: Dual-Edition Plugin Matrix, LiteLLM Resource Center, and GitHub Repository Index"
+description: Documents XWorkmate v1.2.9 (DSH 0.4.0-rc.1) Local Desktop's 28 built-in default plugins and Cloud-Web Multi-Tenant's 20 lightweight built-in plugins, dsh-litellm-panel (replacing legacy MCP managers), 12 AgentTeams templates, and plugin build contracts.
 entity: xworkmate
 doc_type: reference
 lang: en
 slug: xworkmate-dsh-distro-02-plugin-ecosystem-and-mirror-matrix
 status: published
+updated: 2026-12-30
+author: Haitao Pan / XWork Technologies LLC
 tags:
 - xworkmate
 - deepseek-harness
 - plugins
+- litellm
 - ecosystem
 - cordis
 ---
 
-# 02. Layered Plugin Governance, 17 Built-In Curated Extensions, and GitHub Mirror Matrix
+# 02. Dual-Edition Plugin Matrix, LiteLLM Resource Center, and GitHub Repository Index
 
-## 1. Three-Tier Plugin Governance Strategy
+## 1. Three-Tier Plugin Governance & Dual-Edition Scoping
 
-Through `dsh-distro/distro.manifest.json`, `dsh-distro/profile/package.json`, and `dsh-distro/scripts/verify-distro.mjs`, the XWorkmate DSH distribution strictly partitions all plugins into three tiers:
+XWorkmate `v1.2.9` (`@deepseek-ai/dsh@0.4.0-rc.1`, Cordis `~4.3.0`) governs plugins in three tiers via `dsh-distro/distro.manifest.json`, `dsh-distro/profile/package.json`, `dsh-distro/profile/cordis.patch.cloud-web.yml`, and `dsh-distro/scripts/verify-distro.mjs`, strictly scoping **Local Desktop** vs. **Cloud-Web Multi-Tenant**:
 
 | Tier | Count | Enabled by Default | User-Toggleable | Removable | Declaration Location |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| **L1: First-party distribution plugins** | 5 | Yes | No (distribution core) | No | `distro.manifest.json -> distroPlugins` + `dsh-distro/packages/*` |
-| **L2: Built-in curated extensions** | 17 | Yes (`enabled: true`) | Yes (`userToggleable: true`) | No (`removable: false`) | `distro.manifest.json -> defaultPlugins` + `dsh-distro/packages/*` |
-| **L3: Standalone optional plugins** | On demand | No (user-installed) | Yes | Yes (`builtIn: false`) | Independent GitHub repositories, installed under `$DSH_HOME/profiles/<profile>/` |
+| **L1: Core distribution plugins (`distroPlugins`)** | 4 | Yes | No (core) | No | `distro.manifest.json -> distroPlugins` |
+| **L2: Built-in default extensions (`defaultPlugins`)** | 24 (**28** Desktop manifest entries; **20** Cloud-Web lean baseline) | Yes (`enabled: true`) | Yes (`userToggleable: true`) | No (`removable: false`) | `distro.manifest.json -> defaultPlugins` |
+| **L3: Standalone optional plugins (`optionalPlugins` / external repos)** | On demand | No (`builtIn: false`) | Yes | Yes | `optionalPlugins` or standalone `shipyard-products/*` repos |
+
+> [!NOTE]
+> In `dsh-distro/distro.manifest.json`, `@ai-workspace-lab/dsh-profile-backup-rollback-and-cloud-sync` is listed in both `distroPlugins` and `defaultPlugins`. The `cloud-web` edition excludes 8 local/provider/Claude bundles via `editions.cloud-web.excludedBundles` and disables `ui-cua` and `cua-runtime` via `cordis.patch.cloud-web.yml`, producing the lightweight **20**-plugin baseline for `https://xworkmate-cloud.svc.plus/`.
 
 ---
 
-## 2. L1: 5 First-Party Core Distribution Plugins
+## 2. L1: 4 Core Distribution Plugins (`distroPlugins`)
 
-All located under `dsh-distro/packages/` in the `xworkmate-app` repository and included in the pnpm monorepo via `workspace:*`:
+All live under `dsh-distro/packages/` in [`shipyard-products/xworkmate-app`](https://github.com/shipyard-products/xworkmate-app) via `workspace:*`:
 
-| Package Name | Responsibility | Key Routes / Slots |
+| Package Name | Responsibility | Editions |
+| :--- | :--- | :---: |
+| `@ai-workspace-lab/dsh-xworkmate-account` | `accounts.svc.plus` SSO/RBAC/TOTP MFA login, secure credential storage, `profile/sync`, and Settings Account view; disables upstream DeepSeek login | `desktop`, `cloud-web` |
+| `@ai-workspace-lab/dsh-bridge-connector` | Unified `/acp/rpc` bridge executor strictly bound to account auth state (disconnects immediately on sign-out or missing `BRIDGE_AUTH_TOKEN`) | `desktop`, `cloud-web` |
+| `@ai-workspace-lab/dsh-profile-backup-rollback-and-cloud-sync` | Profile snapshot backups, plugin manifest import/export, rollback, and multi-account cloud sync | `desktop`, `cloud-web` |
+| `@ai-workspace-lab/xworkmate-ui` | Unified branding (Worky-Bot SVG + dual-theme tokens), lightweight navigation shell, home fusion, and Cloud-Web-only mobile UX (`html[data-xw-surface="cloud-web"]`) | `desktop`, `cloud-web` |
+
+---
+
+## 3. L2: 24 Built-In Default Extensions & Canonical Repo Matrix (`defaultPlugins`)
+
+All entries declare `builtIn: true, enabled: true, userToggleable: true, removable: false` with zero machine-local `file:` / `link:` dependencies:
+
+| # | Package Name | Version / Source | Editions | Purpose Summary | Canonical Repo |
+| ---: | :--- | :--- | :---: | :--- | :--- |
+| 1 | `dsh-litellm-panel` | `workspace:*` | `desktop`, `cloud-web` | **LiteLLM Resource Center**: unified Gateway / Models / MCP / Skills / Spend tabs with normal-tenant 5-tab read-only view (**replaces retired legacy MCP managers**) | [shipyard-products/dsh-litellm-panel](https://github.com/shipyard-products/dsh-litellm-panel) |
+| 2 | `dsh-isolated-workspaces` | `workspace:*` | `desktop`, `cloud-web` | Dual-track shared/isolated workspaces, shared resource pool, auto-seeded **12 AgentTeams templates (`Template 12`)**; Cloud-Web provides same-origin `/space-proxy/` (HTTP + WS `/api/remote.mux` + stale-cookie reauth + `scopeKey` SHA-256 isolation) | [shipyard-products/dsh-isolated-workspaces](https://github.com/shipyard-products/dsh-isolated-workspaces) |
+| 3 | `dsh-daily-backup` | `workspace:*` | `desktop`, `cloud-web` | Tenant-scoped daily R2 backup and rollback sync | [shipyard-products/dsh-daily-backup](https://github.com/shipyard-products/dsh-daily-backup) |
+| 4 | `dsh-butler-memory` | `workspace:*` | `desktop`, `cloud-web` | Tenant-scoped memory namespace management | [shipyard-products/dsh-butler-memory](https://github.com/shipyard-products/dsh-butler-memory) |
+| 5 | `@ai-workspace-lab/dsh-cloud-handoff` | `workspace:*` | `desktop`, `cloud-web` | Seamless Desktop ↔ Cloud-Web session handoff and resumption | [shipyard-products/xworkmate-app](https://github.com/shipyard-products/xworkmate-app) |
+| 6 | `@ai-workspace-lab/dsh-connectors` | `workspace:*` | `desktop`, `cloud-web` | Remote MCP & Cloud/DevOps connectors with encrypted `ctx.credentials` storage | [shipyard-products/dsh-connectors](https://github.com/shipyard-products/dsh-connectors) |
+| 7 | `dsh-mobile-plugin` | `workspace:*` | `desktop`, `cloud-web` | `/api/mobile/v1` mobile companion API and relay client | [ai-workspace-lab/dsh-mobile-plugin](https://github.com/ai-workspace-lab/dsh-mobile-plugin) |
+| 8 | `dshmarket` | `1.89.1` (npm) | `desktop`, `cloud-web` | Plugin marketplace (consolidated into Plugins page `plugins.tab`) | [dsh-market/dsh-market](https://github.com/dsh-market/dsh-market) |
+| 9 | `@linxin666/dsh-client-ui-task-board` | `0.4.41` (npm) | `desktop`, `cloud-web` | Multi-column task board, Cron scheduling, Permission Gate, and daily spend guardrails | [shipyard-products/dsh-client-ui-task-board](https://github.com/shipyard-products/dsh-client-ui-task-board) |
+| 10 | `@nanmicoder/dsh-agent-teams` | `0.1.34` (npm) | `desktop`, `cloud-web` | AgentTeams multi-agent collaboration engine | [NanmiCoder/dsh-agent-teams](https://github.com/NanmiCoder/dsh-agent-teams) |
+| 11 | `dsh-better-sidebar` | `0.36.0` (npm) | `desktop`, `cloud-web` | Preferred right/bottom workbench (file preview/edit, terminal, Git, subagents) | [ai-workspace-lab/DSH-better-sidebar](https://github.com/ai-workspace-lab/DSH-better-sidebar) |
+| 12 | `dsh-deja` | `0.26.3` (npm) | `desktop`, `cloud-web` | Cross-session long-term memory and `/deja` recall | [ai-workspace-lab/dsh-deja](https://github.com/ai-workspace-lab/dsh-deja) |
+| 13 | `dsh-slack` | `0.7.2` (npm) | `desktop`, `cloud-web` | Optional Slack thread approval notifications and audit mirror | [STARDUSTLC666/dsh-slack](https://github.com/STARDUSTLC666/dsh-slack) |
+| 14 | `@ai-workspace-lab/dsh-profile-backup-rollback-and-cloud-sync` | `workspace:*` | `desktop`, `cloud-web` | Profile snapshot backup, import/export, rollback, and cloud sync (shared with L1) | [shipyard-products/dsh-profile-backup-rollback-and-cloud-sync](https://github.com/shipyard-products/dsh-profile-backup-rollback-and-cloud-sync) |
+| 15 | `@ai-workspace-lab/dsh-xconnect-one` | `workspace:*` | `desktop` | XConnect-One zero-trust overlay connectivity (WireGuard-over-VLESS/XHTTP TLS) | [ai-workspace-xstream/xconnect-one](https://github.com/ai-workspace-xstream/xconnect-one) |
+| 16 | `@ai-workspace-lab/dsh-subagent-antigravity` | `workspace:*` | `desktop` | Stateless one-shot Antigravity CLI (`agy`) subagent adapter | [shipyard-products/dsh-subagent-antigravity](https://github.com/shipyard-products/dsh-subagent-antigravity) |
+| 17 | `@goodandready/dsh-ollama-cloud-provider` | `0.1.46` (npm) | `desktop` (excluded in `cloud-web`) | Ollama Cloud model provider and quota display | [GooDAnDReaDY/dsh-ollama-cloud-provider](https://github.com/GooDAnDReaDY/dsh-ollama-cloud-provider) |
+| 18 | `@ai-workspace-lab/dsh-nvidia-cloud-provider` | `workspace:*` | `desktop` (excluded in `cloud-web`) | NVIDIA NIM cloud model provider | [shipyard-products/dsh-nvidia-cloud-provider](https://github.com/shipyard-products/dsh-nvidia-cloud-provider) |
+| 19 | `@ai-workspace-lab/dsh-aistudio-cloud-provider` | `workspace:*` | `desktop` (excluded in `cloud-web`) | Compliant Google AI Studio (Gemini API) provider with matrix-account quota enforcement | [shipyard-products/dsh-aistudio-cloud-provider](https://github.com/shipyard-products/dsh-aistudio-cloud-provider) |
+| 20 | `dsh-chat-import` | `0.27.3` (npm) | `desktop` | Import/export resumable conversation history across 25+ AI coding agents | [shipyard-products/dsh-chat-import](https://github.com/shipyard-products/dsh-chat-import) |
+| 21 | `@ai-workspace-lab/dsh-browser-use-bundle` | `workspace:*` | `desktop` | Standardized browser-use aggregation bundle | [ai-workspace-lab/deepseek-harness](https://github.com/ai-workspace-lab/deepseek-harness) |
+| 22 | `@deepseek-ai/dsh-browser-use` | `0.4.0-rc.1` (npm) | `desktop` (`bundleLayer: false`) | Browser provider registration (mounted by `dsh-browser-use-bundle`) | [ai-workspace-lab/deepseek-harness](https://github.com/ai-workspace-lab/deepseek-harness) |
+| 23 | `@deepseek-ai/dsh-experimental-browser-use-playwright-mcp` | `0.4.0-rc.1` (npm) | `desktop` (`bundleLayer: false`) | Per-session isolated Playwright MCP Chromium tools (mounted by `dsh-browser-use-bundle`) | [ai-workspace-lab/deepseek-harness](https://github.com/ai-workspace-lab/deepseek-harness) |
+| 24 | `@deepseek-ai/dsh-subagent-claude-code` | `0.4.0-rc.1` (npm) | `desktop` (**strictly banned** in `cloud-web`) | Upstream optional subagent package; Cloud-Web (`allowClaudeSubagent: false`), SRE loops, and A2A Headless Worker enforce zero Anthropic / Claude Code usage | [ai-workspace-lab/deepseek-harness](https://github.com/ai-workspace-lab/deepseek-harness) |
+
+> [!IMPORTANT]
+> **Cloud-Web `excludedBundles` & No-Anthropic Compliance**: `cloud-web` explicitly excludes 8 local/provider/Claude bundles and disables `ui-cua` and `cua-runtime`. All multi-tenant, SRE automation, and A2A Headless Worker surfaces strictly enforce **Apache-2.0 / No-Anthropic** compliance.
+
+---
+
+## 4. `dsh-litellm-panel`: Unified LiteLLM Resource Center
+
+[`dsh-litellm-panel`](https://github.com/shipyard-products/dsh-litellm-panel) replaces retired legacy MCP managers by consolidating gateway configuration previously scattered in YAML into a single sidebar panel with **5 tabs**:
+
+1. **LiteLLM (Gateway)**: Connect once with a Gateway Base URL and personal Virtual Key; sensitive inputs collapse after connecting, and toggling the gateway off disables LiteLLM models, installed MCP servers, and gateway-installed skills together. Admins retain `LITELLM_MASTER_KEY` and Salt Key exclusively on the gateway side.
+2. **Models**: Select from models authorized for the Virtual Key and write them to the `litellm` provider (`DSH_LITELLM_KEY` stored in the DSH credential store). Properties reflect read-only `model_info` returned by the gateway.
+3. **MCP**: Lists authorized MCP servers with install/uninstall toggles; requests proxy through `/<server>/mcp` on LiteLLM so upstream provider secrets never reach the client.
+4. **Skill**: Single-toggle install/remove under `~/.dsh/skills` with hot reload. Existing local skills are marked as already present and cannot be overwritten; install sources come solely from the gateway response (arbitrary client URLs are rejected).
+5. **Spend**: Summarizes the past month's requests, tokens (per million), and USD spend scoped strictly to the caller's Virtual Key.
+
+For **normal tenants (`visibility: tenant-readonly`)**, the panel renders a **5-tab read-only view** exposing authorized gateway state, models, MCP servers, skills, and spend quotas without allowing global routing edits or exposing upstream secrets.
+
+---
+
+## 5. L3: Optional Plugins (`builtIn: false`)
+
+| Package Name | Purpose | Declaration / Repo |
 | :--- | :--- | :--- |
-| `@ai-workspace-lab/dsh-svcplus-account` | `accounts.svc.plus` login, TOTP MFA, secure credential storage, `profile/sync`, and the Settings Account page; disables upstream `deepseek-account` and `ui-settings-account` via `cordis.patch.yml` | `/plugins/svcplus-account/{state,login,mfa,mfa/cancel,sync,signout}`; `settings.section` (`svcplus-account`) |
-| `@ai-workspace-lab/dsh-bridge-connector` | Unified `/acp/rpc` bridge executor strictly bound to `ctx.svcplusAccount` (disconnects immediately on sign-out or missing `BRIDGE_AUTH_TOKEN`) | Host Cordis service (no standalone UI) |
-| `@ai-workspace-lab/xworkmate-ui-brand` | Disables upstream `ui-brand-official` and provides Worky-Bot brand mark, wordmark, and light/dark CSS variables | `sidebar.brand.mark`, `sidebar.brand.name`, `conversation.hero.brand.mark` |
-| `@ai-workspace-lab/xworkmate-ui-layout` | Lightweight desktop shell navigation, top-bar utilities, native bridge client, and establishes `dsh-better-sidebar` as the sole preferred right workbench sidebar | `sidebar.panellist`, `conversation.session.header.utilities`, `sidebar.footer.action` |
-| `@ai-workspace-lab/xworkmate-ui-home` | Empty-session home fusion zone and 4 quick-launch distribution cards (`dsh-chat-import` / `dsh-deja` / `dsh-agent-teams` / `ds-harness-remote`) | `conversation.input.dock`, `main` |
+| `@ai-workspace-lab/dsh-gfeature-flags` | Admin/operator feature flags (e.g., `panel-ai-workspace-cloud-web`, canary cohorts) | `distro.manifest.json -> optionalPlugins` |
+| `@ai-workspace-lab/dsh-env-sync` | Bidirectional env awareness, Ansible Pull alignment, and PQC archive sync | `distro.manifest.json -> optionalPlugins` |
+| `@ai-workspace-lab/dsh-workbench-analytics` | Standalone workbench analytics dashboard (5 views, KPIs, heatmap, recent TaskThreads) | [shipyard-products/dsh-workbench-analytics](https://github.com/shipyard-products/dsh-workbench-analytics) |
+| `@ai-workspace-lab/dsh-a2a-bridge` | Standalone A2A & MCP bridge connecting DSH, AGY, and Codex | [shipyard-products/dsh-a2a-bridge](https://github.com/shipyard-products/dsh-a2a-bridge) |
+| `@ai-workspace-lab/dsh-subagent-acp` | Standalone ACP subagent for Codex / Gemini CLI (strictly rejects `claude` passthrough) | [shipyard-products/dsh-subagent-acp](https://github.com/shipyard-products/dsh-subagent-acp) |
 
 ---
 
-## 3. L2: 17 Built-In Curated Extensions and `ai-workspace-lab` Mirror Matrix
-
-All 17 items are explicitly declared in `dsh-distro/distro.manifest.json -> defaultPlugins` with `builtIn: true, enabled: true, userToggleable: true, removable: false`, each with a corresponding wrapper directory in `dsh-distro/packages/` and zero machine-local `file:`/`link:` dependencies:
-
-| # | Package Name | Version / Source | Purpose | `bundleLayer` | Org Mirror Repository |
-| ---: | :--- | :--- | :--- | :---: | :--- |
-| 1 | `@ai-workspace-lab/dsh-xconnect-one` | `workspace:*` | Built-in XConnect-One zero-trust intranet connectivity (WireGuard-over-VLESS/XHTTP TLS) and settings page | `true` | [ai-workspace-xstream/xconnect-one](https://github.com/ai-workspace-xstream/xconnect-one) |
-| 2 | `dshmarket` | `1.85.1` (npm) | Third-party plugin marketplace (merged into the Plugins page `plugins.tab` by default) | `true` | [ai-workspace-lab/dsh-market](https://github.com/ai-workspace-lab/dsh-market) |
-| 3 | `@ai-workspace-lab/dsh-connectors` | `workspace:*` | Remote MCP & Cloud/DevOps Connectors (GitHub/Gitea/GitLab/Vault/Cloudflare/GCP, etc.) | `true` | [ai-workspace-lab/dsh-connectors](https://github.com/ai-workspace-lab/dsh-connectors) |
-| 4 | `@ai-workspace-lab/dsh-subagent-antigravity` | `workspace:*` | Antigravity ACP subagent provider (`agy acp`) | `true` | [ai-workspace-lab/dsh-subagent-antigravity](https://github.com/ai-workspace-lab/dsh-subagent-antigravity) |
-| 5 | `@deepseek-ai/dsh-browser-use` | `0.2.2-rc.5` (npm) | Browser control provider registration (mounted by `dsh-browser-use-bundle`) | `false` | [ai-workspace-lab/deepseek-harness](https://github.com/ai-workspace-lab/deepseek-harness) |
-| 6 | `@deepseek-ai/dsh-cua-bundle` | `0.2.2-rc.5` (npm) | macOS Computer Use control and permission setup (`darwin` only) | `true` | [ai-workspace-lab/deepseek-harness](https://github.com/ai-workspace-lab/deepseek-harness) |
-| 7 | `@deepseek-ai/dsh-experimental-browser-use-playwright-mcp` | `0.2.2-rc.5` (npm) | Per-session isolated Playwright MCP Chromium tooling (mounted by `dsh-browser-use-bundle`) | `false` | [ai-workspace-lab/deepseek-harness](https://github.com/ai-workspace-lab/deepseek-harness) |
-| 8 | `@deepseek-ai/dsh-subagent-claude-code` | `0.2.2-rc.5` (npm) | Official Claude Code Agent SDK subagent | `true` | [ai-workspace-lab/deepseek-harness](https://github.com/ai-workspace-lab/deepseek-harness) |
-| 9 | `@goodandready/dsh-ollama-cloud-provider` | `0.1.42` (npm) | Ollama Cloud model integration and quota display | `true` | [ai-workspace-lab/dsh-ollama-cloud-provider](https://github.com/ai-workspace-lab/dsh-ollama-cloud-provider) |
-| 10 | `@ai-workspace-lab/dsh-nvidia-cloud-provider` | `workspace:*` | NVIDIA NIM cloud model provider (aligned with `dsh-llm@0.2.2-rc.5` error codes; compatibility alias `@haitaopanhq/dsh-nvidia-cloud-provider`) | `true` | [ai-workspace-lab/dsh-nvidia-cloud-provider](https://github.com/ai-workspace-lab/dsh-nvidia-cloud-provider) |
-| 11 | `@linxin666/dsh-client-ui-task-board` | `0.4.22` (npm) | Sidebar multi-column task board and Host-side scheduled execution | `true` | [ai-workspace-lab/dsh-client-ui-task-board](https://github.com/ai-workspace-lab/dsh-client-ui-task-board) |
-| 12 | `@nanmicoder/dsh-agent-teams` | `0.1.31` (npm) | AgentTeams multi-agent collaboration teams | `true` | [ai-workspace-lab/dsh-agent-teams](https://github.com/ai-workspace-lab/dsh-agent-teams) |
-| 13 | `ds-harness-remote` | `0.6.8` (npm) | End-to-end encrypted remote access and cross-device collaboration (default `serverUrl: https://ai-desktop.svc.plus`) | `true` | [ai-workspace-lab/ds-harness-remote](https://github.com/ai-workspace-lab/ds-harness-remote) |
-| 14 | `dsh-better-sidebar` | `0.33.0` (npm) | Preferred right/bottom workbench (file rendering/editing, terminal, Git, and subagents; replaces retired `ui-sidebar-files`) | `true` | [ai-workspace-lab/DSH-better-sidebar](https://github.com/ai-workspace-lab/DSH-better-sidebar) |
-| 15 | `@ai-workspace-lab/dsh-browser-use-bundle` | `workspace:*` | Standardized browser capability aggregation bundle (replaces legacy local-path symlinks) | `true` | [ai-workspace-lab/deepseek-harness](https://github.com/ai-workspace-lab/deepseek-harness) |
-| 16 | `dsh-chat-import` | `0.26.9` (npm) | Imports historical sessions from Claude Code / Codex / ChatGPT / Cursor / Gemini / OpenCode, etc. | `true` | [ai-workspace-lab/dsh-chat-import](https://github.com/ai-workspace-lab/dsh-chat-import) |
-| 17 | `dsh-deja` | `0.25.2` (npm) | Cross-session long-term memory and `/deja` context recall (forked from `deja-vu` and renamed `dsh-deja`) | `true` | [ai-workspace-lab/dsh-deja](https://github.com/ai-workspace-lab/dsh-deja) |
-
-> [!TIP]
-> `dsh-browser-use` and `dsh-experimental-browser-use-playwright-mcp` are marked `bundleLayer: false` in the manifest and mounted uniformly by `@ai-workspace-lab/dsh-browser-use-bundle` to prevent route conflicts from inserting the same service twice into `dsh.profile.bundles`.
-
----
-
-## 4. L3: Standalone Optional Plugin — `@ai-workspace-lab/dsh-workbench-analytics`
-
-To keep the distribution core lean, the **workbench analytics dashboard** from the legacy XWorkmate client has been extracted into a non-built-in DSH plugin repository:
-
-- **Repository URL**: https://github.com/ai-workspace-lab/dsh-workbench-analytics (`main` branch)
-- **Positioning**: `dsh.builtIn: false`; excluded from the distribution's `distro.manifest.json` / `profile/package.json`. Users can install it into `$DSH_HOME/profiles/xworkmate-distro` on demand and disable or uninstall it anytime.
-- **Core capabilities**:
-  - **Host-side read-only aggregation** (`GET /plugins/workbench-analytics/summary?range=all|30d|7d`): Protected by `webServer.verifyDesktop`, reads actual session logs directly under `$DSH_HOME/sessions/` (supporting both `.v4.jsonl.zstd` and `.jsonl`).
-  - **5 views**: Overview, Model Analytics, My To-Dos, Projects / Initiatives, and Inbox, with live `All / 30d / 7d` range filtering and a `+` button for new sessions.
-  - **Overview dashboard**: 2×4 KPI cards (`TaskThreads` / Messages / Total Tokens / Active Days / Pending / Active Initiatives / Archived Artifacts / Top Model), a 52-week GitHub-style activity contribution heatmap, a recent `TaskThreads` table with fixed column width overlap and truncation issues, and a right-side insights rail (7-day workload trend, weekly rhythm progress ring, and AI curation tips).
-
----
-
-## 5. Strict DSH `0.2.2-rc.5` Plugin Development Contracts
-
-Every newly integrated or custom-built DSH plugin must satisfy these three hard rules:
+## 6. DSH `0.4.0-rc.1` Plugin Development Contracts
 
 1. **Browser module format (`window.__ModuleLoader__.load`)**:
-   - `@deepseek-ai/dsh-client-modules@0.2.2-rc.5` uses a lazy CJS module registry to load browser code and **does not support bare ESM `import ... from "react"` emitted directly by `tsc`**.
-   - Dual-target builds via `tsdown` are mandatory:
-     - Node target: `lib/index.js` (ESM + `.d.ts`).
-     - Browser target: `lib/client.js` (CJS, `platform: 'browser'`, keeping only `@deepseek-ai/cordis`, `react`, and `react/jsx-runtime` as externals), wrapped with `banner` / `intro` / `footer`:
-       ```js
-       window.__ModuleLoader__.load({ id: "<package-name>", factory: (require) => {
-         var module = { exports: {} }; var exports = module.exports;
-         // bundled code
-         return module.exports;
-       } });
-       ```
-   - `dsh-distro/scripts/verify-distro.mjs` includes a static gate verifying that every workspace package declaring `dsh.client` emits `window.__ModuleLoader__.load(` in its `exports["./client"]` artifact.
-2. **Do not import cross-package React components from `./client`**:
-   - Browser `./client` artifacts contain the `window.__ModuleLoader__` wrapper and cannot be imported directly by other packages in Node/Vitest or `tsdown`. Pure React components shared across packages (such as `XWorkmateBrandMark`) must be extracted into separate modules and exported from the package root entry.
-3. **Cordis v4 service instantiation contract**:
-   - When registering HTTP routes, hold the real `Service` instance (`const service = new MyService(ctx, config)`). **Never** cast the `ForkScope` returned by `ctx.plugin(MyService, config)` to a service instance, or route handlers will throw `is not a function` when invoking service methods.
+   - `@deepseek-ai/dsh-client-modules@0.4.0-rc.1` loads browser bundles via a lazy CJS registry. Plugins must emit dual targets with `tsdown` (Node ESM `lib/index.js` + browser CJS wrapper `lib/client.js`).
+   - `dsh-distro/scripts/verify-distro.mjs` enforces that every package declaring `dsh.client` emits `window.__ModuleLoader__.load(`.
+2. **SDK dependency purity**:
+   - Optional standalone plugins must declare `@deepseek-ai/dsh*` under `devDependencies` or `peerDependencies` — never bundle kernel copies inside `dependencies` or hardcode local `file:` / `link:` paths.
+3. **Cordis `~4.3.0` service instantiation & credential safety**:
+   - Route handlers must hold real `Service` instances (never cast the `ForkScope` returned by `ctx.plugin(...)`).
+   - Secrets and OAuth tokens must use `ctx.credentials` (or Cloud-Web Vault KV zero-disk injection) — never `settings.json` or browser-exposed state.

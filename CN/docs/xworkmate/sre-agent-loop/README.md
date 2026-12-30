@@ -23,7 +23,7 @@ tags:
 # XWorkmate 可组合 SRE / OPS / Alert / CodeAgent 闭环插件规划总览
 
 > [!IMPORTANT]
-> **文档状态：规划草案（`proposed-not-applied`）**。本目录定义依托 XWorkmate DSH 发行版（`@deepseek-ai/dsh@0.2.2-rc.5`）与已有生态插件的**目标演进架构、协议契约、Vault KV v2 凭据路径及分阶段实施路线**。文中所有新插件仓库、AgentTeams `profiles` 模板与 Vault 路径均为设计规范，**不代表已完成开发或生产验收**；文中示例配置均不含真实凭据、真实 Token 或本机路径。
+> **文档状态：规划草案（`proposed-not-applied`）**。本目录定义依托 XWorkmate DSH 发行版（`@deepseek-ai/dsh@0.4.0-rc.1`）与已有生态插件的**目标演进架构、协议契约、Vault KV v2 凭据路径及分阶段实施路线**。文中所有新插件仓库、AgentTeams `profiles` 模板与 Vault 路径均为设计规范，**不代表已完成开发或生产验收**；文中示例配置均不含真实凭据、真实 Token 或本机路径。
 
 ---
 

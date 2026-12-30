@@ -1,11 +1,13 @@
 ---
-title: "Scenario Whitepaper (growth): Directory & Full xworkmate-dsh-distro Markdown Documentation Index"
-description: Summary of all 26 Markdown documents under docs/reference/xworkmate-dsh-distro (including 6 XWorkmate DSH distro core architecture docs, 1 AgentTeams scenario catalog overview, 9 scenario whitepapers with 9 companion Xiaohongshu posts, and this directory index).
+title: "Scenario Whitepaper (growth): Directory & xworkmate-dsh-distro Documentation Index"
+description: Summary of core architecture docs, the 12 curated AgentTeams scenario templates catalog, and technical whitepapers under docs/xworkmate/dsh-distro/.
 entity: xworkmate
 doc_type: reference
 lang: en
 slug: xworkmate-dsh-distro-scenario-growth-readme
 status: published
+updated: 2026-12-30
+author: Haitao Pan / XWork Technologies LLC
 tags:
 - xworkmate
 - agent-teams
@@ -14,9 +16,9 @@ tags:
 - documentation
 ---
 
-# Scenario Whitepaper (growth) Directory & Full `xworkmate-dsh-distro` Markdown Documentation Index
+# Scenario Whitepaper (growth) Directory & `xworkmate-dsh-distro` Documentation Index
 
-This index summarizes all Markdown documents under `docs/reference/xworkmate-dsh-distro/` (**26 documents** in total), and cross-links bidirectionally with the bottom of the primary scenario whitepaper [Website Growth, SEO/GEO & Ads Delivery Loop (web-growth-seo-ads-loop)](web-growth-seo-ads-loop.md).
+This index summarizes technical documentation under `docs/xworkmate/dsh-distro/` and cross-links with [Website Growth, SEO/GEO & Ads Delivery Loop (web-growth-seo-ads-loop)](web-growth-seo-ads-loop.md). Single Source of Truth artifacts for all **12 curated scenario templates** (including #12 `chaos-mesh-resilience-drill`) live in [`shipyard-kit/dsh-workspace-templates`](https://github.com/shipyard-kit/dsh-workspace-templates).
 
 ---
 
@@ -24,43 +26,37 @@ This index summarizes all Markdown documents under `docs/reference/xworkmate-dsh
 
 | Document | Type | Title / Description |
 | :--- | :--- | :--- |
-| [README.md](README.md) | Directory Index | Scenario Whitepaper (growth) Directory & Full `xworkmate-dsh-distro` Markdown Documentation Index (this file) |
-| [web-growth-seo-ads-loop.md](web-growth-seo-ads-loop.md) | Scenario Whitepaper | Scenario Whitepaper (growth): Website Growth, SEO/GEO & Ads Delivery Loop (including the 4-layer, 21-item Web Agent Readiness Checklist) |
-| [web-growth-seo-ads-loop-xhs.md](web-growth-seo-ads-loop-xhs.md) | Companion Social Post | Xiaohongshu Companion Post: Revamped your site, SEO/GEO, and ads, yet still blocked from crawlers? Here comes the 4-Bot growth engineering loop |
+| [README.md](README.md) | Directory Index | Scenario Whitepaper (growth) Directory & `xworkmate-dsh-distro` Documentation Index (this file) |
+| [web-growth-seo-ads-loop.md](web-growth-seo-ads-loop.md) | Scenario Whitepaper | Website Growth, SEO/GEO & Ads Delivery Loop (incl. the 4-layer, 21-item Web Agent Readiness Checklist) |
 
 ---
 
-## 2. XWorkmate DSH Distro Core Architecture Docs (6 Documents)
+## 2. XWorkmate DSH `0.4.0-rc.1` Core Architecture Docs (6 Documents)
 
 | No. | Document | Title |
 | :--- | :--- | :--- |
 | 0 | [README.md](../../README.md) | XWorkmate (Out-of-the-Box DeepSeek Harness Distro) Architecture Overview & Documentation Index |
 | 1 | [01-architecture-and-thin-shell.md](../../01-architecture-and-thin-shell.md) | XWorkmate DSH Distro: Flutter Thin Shell, Embedded Runtime & Launcher Architecture |
-| 2 | [02-plugin-ecosystem-and-mirror-matrix.md](../../02-plugin-ecosystem-and-mirror-matrix.md) | XWorkmate DSH Distro: Plugin Tiered Governance, 17 Built-in Curated Extensions & GitHub Mirror Matrix |
+| 2 | [02-plugin-ecosystem-and-mirror-matrix.md](../../02-plugin-ecosystem-and-mirror-matrix.md) | XWorkmate DSH Distro: Dual-Edition Plugin Matrix, LiteLLM Resource Center & GitHub Repo Index |
 | 3 | [03-ui-ux-brand-and-slot-architecture.md](../../03-ui-ux-brand-and-slot-architecture.md) | XWorkmate DSH Distro: Brand Visuals, Slot System & UI/UX Design Specification |
 | 4 | [04-auth-security-and-remote-services.md](../../04-auth-security-and-remote-services.md) | XWorkmate DSH Distro: Unified Authentication, Security Red Lines & Three Independent Remote Service Contracts |
 | 5 | [05-build-verification-and-troubleshooting.md](../../05-build-verification-and-troubleshooting.md) | XWorkmate DSH Distro: Build Packaging, Automated Verification & Troubleshooting Playbook |
 
 ---
 
-## 3. AgentTeams General Scenario Catalog Overview (1 Document)
+## 3. AgentTeams 12 Curated Scenario Templates Index
 
-| Document | Title |
-| :--- | :--- |
-| [agent-teams-scenarios/README.md](../README.md) | XWorkmate AgentTeams General Scenario Catalog Planning & Open-Source Dependency Governance Overview |
-
----
-
-## 4. 9 AgentTeams Scenario Whitepapers & Companion Xiaohongshu Posts (18 Documents)
-
-| Category (`category`) | Scenario ID | Scenario Whitepaper | Companion Xiaohongshu Post |
+| Category | Scenario ID | Whitepaper | SSOT Template Repo |
 | :--- | :--- | :--- | :--- |
-| `sre` | `sre-closed-loop` | [Observability-Driven SRE Closed Loop](../sre/sre-closed-loop.md) | [Stop Panicking Over Midnight Alerts — 4 AI Bots Run the SRE Ops Loop](../sre/sre-closed-loop-xhs.md) |
-| `automation` | `daily-briefing-cron` | [Daily Patrol & Morning Briefing Generation](../automation/daily-briefing-cron.md) | [Auto-Delivered Every Morning at 9 AM: 3 Read-Only AI Bots Handle Your Service Health Briefing](../automation/daily-briefing-cron-xhs.md) |
-| `engineering` | `multi-repo-pr-review` | [Multi-Repo PR Review & Security Gate](../engineering/multi-repo-pr-review.md) | [Multi-Repo PR Review & Security Gate (Companion Post)](../engineering/multi-repo-pr-review-xhs.md) |
-| `content` | `indie-content-factory` | [Multi-Channel Technical Content Factory](../content/indie-content-factory.md) | [Stop Letting AI Hallucinate Tech Posts! 4 Bots Turn Real Troubleshooting Logs into Multi-Channel Content](../content/indie-content-factory-xhs.md) |
-| `data` | `data-reconciliation-clean` | [Multi-Format File Cleaning & Billing/Log Reconciliation](../data/data-reconciliation-clean.md) | [Drowning in Hundreds of CSV/JSON Invoices? 3 Local Bots Clean & Reconcile with Zero Mutation](../data/data-reconciliation-clean-xhs.md) |
-| `research` | `ecosystem-competitor-research` | [Competitor & Open-Source Ecosystem Deep Research](../research/ecosystem-competitor-research.md) | [Competitor & Open-Source Ecosystem Deep Research (Companion Post)](../research/ecosystem-competitor-research-xhs.md) |
-| `engineering` | `multi-platform-release-loop` | [5-Platform Build, Test & Release Loop](../engineering/multi-platform-release-loop.md) | [5-Platform Build, Test & Release Loop (Companion Post)](../engineering/multi-platform-release-loop-xhs.md) |
-| `finops` | `finops-cost-governance` | [FinOps Multi-Cloud Cost Attribution & Agent Loop](../finops/finops-cost-governance.md) | [Cloud Bills Never Match? 4 AI Bots Connect OpenCost, CUR 2.0 & IaC into a Cost-Saving Loop](../finops/finops-cost-governance-xhs.md) |
-| `growth` | `web-growth-seo-ads-loop` | [Website Growth, SEO/GEO & Ads Delivery Loop](web-growth-seo-ads-loop.md) | [Revamped Your Site, SEO/GEO, and Ads, Yet Still Blocked from Crawlers? Here Comes the 4-Bot Growth Engineering Loop](web-growth-seo-ads-loop-xhs.md) |
+| `sre` | `sre-closed-loop` | [Observability-Driven SRE Closed Loop](../sre/sre-closed-loop.md) | [templates/sre-closed-loop](https://github.com/shipyard-kit/dsh-workspace-templates/tree/main/templates/sre-closed-loop) |
+| `automation` | `daily-briefing-cron` | [Daily Ops Inspection & Briefing](../automation/daily-briefing-cron.md) | [templates/daily-briefing-cron](https://github.com/shipyard-kit/dsh-workspace-templates/tree/main/templates/daily-briefing-cron) |
+| `engineering` | `multi-repo-pr-review` | [Multi-Repo PR Review & Security Gate](../engineering/multi-repo-pr-review.md) | [templates/multi-repo-pr-review](https://github.com/shipyard-kit/dsh-workspace-templates/tree/main/templates/multi-repo-pr-review) |
+| `content` | `indie-content-factory` | [Multi-Channel Technical Content Factory](../content/indie-content-factory.md) | [templates/indie-content-factory](https://github.com/shipyard-kit/dsh-workspace-templates/tree/main/templates/indie-content-factory) |
+| `data` | `data-reconciliation-clean` | [Multi-Format File Cleaning & Reconciliation](../data/data-reconciliation-clean.md) | [templates/data-reconciliation-clean](https://github.com/shipyard-kit/dsh-workspace-templates/tree/main/templates/data-reconciliation-clean) |
+| `research` | `ecosystem-competitor-research` | [Competitor & Open-Source Ecosystem Deep Research](../research/ecosystem-competitor-research.md) | [templates/ecosystem-competitor-research](https://github.com/shipyard-kit/dsh-workspace-templates/tree/main/templates/ecosystem-competitor-research) |
+| `engineering` | `multi-platform-release-loop` | [5-Platform Build, Test & Release Loop](../engineering/multi-platform-release-loop.md) | [templates/multi-platform-release-loop](https://github.com/shipyard-kit/dsh-workspace-templates/tree/main/templates/multi-platform-release-loop) |
+| `finops` | `finops-cost-governance` | [FinOps Multi-Cloud Cost Attribution & Agent Loop](../finops/finops-cost-governance.md) | [templates/finops-cost-governance](https://github.com/shipyard-kit/dsh-workspace-templates/tree/main/templates/finops-cost-governance) |
+| `growth` | `web-growth-seo-ads-loop` | [Website Growth, SEO/GEO & Ads Delivery Loop](web-growth-seo-ads-loop.md) | [templates/web-growth-seo-ads-loop](https://github.com/shipyard-kit/dsh-workspace-templates/tree/main/templates/web-growth-seo-ads-loop) |
+| `engineering` | `static-analysis-arch-governance` | [Static Analysis, Code Quality & Architecture Governance Loop](../engineering/static-analysis-arch-governance.md) | [templates/static-analysis-arch-governance](https://github.com/shipyard-kit/dsh-workspace-templates/tree/main/templates/static-analysis-arch-governance) |
+| `data` | `pg-dba-audit-optimization` | [Open-Source PG DBA Audit & Optimization](../data/pg-dba-audit-optimization.md) | [templates/pg-dba-audit-optimization](https://github.com/shipyard-kit/dsh-workspace-templates/tree/main/templates/pg-dba-audit-optimization) |
+| `sre` | `chaos-mesh-resilience-drill` | See SSOT template repo | [templates/chaos-mesh-resilience-drill](https://github.com/shipyard-kit/dsh-workspace-templates/tree/main/templates/chaos-mesh-resilience-drill) |

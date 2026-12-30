@@ -8,8 +8,8 @@ slug: agent-plugin-center
 linkTitle: Agent Plugin Center
 status: published
 date: 2026-12-27
-updated: 2026-12-27
-author: 潘海涛
+updated: 2026-12-30
+author: Haitao Pan / XWork Technologies LLC
 tags:
 - xworkmate
 - deepseek-harness
@@ -72,12 +72,11 @@ The counts below reflect the Plugin Center's "Supported Hosts" filter across **F
 
 From the "Device & OS Support Notes" at the bottom of the Plugin Center:
 
-- **Supported devices**: Mainstream versions of macOS, Windows, Linux, iOS, and Android.
-- **Unsupported devices**: Huawei HarmonyOS is not currently supported.
+- **Supported platforms & editions**: macOS, Linux (Debian 13 / Ubuntu 26.04 LTS / Fedora 44), Windows 10/11, iOS / Android, and Cloud-Web Multi-Tenant ([`https://xworkmate-cloud.svc.plus/`](https://xworkmate-cloud.svc.plus/)).
 
 ### 1.5 Relationship to Built-In Plugins in the XWorkmate DSH Distribution
 
-The Plugin Center handles "install-on-demand" plugin distribution, whereas the XWorkmate DSH distribution also maintains its own built-in plugin tiering (5 first-class distribution plugins, 17 built-in curated extensions, and independent optional plugins). See [XWorkmate DSH Distribution: Plugin Tiering Governance, 17 Built-In Curated Extensions, and GitHub Mirror Matrix](/docs/xworkmate/xworkmate-dsh-distro-02-plugin-ecosystem-and-mirror-matrix/). Note that the "17" refers to different sets in each document: in the distribution doc it means built-in curated extensions, while in the Plugin Center it means independently installable first-party `@ai-workspace-lab/*` plugins.
+The Plugin Center handles "install-on-demand" plugin distribution, whereas XWorkmate `v1.2.9` (DSH `0.4.0-rc.1`) ships dual-edition built-in plugin matrices (**28** built-in default plugins on Local Desktop / **20** lightweight built-in plugins on Cloud-Web Multi-Tenant, including `dsh-litellm-panel` and `dsh-isolated-workspaces`). See [XWorkmate DSH Distribution: Dual-Edition Plugin Matrix, LiteLLM Resource Center, and GitHub Repository Index](/docs/en/xworkmate/xworkmate-dsh-distro-02-plugin-ecosystem-and-mirror-matrix/).
 
 ## 2. First-Party Plugin Matrix (`shipyard-products` · 17 `@ai-workspace-lab/*`)
 
@@ -184,7 +183,7 @@ The following 7 plugins come from the Plugin Center's "Recommended Community DSH
 | Multi-Column Task Board UI | [`@linxin666/dsh-client-ui-task-board`](https://www.npmjs.com/package/@linxin666/dsh-client-ui-task-board) | 0.4.40 | DSH, XWorkmate | DSH Web sidebar multi-column task board where cards dispatch directly to live agent sessions and scheduled jobs | [zhu1090093659/dsh-web](https://github.com/zhu1090093659/dsh-web) |
 | DSH Mobile Companion Plugin | [`dsh-mobile-plugin`](https://www.npmjs.com/package/dsh-mobile-plugin) | 0.5.226 | DSH | Exposes `/api/mobile/v1` and a relay client to connect desktop DSH configs with mobile companion apps | [WNLUO/dsh-mobile-plugin](https://github.com/WNLUO/dsh-mobile-plugin) |
 | Session-Level Repo Watcher Superagent | [`dsh-session-superagent`](https://www.npmjs.com/package/dsh-session-superagent) | 2.0.136 | DSH | Superagent that watches GitHub repository activity and automatically wakes DSH sessions when action items appear | [MYCF711/dsh-session-superagent](https://github.com/MYCF711/dsh-session-superagent) |
-| macOS Computer Use Capability Bundle | [`@deepseek-ai/dsh-cua-bundle`](https://www.npmjs.com/package/@deepseek-ai/dsh-cua-bundle) | 0.2.2-alpha.2 (snapshot; check live npm version) | DSH | Official optional macOS Computer Use and system permission configuration bundle. Page note: optional on macOS · verify dsh version compatibility before installing (also see DSH `0.2.2-rc.5` distro matrix) | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) |
+| macOS Computer Use Capability Bundle | [`@deepseek-ai/dsh-cua-bundle`](https://www.npmjs.com/package/@deepseek-ai/dsh-cua-bundle) | 0.4.0-rc.1 (check live npm version) | DSH (Desktop only) | Official optional macOS Computer Use and system permission configuration bundle (disabled on Cloud-Web Multi-Tenant) | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) |
 
 Install commands (the page also lets you toggle to `npm i -g <package>` or `npx -y <package>`):
 
@@ -273,13 +272,12 @@ The [Official Download Center](https://xworktech.com/download) offers download e
 
 OS support:
 
-- **Supported devices**: Mainstream versions of macOS, Windows, Linux, iOS, and Android.
-- **Unsupported devices**: Huawei HarmonyOS is not currently supported.
+- **Supported platforms & editions**: macOS, Linux (Debian 13 / Ubuntu 26.04 LTS / Fedora 44), Windows 10/11, iOS / Android, and Cloud-Web Multi-Tenant ([`https://xworkmate-cloud.svc.plus/`](https://xworkmate-cloud.svc.plus/)).
 
 ## Related Documents
 
 - [XWorkmate Product Documentation Overview](/docs/xworkmate/overview/)
 - [XWorkmate DeepSeek Harness Distribution Architecture Overview and Index](/docs/xworkmate/xworkmate-dsh-distro-readme/)
-- [XWorkmate DSH Distribution: Plugin Tiering Governance, 17 Built-In Curated Extensions, and GitHub Mirror Matrix](/docs/xworkmate/xworkmate-dsh-distro-02-plugin-ecosystem-and-mirror-matrix/)
+- [XWorkmate DSH Distribution: Dual-Edition Plugin Matrix, LiteLLM Resource Center, and GitHub Repository Index](/docs/en/xworkmate/xworkmate-dsh-distro-02-plugin-ecosystem-and-mirror-matrix/)
 - [Multi-Agent Cross-Language Collaboration and A2A Service Mesh Overview](/docs/xworkmate/xworkmate-a2a-agent-mesh-readme/)
 - [Composable SRE / OPS Closed-Loop Plugin Overview](/docs/xworkmate/xworkmate-sre-agent-loop-readme/)

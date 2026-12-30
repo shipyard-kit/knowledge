@@ -1,12 +1,14 @@
 ---
 title: DSH 插件集成、社区 A2A 方案评估与 DSH Headless Worker 设计
-description: 基于零上游内核补丁与全独立可选插件（builtIn false）原则，评估 dsh-connectors 与社区 A2A/ACP 插件，给出本地 DSH 联调路径，并设计将 DSH Headless Worker 暴露为标准 A2A Server 的安全边界与人工确认门。
+description: 基于 DSH 0.4.0-rc.1 零上游内核补丁、Apache-2.0 / No-Anthropic 合规与全独立可选插件（builtIn false）原则，梳理 @ai-workspace-lab/dsh-connectors、dsh-a2a-bridge、dsh-isolated-workspaces、dsh-litellm-panel、dsh-subagent-antigravity 的协作边界与 DSH Headless Worker A2A Server 安全红线。
 entity: xworkmate
 doc_type: reference
 lang: zh
 slug: xworkmate-a2a-agent-mesh-02-dsh-integration
 status: proposed-not-applied
 date: 2026-12-16
+updated: 2026-12-30
+author: 潘海涛
 tags:
 - dsh
 - xworkmate
@@ -21,22 +23,23 @@ tags:
 # 02 · DSH 插件集成、社区 A2A 方案评估与 DSH Headless Worker 设计
 
 > [!IMPORTANT]
-> **文档状态：规划草案（`proposed-not-applied`）**。文中对 `dsh-agents`、`dsh-task-board`、`dsh-connectors` 与 `dsh-subagent-antigravity` 的描述基于现有代码与文档的只读核验；Path A/B 实测步骤与 `@ai-workspace-lab/dsh-a2a-server` 封装设计尚待在独立 DSH Profile 中执行验收。
+> **文档状态：规划与集成基线（`proposed-not-applied` · 已对齐 DSH `0.4.0-rc.1` / XWorkmate `v1.2.9`）**。本文严格遵循**零 `@deepseek-ai/*` 内核补丁**、**`builtIn: false` 可选插件边界**及 **Apache-2.0 / No-Anthropic** 合规约束（严禁启用 Claude Code CLI 或 Anthropic SDK）。
 
 ---
 
-## 一、DSH 生态现有多 Agent 组件边界盘点
+## 一、DSH `0.4.0-rc.1` 生态现有多 Agent 与隔离组件边界盘点
 
-根据对本地 `dsh-web`、`dsh-connectors` 与 `dsh-subagent-antigravity` 的只读分析，DSH 内部已具备完备的单宿主协同与工作台能力，但跨主机、跨语言服务编排存在明确边界：
+面向 `@deepseek-ai/dsh@0.4.0-rc.1`（Cordis `~4.3.0`）发行版，核心协同、隔离、资源中心与桥接组件边界如下：
 
 | 现有组件 | 核心定位 | 已验证强项 | 跨语言/常驻服务网格边界 |
 | :--- | :--- | :--- | :--- |
-| **`dsh-agents`** | 小队与成员定义账本（`ledger.json`） | `team:squad` 系统提示词注入、成员预设/模型钉死、10 个 `squads_*` 工具、自动开启 Lead Team 模式 | 子代理强依赖 DSH 预设并继承 Lead 权限（`subagent` 无独立权限参数）；成员运行在同一 DSH Host 会话树内。 |
-| **`.agent-teams` 运行时** | Captain + Worker DAG 任务与邮箱引擎 | `team.json` + `inbox/*.jsonl`、`attemptId` 租约、`toolFilter.allow/deny`、`reviewPolicy` | 原生针对 DSH 同构会话调度；调用外部编程工具需依赖 ACP 引擎（缺少可用引擎时触发熔断）。 |
-| **`dsh-task-board`** | 宿主权威长程看板（Schema v7） | Cron/单次定时、防休眠、`<<<FREEZE` 交接、Permission Gate、每日 `spendBudgetTokens` 熔断、`record-external-outcome` | 面向单个工作台账本与父卡子任务调度；不是跨网络标准 Agent RPC 协议。 |
-| **`dsh-task-board-team`** | 云端 `team-hub` 租约镜像桥 | 15s 心跳 + 60s 租约（20s 续约）、`question-report` 路由、强制本地保留 `approval/request` | 耦合 `team-hub` REST/WS v1.0.0 看板协议，未实现 A2A Agent Card 与 `message/stream`。 |
-| **`dsh-subagent-antigravity`** | Antigravity CLI (`agy`) 适配器 | 受控子进程管理、`stream-json` NDJSON 严格结果解析、错误脱敏 | 仅支持一次性无状态运行（`inheritsParentContext = false`），无多轮 `input-required` 与常驻服务能力。 |
-| **`dsh-connectors`** | 连接器设置面板与远程 MCP 桥 | `ctx.credentials` 加密存储、OAuth PKCE/Device Flow、`mcp-bridge.ts`（Streamable HTTP/SSE） | **已现成可用**作为远程 A2A MCP Bridge 挂载入口；唯一约束是 `callRemoteMcpTool` 默认 60s 超时。 |
+| **`dsh-isolated-workspaces`** | 双轨共享/隔离工作空间与公共资源池（内置） | 自动预置 `shipyard-kit/dsh-workspace-templates` 的 **12 套场景模板（`模板 12`）**、Cloud-Web 同源 `/space-proxy/`（HTTP + WS `/api/remote.mux` + stale-cookie 重鉴权 + `scopeKey` SHA-256 隔离） | 提供项目与租户级隔离运行面；跨网络 Agent RPC 仍经 A2A / MCP Bridge 路由。 |
+| **`dsh-litellm-panel`** | 统一 LiteLLM 资源中心（内置，替代旧版 MCP 管理插件） | 收口 Gateway / Models / MCP / Skills / Spend；普通租户呈现 5-tab 只读视图，上游密钥零下发 | 管理工具与模型面访问控制；不承担跨 Agent 任务编排与租赁调度。 |
+| **`@ai-workspace-lab/dsh-a2a-bridge`** | 自研独立可选 A2A & MCP 桥接（`builtIn: false`） | 连接 Codex、Antigravity（AGY）、DSH 与可选 QMD RAG/Task Board，支持原生 AGY 与 Codex 插件清单 | 跨宿主标准任务委派入口；生产常驻网关需前置 Fluxgate + JWKS 验签。 |
+| **`@ai-workspace-lab/dsh-connectors`** | 连接器设置面板与远程 MCP 桥（内置） | `ctx.credentials` 加密存储、OAuth PKCE/Device Flow、`mcp-bridge.ts`（Streamable HTTP/SSE） | **首选即插即用入口（Path A）**；唯一约束是 `callRemoteMcpTool` 默认 60s 超时。 |
+| **`@ai-workspace-lab/dsh-subagent-antigravity`** | Antigravity CLI (`agy`) 适配器（仅桌面版内置） | 受控子进程管理、`stream-json` NDJSON 严格结果解析、错误脱敏 | 仅支持一次性无状态运行（`inheritsParentContext = false`），无多轮 `input-required`；Cloud-Web 已排除。 |
+| **`dsh-agents` / `.agent-teams`** | 小队账本与 Captain+Worker DAG 引擎 | `team.json` + `inbox/*.jsonl`、`attemptId` 租约、`toolFilter.allow/deny`、`reviewPolicy` | 面向 DSH 同构会话调度；调用外部编程工具需依赖合规 ACP 引擎。 |
+| **`dsh-task-board`** | 宿主权威长程看板 | Cron/单次定时、防休眠、`<<<FREEZE` 交接、Permission Gate、每日 `spendBudgetTokens` 熔断、`record-external-outcome` | 面向工作台账本与父卡子任务；不是跨网络标准 Agent RPC 协议。 |
 
 ---
 
@@ -50,7 +53,7 @@ tags:
 | **`zyfgood/dsh-a2a`** | 内置 A2A Server & Client（Agent Card、`message/send`、`message/stream` SSE、`tasks/get/cancel/resubscribe`、`input-required` 续答）、`a2a_*` 4 工具与 Web 任务板 | 功能与标准 A2A 契合度高，可作为 **Path B 优先评估对象**；安装前必须审计其凭据存储、权限边界及 `package.json` 是否误将 `@deepseek-ai/dsh*` 写入 `dependencies`。 |
 | **`ryubyte/dsh-a2a`** | A2A v1.0 Server & Client + 可视化连接管理设置页 | 对齐 A2A v1.0 规范，可与 `zyfgood/dsh-a2a` 在隔离测试 Profile 中横向对比。 |
 | **`kouyichi/dsh-plugins#dsh-a2a`** | 轻量 HTTP JSON-RPC A2A Server | 仅做服务端暴露参考，缺少客户端发现与 SSE 流式能力。 |
-| **`scottzx/1acp#acp-service`** | 持久化 Codex / Grok Build / Claude Code ACP 会话 + 可选 A2A 委派 | 注意：**依据 `xworkmate-sre-agent-loop` 工程红线，XWorkmate DSH 环境严禁启用 Claude Code CLI 通道**，仅可参考其 ACP 持久化会话与 A2A 胶水层设计。 |
+| **`scottzx/1acp#acp-service`** | 持久化 Codex / Grok Build ACP 会话 + 可选 A2A 委派 | 注意：**依据 XWorkmate `Apache-2.0 / No-Anthropic` 合规红线，严禁在任何 DSH Headless Worker、Cloud-Web 或 SRE 闭环中启用 Claude Code CLI / Anthropic SDK**，仅可参考其持久化会话与 A2A 胶水层设计。 |
 
 ### 2.1 渐进接入双路径（Path A → Path B）
 
@@ -109,5 +112,6 @@ sequenceDiagram
    - 工具级沙箱审批（`approval/request`）与超越基线权限的操作确认**永远保留在本地 DSH 宿主**。远端 Caller 只能看到任务进入 `input-required` 状态，并可补充文本上下文或取消任务；只有本机经过认证的人类操作员可在 DSH UI/CLI 放行高危动作。
 3. **每日预算与并发护栏复用**：
    - 所有通过 A2A 入队的执行统一受 `dsh-task-board` 的 `spendBudgetTokens`（日 Token 上限）与 `runLaunchWidth`（1..16，默认 3）准入队列治理；超额请求直接在入口返回 A2A `rejected` 错误。
-4. **本地 ACP 引擎合规性**：
-   - 若 `DSH Headless Worker` 内部通过 ACP 在隔离 `git worktree` 驱动本地编码 CLI，仅允许调用 `codex`、`gemini`、`grok-build` 或 `antigravity` CLI，严格遵守不启用 Claude Code CLI 的平台约束。
+4. **零内核补丁与 No-Anthropic 本地 ACP 合规性**：
+   - 严禁修改 `@deepseek-ai/*` 内核源码；A2A Server / Bridge 插件一律保持 `builtIn: false` 独立可选边界。
+   - 若 `DSH Headless Worker` 内部通过 ACP 在隔离 `git worktree` 驱动本地编码 CLI，仅允许调用 `codex`、`gemini`、`grok-build` 或 `antigravity` CLI，**严格禁止 Claude Code CLI 与 Anthropic SDK**。

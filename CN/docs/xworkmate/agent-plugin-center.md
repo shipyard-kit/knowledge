@@ -8,7 +8,7 @@ slug: agent-plugin-center
 linkTitle: Agent 插件中心
 status: published
 date: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 author: 潘海涛
 tags:
 - xworkmate
@@ -72,12 +72,11 @@ tags:
 
 插件中心底部「设备与系统支持说明」：
 
-- **支持设备**：macOS、Windows、Linux、iOS、Android 主流版本均支持。
-- **不支持设备**：华为鸿蒙系统（HarmonyOS）暂不支持。
+- **支持设备与形态**：macOS、Linux（Debian 13 / Ubuntu 26.04 LTS / Fedora 44）、Windows 10/11、iOS / Android 与 Cloud-Web 多租户版（[`https://xworkmate-cloud.svc.plus/`](https://xworkmate-cloud.svc.plus/)）。
 
 ### 1.5 与 XWorkmate DSH 发行版内置插件的关系
 
-插件中心面向「按需安装」的插件分发；XWorkmate DSH 发行版自身还有一套内置插件分层（5 个一等发行版插件、17 项内置精选扩展与独立可选插件），详见 [XWorkmate DSH 发行版：插件分层治理、17 项内置精选扩展与 GitHub 镜像矩阵](/docs/xworkmate/xworkmate-dsh-distro-02-plugin-ecosystem-and-mirror-matrix/)。两处的「17」含义不同：发行版文档中的 17 指内置精选扩展，插件中心的 17 指可独立安装的自有 `@ai-workspace-lab/*` 插件。
+插件中心面向「按需安装」的插件分发；XWorkmate `v1.2.9`（DSH `0.4.0-rc.1`）发行版自身提供双形态内置插件矩阵（本地桌面版 **28** 个内置默认插件 / Cloud-Web 多租户版 **20** 个轻量默认插件，含统一 LiteLLM 资源中心 `dsh-litellm-panel` 与 `dsh-isolated-workspaces`），详见 [XWorkmate DSH 发行版：双形态插件矩阵、LiteLLM 资源中心与 GitHub 仓库索引](/docs/xworkmate/xworkmate-dsh-distro-02-plugin-ecosystem-and-mirror-matrix/)。
 
 ## 二、自有插件矩阵（shipyard-products · 17 个 `@ai-workspace-lab/*`）
 
@@ -184,7 +183,7 @@ dsh plugin add @ai-workspace-lab/dsh-profile-backup-rollback-and-cloud-sync
 | 多列任务看板 UI | [`@linxin666/dsh-client-ui-task-board`](https://www.npmjs.com/package/@linxin666/dsh-client-ui-task-board) | 0.4.40 | DSH、XWorkmate | DSH Web 侧边栏多列任务看板，卡片直接交给真实智能体会话与定时任务执行 | [zhu1090093659/dsh-web](https://github.com/zhu1090093659/dsh-web) |
 | DSH 移动端接入插件 | [`dsh-mobile-plugin`](https://www.npmjs.com/package/dsh-mobile-plugin) | 0.5.226 | DSH | 提供 `/api/mobile/v1` 与中继客户端，连接桌面端 DSH 配置与移动伴侣应用 | [WNLUO/dsh-mobile-plugin](https://github.com/WNLUO/dsh-mobile-plugin) |
 | 会话级仓库监听代理 | [`dsh-session-superagent`](https://www.npmjs.com/package/dsh-session-superagent) | 2.0.136 | DSH | 监听 GitHub 仓库动态并在有待办事项时自动唤醒 DSH 会话的超级代理 | [MYCF711/dsh-session-superagent](https://github.com/MYCF711/dsh-session-superagent) |
-| macOS Computer Use 能力包 | [`@deepseek-ai/dsh-cua-bundle`](https://www.npmjs.com/package/@deepseek-ai/dsh-cua-bundle) | 0.2.2-alpha.2（快照；以 npm 实时版本为准） | DSH | 官方可选的 macOS Computer Use 与系统权限配置能力包。页面备注：macOS 可选 · 安装前请核对 dsh 版本兼容性（另见 DSH `0.2.2-rc.5` 发行版构建契约） | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) |
+| macOS Computer Use 能力包 | [`@deepseek-ai/dsh-cua-bundle`](https://www.npmjs.com/package/@deepseek-ai/dsh-cua-bundle) | 0.4.0-rc.1（以 npm 实时版本为准） | DSH（仅桌面版） | 官方可选的 macOS Computer Use 与系统权限配置能力包（Cloud-Web 多租户版已禁用） | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) |
 
 安装命令（页面同样支持切换为 `npm i -g <包名>` 或 `npx -y <包名>`）：
 
@@ -273,13 +272,12 @@ dsh plugin add @ai-workspace-lab/dsh-chat-import
 
 系统支持：
 
-- **支持设备**：macOS、Windows、Linux、iOS、Android 主流版本均支持。
-- **不支持设备**：华为鸿蒙系统（HarmonyOS）暂不支持。
+- **支持设备与形态**：macOS、Linux（Debian 13 / Ubuntu 26.04 LTS / Fedora 44）、Windows 10/11、iOS / Android 与 Cloud-Web 多租户版（[`https://xworkmate-cloud.svc.plus/`](https://xworkmate-cloud.svc.plus/)）。
 
 ## 相关文档
 
 - [XWorkmate 产品文档总览](/docs/xworkmate/overview/)
 - [XWorkmate DeepSeek Harness 发行版架构总览与文档索引](/docs/xworkmate/xworkmate-dsh-distro-readme/)
-- [XWorkmate DSH 发行版：插件分层治理、17 项内置精选扩展与 GitHub 镜像矩阵](/docs/xworkmate/xworkmate-dsh-distro-02-plugin-ecosystem-and-mirror-matrix/)
+- [XWorkmate DSH 发行版：双形态插件矩阵、LiteLLM 资源中心与 GitHub 仓库索引](/docs/xworkmate/xworkmate-dsh-distro-02-plugin-ecosystem-and-mirror-matrix/)
 - [多 Agent 跨语言协同与 A2A 服务网格总览](/docs/xworkmate/xworkmate-a2a-agent-mesh-readme/)
 - [可组合 SRE / OPS 闭环插件总览](/docs/xworkmate/xworkmate-sre-agent-loop-readme/)

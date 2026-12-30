@@ -75,10 +75,8 @@ sections:
         href: /docs/xworkmate/xworkmate-sre-agent-loop-readme
       - title: Owl + XWorkmate 4-Bot SRE 闭环实施指南
         href: /docs/xworkmate/xworkmate-sre-closed-loop-step-by-step
-      - title: AgentTeams 通用场景白皮书总览
+      - title: AgentTeams 12 大通用场景模板总览
         href: /docs/xworkmate/xworkmate-dsh-distro-agent-teams-scenarios-readme
-      - title: 多执行器与三级记忆技术白皮书规划
-        href: /docs/xworkmate/ai-workspace-agent-memory-whitepaper-plan
       - title: AI Workspace 三套架构版本与迁移索引
         href: /docs/xworkmate/ai-workspace-agent-memory-variants
   - title: XConnect

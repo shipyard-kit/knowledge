@@ -51,8 +51,10 @@ sections:
         href: /docs/xworkmate/xworkmate-a2a-agent-mesh-readme
       - title: Composable SRE Agent Loop
         href: /docs/xworkmate/xworkmate-sre-agent-loop-readme
-      - title: Multi-Executor & Three-Tier Memory Plan
-        href: /docs/xworkmate/ai-workspace-agent-memory-whitepaper-plan
+      - title: AgentTeams 12 Curated Scenario Templates
+        href: /docs/xworkmate/xworkmate-dsh-distro-agent-teams-scenarios-readme
+      - title: AI Workspace Architecture Variants Index
+        href: /docs/xworkmate/ai-workspace-agent-memory-variants
   - title: XConnect
     items:
       - title: XConnect Overview

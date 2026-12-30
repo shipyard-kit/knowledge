@@ -6,6 +6,7 @@ doc_type: reference
 lang: en
 slug: xworkmate-dsh-distro-05-build-verification-and-troubleshooting
 status: published
+updated: 2026-12-30
 tags:
 - xworkmate
 - build
@@ -45,11 +46,11 @@ bash scripts/build-macos-distro.sh --debug --skip-install
 ### Automated Gate Coverage (`verify-distro.mjs`)
 
 1. Verifies consistency between `distro.manifest.json` and `profile/package.json`.
-2. Verifies all 17 `defaultPlugins` declare `builtIn: true`, `enabled: true`, `userToggleable: true`, `removable: false`, and that `distroPackageDir` contains a valid `package.json`.
+2. Verifies `defaultPlugins` (24 entries) and `distroPlugins` (4 entries; 28 desktop manifest entries, trimmed to 20 lightweight entries for `cloud-web` via 8 excluded bundles) declare `builtIn: true`, `enabled: true`, `userToggleable: true`, `removable: false`, and that `distroPackageDir` contains a valid `package.json`.
 3. Blocks any machine-local path dependencies (forbids `file:` / `link:`).
-4. Enforces strict version alignment between all `@deepseek-ai/dsh*` dependencies and `kernel.dshVersion` (`0.2.2-rc.5`).
+4. Enforces strict version alignment between all `@deepseek-ai/dsh*` dependencies and `kernel.dshVersion` (`0.4.0-rc.1`).
 5. Verifies every workspace package declaring `dsh.client` has compiled a browser bundle containing `window.__ModuleLoader__.load(`.
-6. Runs `dsh --profile xworkmate-distro --dump-config` in an isolated temporary `$DSH_HOME`, requiring exit code `0` with no unexpected stderr diagnostics (baseline renders 22 bundles and 228 Cordis entries).
+6. Runs `dsh --profile xworkmate-distro --dump-config` in an isolated temporary `$DSH_HOME`, requiring exit code `0` with no unexpected stderr diagnostics; Cloud-Web additionally checks `cordis.patch.cloud-web.yml` (`ui-cua`/`cua-runtime` disabled, `allowClaudeSubagent: false`).
 
 ---
 
@@ -58,7 +59,7 @@ bash scripts/build-macos-distro.sh --debug --skip-install
 | # | Symptom | Root Cause | Resolution and Regression Guard |
 | ---: | :--- | :--- | :--- |
 | 1 | `pnpm install` fails with `ERR_PNPM_IGNORED_BUILDS` | pnpm v12 blocks dependencies with native build scripts by default | Explicitly configure `allowBuilds` in `dsh-distro/pnpm-workspace.yaml` (`@deepseek-ai/dsh-subprocess-local`, `esbuild`, `koffi`, `node-pty`) |
-| 2 | `dsh-nvidia-cloud-provider` type errors after upgrading to `0.2.2-rc.5` | Upstream `@deepseek-ai/dsh-llm@0.2.2-rc.5` changed error code union types | Map `UNSUPPORTED_MODEL` -> `MODEL_UNSUPPORTED` and `PROVIDER_HTTP_ERROR` -> `INVALID_REQUEST` / `MALFORMED_RESPONSE`, and add missing slots type imports |
+| 2 | `dsh-nvidia-cloud-provider` type errors after upgrading to DSH `0.4.0-rc.1` (historically `0.2.2-rc.5`) | Upstream `@deepseek-ai/dsh-llm` changed error code union types | Map `UNSUPPORTED_MODEL` -> `MODEL_UNSUPPORTED` and `PROVIDER_HTTP_ERROR` -> `INVALID_REQUEST` / `MALFORMED_RESPONSE`, and add missing slots type imports |
 | 3 | `bundle-dsh-runtime.mjs` hangs over 120 seconds while copying the runtime | `fs.cpSync(..., { dereference: true })` expands pnpm `.pnpm` symlinks causing exponential copy blowup | Change to `{ dereference: false, verbatimSymlinks: true }` to preserve symlink structure |
 | 4 | `XWorkmate.app` host process killed ~20 seconds after launch | `DshRuntimeSupervisor` probed `/?token=...` using `http.Client.get()`, automatically following the `302/303` redirect to `/` without preserving `Set-Cookie`, looping on `401` until timeout | Switch to `http.Request('GET', uri)..followRedirects = false` with `_httpClient.send()`, declaring ready immediately on `200–399`, plus add a regression unit test |
 | 5 | 5 custom UI plugins fail to load in DSH Web | Compiling `client.tsx` with `tsc` alone produced bare ESM incompatible with `@deepseek-ai/dsh-client-modules`'s lazy CJS protocol | Standardize on `tsdown.config.ts` emitting `window.__ModuleLoader__.load({ id, factory })`, and add static checks to `verify-distro.mjs` |
@@ -86,7 +87,7 @@ After packaging and launching `XWorkmate.app`, execute the following non-invasiv
 
 ## 4. Standalone Optional Plugin Install and Verification Example (`dsh-workbench-analytics`)
 
-Standard workflow for installing a standalone optional plugin (e.g. https://github.com/ai-workspace-lab/dsh-workbench-analytics) into the XWorkmate DSH runtime profile (`$DSH_HOME/profiles/xworkmate-distro`):
+Standard workflow for installing a standalone optional plugin (e.g. https://github.com/shipyard-products/dsh-workbench-analytics) into the XWorkmate DSH runtime profile (`$DSH_HOME/profiles/xworkmate-distro`):
 
 1. Ensure `host.mjs` is the version that preserves user plugins (`node_modules` and `@ai-workspace-lab/` are writable directories).
 2. Clone from GitHub, run `pnpm install --frozen-lockfile && pnpm run build`, and copy the built `package.json`, `cordis.patch.yml`, and `lib/` into:

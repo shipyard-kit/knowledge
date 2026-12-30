@@ -1,11 +1,12 @@
 ---
 title: XWorkmate DSH 发行版：品牌视觉、插槽体系与 UI/交互设计规范
-description: 总结 XWorkmate 基于 DeepSeek Harness 0.2.2-rc.5 插槽契约的品牌替换、双主题色板、首页去重、插件市场合并、账号设置收敛与 dsh-better-sidebar 交互规范。
+description: 总结 XWorkmate v1.2.9 基于 DeepSeek Harness 0.4.0-rc.1 插槽契约的品牌替换、双主题色板、Cloud-Web 专属移动端适配（html[data-xw-surface="cloud-web"]）、插件市场合并、账号设置收敛与 dsh-better-sidebar 交互规范。
 entity: xworkmate
 doc_type: architecture
 lang: zh
 slug: xworkmate-dsh-distro-03-ui-ux-brand-and-slot-architecture
 status: published
+updated: 2026-12-30
 tags:
 - xworkmate
 - ui-ux
@@ -33,7 +34,7 @@ tags:
 
 ---
 
-## 二、DSH `0.2.2-rc.5` 核心 UI 插槽映射表
+## 二、DSH `0.4.0-rc.1` 核心 UI 插槽映射与 Cloud-Web 移动端适配
 
 | 目标区域 | 上游 DSH 插槽 / 服务 | XWorkmate 接管插件与策略 |
 | :--- | :--- | :--- |
@@ -43,7 +44,9 @@ tags:
 | 左侧主导航 | `sidebar.panellist` + `main` | 保持精简核心入口；**不内置**工作台统计占位页（由可选插件 `dsh-workbench-analytics` 按需注册） |
 | 插件市场入口合并 | `plugins.tab`（`dsh-client-ui-plugin-manager`） vs `sidebar.panellist` | `dshmarket` 已在「插件」页注册 `plugins.tab`（顶部可见 `已安装 \| 插件市场`）；左侧栏默认收起/取消固定独立的「插件市场」冗余入口 |
 | 右侧与底部工作台 | `sidebarRight` / `dsh-better-sidebar` | `dsh-better-sidebar` 为唯一首选工作台（文件/编辑/变更/终端/子代理）；在 `profile/cordis.patch.yml` 中禁用被替代的 `ui-sidebar-files`，保留底层依赖 `ui-sidebar-right`、`ui-sidebar-documentpreview`、`ui-sidebar-terminal` |
-| 账号与远程互联配置 | `settings.section` (`svcplus-account`、`xconnect-one`) | `dsh-svcplus-account` 与 `dsh-xconnect-one` 在设置页面中渲染结构化卡片表单 |
+| 账号与远程互联配置 | `settings.section` (`xworkmate-account`、`xconnect-one`) | `dsh-xworkmate-account` 与 `dsh-xconnect-one` 在设置页面中渲染结构化卡片表单 |
+| LiteLLM 资源中心 | `sidebar.panellist` (`dsh-litellm-panel`) | 统一 Gateway / Models / MCP / Skills / Spend；普通租户自动呈现 5-tab 只读视图 |
+| Cloud-Web 移动端自适应 | `html[data-xw-surface="cloud-web"]` | 移动端响应式抽屉、触摸间距与单列排版**仅在 Cloud-Web 表面生效**，不影响桌面端布局 |
 
 ---
 
@@ -52,7 +55,7 @@ tags:
 以下问题均来自 `XWorkmate.app` 实机首启截屏核查与上游源码（`@deepseek-ai/dsh-client-ui-*` 类型与运行时产物）逐行验证：
 
 ### 1. `ctx.theme.overrideTokens()` 白名单校验阻断品牌注册
-- **现象**：左上角仍显示鲸鱼 + `DSH 本地构建 0.2.2-rc.5-...`，首页中心仍显示鲸鱼。
+- **现象**：左上角仍显示鲸鱼 + `DSH 本地构建 0.4.0-rc.1-...`，首页中心仍显示鲸鱼。
 - **根因**：`ThemeRuntime.overrideTokens(source, tokens)` 内部调用 `validateOverrides()` 严格校验 token 名称，传入自定义 `--xw-*` 键会直接抛出异常，导致 `xworkmate-ui-brand` 的 `apply()` 在注册 `sidebar.brand.*` 和 `conversation.hero.brand.mark` 之前中断。
 - **规范**：自定义 `--xw-*` 变量仅通过 `ctx.effect` 注入 `<style>`；传给 `ctx.theme.overrideTokens()` 的对象只能包含合法 `--dsw-*` 键并用异常隔离，品牌插槽优先完成注册。
 

@@ -7,6 +7,8 @@ lang: zh
 slug: xworkmate-a2a-agent-mesh-readme
 status: proposed-not-applied
 date: 2026-12-16
+updated: 2026-12-30
+author: 潘海涛
 tags:
 - xworkmate
 - a2a
@@ -113,8 +115,8 @@ flowchart TB
    - **MCP 管 Agent → Tool**；**A2A 管 Agent → Agent**；**QMD 管本地 IDE Git 接力**；**DSH Task Board 管人类调度、日程与预算**。
 2. **双语言 A2A MCP Bridge 协同、统一 Tool 契约**：
    - 无论调用本地 `stdio` TypeScript Bridge 还是远端 K3s/VPS 部署的 Go Streamable HTTP Bridge，暴露给模型的 6 个 MCP 工具名称、入参 Schema、超时降级语义（长任务立即返回 `task_id` 而非阻塞到客户端超时）完全一致。
-3. **DSH 生态零内核补丁、全部独立可选（`builtIn: false`）**：
-   - 严格沿用 [XWorkmate DSH 发行版工程规范](../dsh-distro/README.md) 与 [XWorkmate SRE 闭环插件规范](../sre-agent-loop/README.md)：不修改 `@deepseek-ai/dsh*` 源码，插件间通过 Cordis `ctx.inject([...])` 可选发现与优雅降级，`announceToAgent` 默认关闭，本地 ACP 严禁调用 Claude Code CLI。
+3. **DSH `0.4.0-rc.1` 生态零内核补丁、独立可选边界（`builtIn: false`）与 No-Anthropic 合规**：
+   - 严格沿用 [XWorkmate DSH 发行版工程规范](../dsh-distro/README.md) 与 [XWorkmate SRE 闭环插件规范](../sre-agent-loop/README.md)：不修改 `@deepseek-ai/*` 内核源码；A2A/MCP 桥接插件（如 `@ai-workspace-lab/dsh-a2a-bridge`）保持 `builtIn: false`，通过 Cordis `ctx.inject([...])` 与 `dsh-isolated-workspaces` / `dsh-litellm-panel` / `dsh-connectors` 优雅协作，严格禁止 Claude Code CLI 与 Anthropic SDK。
 4. **Content ≠ Authority 与写边界 Fencing**：
    - 远端 A2A `Message`、Issue 文本或外部 Agent 输出仅作为不可信数据输入，绝不能改写本地 `permission`、`workspaceId` 或 `preset`；多 Worker 并发写回依赖 `fencing_token` 单调递增校验与防脑裂拒绝，高危变更一律经 `input-required` + 本地 Permission Gate 人工放行。
 5. **渐进演进、证据先行**：

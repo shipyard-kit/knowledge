@@ -210,7 +210,7 @@ Once this whitepaper is approved, implementation proceeds in three ordered phase
    * `geo-seo-audit`
 2. Archive them under the corresponding engineering/ops standard directories in `xworkspace-core-skills` and update the `skills/README.md` index.
 
-### Phase B: Wire Into XWorkmate Scenario Catalog (`ai-workspace-lab/xworkmate-app`)
+### Phase B: Wire Into XWorkmate Scenario Catalog (`shipyard-products/xworkmate-app` & `shipyard-kit/dsh-workspace-templates`)
 
 1. `dsh-distro/packages/xworkmate-ui/src/layout/agent-teams-catalog.ts`:
    * Add `'growth'` to `AgentTeamScenarioCategory` and `VALID_CATEGORIES`;
@@ -453,6 +453,6 @@ If legacy link clicks stay steady while login return success drops, audit the re
 ## 10. Related Documentation Index (Full `xworkmate-dsh-distro` Markdown List)
 
 * **Full summary for this directory (`growth/README.md`)**: [Scenario Whitepaper (growth) Directory & Full `xworkmate-dsh-distro` Markdown Documentation Index (26 Docs)](README.md)
-* **Companion Xiaohongshu post for this scenario**: [web-growth-seo-ads-loop-xhs.md](web-growth-seo-ads-loop-xhs.md)
+* **Single Source of Truth template**: [`shipyard-kit/dsh-workspace-templates/templates/web-growth-seo-ads-loop`](https://github.com/shipyard-kit/dsh-workspace-templates/tree/main/templates/web-growth-seo-ads-loop)
 * **AgentTeams 9-Scenario Overview**: [agent-teams-scenarios/README.md](../README.md)
 * **XWorkmate DSH Distro Architecture Overview (`01`–`05`)**: [xworkmate-dsh-distro/README.md](../../README.md)

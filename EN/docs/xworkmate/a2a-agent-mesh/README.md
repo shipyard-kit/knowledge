@@ -7,6 +7,8 @@ lang: en
 slug: xworkmate-a2a-agent-mesh-readme
 status: proposed-not-applied
 date: 2026-12-16
+updated: 2026-12-30
+author: Haitao Pan / XWork Technologies LLC
 tags:
 - xworkmate
 - a2a
@@ -113,8 +115,8 @@ flowchart TB
    - **MCP handles Agent → Tool**; **A2A handles Agent → Agent**; **QMD handles local IDE Git handoffs**; **DSH Task Board handles human scheduling, calendars, and budgets**.
 2. **Coordinated Dual-Language A2A MCP Bridge with Unified Tool Contract**:
    - Whether calling the local `stdio` TypeScript Bridge or the remote K3s/VPS-deployed Go Streamable HTTP Bridge, the 6 exposed MCP tool names, input schemas, and timeout fallback semantics (immediately returning `task_id` for long tasks instead of blocking until client timeout) are completely identical.
-3. **Zero Upstream Kernel Patches in DSH, All Plugins Independent & Optional (`builtIn: false`)**:
-   - Strictly follow [XWorkmate DSH Distribution Engineering Spec](../dsh-distro/README.md) and [XWorkmate SRE Closed-Loop Plugin Spec](../sre-agent-loop/README.md): never modify `@deepseek-ai/dsh*` source code, discover sibling plugins optionally via Cordis `ctx.inject([...])` with graceful degradation, keep `announceToAgent` off by default, and never enable Claude Code CLI in local ACP.
+3. **Zero Upstream Kernel Patches on DSH `0.4.0-rc.1`, Optional Boundary (`builtIn: false`), & No-Anthropic Compliance**:
+   - Strictly follow [XWorkmate DSH Distribution Engineering Spec](../dsh-distro/README.md) and [XWorkmate SRE Closed-Loop Plugin Spec](../sre-agent-loop/README.md): never modify `@deepseek-ai/*` kernel source code; keep A2A/MCP bridge plugins (such as `@ai-workspace-lab/dsh-a2a-bridge`) optional (`builtIn: false`), integrating cleanly with `dsh-isolated-workspaces`, `dsh-litellm-panel`, and `dsh-connectors` via Cordis `ctx.inject([...])`, and strictly prohibit Claude Code CLI / Anthropic SDK.
 4. **Content ≠ Authority and Write-Boundary Fencing**:
    - Remote A2A `Message` payloads, Issue text, or external agent outputs are strictly untrusted data inputs and can never overwrite local `permission`, `workspaceId`, or `preset`. Concurrent worker writes are guarded by monotonically increasing `fencing_token` checks to reject split-brain updates, and high-risk changes always pass through `input-required` + local Permission Gate human approval.
 5. **Progressive Evolution, Evidence First**:
