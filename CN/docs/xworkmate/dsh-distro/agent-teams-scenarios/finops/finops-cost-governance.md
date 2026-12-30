@@ -98,7 +98,7 @@ flowchart LR
 
 | 插件 Name | 定位 | 许可证 & 版权归属 | 上游仓库 | 说明与降级边界 |
 | :--- | :--- | :--- | :--- | :--- |
-| `@deepseek-ai/dsh-subagent-claude-code` | ACP / Claude Code 子智能体扩展 | **MIT** · `Copyright (c) 2026 DeepSeek` | https://github.com/deepseek-ai/deepseek-harness | 开源免费，已内置于 XWorkmate，用于多模型成本归因与代码草案协同 |
+| `@deepseek-ai/dsh-subagent-claude-code` | 上游可选子智能体扩展（仅限桌面版按需评估） | **MIT** · `Copyright (c) 2026 DeepSeek` | https://github.com/deepseek-ai/deepseek-harness | Cloud-Web 多租户版与 No-Anthropic 合规部署**严格排除**，建议使用 `dsh-subagent-antigravity` 或 `dsh-litellm-panel` 替代 |
 | `@ai-workspace-lab/dsh-connector-otel-prom` | VictoriaMetrics / PromQL 指标利用率核验 | **MIT** · `Copyright (c) 2026 ai-workspace-lab` | https://github.com/ai-workspace-lab/dsh-connector-otel-prom | 开源免费，用于校验 CPU/内存实际水位与闲置判据 |
 | `dsh-slack` | Slack `#finops` 同频道 `@mention` 通知与审批镜像（可选） | **MIT** · `Copyright (c) 2026 STARDUSTLC666` | https://github.com/STARDUSTLC666/dsh-slack | 开源免费，已内置于 XWorkmate；未配置时仅在 XWorkmate 本地工作台完成闭环 |
 

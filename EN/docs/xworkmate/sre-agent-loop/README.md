@@ -23,7 +23,7 @@ tags:
 # XWorkmate Composable SRE / OPS / Alert / CodeAgent Closed-Loop Plugin Plan Overview
 
 > [!IMPORTANT]
-> **Document status: Planning draft (`proposed-not-applied`)**. This directory defines the **target evolution architecture, protocol contracts, Vault KV v2 credential paths, and phased implementation roadmap** built on top of the XWorkmate DSH distribution (`@deepseek-ai/dsh@0.2.2-rc.5`) and existing ecosystem plugins. All new plugin repositories, AgentTeams `profiles` templates, and Vault paths described here are design specifications and **do not represent completed development or production acceptance**. Example configurations contain no real credentials, real tokens, or local machine paths.
+> **Document status: Planning draft (`proposed-not-applied`)**. This directory defines the **target evolution architecture, protocol contracts, Vault KV v2 credential paths, and phased implementation roadmap** built on top of the XWorkmate DSH distribution (`@deepseek-ai/dsh@0.4.0-rc.1`) and existing ecosystem plugins. All new plugin repositories, AgentTeams `profiles` templates, and Vault paths described here are design specifications and **do not represent completed development or production acceptance**. Example configurations contain no real credentials, real tokens, or local machine paths.
 
 ---
 

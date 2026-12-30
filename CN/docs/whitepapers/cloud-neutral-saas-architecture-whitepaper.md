@@ -1081,7 +1081,6 @@ Shipyard 坚持**纯开源 CLI + GitHub Actions 驱动、零常驻分析服务�
 ### 权威文档与复用工作流索引
 
 - **静态分析与架构治理主白皮书**：[static-analysis-arch-governance.md](../xworkmate/dsh-distro/agent-teams-scenarios/engineering/static-analysis-arch-governance.md)（4-Bot 闭环、三层矩阵与纯开源工具栈详述）
-- **精简图文版（XHS 版）**：[static-analysis-arch-governance-xhs.md](../xworkmate/dsh-distro/agent-teams-scenarios/engineering/static-analysis-arch-governance-xhs.md)
 - **Agent Teams 场景总目录**：[agent-teams-scenarios/README.md](../xworkmate/dsh-distro/agent-teams-scenarios/README.md)
 - **PostgreSQL DBA 审计与优化场景**：[pg-dba-audit-optimization.md](../xworkmate/dsh-distro/agent-teams-scenarios/data/pg-dba-audit-optimization.md)（PG 17/18/19 滚动三代、只读 `postgres-mcp` / `PgHero` / `pgBadger` / `PEV2` / `Squawk`）
 - **组织级复用工作流权威源（`shipyard-kit/.github`）**：[`reusable-static-audit.yml`](https://github.com/shipyard-kit/.github/blob/main/.github/workflows/reusable-static-audit.yml) · [`weekly-static-audit.yml`](https://github.com/shipyard-kit/.github/blob/main/.github/workflows/weekly-static-audit.yml)

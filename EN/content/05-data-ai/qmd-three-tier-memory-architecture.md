@@ -57,5 +57,5 @@ flowchart TB
 ## Further Reading (Whitepapers & Architecture Plans)
 
 - [Open-Source Autonomous AI Bot and Self-Hosted Three-Tier Memory Whitepaper](/docs/whitepapers/ai-bot-desktop-qmd-selfhost-whitepaper/)
-- [Multi-Executor and Three-Tier Memory Technical Whitepaper Plan](/docs/xworkmate/ai-workspace-agent-memory-whitepaper-plan/)
+- [AI Workspace Three Architecture Variants Diagrams and Migration Acceptance Index](/docs/en/xworkmate/ai-workspace-agent-memory-variants/)
 - [XWorkmate: From Chat to Deliverable Agent Workspace](/blogs/00-global/products/2026-09-22-xworkmate-product-focus/)

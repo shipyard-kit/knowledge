@@ -25,7 +25,7 @@ tags:
 # 观测云 Owl + XWorkmate 虚拟 AI 运维团队（4-Bot SRE 闭环）Step-by-Step 实施、部署配置与 Agent Teams 测试验证指南
 
 > [!IMPORTANT]
-> **文档性质说明**：与偏规划设计的 [01](01-composable-plugin-architecture.md)–[04](04-vault-kv-credentials-security-and-roadmap.md) 规划草案不同，本文是**已落地代码与实机验证后的实施与验收手册**，完整覆盖 **Guance Owl CLI（`v1.10.0`）**、**XWorkmate（`@deepseek-ai/dsh@0.2.2-rc.5` 发行版）**、**Vault Server KV v2 统一凭据面**、**4 个独立可选插件（`builtIn: false`）** 的部署配置，以及面向 `@nanmicoder/dsh-agent-teams@0.1.31` 工作模式的 **10 条端到端测试用例（`TC-01`–`TC-10`）**。  
+> **文档性质说明**：与偏规划设计的 [01](01-composable-plugin-architecture.md)–[04](04-vault-kv-credentials-security-and-roadmap.md) 规划草案不同，本文是**已落地代码与实机验证后的实施与验收手册**，完整覆盖 **Guance Owl CLI（`v1.10.0`）**、**XWorkmate（`@deepseek-ai/dsh@0.4.0-rc.1` 发行版）**、**Vault Server KV v2 统一凭据面**、**4 个独立可选插件（`builtIn: false`）** 的部署配置，以及面向 `@nanmicoder/dsh-agent-teams@0.1.34` 工作模式的 **10 条端到端测试用例（`TC-01`–`TC-10`）**。
 > 本文所有命令与示例中的 Secret / Token / Key 均已替换为 `<...>` 占位符，**严禁将真实凭据写入文档或 Git 仓库**。
 
 ---
@@ -34,7 +34,7 @@ tags:
 
 本方案将 **观测云（Guance Cloud）Owl CLI + `owl-diagnostics` Skill**、**OpenTelemetry / Prometheus 观测查询**、**本地 ACP Code Agent（Codex / Gemini / Grok-build CLI，严格禁止 Claude Code CLI）** 与 **XWorkmate 4-Bot SRE 闭环编排** 组合为一套**可自由插拔、内核零硬编码（`builtIn: false`）**的桌面 AI 运维闭环：
 
-1. **宿主壳层零硬编码**：XWorkmate（`ai-workspace-lab/xworkmate-app`）的 `@ai-workspace-lab/xworkmate-ui-layout` 仅暴露通用 UI 插槽 `bot-team.status-cards` 与 `bot-team.sections`，不耦合具体连接器或 SRE 业务逻辑；
+1. **宿主壳层零硬编码**：XWorkmate（`shipyard-products/xworkmate-app`）的 `@ai-workspace-lab/xworkmate-ui`（原 `xworkmate-ui-layout`）仅暴露通用 UI 插槽 `bot-team.status-cards` 与 `bot-team.sections`，不耦合具体连接器或 SRE 业务逻辑；
 2. **能力底座独立交付**：`dsh-subagent-acp`、`dsh-connector-owl`、`dsh-connector-otel-prom` 与 `dsh-sre-agent-loop` 分别位于独立 Git 仓库，均通过 Cordis `ctx.inject(...)` 按需绑定宿主的 `connectors`、`credentials`、`tools`、`webServer`、`slots`、`layout`、`uiWorkspace`、`schedule` 等可选服务，缺失任意插件时自动降级；
 3. **统一 Vault KV v2 凭据控制面**：观测云 Owl 与 OTel/Prom 统一共享 Vault KV v2 逻辑路径 `kv/observability/datakit/hk-commercial`（API：`/v1/kv/data/observability/datakit/hk-commercial`），并由宿主机 `dsh-connectors`（`vault-server`）配合 `dsh-credentials` 完成加密读取、内存态注入与日志/响应全量脱敏；
 4. **三权分立 + 人工合入闸门**：Alert 分诊（只读）≠ OPS 根因定位（只读 + 生成 RCA Markdown）≠ CodeAgent 隔离修复（仅在临时 `git worktree` 内修改、实跑校验并产出 Draft PR）≠ 人类确认合并（`awaiting_human_review`）与部署后延时回检（`sre_schedule_post_verify`）。
@@ -43,7 +43,7 @@ tags:
 
 ```mermaid
 flowchart TB
-  subgraph HostShell["XWorkmate Desktop Shell (dsh@0.2.2-rc.5)"]
+  subgraph HostShell["XWorkmate Desktop Shell (dsh@0.4.0-rc.1)"]
     UILayout["xworkmate-ui-layout\n(bot-team.status-cards & bot-team.sections)"]
     Connectors["@ai-workspace-lab/dsh-connectors\n(vault-server 连接器 + dsh-credentials)"]
     TeamsCore["@nanmicoder/dsh-agent-teams@0.1.31\n(Staged Plan / DAG Scheduler / Quality Gates)"]
@@ -83,7 +83,7 @@ flowchart TB
 
 | 仓库 | 已验证基线提交 | 核心定位 (`builtIn`) | UI Slot 注册 (`bot-team.*`) | 注册工具 (`tools`) / 技能 | Desktop HTTP 路由 (`verifyDesktop`) |
 | --- | --- | --- | --- | --- | --- |
-| `ai-workspace-lab/xworkmate-app` | `cf2ab944`, `38faf8b7` | 发行版外壳（通用 Slot + `dsh-connectors` 同步） | 宿主提供 `bot-team.status-cards` & `bot-team.sections` | — | `/plugins/connectors/test`、`/plugins/connectors/vault/local-token` |
+| `shipyard-products/xworkmate-app` | `cf2ab944`, `38faf8b7` | 发行版外壳（通用 Slot + `dsh-connectors` 同步） | 宿主提供 `bot-team.status-cards` & `bot-team.sections` | — | `/plugins/connectors/test`、`/plugins/connectors/vault/local-token` |
 | `ai-workspace-lab/dsh-connectors` | `b279ef3` | 连接器与凭据基础设施 | 挂载于 设置 → 连接器 | `mcp-bridge` 动态工具 | `POST /plugins/connectors/test`、`POST /plugins/connectors/vault/local-token` |
 | `ai-workspace-lab/dsh-subagent-acp` | `f3743ee` | ACP stdio 子代理与隔离 `git worktree` 修复（`builtIn: false`，**严格禁止 Claude Code CLI**） | `bot-team.status-cards`（`id: subagent-acp-status`, `order: 10`） | `acp_readonly_run`、`acp_worktree_repair`；Providers: `codex-acp`、`gemini-acp`、`grok-build-acp`（`grok agent stdio`） | `GET /plugins/subagent-acp/status` |
 | `ai-workspace-lab/dsh-connector-owl` | `ad5055f` | 观测云 Owl CLI 适配器、在线配置面板与 stdio MCP 桥（`builtIn: false`） | `bot-team.status-cards`（`id: connector-owl-status`, `order: 20`） | `owl_sync`、`owl_show`、`owl_exec_readonly`、`owl_data_show`（另在 `guance-owl` connector 注册） | `GET /plugins/connector-owl/status`、`POST /plugins/connector-owl/sync`、`GET`/`POST /plugins/connector-owl/config` |
@@ -860,13 +860,13 @@ owl exec owl.data.show_dql_namespace -f json
 #### 提示词 3：按同一规范开发并接入新 DSH 插件（如 `@ai-workspace-lab/dsh-chaos-mesh` 演练插件）
 
 ```text
-请参考现有 XWorkmate (DeepSeek Harness `dsh@0.2.2-rc.5`) 独立插件的工程规范，开发并接入一个新插件 `<插件包名，例如 @ai-workspace-lab/dsh-chaos-mesh>`：
+请参考现有 XWorkmate (DeepSeek Harness `dsh@0.4.0-rc.1`) 独立插件的工程规范，开发并接入一个新插件 `<插件包名，例如 @ai-workspace-lab/dsh-chaos-mesh>`：
 
 1. 必读参考实现（先读后写）：
-   - 插件架构与部署规范：`~/workspaces/ai-workspace-services/knowledge/docs/reference/xworkmate-sre-agent-loop/05-step-by-step-owl-xworkmate-sre-closed-loop-guide.md`
+   - 插件架构与部署规范：`shipyard-kit/knowledge` -> `CN/docs/xworkmate/sre-agent-loop/05-step-by-step-owl-xworkmate-sre-closed-loop-guide.md`
    - 状态卡片 + 配置面板参考：`~/workspaces/ai-workspace-lab/dsh-connector-owl`
    - 编排区块与 Slot 注册参考：`~/workspaces/ai-workspace-lab/dsh-sre-agent-loop`
-   - 宿主通用插槽定义：`~/workspaces/ai-workspace-lab/xworkmate-app/dsh-distro/packages/xworkmate-ui-layout/src/client.tsx`
+   - 宿主通用插槽定义：`shipyard-products/xworkmate-app` -> `dsh-distro/packages/xworkmate-ui/src/client.tsx`
 2. 强制架构约束：
    - 独立仓库，`package.json` 必须声明 `"dsh": { "builtIn": false, "bundle": { "patch": "./cordis.patch.yml" } }`，绝不硬编码进 `xworkmate-app` 核心壳层。
    - 与其他可选插件零 `package.json` 强依赖，全部通过 Cordis `ctx.inject(['connectors', 'credentials', 'tools', 'webServer', 'slots'])` 动态绑定与优雅降级。

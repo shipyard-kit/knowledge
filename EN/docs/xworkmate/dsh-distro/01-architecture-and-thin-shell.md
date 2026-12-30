@@ -6,6 +6,7 @@ doc_type: architecture
 lang: en
 slug: xworkmate-dsh-distro-01-architecture-and-thin-shell
 status: published
+updated: 2026-12-30
 tags:
 - xworkmate
 - flutter
@@ -32,7 +33,8 @@ After transitioning to a DeepSeek Harness distribution, `xworkmate-app` strictly
 
 | Platform | Runtime Source | Transport Security Boundary | Behavior When Unconfigured |
 | :--- | :--- | :--- | :--- |
-| **Desktop** (macOS / Linux / Windows) | Bundled `Contents/Resources/dsh-runtime/` inside the app package (self-contained Node `v24.20.0` + `dist/host.mjs` + `profile/`) | Strictly bound to `127.0.0.1:<ephemeral_port>` (HTTP allowed on loopback only) | Enters `error` state directly if the embedded runtime is missing; never silently falls back to an external address |
+| **Desktop** (macOS / Windows 10/11 / Linux: Debian 13 / Ubuntu 26.04 LTS / Fedora 44) | Bundled `Contents/Resources/dsh-runtime/` inside the app package (self-contained Node `v24.20.0` + `dist/host.mjs` + `profile/`, 28 built-in default plugins) | Strictly bound to `127.0.0.1:<ephemeral_port>` (HTTP allowed on loopback only) | Enters `error` state directly if the embedded runtime is missing; never silently falls back to an external address |
+| **Cloud-Web Multi-Tenant** ([`https://xworkmate-cloud.svc.plus/`](https://xworkmate-cloud.svc.plus/)) | Zero-Docker lightweight `cloud-web .tar.gz` bundle (20 lightweight built-in plugins; no local GUI/CUA) | Same-origin `/space-proxy/` (HTTP + WS `/api/remote.mux` + stale-cookie reauth + `scopeKey` SHA-256 isolation) | Rejects unauthenticated requests failing SSO/RBAC |
 | **Mobile** (iOS / Android) | Does not spawn a local Node process; connects to a configured remote HTTPS endpoint (e.g. `https://ai-desktop.svc.plus`) | Enforces `https://` and forbids credentials embedded in URLs; rejects any non-TLS downgrade | Remains in `disconnected` state when unconfigured |
 
 ---
@@ -50,7 +52,7 @@ After transitioning to a DeepSeek Harness distribution, `xworkmate-app` strictly
 
 1. The supervisor allocates an ephemeral free loopback port and generates a 256-bit random `DSH_AUTH_TOKEN` (passed solely via child process environment variables; strictly forbidden in CLI arguments).
 2. Spawns `node <runtimeDir>/dist/host.mjs --host 127.0.0.1 --port <port> --home <userHomeDir>`.
-3. After starting, `@deepseek-ai/dsh-web-app@0.2.2-rc.5` prints to stdout:
+3. After starting, `@deepseek-ai/dsh-web-app@0.4.0-rc.1` prints to stdout:
    ```text
    dsh web: http://127.0.0.1:<port>/?token=<process_token>
    ```

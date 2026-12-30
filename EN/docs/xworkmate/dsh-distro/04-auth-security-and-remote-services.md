@@ -6,6 +6,7 @@ doc_type: reference
 lang: en
 slug: xworkmate-dsh-distro-04-auth-security-and-remote-services
 status: published
+updated: 2026-12-30
 tags:
 - xworkmate
 - accounts
@@ -20,12 +21,15 @@ tags:
 
 ## 1. `accounts.svc.plus` Unified Authentication and Sync Flow
 
-The distribution completely replaces upstream official DeepSeek login via `@ai-workspace-lab/dsh-svcplus-account` (explicitly disabling `deepseek-account`, `ui-settings-account`, and `ui-account-notifications` in `cordis.patch.yml`):
+The distribution completely replaces upstream official DeepSeek login via `@ai-workspace-lab/dsh-xworkmate-account` (explicitly disabling `deepseek-account`, `ui-settings-account`, and `ui-account-notifications` in `cordis.patch.yml`):
+
+> [!NOTE]
+> On the Cloud-Web Multi-Tenant edition (`https://xworkmate-cloud.svc.plus/`), the runtime additionally enforces **SSO + RBAC + Vault KV zero-disk-secret injection** and exposes same-origin `/space-proxy/` via `dsh-isolated-workspaces` (covering HTTP + WebSocket `/api/remote.mux`, trailing-slash `302` normalization, stale child cookie `303` reauth, and SHA-256 `scopeKey` isolation).
 
 ```mermaid
 sequenceDiagram
     participant UI as "Settings Account UI"
-    participant Acct as "dsh-svcplus-account (Host)"
+    participant Acct as "dsh-xworkmate-account (Host)"
     participant Store as "Encrypted Host Credential Store"
     participant Remote as "accounts.svc.plus"
     participant Bridge as "dsh-bridge-connector"

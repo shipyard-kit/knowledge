@@ -98,7 +98,7 @@ flowchart LR
 
 | Plugin Name | Role | License & Copyright | Upstream Repository | Notes & Fallback Boundary |
 | :--- | :--- | :--- | :--- | :--- |
-| `@deepseek-ai/dsh-subagent-claude-code` | ACP / Claude Code subagent extension | **MIT** · `Copyright (c) 2026 DeepSeek` | https://github.com/deepseek-ai/deepseek-harness | Open-source free, built into XWorkmate; used for multi-model cost attribution and code draft collaboration |
+| `@deepseek-ai/dsh-subagent-claude-code` | Upstream optional subagent extension (Desktop evaluation only) | **MIT** · `Copyright (c) 2026 DeepSeek` | https://github.com/deepseek-ai/deepseek-harness | **Strictly excluded** on Cloud-Web Multi-Tenant and No-Anthropic compliant deployments; prefer `dsh-subagent-antigravity` or `dsh-litellm-panel` |
 | `@ai-workspace-lab/dsh-connector-otel-prom` | VictoriaMetrics / PromQL resource utilization verification | **MIT** · `Copyright (c) 2026 ai-workspace-lab` | https://github.com/ai-workspace-lab/dsh-connector-otel-prom | Open-source free, verifies actual CPU/memory watermarks and idleness criteria |
 | `dsh-slack` | Slack `#finops` same-channel `@mention` alerts and approval mirror (optional) | **MIT** · `Copyright (c) 2026 STARDUSTLC666` | https://github.com/STARDUSTLC666/dsh-slack | Open-source free, built into XWorkmate; when unconfigured, the loop runs entirely inside the local XWorkmate workbench |
 

@@ -6,6 +6,7 @@ doc_type: reference
 lang: zh
 slug: xworkmate-dsh-distro-05-build-verification-and-troubleshooting
 status: published
+updated: 2026-12-30
 tags:
 - xworkmate
 - build
@@ -45,11 +46,11 @@ bash scripts/build-macos-distro.sh --debug --skip-install
 ### 自动化门禁覆盖项（`verify-distro.mjs`）
 
 1. 校验 `distro.manifest.json` 与 `profile/package.json` 一致性。
-2. 校验全部 17 项 `defaultPlugins` 均满足 `builtIn: true`、`enabled: true`、`userToggleable: true`、`removable: false` 且 `distroPackageDir` 存在合法 `package.json`。
+2. 校验 `defaultPlugins`（24 项）与 `distroPlugins`（4 项，桌面合计 28 项清单条目；`cloud-web` 排除 8 项本地/提供方/Claude Bundle 形成 20 项轻量基线）满足 `builtIn: true`、`enabled: true`、`userToggleable: true`、`removable: false` 且 `distroPackageDir` 存在合法 `package.json`。
 3. 拦截任何机器局部路径依赖（禁止 `file:` / `link:`）。
-4. 强制全部 `@deepseek-ai/dsh*` 依赖与 `kernel.dshVersion`（`0.2.2-rc.5`）严格一致。
+4. 强制全部 `@deepseek-ai/dsh*` 依赖与 `kernel.dshVersion`（`0.4.0-rc.1`）严格一致。
 5. 校验所有声明 `dsh.client` 的 workspace 包均已编译出包含 `window.__ModuleLoader__.load(` 的浏览器包。
-6. 在隔离临时 `$DSH_HOME` 中运行 `dsh --profile xworkmate-distro --dump-config`，要求退出码 `0` 且无意外 stderr 诊断（基线渲染 22 个 Bundle、228 条 Cordis 条目）。
+6. 在隔离临时 `$DSH_HOME` 中运行 `dsh --profile xworkmate-distro --dump-config`，要求退出码 `0` 且无意外 stderr 诊断；Cloud-Web 另行校验 `cordis.patch.cloud-web.yml` 禁用 `ui-cua`/`cua-runtime` 与 `allowClaudeSubagent: false`。
 
 ---
 
@@ -58,7 +59,7 @@ bash scripts/build-macos-distro.sh --debug --skip-install
 | # | 现象 | 根因 | 解决方案与防回归护栏 |
 | ---: | :--- | :--- | :--- |
 | 1 | `pnpm install` 报 `ERR_PNPM_IGNORED_BUILDS` | pnpm v12 默认拦截含原生编译脚本的依赖 | 在 `dsh-distro/pnpm-workspace.yaml` 显式配置 `allowBuilds`（`@deepseek-ai/dsh-subprocess-local`、`esbuild`、`koffi`、`node-pty`） |
-| 2 | `dsh-nvidia-cloud-provider` 升级至 `0.2.2-rc.5` 类型报错 | 上游 `@deepseek-ai/dsh-llm@0.2.2-rc.5` 调整了错误码联合类型 | 映射 `UNSUPPORTED_MODEL` -> `MODEL_UNSUPPORTED`、`PROVIDER_HTTP_ERROR` -> `INVALID_REQUEST` / `MALFORMED_RESPONSE`，补齐 slots 类型导入 |
+| 2 | `dsh-nvidia-cloud-provider` 升级至 DSH `0.4.0-rc.1`（历史基线 `0.2.2-rc.5`）类型报错 | 上游 `@deepseek-ai/dsh-llm` 调整了错误码联合类型 | 映射 `UNSUPPORTED_MODEL` -> `MODEL_UNSUPPORTED`、`PROVIDER_HTTP_ERROR` -> `INVALID_REQUEST` / `MALFORMED_RESPONSE`，补齐 slots 类型导入 |
 | 3 | `bundle-dsh-runtime.mjs` 拷贝运行时卡死超过 120 秒 | `fs.cpSync(..., { dereference: true })` 展开 pnpm `.pnpm` 符号链接造成指数级复制爆炸 | 改为 `{ dereference: false, verbatimSymlinks: true }` 仅保留符号链接结构 |
 | 4 | `XWorkmate.app` 启动后约 20 秒宿主被杀死 | `DshRuntimeSupervisor` 用 `http.Client.get()` 探测 `/?token=...`，自动跟随 `302/303` 重定向到 `/` 时未保留 `Set-Cookie`，持续拿到 `401` 直到超时 | 改用 `http.Request('GET', uri)..followRedirects = false` 配合 `_httpClient.send()`，收到 `200–399` 立刻判定就绪，并补充回归单测 |
 | 5 | 5 个自研 UI 插件在 DSH Web 中加载失败 | 仅用 `tsc` 编译 `client.tsx` 产出裸 ESM，不符合 `@deepseek-ai/dsh-client-modules` 惰性 CJS 协议 | 统一接入 `tsdown.config.ts` 输出 `window.__ModuleLoader__.load({ id, factory })`，并在 `verify-distro.mjs` 增加静态检测 |
@@ -86,7 +87,7 @@ bash scripts/build-macos-distro.sh --debug --skip-install
 
 ## 四、独立可选插件安装与验证示例（`dsh-workbench-analytics`）
 
-将独立可选插件（如 https://github.com/ai-workspace-lab/dsh-workbench-analytics）安装到 XWorkmate DSH 运行时 Profile（`$DSH_HOME/profiles/xworkmate-distro`）的标准流程：
+将独立可选插件（如 https://github.com/shipyard-products/dsh-workbench-analytics）安装到 XWorkmate DSH 运行时 Profile（`$DSH_HOME/profiles/xworkmate-distro`）的标准流程：
 
 1. 确保 `host.mjs` 已为支持用户插件持久化的版本（`node_modules` 与 `@ai-workspace-lab/` 为可写目录）。
 2. 从 GitHub 仓库拉取并执行 `pnpm install --frozen-lockfile && pnpm run build`，将编译后的 `package.json`、`cordis.patch.yml`、`lib/` 放入：

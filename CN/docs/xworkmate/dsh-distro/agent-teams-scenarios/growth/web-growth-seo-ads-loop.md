@@ -210,7 +210,7 @@ flowchart LR
    * `geo-seo-audit`
 2. 归档至 `xworkspace-core-skills` 对应工程/运营规范目录，并同步更新 `skills/README.md` 索引。
 
-### Phase B：XWorkmate 场景目录接入（`ai-workspace-lab/xworkmate-app`）
+### Phase B：XWorkmate 场景目录接入（`shipyard-products/xworkmate-app` & `shipyard-kit/dsh-workspace-templates`）
 
 1. `dsh-distro/packages/xworkmate-ui/src/layout/agent-teams-catalog.ts`：
    * 在 `AgentTeamScenarioCategory` 与 `VALID_CATEGORIES` 新增 `'growth'`；
@@ -453,6 +453,6 @@ flowchart LR
 ## 十、关联文档索引（`xworkmate-dsh-distro` 全量 Markdown 清单）
 
 * **本目录全量汇总（`growth/README.md`）**：[场景白皮书（growth）目录与 `xworkmate-dsh-distro` 全量 Markdown 文档汇总（26 篇）](README.md)
-* **同场景小红书配套图文**：[web-growth-seo-ads-loop-xhs.md](web-growth-seo-ads-loop-xhs.md)
+* **同场景单源模板**：[`shipyard-kit/dsh-workspace-templates/templates/web-growth-seo-ads-loop`](https://github.com/shipyard-kit/dsh-workspace-templates/tree/main/templates/web-growth-seo-ads-loop)
 * **AgentTeams 9 大场景总览**：[agent-teams-scenarios/README.md](../README.md)
 * **XWorkmate DSH 发行版架构总览（`01`–`05`）**：[xworkmate-dsh-distro/README.md](../../README.md)

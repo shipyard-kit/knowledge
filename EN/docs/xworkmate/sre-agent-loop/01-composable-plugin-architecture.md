@@ -80,10 +80,10 @@ flowchart LR
 
 ## 3. Cordis 4.1 Plugin Decoupling Contracts (Key Pitfall Guards)
 
-Under the strict service injection model of `dsh@0.2.2-rc.5` (Cordis `~4.1.0`), **all composable plugins must adhere to these 5 runtime contracts**:
+Under the strict service injection model of `dsh@0.4.0-rc.1` (Cordis `~4.3.0`), **all composable plugins must adhere to these 5 runtime contracts**:
 
 ### 1. Always Use `ctx.inject([...])` for Optional Service Binding
-Cordis `~4.1.0` immediately throws `cannot get property "<service>" without inject` when accessing a property not declared in `export const inject`, and calling `ctx.get('<service>')` directly without declaring injection may return `undefined`.
+Cordis `~4.3.0` immediately throws `cannot get property "<service>" without inject` when accessing a property not declared in `export const inject`, and calling `ctx.get('<service>')` directly without declaring injection may return `undefined`.
 Therefore, cross-plugin collaboration **must not** place optional plugins directly in the `inject` array (otherwise missing that plugin prevents the entire plugin from starting). Instead, bind and dispose dynamically as follows:
 
 ```ts

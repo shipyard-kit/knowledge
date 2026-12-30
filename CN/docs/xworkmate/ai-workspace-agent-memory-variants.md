@@ -4,6 +4,7 @@ description: 方案 A 历史多运行时、方案 B DSH 插件过渡兼容、方
 slug: ai-workspace-agent-memory-variants
 lang: zh
 date: 2026-10-12
+updated: 2026-12-30
 version: 0.1-variants
 status: published
 tags:
@@ -20,7 +21,7 @@ doc_type: reference
 
 # AI Workspace 三套架构版本图与迁移验收索引
 
-本文是 [AI Workspace、XWorkmate 多执行器与三级记忆技术白皮书规划](ai-workspace-agent-memory-whitepaper-plan.md) 的版本图索引和迁移验收附录。三套图使用公开安全的逻辑名称，不含真实账号、内网地址、凭据或本机绝对路径。
+本文是 AI Workspace 多执行器与三级记忆架构的版本图索引和迁移验收附录。三套图使用公开安全的逻辑名称，不含真实账号、内网地址、凭据或本机绝对路径。
 
 ## 1. 版本定位
 
@@ -44,7 +45,6 @@ doc_type: reference
 | Codex CLI | 保留候选，接入状态待证 | 编码执行器候选 | 与其他 CLI 一致接口的保留/可接入候选 |
 | Claude Code CLI | 原厂 CLI 候选，能力待核验 | 编码执行器候选 | DSH 插件适配；优先匹配原厂模型是选型原则 |
 | Grok Build CLI | 用户指定待验证适配器 | 编码执行器候选 | DSH 插件适配；不得虚构协议或版本 |
-| OpenClaw | 未纳入主执行链 | 可选渠道、唤醒、兼容连接器 | 不承担全局路由、角色策略或任务重试 |
 | WebRTC | 未纳入主链 | 看屏、远程操作、人工接管 | 媒体/控制通道；不承担持久化、队列或编排 |
 | AI 聚合网关 | 可选模型连接器 | DSH 与四类 CLI 共用模型接口 | 模型连接、访问控制、用量；不决定业务执行者 |
 | 角色策略 | GitOps 单一来源，历史由 Bridge 消费 | 单一来源，由 DSH 编排入口消费 | 单一来源，由 DSH 编排入口消费 |

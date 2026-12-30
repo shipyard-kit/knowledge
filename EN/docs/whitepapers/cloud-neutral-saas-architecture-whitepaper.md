@@ -1081,7 +1081,6 @@ Shipyard commits to **pure open-source CLIs + GitHub Actions, zero always-on ana
 ### Authoritative Docs and Reusable Workflows
 
 - **Static analysis & architecture governance whitepaper**: [static-analysis-arch-governance.md](../xworkmate/dsh-distro/agent-teams-scenarios/engineering/static-analysis-arch-governance.md) (4-Bot loop, three-tier matrix, and pure open-source toolchain details)
-- **Compact illustrated edition (XHS)**: [static-analysis-arch-governance-xhs.md](../xworkmate/dsh-distro/agent-teams-scenarios/engineering/static-analysis-arch-governance-xhs.md)
 - **Agent Teams scenario catalog**: [agent-teams-scenarios/README.md](../xworkmate/dsh-distro/agent-teams-scenarios/README.md)
 - **PostgreSQL DBA audit & optimization scenario**: [pg-dba-audit-optimization.md](../xworkmate/dsh-distro/agent-teams-scenarios/data/pg-dba-audit-optimization.md) (rolling PG 17/18/19, read-only `postgres-mcp` / `PgHero` / `pgBadger` / `PEV2` / `Squawk`)
 - **Org-level reusable workflow source of truth (`shipyard-kit/.github`)**: [`reusable-static-audit.yml`](https://github.com/shipyard-kit/.github/blob/main/.github/workflows/reusable-static-audit.yml) · [`weekly-static-audit.yml`](https://github.com/shipyard-kit/.github/blob/main/.github/workflows/weekly-static-audit.yml)

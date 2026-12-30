@@ -1,11 +1,13 @@
 ---
-title: 场景白皮书（growth）目录与 xworkmate-dsh-distro 全量 Markdown 文档汇总
-description: 汇总 docs/reference/xworkmate-dsh-distro 目录下全部 26 篇 Markdown 文档（含 XWorkmate DSH 发行版核心架构 6 篇、AgentTeams 场景目录总览 1 篇、9 大场景白皮书及 9 篇小红书配套图文、以及本目录索引）。
+title: 场景白皮书（growth）目录与 xworkmate-dsh-distro 文档索引
+description: 汇总 docs/xworkmate/dsh-distro 核心架构文档、12 套 AgentTeams 场景模板总览及站内技术白皮书索引。
 entity: xworkmate
 doc_type: reference
 lang: zh
 slug: xworkmate-dsh-distro-scenario-growth-readme
 status: published
+updated: 2026-12-30
+author: 潘海涛
 tags:
 - xworkmate
 - agent-teams
@@ -14,9 +16,9 @@ tags:
 - documentation
 ---
 
-# 场景白皮书（growth）目录 & `xworkmate-dsh-distro` 全量 Markdown 文档索引
+# 场景白皮书（growth）目录 & `xworkmate-dsh-distro` 文档索引
 
-本索引汇总 `docs/reference/xworkmate-dsh-distro/` 下的全量 Markdown 文档（共 **26 篇**），并与主场景白皮书 [官网增长、SEO/GEO 与投放交付闭环（web-growth-seo-ads-loop）](web-growth-seo-ads-loop.md) 底部双向关联。
+本索引汇总 `docs/xworkmate/dsh-distro/` 下的核心技术文档，并与主场景白皮书 [官网增长、SEO/GEO 与投放交付闭环（web-growth-seo-ads-loop）](web-growth-seo-ads-loop.md) 双向关联。全部 **12 套精选场景模板**（含第 12 套 `chaos-mesh-resilience-drill`）单源制品位于 [`shipyard-kit/dsh-workspace-templates`](https://github.com/shipyard-kit/dsh-workspace-templates)。
 
 ---
 
@@ -24,43 +26,37 @@ tags:
 
 | 文档 | 类型 | 标题 / 说明 |
 | :--- | :--- | :--- |
-| [README.md](README.md) | 目录索引 | 场景白皮书（growth）目录与 `xworkmate-dsh-distro` 全量 Markdown 文档汇总（本文件） |
-| [web-growth-seo-ads-loop.md](web-growth-seo-ads-loop.md) | 场景白皮书 | 场景白皮书（growth）：官网增长、SEO/GEO 与投放交付闭环（含 Web Agent Readiness 4 层 21 项 Checklist） |
-| [web-growth-seo-ads-loop-xhs.md](web-growth-seo-ads-loop-xhs.md) | 社媒配套图文 | 小红书配套图文：官网改版+SEO/GEO+广告投放还被爬虫拒之门外？4-Bot 增长工程闭环来了 |
+| [README.md](README.md) | 目录索引 | 场景白皮书（growth）目录与 `xworkmate-dsh-distro` 文档索引（本文件） |
+| [web-growth-seo-ads-loop.md](web-growth-seo-ads-loop.md) | 场景白皮书 | 官网增长、SEO/GEO 与投放交付闭环（含 Web Agent Readiness 4 层 21 项 Checklist） |
 
 ---
 
-## 二、XWorkmate DSH 发行版核心架构文档（6 篇）
+## 二、XWorkmate DSH `0.4.0-rc.1` 发行版核心架构文档（6 篇）
 
 | 序号 | 文档 | 标题 |
 | :--- | :--- | :--- |
 | 0 | [README.md](../../README.md) | XWorkmate（开箱即用的 DeepSeek Harness 发行版）架构总览与文档索引 |
 | 1 | [01-architecture-and-thin-shell.md](../../01-architecture-and-thin-shell.md) | XWorkmate DSH 发行版：Flutter 薄壳、嵌入式运行时与启动器架构 |
-| 2 | [02-plugin-ecosystem-and-mirror-matrix.md](../../02-plugin-ecosystem-and-mirror-matrix.md) | XWorkmate DSH 发行版：插件分层治理、17 项内置精选扩展与 GitHub 镜像矩阵 |
+| 2 | [02-plugin-ecosystem-and-mirror-matrix.md](../../02-plugin-ecosystem-and-mirror-matrix.md) | XWorkmate DSH 发行版：双形态插件矩阵、LiteLLM 资源中心与 GitHub 仓库索引 |
 | 3 | [03-ui-ux-brand-and-slot-architecture.md](../../03-ui-ux-brand-and-slot-architecture.md) | XWorkmate DSH 发行版：品牌视觉、插槽体系与 UI/交互设计规范 |
 | 4 | [04-auth-security-and-remote-services.md](../../04-auth-security-and-remote-services.md) | XWorkmate DSH 发行版：统一认证、安全红线与三大独立远端服务契约 |
 | 5 | [05-build-verification-and-troubleshooting.md](../../05-build-verification-and-troubleshooting.md) | XWorkmate DSH 发行版：构建打包、自动化验收与排障实战手册 |
 
 ---
 
-## 三、AgentTeams 通用场景目录总览（1 篇）
+## 三、AgentTeams 12 大场景模板索引
 
-| 文档 | 标题 |
-| :--- | :--- |
-| [agent-teams-scenarios/README.md](../README.md) | XWorkmate AgentTeams 通用场景目录规划与开源依赖治理总览 |
-
----
-
-## 四、AgentTeams 9 大场景白皮书与小红书配套图文（18 篇）
-
-| 分类 (`category`) | 场景 ID | 场景白皮书 | 小红书配套图文 |
+| 分类 | 场景 ID | 站内白皮书 | SSOT 模板仓库 |
 | :--- | :--- | :--- | :--- |
-| `sre` | `sre-closed-loop` | [观测驱动 SRE 自动闭环](../sre/sre-closed-loop.md) | [半夜报警别再手忙脚乱，4 个 AI Bot 跑通 SRE 运维闭环](../sre/sre-closed-loop-xhs.md) |
-| `automation` | `daily-briefing-cron` | [每日值守巡检 & 晨报生成](../automation/daily-briefing-cron.md) | [每天早上 9 点自动交卷，3 个只读 AI Bot 承包你的服务健康晨报](../automation/daily-briefing-cron-xhs.md) |
-| `engineering` | `multi-repo-pr-review` | [多仓 PR 联合评审 & 安全门禁](../engineering/multi-repo-pr-review.md) | [多仓 PR 联合评审 & 安全门禁（配套图文）](../engineering/multi-repo-pr-review-xhs.md) |
-| `content` | `indie-content-factory` | [技术内容多端创作工厂](../content/indie-content-factory.md) | [别让 AI 瞎编技术文章了！我用 4 个 Bot 从真实排障日志一键量产多端内容](../content/indie-content-factory-xhs.md) |
-| `data` | `data-reconciliation-clean` | [多格式文件清洗 & 账单/日志对账](../data/data-reconciliation-clean.md) | [几百份 CSV/JSON 账单对账头秃？3 个本地 Bot 零篡改自动清洗核验](../data/data-reconciliation-clean-xhs.md) |
-| `research` | `ecosystem-competitor-research` | [竞品与开源生态深度调研](../research/ecosystem-competitor-research.md) | [竞品与开源生态深度调研（配套图文）](../research/ecosystem-competitor-research-xhs.md) |
-| `engineering` | `multi-platform-release-loop` | [五端协同构建 & 合规发版闭环](../engineering/multi-platform-release-loop.md) | [五端协同构建 & 合规发版闭环（配套图文）](../engineering/multi-platform-release-loop-xhs.md) |
-| `finops` | `finops-cost-governance` | [FinOps 多云成本归因与协作闭环](../finops/finops-cost-governance.md) | [多云账单总对不上？4 个 AI Bot 把 OpenCost、CUR 2.0 和 IaC 串成省钱闭环](../finops/finops-cost-governance-xhs.md) |
-| `growth` | `web-growth-seo-ads-loop` | [官网增长、SEO/GEO 与投放交付闭环](web-growth-seo-ads-loop.md) | [官网改版+SEO/GEO+广告投放还被爬虫拒之门外？4-Bot 增长工程闭环来了](web-growth-seo-ads-loop-xhs.md) |
+| `sre` | `sre-closed-loop` | [观测驱动 SRE 自动闭环](../sre/sre-closed-loop.md) | [templates/sre-closed-loop](https://github.com/shipyard-kit/dsh-workspace-templates/tree/main/templates/sre-closed-loop) |
+| `automation` | `daily-briefing-cron` | [每日值守巡检 & 晨报生成](../automation/daily-briefing-cron.md) | [templates/daily-briefing-cron](https://github.com/shipyard-kit/dsh-workspace-templates/tree/main/templates/daily-briefing-cron) |
+| `engineering` | `multi-repo-pr-review` | [多仓 PR 联合评审 & 安全门禁](../engineering/multi-repo-pr-review.md) | [templates/multi-repo-pr-review](https://github.com/shipyard-kit/dsh-workspace-templates/tree/main/templates/multi-repo-pr-review) |
+| `content` | `indie-content-factory` | [技术内容多端创作工厂](../content/indie-content-factory.md) | [templates/indie-content-factory](https://github.com/shipyard-kit/dsh-workspace-templates/tree/main/templates/indie-content-factory) |
+| `data` | `data-reconciliation-clean` | [多格式文件清洗 & 账单/日志对账](../data/data-reconciliation-clean.md) | [templates/data-reconciliation-clean](https://github.com/shipyard-kit/dsh-workspace-templates/tree/main/templates/data-reconciliation-clean) |
+| `research` | `ecosystem-competitor-research` | [竞品与开源生态深度调研](../research/ecosystem-competitor-research.md) | [templates/ecosystem-competitor-research](https://github.com/shipyard-kit/dsh-workspace-templates/tree/main/templates/ecosystem-competitor-research) |
+| `engineering` | `multi-platform-release-loop` | [五端协同构建 & 合规发版闭环](../engineering/multi-platform-release-loop.md) | [templates/multi-platform-release-loop](https://github.com/shipyard-kit/dsh-workspace-templates/tree/main/templates/multi-platform-release-loop) |
+| `finops` | `finops-cost-governance` | [FinOps 多云成本归因与协作闭环](../finops/finops-cost-governance.md) | [templates/finops-cost-governance](https://github.com/shipyard-kit/dsh-workspace-templates/tree/main/templates/finops-cost-governance) |
+| `growth` | `web-growth-seo-ads-loop` | [官网增长、SEO/GEO 与投放交付闭环](web-growth-seo-ads-loop.md) | [templates/web-growth-seo-ads-loop](https://github.com/shipyard-kit/dsh-workspace-templates/tree/main/templates/web-growth-seo-ads-loop) |
+| `engineering` | `static-analysis-arch-governance` | [静态分析、代码质量与架构约束治理闭环](../engineering/static-analysis-arch-governance.md) | [templates/static-analysis-arch-governance](https://github.com/shipyard-kit/dsh-workspace-templates/tree/main/templates/static-analysis-arch-governance) |
+| `data` | `pg-dba-audit-optimization` | [开源 PG DBA 工具矩阵审计与优化](../data/pg-dba-audit-optimization.md) | [templates/pg-dba-audit-optimization](https://github.com/shipyard-kit/dsh-workspace-templates/tree/main/templates/pg-dba-audit-optimization) |
+| `sre` | `chaos-mesh-resilience-drill` | 见 SSOT 模板仓库 | [templates/chaos-mesh-resilience-drill](https://github.com/shipyard-kit/dsh-workspace-templates/tree/main/templates/chaos-mesh-resilience-drill) |

@@ -1,11 +1,12 @@
 ---
 title: "XWorkmate DSH Distribution: Brand Visuals, Slot System, and UI/Interaction Design Guidelines"
-description: Summarizes XWorkmate's brand replacement, dual-theme palette, home deduplication, plugin marketplace consolidation, account settings scoping, and dsh-better-sidebar interaction rules built on the DeepSeek Harness 0.2.2-rc.5 slot contract.
+description: Summarizes XWorkmate v1.2.9 brand replacement, dual-theme palette, Cloud-Web-only mobile UX (html[data-xw-surface="cloud-web"]), marketplace consolidation, account settings scoping, and dsh-better-sidebar rules on DeepSeek Harness 0.4.0-rc.1.
 entity: xworkmate
 doc_type: architecture
 lang: en
 slug: xworkmate-dsh-distro-03-ui-ux-brand-and-slot-architecture
 status: published
+updated: 2026-12-30
 tags:
 - xworkmate
 - ui-ux
@@ -33,7 +34,7 @@ tags:
 
 ---
 
-## 2. DSH `0.2.2-rc.5` Core UI Slot Mapping
+## 2. DSH `0.4.0-rc.1` Core UI Slot Mapping & Cloud-Web Mobile Adaptation
 
 | Target Region | Upstream DSH Slot / Service | XWorkmate Takeover Plugin and Strategy |
 | :--- | :--- | :--- |
@@ -43,7 +44,9 @@ tags:
 | Primary left navigation | `sidebar.panellist` + `main` | Keeps core entries lean; does **not** bundle a workbench analytics placeholder page (registered on demand by optional plugin `dsh-workbench-analytics`) |
 | Plugin marketplace consolidation | `plugins.tab` (`dsh-client-ui-plugin-manager`) vs `sidebar.panellist` | `dshmarket` already registers `plugins.tab` inside the Plugins page (displaying `Installed \| Marketplace` tabs at the top); the redundant standalone Marketplace entry in the left sidebar is collapsed/unpinned by default |
 | Right and bottom workbench | `sidebarRight` / `dsh-better-sidebar` | `dsh-better-sidebar` is the sole preferred workbench (files/editor/changes/terminal/subagents); `ui-sidebar-files` is disabled in `profile/cordis.patch.yml`, while underlying dependencies `ui-sidebar-right`, `ui-sidebar-documentpreview`, and `ui-sidebar-terminal` are retained |
-| Account and remote connectivity settings | `settings.section` (`svcplus-account`, `xconnect-one`) | `dsh-svcplus-account` and `dsh-xconnect-one` render structured card forms in the Settings page |
+| Account and remote connectivity settings | `settings.section` (`xworkmate-account`, `xconnect-one`) | `dsh-xworkmate-account` and `dsh-xconnect-one` render structured card forms in the Settings page |
+| LiteLLM Resource Center | `sidebar.panellist` (`dsh-litellm-panel`) | Unified Gateway / Models / MCP / Skills / Spend; normal tenants automatically receive a 5-tab read-only view |
+| Cloud-Web mobile responsive UI | `html[data-xw-surface="cloud-web"]` | Mobile drawer, touch spacing, and single-column adaptations activate **exclusively on the Cloud-Web surface**, leaving desktop layouts untouched |
 
 ---
 

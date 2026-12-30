@@ -4,6 +4,7 @@ description: Editable SVGs, PNGs, responsibility diffs, and migration acceptance
 slug: ai-workspace-agent-memory-variants
 lang: en
 date: 2026-10-12
+updated: 2026-12-30
 version: 0.1-variants
 status: published
 tags:
@@ -20,7 +21,7 @@ doc_type: reference
 
 # AI Workspace Three Architecture Variants Diagrams and Migration Acceptance Index
 
-This document is the architecture variant diagram index and migration acceptance appendix for [AI Workspace, XWorkmate Multi-Executor, and Three-Tier Memory Technical Whitepaper Plan](ai-workspace-agent-memory-whitepaper-plan.md). All three diagram sets use public-safe logical names and contain no real accounts, internal network addresses, credentials, or local absolute paths.
+This document is the architecture variant diagram index and migration acceptance appendix for the AI Workspace multi-executor and three-tier memory architecture. All three diagram sets use public-safe logical names and contain no real accounts, internal network addresses, credentials, or local absolute paths.
 
 ## 1. Variant Positioning
 
@@ -44,7 +45,6 @@ Shared constraints: XWorkmate App acts purely as a clean entry point for approva
 | Codex CLI | Retained candidate; integration status pending evidence | Coding executor candidate | Retained/integrable candidate sharing uniform interface with other CLIs |
 | Claude Code CLI | First-party CLI candidate; capability pending verification | Coding executor candidate | DSH plugin adapter; matching native vendor models is a selection principle |
 | Grok Build CLI | User-designated adapter pending verification | Coding executor candidate | DSH plugin adapter; must not fabricate protocols or versions |
-| OpenClaw | Not in main execution chain | Optional channel, wakeup, compatibility connector | Does not own global routing, role policy, or task retries |
 | WebRTC | Not in main chain | Screen viewing, remote control, human takeover | Media/control channel; no persistence, queuing, or orchestration |
 | AI Aggregator Gateway | Optional model connector | Shared model interface for DSH and all four CLIs | Model connectivity, access control, usage; never picks business executors |
 | Role policy | GitOps single source; historically consumed by Bridge | Single source consumed by DSH orchestration entry | Single source consumed by DSH orchestration entry |

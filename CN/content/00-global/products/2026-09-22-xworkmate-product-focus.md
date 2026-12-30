@@ -88,5 +88,5 @@ flowchart TB
 - [AI Workspace 顶层架构与远景设计系列](/docs/xworkmate/ai-workspace-architecture-vision/)
 - [XWorkmate DSH 发行版架构总览](/docs/xworkmate/xworkmate-dsh-distro-readme/)
 - [多 Agent 跨语言协同与 A2A 服务网格规划](/docs/xworkmate/xworkmate-a2a-agent-mesh-readme/)
-- [多执行器与三级记忆技术白皮书规划](/docs/xworkmate/ai-workspace-agent-memory-whitepaper-plan/)
+- [AI Workspace 三套架构版本与迁移索引](/docs/xworkmate/ai-workspace-agent-memory-variants/)
 - [开源自主 AI Bot 与三级记忆全栈自建白皮书](/docs/whitepapers/ai-bot-desktop-qmd-selfhost-whitepaper/)

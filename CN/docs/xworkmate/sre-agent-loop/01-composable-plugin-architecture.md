@@ -80,10 +80,10 @@ flowchart LR
 
 ## 三、Cordis 4.1 插件解耦契约（关键防坑准则）
 
-在 `dsh@0.2.2-rc.5`（Cordis `~4.1.0`）的严格服务注入模型下，**所有可组合插件必须遵守以下 5 条运行时契约**：
+在 `dsh@0.4.0-rc.1`（Cordis `~4.3.0`）的严格服务注入模型下，**所有可组合插件必须遵守以下 5 条运行时契约**：
 
 ### 1. 强制采用 `ctx.inject([...])` 进行可选服务绑定
-Cordis `~4.1.0` 对未在 `export const inject` 中声明的属性访问会立即抛出 `cannot get property "<service>" without inject`，且直接调用 `ctx.get('<service>')` 在未声明注入时可能返回 `undefined`。
+Cordis `~4.3.0` 对未在 `export const inject` 中声明的属性访问会立即抛出 `cannot get property "<service>" without inject`，且直接调用 `ctx.get('<service>')` 在未声明注入时可能返回 `undefined`。
 因此，跨插件协作**禁止**直接将可选插件写入 `inject` 数组（否则缺装该插件会导致整个插件无法启动），必须按以下模式动态挂载与释放：
 
 ```ts
