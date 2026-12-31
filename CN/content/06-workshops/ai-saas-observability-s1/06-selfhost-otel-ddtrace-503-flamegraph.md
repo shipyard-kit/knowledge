@@ -3,7 +3,7 @@ title: "AI-SaaS 可观测首季 06：Self-Host 轻量化双模 SDK 接入与 41.
 description: "在 2C4G 宿主机上放弃重型动态探针，通过三段收敛式 Prompt 让 AI 跨 9 个仓库完成 OTel/DDTrace 互斥双模 SDK 接入（-tags no_apm 将 Go 二进制从 34M 瘦身至 12M），历经四步真机调试打通 8 服务跨洲拓扑，并借助火焰图定锤 dd-pgx.query Connect 41.78s（82.45%）瓶颈。"
 date: 2026-12-06
 author: 潘海涛
-cover: /content/06-workshops/ai-saas-observability-s1/assets/w06-cover.png
+cover: /content/06-workshops/ai-saas-observability-s1/assets/cover-s1-06-otel-ddtrace-flamegraph.webp
 entity: open-platform
 doc_type: blog
 lang: zh

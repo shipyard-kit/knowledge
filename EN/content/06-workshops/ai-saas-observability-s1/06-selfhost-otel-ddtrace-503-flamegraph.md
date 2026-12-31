@@ -3,7 +3,7 @@ title: "AI-SaaS Observability S1 · 06: Lightweight Dual-Mode SDK Instrumentatio
 description: "Skipping memory-heavy dynamic agents on a 2C4G self-hosted stack—using three converging AI prompts to wire mutually exclusive OTel/DDTrace SDKs across 9 repos (-tags no_apm trims Go binaries from 34M to 12M), debugging an 8-service cross-region topology, and pinpointing a 41.78s (82.45%) dd-pgx Connect stall via flamegraph."
 date: 2026-12-06
 author: Haitao Pan
-cover: /content/06-workshops/ai-saas-observability-s1/assets/w06-cover.png
+cover: /content/06-workshops/ai-saas-observability-s1/assets/cover-s1-06-otel-ddtrace-flamegraph.webp
 entity: open-platform
 doc_type: blog
 lang: en

@@ -3,7 +3,7 @@ title: "AI-SaaS Observability S1 · 04: Diagnosing Silent OOMs and Zero-Downtime
 description: "Postmortem of four invisible resource drains that surfaced 72 hours after launch on a 2C4G Debian 13 production K3s node (prod-k3s-v6)—using Guance DQL derivatives, OOMKilled event correlation, and Go runtime profiling to cut K3s RSS from 955 MiB to 601 MiB (-54% goroutines) with 13-second zero-downtime self-healing."
 date: 2026-11-23
 author: Haitao Pan
-cover: /content/06-workshops/ai-saas-observability-s1/assets/series-cover.jpg
+cover: /content/06-workshops/ai-saas-observability-s1/assets/cover-s1-04-2c4g-k3s-oom-healing.webp
 entity: open-platform
 doc_type: blog
 lang: en

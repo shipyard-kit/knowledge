@@ -3,7 +3,7 @@ title: "AI-SaaS 可观测首季 08：多 AI Bot 协同压降 Hyperdrive 80% SQL 
 description: "针对 Cloudflare Hyperdrive 连续 8 天触顶 100k SQL/Day 限流问题，拆解 4 层放大根因，通过 3 路并发 Subagent 完成 CTE 合并、L0 LRU 缓存、Hyperdrive 缓存与边缘轮询治理，将消耗从 ~5,580 SQL/h 压降 ~80%，并以零额外 Pod 接入观测云与 Obsy AI 一键建盘告警。"
 date: 2026-12-18
 author: 潘海涛
-cover: /content/06-workshops/ai-saas-observability-s1/assets/w08-cover.jpg
+cover: /content/06-workshops/ai-saas-observability-s1/assets/cover-s1-08-hyperdrive-sql-reduction.webp
 entity: open-platform
 doc_type: blog
 lang: zh

@@ -3,7 +3,7 @@ title: "独立开发观察者计划：AI-SaaS 可观测（首季）工作坊系�
 description: "基于真实 2C4G 生产节点、多云边缘代理与多仓 AI-SaaS 演进沉淀的 13 篇实战工作坊（12 篇专题实录 + 1 篇收官验收总览），覆盖免费专区 GitOps 接入、Grafana 平迁、MCP vs Agent Teams 对照、K3s 隐形 OOM 自愈、双模 SDK 火焰图、Owl/ACP SRE 闭环、Hyperdrive 压降、多云 FinOps、GFeature 跨端灰度、Token ROI 与 Chaos Mesh 混沌演练。"
 date: 2026-12-31
 author: 潘海涛
-cover: /content/06-workshops/ai-saas-observability-s1/assets/series-cover.jpg
+cover: /content/06-workshops/ai-saas-observability-s1/assets/cover-s1-index.webp
 entity: open-platform
 doc_type: blog
 lang: zh

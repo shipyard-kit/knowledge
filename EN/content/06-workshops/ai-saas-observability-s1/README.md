@@ -3,7 +3,7 @@ title: "Indie Developer Observer Program: AI-SaaS Observability (Season 1) Works
 description: "Complete bilingual index of all 13 Season 1 hands-on workshops (12 production case studies + 1 season-finale acceptance review)—covering multi-cloud GitOps onboarding, Grafana migration, MCP vs. Agent Teams benchmarks, 2C4G K3s self-healing, OTel/DDTrace flamegraphs, Owl/ACP SRE loops, Hyperdrive optimization, multi-cloud FinOps, GFeature flags, Token ROI, and Chaos Mesh drills."
 date: 2026-12-31
 author: Haitao Pan
-cover: /content/06-workshops/ai-saas-observability-s1/assets/series-cover.jpg
+cover: /content/06-workshops/ai-saas-observability-s1/assets/cover-s1-index.webp
 entity: open-platform
 doc_type: blog
 lang: en

@@ -3,7 +3,7 @@ title: "AI-SaaS Observability S1 · 10: Rebuilding Web and Five-Platform Flutter
 description: "Migrating from static YAML to CNCF OpenFeature/OFREP with Guance GFeature across Web and five Flutter targets—validating server-side R6 canary metrics (P95 214.03 ms, 0% errors) and documenting two zero-app-change Collector fixes for scope_name and DataKit customer_tags_all."
 date: 2026-12-28
 author: Haitao Pan
-cover: /content/06-workshops/ai-saas-observability-s1/assets/w10-cover.png
+cover: /content/06-workshops/ai-saas-observability-s1/assets/cover-s1-10-gfeature-feature-flags.webp
 entity: open-platform
 doc_type: blog
 lang: en

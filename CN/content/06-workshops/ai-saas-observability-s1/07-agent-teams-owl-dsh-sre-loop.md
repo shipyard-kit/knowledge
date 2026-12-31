@@ -3,7 +3,7 @@ title: "AI-SaaS 可观测首季 07：基于 DeepSeek Harness、Owl 与 ACP 构�
 description: "在 XWorkmate（DeepSeek Harness）中通过可插拔只读连接器接入观测云 Owl（83 个 owl_* 工具）与开源可观测后端，使用 4-Bot DAG 编排与标准 ACP JSON-RPC 2.0 协议打通告警归并、只读 RCA、隔离 worktree 修复 PR（accounts#359）与 Flagger 渐进发布验证。"
 date: 2026-12-12
 author: 潘海涛
-cover: /content/06-workshops/ai-saas-observability-s1/assets/w07-cover.jpg
+cover: /content/06-workshops/ai-saas-observability-s1/assets/cover-s1-07-owl-acp-sre-loop.webp
 entity: open-platform
 doc_type: blog
 lang: zh

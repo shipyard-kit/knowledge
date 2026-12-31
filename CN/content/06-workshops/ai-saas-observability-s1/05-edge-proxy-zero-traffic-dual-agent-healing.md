@@ -3,7 +3,7 @@ title: "AI-SaaS 可观测首季 05：分布式边缘节点计量断流与双 Age
 description: "复盘分布式边缘节点出现“业务可用但计量归零（0 B）”假健康故障的完整排查：由观测云 agent.guance.com 只读故障专家 0 条手工 SSH 穿透 6 台节点锁定 Vector 8686 断链并生成 HANDOFF.md，再由 Antigravity 通过 Playbook 重构与 13 项契约测试完成全网 GitOps 自动收敛。"
 date: 2026-11-30
 author: 潘海涛
-cover: /content/06-workshops/ai-saas-observability-s1/assets/w05-cover.png
+cover: /content/06-workshops/ai-saas-observability-s1/assets/cover-s1-05-edge-dual-agent-healing.webp
 entity: open-platform
 doc_type: blog
 lang: zh

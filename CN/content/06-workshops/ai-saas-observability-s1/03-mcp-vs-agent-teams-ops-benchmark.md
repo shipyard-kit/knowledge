@@ -3,7 +3,7 @@ title: "AI-SaaS 可观测首季 03：自建 MCP 与观测云 AI Agent Teams 巡�
 description: "设计统一提示词、只读证据规则、越权探针与幻觉对抗的四类 SRE 巡检考卷，对自建 MCP 工具链进行 70 次工具调用（往返约 40s）初测，拆解 13/20 分结果与两类工具层“幻觉诱因”。"
 date: 2026-11-16
 author: 潘海涛
-cover: /content/06-workshops/ai-saas-observability-s1/assets/w03-cover.png
+cover: /content/06-workshops/ai-saas-observability-s1/assets/cover-s1-03-mcp-vs-agent-teams.webp
 entity: open-platform
 doc_type: blog
 lang: zh

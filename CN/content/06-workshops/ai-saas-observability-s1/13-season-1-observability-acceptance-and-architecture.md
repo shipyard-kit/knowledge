@@ -3,7 +3,7 @@ title: "AI-SaaS 可观测首季 13（收官）：15 项观测云特性验收清�
 description: "总结《独立开发观察者计划：AI-SaaS 可观测（首季）》全季 13 篇实战：梳理 15 项观测云特性验收矩阵（11 项已生产实测 + 4 项收官期验收）、复盘 8 场真实线上战役与 MTTR 收益，并沉淀“自建底座 + 观测云/Beakro + OpenCost + XWorkmate”四位一体架构与 5 分钟无损退出演练。"
 date: 2026-12-31
 author: 潘海涛
-cover: /content/06-workshops/ai-saas-observability-s1/assets/series-cover.jpg
+cover: /content/06-workshops/ai-saas-observability-s1/assets/cover-s1-13-season-1-finale.webp
 entity: open-platform
 doc_type: blog
 lang: zh

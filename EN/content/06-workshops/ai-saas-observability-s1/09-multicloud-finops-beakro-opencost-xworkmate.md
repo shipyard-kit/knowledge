@@ -3,7 +3,7 @@ title: "AI-SaaS Observability S1 · 09: Multi-Cloud FinOps Architecture with Bea
 description: "Splitting multi-agent operations cleanly across Beakro (24/7 cloud read-only sentinel), OpenCost (compute-storage-separated Home-Lab cost engine + MCP), and XWorkmate / DSH (local code & approval workbench)—validated through a multi-cloud ledger and four real FinOps cases including S3 90.4% Tier1 mis-deletion prevention and CUR 2.0 four-decimal reconciliation."
 date: 2026-12-24
 author: Haitao Pan
-cover: /content/06-workshops/ai-saas-observability-s1/assets/w09-cover.png
+cover: /content/06-workshops/ai-saas-observability-s1/assets/cover-s1-09-multicloud-finops.webp
 entity: open-platform
 doc_type: blog
 lang: en

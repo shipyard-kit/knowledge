@@ -3,7 +3,7 @@ title: "AI-SaaS 可观测首季 10：基于观测云 GFeature 重构 Web 与 Flu
 description: "基于 CNCF OpenFeature 与 OFREP 标准引入观测云 GFeature，重构 Web 与 Flutter 五端（iOS/Android/macOS/Windows/Linux）灰度开关；完成服务端 R6 实测验收（P95 214.03 ms、0% 错误率），复盘 scope_name 与 DataKit customer_tags_all 两个零入侵 Collector 排障细节。"
 date: 2026-12-28
 author: 潘海涛
-cover: /content/06-workshops/ai-saas-observability-s1/assets/w10-cover.png
+cover: /content/06-workshops/ai-saas-observability-s1/assets/cover-s1-10-gfeature-feature-flags.webp
 entity: open-platform
 doc_type: blog
 lang: zh

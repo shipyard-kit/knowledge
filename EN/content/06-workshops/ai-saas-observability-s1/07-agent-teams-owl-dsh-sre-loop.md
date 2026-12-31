@@ -3,7 +3,7 @@ title: "AI-SaaS Observability S1 · 07: Building a Production SRE Loop with Deep
 description: "Wiring Guance Owl (83 read-only owl_* tools) and open-source telemetry backends into XWorkmate (DeepSeek Harness) via pluggable connectors, orchestrating a 4-Bot DAG over standard ACP JSON-RPC 2.0 from 7-hour APM triage to isolated worktree PR (accounts#359) and Flagger canary rollout."
 date: 2026-12-12
 author: Haitao Pan
-cover: /content/06-workshops/ai-saas-observability-s1/assets/w07-cover.jpg
+cover: /content/06-workshops/ai-saas-observability-s1/assets/cover-s1-07-owl-acp-sre-loop.webp
 entity: open-platform
 doc_type: blog
 lang: en

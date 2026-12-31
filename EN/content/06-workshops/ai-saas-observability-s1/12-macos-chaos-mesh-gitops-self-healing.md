@@ -3,7 +3,7 @@ title: "AI-SaaS Observability S1 · 12: Local Chaos Mesh + GitOps Self-Healing D
 description: "Deploying Chaos Mesh 2.8.10 via helm + kubectl declarative CRDs on Apple Silicon macOS OrbStack Kubernetes (v1.36.5+orb1), enforcing four minimal-blast-radius guardrails to reproduce OOMKilled (exitCode=137) with 45s TTL auto-recovery, paired with DataKit Operator v1.10.x Beacon injection, raw Webhook triage, and dsh-mobile-plugin approval gates."
 date: 2026-12-30
 author: Haitao Pan
-cover: /content/06-workshops/ai-saas-observability-s1/assets/series-cover.jpg
+cover: /content/06-workshops/ai-saas-observability-s1/assets/cover-s1-12-chaos-mesh-macos.webp
 entity: open-platform
 doc_type: blog
 lang: en
