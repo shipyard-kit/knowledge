@@ -6,7 +6,7 @@ doc_type: reference
 lang: zh
 slug: xworkmate-dsh-distro-02-plugin-ecosystem-and-mirror-matrix
 status: published
-updated: 2026-12-30
+updated: 2026-12-31
 author: 潘海涛
 tags:
 - xworkmate
@@ -119,3 +119,23 @@ XWorkmate `v1.2.9`（内核 `@deepseek-ai/dsh@0.4.0-rc.1`、Cordis `~4.3.0`）�
 3. **Cordis `~4.3.0` 服务实例化与凭据安全**：
    - 注册 HTTP 路由时必须持有真实 `Service` 实例（禁止将 `ctx.plugin(...)` 返回的 `ForkScope` 强转为服务实例）。
    - 密钥与 OAuth Token 一律走 `ctx.credentials`（或 Cloud-Web Vault KV 零落盘注入），严禁写入 `settings.json` 或回传浏览器。
+
+---
+
+## 七、`awesome-dsh-plugin` 社区商店已收录 17 个插件（2026-12-30）
+
+围绕 XWorkmate / Shipyard 生态打造的 **17 个自维护 DSH 插件**已于 **2026-12-30** 正式完成 [awesome-dsh-plugin](https://awesome-dsh-plugin.com) 社区商店仓库收录，全部仓库统一归入 [`shipyard-products`](https://github.com/shipyard-products)（npm scope 保持 `@ai-workspace-lab`），并提供 GitHub Release 预构建 `.tgz` 包一行安装。
+
+完整安装命令与发布说明请见博客：[2026 收官：围绕 XWorkmate APP 的 17 个 DeepSeek Harness (DSH) 插件全部上架社区商店](/blogs/00-global/essays/2026-12-30-17-dsh-plugins-awesome-dsh-plugin/)。
+
+| 分类 | 已收录插件（版本） |
+| :--- | :--- |
+| **工作台与界面体验（2）** | `dsh-workbench-analytics` (`v0.2.1`)、`xworkmate-ui` (`v1.2.0`) |
+| **云端模型接入（2）** | `dsh-aistudio-cloud-provider` (`v0.1.1`)、`dsh-nvidia-cloud-provider` (`v0.1.40`) |
+| **子智能体与协作（2）** | `dsh-subagent-acp` (`v0.1.1`)、`dsh-subagent-antigravity` (`v0.1.1`) |
+| **可观测与连接器（3）** | `dsh-connector-otel-prom` (`v0.1.1`)、`dsh-connector-owl` (`v0.1.1`)、`dsh-connectors` (`v0.1.1`) |
+| **多端同步与远程连接（4）** | `dsh-bridge-connector` (`v0.1.0`)、`dsh-cloud-handoff` (`v0.1.0`)、`dsh-env-sync` (`v0.1.0`)、`dsh-xconnect-one` (`v0.1.0`) |
+| **SRE 闭环、配置备份与发布编排（4）** | `dsh-sre-agent-loop` (`v0.1.1`)、`dsh-profile-backup-rollback-and-cloud-sync` (`v0.1.1`)、`dsh-release-agent-loop` (`v0.1.1`)、`dsh-release-orchestrator#dsh-plugin` (`v0.1.1`) |
+
+> [!NOTE]
+> 本地 XWorkmate 桌面端 `dsh-market` 显示的「已安装」总数（例如 29 个）包含上游官方与内置扩展；上述 17 个为本次正式上架 `awesome-dsh-plugin` 的自维护插件清单。
