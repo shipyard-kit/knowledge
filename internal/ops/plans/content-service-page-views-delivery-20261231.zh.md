@@ -14,8 +14,8 @@
 
 | 轨道（Agent） | 文件 / 资源所有权 | 状态 | 关键交付与发现 |
 | --- | --- | --- | --- |
-| `ops-creds` | Cloudflare / Vault / GCP / DNS / D1 审计与开通（不改业务代码） | 阻塞（仅剩 1 项人工/OAuth 授权） | D1 建库并执行迁移、Vault KV 与 OIDC 策略更新、GCP SA 创建入库、`www.xworktech.com` 开启 Proxied、发现 `site_token` vs `site_tag` 差异 |
-| `sync-backend` | `db/migrations/**`、`internal/stats/**`、`cmd/stats-sync/**`、`.github/workflows/sync-page-stats.yml` | 完成 | D1 DDL、四源采集器、按日 `MAX(ga4, cf_rum)` 去重、幂等批量写入、定时工作流、单测与 `#20` 规范化一致性修复 |
+| `ops-creds` | Cloudflare / Vault / GCP / DNS / D1 审计、开通与首次回填（不改业务代码） | 完成（`#42`） | D1 建库并执行迁移、Vault KV 与 OIDC 策略更新、GCP SA 创建入库、`www.xworktech.com` 开启 Proxied、发现 `site_token` vs `site_tag` 差异、GA4 `566401945` Viewer 绑定后完成首次全量回填与 D1 审计 |
+| `sync-backend` | `db/migrations/**`、`internal/stats/**`、`cmd/stats-sync/**`、`.github/workflows/sync-page-stats.yml` | 完成（`#16`、`#20`、`#36`） | D1 DDL、四源采集器、按日 `MAX(ga4, cf_rum)` 去重、幂等批量写入、定时工作流、单测、`#20` 规范化一致性修复及 `#36` Cloudflare 30 天留存窗口裁剪 |
 | `edge-worker` | `workers/content-edge/**` | 完成 | `CONTENT_STATS_DB` 绑定、`/{docs,blogs,ebooks}/_api/page-stats`、Edge Cache 与降级、`edge_ai_md` / `edge_mcp` 非阻塞计数、38 项单测与 `#19` 一致性修复 |
 | `ui-oink` | `sites/**` | 完成 | OINK v1.9.1 `page-end.html`、`page-stats.html`、`page-stats.js`（1,945 B）、`project.css`、blogs/ebooks 首页、PDF 阅读器、`build-pages.sh`、`verify.py` |
 | `verifier` | 全仓只读集成与安全审计 | 通过（`#21`） | Go vet/race、Worker typecheck/38 tests、bash/py_compile、敏感信息扫描（28 文件 0 命中）、两处规范化缺陷回归通过 |
@@ -57,7 +57,7 @@
 | Vault Policy 与 JWT Role | `github-actions-content-service-edge-prod` | 新增读取 `kv/{data,metadata}/prod/platform/gcp/ga4-content-stats` 权限；`bound_claims.job_workflow_ref` 新增 `shipyard-kit/content-service/.github/workflows/sync-page-stats.yml@refs/heads/main`（保留原 `deploy-content-edge.yml@refs/heads/main`） |
 | GCP 项目 | `xworktech-analytics`（`1075322839786`） | `analyticsadmin.googleapis.com` 与 `analyticsdata.googleapis.com` 已启用 |
 | `ga4_property_id` | `566401945` | `xworktech.com` |
-| `ga4_service_account_email` | `content-stats-ga4-reader@xworktech-analytics.iam.gserviceaccount.com` | Key ID：`71d6ce029699698789f9c3e5ada358368081a241`；已直写 Vault 并立即删除本地临时密钥文件；SA OAuth JWT 换取 Token 返回 `200 OK` |
+| `ga4_service_account_email` | `content-stats-ga4-reader@xworktech-analytics.iam.gserviceaccount.com` | Key ID：`71d6ce029699698789f9c3e5ada358368081a241`；已直写 Vault 并立即删除本地临时密钥文件；SA OAuth JWT 换取 Token 返回 `200 OK`。已通过官方 Google OAuth 2.0 Playground 调用 `POST /v1alpha/properties/566401945/accessBindings`（`HTTP/1.1 200 OK`，规避 GA4 Web UI 校验 bug；已确认 `haitaopan@xworktech.com` 具备 Administrator 权限）完成 `predefinedRoles/viewer` 绑定；7d `runReport` 冒烟返回 `200 OK`、`rowCount: 3924` |
 
 ---
 
@@ -69,11 +69,11 @@
 - `internal/stats/types.go`：定义 `ga4`、`cf_rum`、`cf_ai_bot`、`cf_crawler`、`edge_ai_md`、`edge_mcp` 及模型结构体。
 - `internal/stats/normalize.go`：规范化路径、CN/EN 独立计数、只读 `redirects-map.json` 归并、`/zh/` 首页收敛、控制字符与 `..` 遍历拒绝、`ClassifyBotCategory`。
 - `internal/stats/ga4.go`：GA4 Data API v1beta 采集器（stdlib RS256 JWT + `offset`/`limit` 分页）。
-- `internal/stats/cloudflare.go`：CF RUM 与 Zone/AI Crawl Control GraphQL 采集器（含无 `userAgent` 自动回退）。
+- `internal/stats/cloudflare.go`：CF RUM 与 Zone/AI Crawl Control GraphQL 采集器（含无 `userAgent` 自动回退）；`#36` 新增 `cfMaxRetentionDays = 30` 与 `ClampCloudflareStart(startDate, endDate)`，在 `enumerateDays` 中自动裁剪至 `[max(start, end-29d), end]` 以匹配 Cloudflare 31 天滚动留存窗口。
 - `internal/stats/rollup.go`：`ComputeTotals`（按日 `MAX(ga4, cf_rum)` 人类去重、AI+爬虫汇总、最早 `since_date`、明细 JSON）。
 - `internal/stats/d1.go`：D1 HTTP API 批量参数化写入（日明细 `<= 18` 行/批、汇总 `<= 12` 行/批、查询 `<= 50` 路径/批），保留 Worker 原生 `edge_ai_md`/`edge_mcp`。
-- `internal/stats/stats_test.go`：纯内存 `RoundTripper` 单测（零网络/端口绑定），覆盖规范化、重定向、去重与幂等双跑。
-- `cmd/stats-sync/main.go`：CLI（`--backfill-from`、`--days`、`--redirects-map`、`--dry-run`、`--recompute-all`、`--export-snapshot`）。
+- `internal/stats/stats_test.go`：纯内存 `RoundTripper` 单测（零网络/端口绑定），覆盖规范化、重定向、去重、幂等双跑及 `#36` `TestClampCloudflareRetentionWindow`。
+- `cmd/stats-sync/main.go`：CLI（`--backfill-from`、`--days`、`--redirects-map`、`--dry-run`、`--recompute-all`、`--export-snapshot`）；`#36` `collectCloudflare` 调用 `ClampCloudflareStart` 并在触发裁剪时输出日志（GA4 仍保留完整 `startDate..endDate` 区间）。
 - `.github/workflows/sync-page-stats.yml`：定时 `25 */2 * * *` + `workflow_dispatch`（`backfill_from`、`recompute_all`、`dry_run`），已接线真实 `d1_database_id`、`CLOUDFLARE_ZONE_IDS`、真实 `CLOUDFLARE_SITE_TAGS` 与 Vault 路径。
 
 ### 3.2 Edge Worker（`edge-worker`）
@@ -117,17 +117,69 @@
 | CN/EN 独立计数与双语 2 项展示 | **PASS** | 双端规范化器与 `page-stats.html` / `reader.{zh,en}.html` / `verify.py` 全部对齐 |
 | Fluxgate 路由、D1 Schema、去重、幂等与降级 | **PASS** | `d1_database_id`、`CLOUDFLARE_ZONE_IDS`、真实 `site_tag`、Vault 路径全部一致；无孤立临时产物 |
 
+### 4.3 留存窗口裁剪修复（`#36`）
+
+首次回填预检中，`ops-creds`（`#34`）发现 `internal/stats/cloudflare.go` 的 `enumerateDays` 在传入早于 30 天的 `--backfill-from=2025-01-01` 时未按 Cloudflare 31 天留存上限裁剪。`sync-backend`（`#36`）完成如下闭环：
+
+- `internal/stats/cloudflare.go`：新增 `cfMaxRetentionDays = 30` 与 `ClampCloudflareStart(startDate, endDate)`，自动裁剪 `FetchRUM` 与 `FetchZoneBots`。
+- `cmd/stats-sync/main.go`：`collectCloudflare` 触发裁剪时记录日志，同时保持 GA4 全量区间不变。
+- `internal/stats/stats_test.go`：新增 `TestClampCloudflareRetentionWindow`（验证 `2025-01-01..2026-12-31` 裁剪为 `2026-12-02..2026-12-31` 共 30 天、短区间保持不变、`FetchRUM` 精确发起 30 次日查询）。
+- 回归校验：`go vet ./... && go test -race -count=1 ./...` **PASS**（`docs.svc.plus/internal/stats` 1.873s，含 `cmd/stats-sync` 构建 OK）。
+
+### 4.4 首次生产全量回填与 D1 审计结果（`#42`）
+
+**采集执行记录**（目标 D1：`xworktech-content-stats` / `e4389049-1f87-411e-83f7-4c2cb434f1d6`）：
+
+- **GA4 7d 冒烟**：`properties/566401945:runReport` 返回 `200 OK`，`rowCount: 3924`。
+- **GA4 全量回填**（`--backfill-from=2025-01-01`）：`rc=0`，同步 `11,452` 条日行 / `3,230` 个唯一路径（`2026-12-20..2026-12-31`）。
+- **CF RUM 30d**（`site_tags`: `ce0e67182aaa4fc29e98e32570ad294e,57d777d5dc18460bb23a6a09ed78aec0,576efddbc46d4252b60e7a28eb4fa809`）：`rc=0`，同步 `113` 条日行 / `103` 个唯一路径。
+- **CF Zone bots**（`task-152`，`--backfill-from=2025-01-01`，自动裁剪至 `2026-12-02..2026-12-31`，Zones: `a342f194bf4f598ee62709ea2e4c885d,be406bf7e094a41e74c31ba53ab4a76e`）：`rc=0`，同步 `18,143` 条日行 / `3,988` 个唯一路径。
+
+**`page_stats_daily` 分源审计（共 `29,708` 行 / `4,009` 规范化路径）**：
+
+| `source` | 行数 | 累计 `views` | 日期范围（UTC） |
+| --- | ---: | ---: | --- |
+| `ga4` | `11,452` | `13,020` | `2026-12-20..2026-12-31` |
+| `cf_rum` | `113` | `205` | `2026-12-26..2026-12-31` |
+| `cf_ai_bot` | `9,293` | `14,138` | `2026-12-05..2026-12-31` |
+| `cf_crawler` | `8,850` | `15,102` | `2026-12-15..2026-12-31` |
+
+**`page_stats_totals` 汇总核验（共 `4,009` 条路径，`min_since: 2026-12-05`，`max_updated: 2026-12-31T09:03:11Z`）**：
+
+- `sum_human`: **`13,194`**（按日 `MAX(ga4, cf_rum)` 去重已验证：`13,020 <= 13,194 < 13,020 + 205 = 13,225`）
+- `sum_ai_bot`: **`14,138`**（与 `cf_ai_bot` 精确一致）
+- `sum_crawler`: **`15,102`**（与 `cf_crawler` 精确一致）
+- `sum_bot`: **`29,240`**（`14,138 + 15,102`）
+
+**Top 5 规范化路径（按 `human_total + bot_total` 排序）**：
+
+| 排名 | 规范化路径 | `human_total` | `bot_total`（`ai` / `crawler`） | 合计 |
+| ---: | --- | ---: | ---: | ---: |
+| 1 | `/blogs/02-iac-devops/cloud-infrastructure-devsecops-baseline/README/` | `139` | `182`（`77` / `105`） | `321` |
+| 2 | `/docs/` | `64` | `149`（`67` / `82`） | `213` |
+| 3 | `/blogs/` | `84` | `101`（`64` / `37`） | `185` |
+| 4 | `/blogs/00-global/` | `84` | `93`（`50` / `43`） | `177` |
+| 5 | `/blogs/03-observability/` | `91` | `77`（`32` / `45`） | `168` |
+
+**中英文独立计数核验**：
+
+| 中文路径 | 中文统计（`human` / `bot`：`ai` / `crawler`） | 英文路径 | 英文统计（`human` / `bot`：`ai` / `crawler`） |
+| --- | --- | --- | --- |
+| `/blogs/` | `84` / `101`（`64` / `37`） | `/blogs/en/` | `13` / `22`（`3` / `19`） |
+| `/docs/` | `64` / `149`（`67` / `82`） | `/docs/en/` | `8` / `19`（`8` / `11`） |
+| `/ebooks/` | `52` / `37`（`16` / `21`） | `/ebooks/en/` | `7` / `13`（`5` / `8`） |
+
 ---
 
-## 五、剩余解封与上线清单
+## 五、收尾与上线步骤
 
-1. **【阻塞项】为 GA4 Property `566401945` 授予 Viewer 权限**（当前 `runReport` 返回 `403 PERMISSION_DENIED`；本机 `gcloud auth print-access-token` 仅含 `cloud-platform` scope，缺少 `analytics.edit`）：
-   - **方式 A（GA4 Admin UI）**：Property `566401945` → *Property access management* → 添加 `content-stats-ga4-reader@xworktech-analytics.iam.gserviceaccount.com`，角色选 **Viewer**。
-   - **方式 B（CLI 授权）**：执行以下命令重新登录授权后调用 `POST /v1alpha/properties/566401945/accessBindings` 并复测 SA `runReport`：
-     ```bash
-     gcloud auth login haitaopan@xworktech.com \
-       --scopes=https://www.googleapis.com/auth/cloud-platform,https://www.googleapis.com/auth/analytics.edit,https://www.googleapis.com/auth/analytics.readonly
-     ```
-2. **合入 PR 并部署边缘**：推送并合并 `shipyard-kit/content-service` 的 `feat/page-view-stats` PR，部署 `content-edge` Worker 与静态站点（`docs`/`blogs`/`ebooks`/PDF 阅读器）。
-3. **执行首次历史回填**：在 GitHub Actions 手动触发 `sync-page-stats.yml`（`workflow_dispatch`，填写 `backfill_from`），确认全绿且 D1 `page_stats_daily` / `page_stats_totals` 写入正常。
-4. **线上端到端验收**：抽检 `/docs/`、`/docs/en/`、`/blogs/`、`/blogs/en/`、`/ebooks/` 与 PDF 阅读器页脚双指标展示、悬浮明细、`Accept: text/markdown` / MCP `read_article` 计数递增，以及回退场景无感隐藏。
+已完成（不再阻塞）：
+- [x] **GA4 Property `566401945` Viewer 绑定**：已确认 `haitaopan@xworktech.com` 为 Administrator，因 GA4 Web UI 校验 bug，改用官方 Google OAuth 2.0 Playground 调用 `POST /v1alpha/properties/566401945/accessBindings`（`HTTP/1.1 200 OK`）完成 `content-stats-ga4-reader@xworktech-analytics.iam.gserviceaccount.com` → `predefinedRoles/viewer` 绑定。
+- [x] **首次生产全量回填与 D1 审计**：`29,708` 日明细行与 `4,009` 条汇总记录已落库并通过去重与双语独立性校验（详见 4.4）。
+
+待执行：
+1. **提交、推送并发起 PR**：
+   - `shipyard-kit/content-service`（分支 `feat/page-view-stats`）
+   - `shipyard-kit/knowledge`（分支 `docs/content-page-views-whitepaper`）
+2. **合入 PR 并部署边缘与静态站点**：部署 `content-edge` Worker（带 `CONTENT_STATS_DB` 绑定）与 `docs` / `blogs` / `ebooks` / PDF 阅读器静态构建产物。
+3. **线上端到端验收**：抽检 `/docs/`、`/docs/en/`、`/blogs/`、`/blogs/en/`、`/ebooks/` 与 PDF 阅读器页脚双指标展示、悬浮明细、`Accept: text/markdown` / MCP `read_article` 实时递增、回退场景无感隐藏，并确认 `sync-page-stats.yml` 定时任务首轮自动调度全绿。
