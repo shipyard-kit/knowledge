@@ -6,7 +6,7 @@ doc_type: reference
 lang: en
 slug: xworkmate-dsh-distro-02-plugin-ecosystem-and-mirror-matrix
 status: published
-updated: 2026-12-30
+updated: 2026-12-31
 author: Haitao Pan / XWork Technologies LLC
 tags:
 - xworkmate
@@ -119,3 +119,23 @@ For **normal tenants (`visibility: tenant-readonly`)**, the panel renders a **5-
 3. **Cordis `~4.3.0` service instantiation & credential safety**:
    - Route handlers must hold real `Service` instances (never cast the `ForkScope` returned by `ctx.plugin(...)`).
    - Secrets and OAuth tokens must use `ctx.credentials` (or Cloud-Web Vault KV zero-disk injection) — never `settings.json` or browser-exposed state.
+
+---
+
+## 7. 17 Plugins Listed on `awesome-dsh-plugin` (2026-12-30)
+
+As of **December 30, 2026**, **17 self-maintained DSH plugins** for the XWorkmate / Shipyard ecosystem are officially indexed in [awesome-dsh-plugin](https://awesome-dsh-plugin.com). All repositories live under [`shipyard-products`](https://github.com/shipyard-products) (npm scope `@ai-workspace-lab`) with prebuilt GitHub Release `.tgz` packages for one-line installation.
+
+See the full release announcement and install commands in the blog post: [2026 Wrap-Up: All 17 DeepSeek Harness (DSH) Plugins for XWorkmate APP Are Now Live on the Community Store](/blogs/en/00-global/essays/2026-12-30-17-dsh-plugins-awesome-dsh-plugin/).
+
+| Category | Listed Plugins (Version) |
+| :--- | :--- |
+| **Workbench & UI (2)** | `dsh-workbench-analytics` (`v0.2.1`), `xworkmate-ui` (`v1.2.0`) |
+| **Cloud Model Providers (2)** | `dsh-aistudio-cloud-provider` (`v0.1.1`), `dsh-nvidia-cloud-provider` (`v0.1.40`) |
+| **Subagents & Collaboration (2)** | `dsh-subagent-acp` (`v0.1.1`), `dsh-subagent-antigravity` (`v0.1.1`) |
+| **Observability & Connectors (3)** | `dsh-connector-otel-prom` (`v0.1.1`), `dsh-connector-owl` (`v0.1.1`), `dsh-connectors` (`v0.1.1`) |
+| **Multi-Device Sync & Remote Access (4)** | `dsh-bridge-connector` (`v0.1.0`), `dsh-cloud-handoff` (`v0.1.0`), `dsh-env-sync` (`v0.1.0`), `dsh-xconnect-one` (`v0.1.0`) |
+| **SRE, Backup & Release Orchestration (4)** | `dsh-sre-agent-loop` (`v0.1.1`), `dsh-profile-backup-rollback-and-cloud-sync` (`v0.1.1`), `dsh-release-agent-loop` (`v0.1.1`), `dsh-release-orchestrator#dsh-plugin` (`v0.1.1`) |
+
+> [!NOTE]
+> The local XWorkmate Desktop `dsh-market` **Installed** count (e.g., 29) includes upstream and built-in plugins alongside the 17 self-maintained plugins listed above.
