@@ -3,7 +3,7 @@ title: "AI-SaaS Observability S1 · 02: AI-Assisted Grafana Dashboard Migration 
 description: "Migrating production Grafana dashboards to Guance using Vault KV v2 secret isolation, MetricMap translation, and AI-assisted conversion—resolving four code-level query pitfalls and validating <= 0.05% QPS variance under a 30-minute, 2,000-VU k6 load test with 5-minute GitOps rollback."
 date: 2026-11-12
 author: Haitao Pan
-cover: /content/06-workshops/ai-saas-observability-s1/assets/w02-cover.jpg
+cover: /content/06-workshops/ai-saas-observability-s1/assets/cover-s1-02-grafana-migration.webp
 entity: open-platform
 doc_type: blog
 lang: en

@@ -3,7 +3,7 @@ title: "AI-SaaS 可观测首季 11：用观测云 Agent 监测与 Workbench Anal
 description: "基于一次 11 轮、41 步、5.7M Token（缓存命中率 18%）的真实 SRE 闭环数据，构建“观测云 Agent 监测（云端 GPT 链路 + OWL + BYOK + 源码安全审查）+ XWorkmate DSH Workbench Analytics（本地 AGY 会话账本与额度熔断）”双轨互补体系，算清单位交付成本。"
 date: 2026-12-29
 author: 潘海涛
-cover: /content/06-workshops/ai-saas-observability-s1/assets/series-cover.jpg
+cover: /content/06-workshops/ai-saas-observability-s1/assets/cover-s1-11-agent-token-roi.webp
 entity: open-platform
 doc_type: blog
 lang: zh

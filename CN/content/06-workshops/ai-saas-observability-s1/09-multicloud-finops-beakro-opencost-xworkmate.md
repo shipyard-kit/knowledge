@@ -3,7 +3,7 @@ title: "AI-SaaS 可观测首季 09：Beakro 云端观测、OpenCost 与 XWorkmat
 description: "拆解 Beakro（云端 7×24 只读面）、OpenCost（存算分离 Home-Lab 成本引擎与 MCP 接口）与 XWorkmate / DSH（本地代码与审批台）的 7 维工程分工，通过多云台账与 4 个真实 FinOps Case（S3 90.4% Tier1 误删拦截、孤立卷扫描、GCP 混跑纠偏、CUR 2.0 双口径精确对账）展示体系化落地。"
 date: 2026-12-24
 author: 潘海涛
-cover: /content/06-workshops/ai-saas-observability-s1/assets/w09-cover.png
+cover: /content/06-workshops/ai-saas-observability-s1/assets/cover-s1-09-multicloud-finops.webp
 entity: open-platform
 doc_type: blog
 lang: zh

@@ -3,7 +3,7 @@ title: "AI-SaaS Observability S1 · 05: Distributed Edge Metering Outage and Dua
 description: "How a read-only Guance diagnostic agent investigated 6 distributed edge nodes with zero manual SSH to isolate a broken Vector :8686 listener behind a '0 B' billing outage, handing off HANDOFF.md to Antigravity for Playbook refactoring, 13 contract tests, and GitOps fleet convergence."
 date: 2026-11-30
 author: Haitao Pan
-cover: /content/06-workshops/ai-saas-observability-s1/assets/w05-cover.png
+cover: /content/06-workshops/ai-saas-observability-s1/assets/cover-s1-05-edge-dual-agent-healing.webp
 entity: open-platform
 doc_type: blog
 lang: en

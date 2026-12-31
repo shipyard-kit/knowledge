@@ -3,7 +3,7 @@ title: "AI-SaaS Observability S1 · 08: Cutting Cloudflare Hyperdrive SQL Usage 
 description: "Resolving 8 consecutive days of 100k SQL/day throttling on Cloudflare Hyperdrive—isolating four compounding multipliers, dispatching 3 parallel subagents for CTE consolidation, L0 LRU caching, Hyperdrive caching, and polling fixes (~80% reduction), plus zero-extra-pod Guance monitoring and Obsy AI dashboard/alert generation."
 date: 2026-12-18
 author: Haitao Pan
-cover: /content/06-workshops/ai-saas-observability-s1/assets/w08-cover.jpg
+cover: /content/06-workshops/ai-saas-observability-s1/assets/cover-s1-08-hyperdrive-sql-reduction.webp
 entity: open-platform
 doc_type: blog
 lang: en

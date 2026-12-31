@@ -3,7 +3,7 @@ title: "AI-SaaS Observability S1 · 11: Measuring Real AI Operations ROI with Gu
 description: "Starting from a live 11-turn, 41-step, 5.7M-token SRE loop (18% cache hit rate), we design a dual-track observability model pairing Guance Agent Monitoring (cloud GPT traces, OWL, BYOK, source-security review) with XWorkmate's local DSH Workbench Analytics (AGY session ledger & quota circuit breakers)."
 date: 2026-12-29
 author: Haitao Pan
-cover: /content/06-workshops/ai-saas-observability-s1/assets/series-cover.jpg
+cover: /content/06-workshops/ai-saas-observability-s1/assets/cover-s1-11-agent-token-roi.webp
 entity: open-platform
 doc_type: blog
 lang: en

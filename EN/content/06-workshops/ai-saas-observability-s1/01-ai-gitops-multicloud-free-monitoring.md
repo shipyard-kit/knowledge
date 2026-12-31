@@ -3,7 +3,7 @@ title: "AI-SaaS Observability S1 · 01: Multi-Cloud Free-Tier Observability Onbo
 description: "An engineering breakdown of multi-cloud monitoring trade-offs for indie SaaS teams—defining quota and compliance boundaries for Guance's free tier and onboarding PROD/SIT hosts, Kubernetes, PostgreSQL, Caddy, and Cloudflare CDN declaratively via AI, IaC, GitOps, and Playbooks."
 date: 2026-11-08
 author: Haitao Pan
-cover: /content/06-workshops/ai-saas-observability-s1/assets/w01-cover.jpg
+cover: /content/06-workshops/ai-saas-observability-s1/assets/cover-s1-01-multicloud-free-monitoring.webp
 entity: open-platform
 doc_type: blog
 lang: en

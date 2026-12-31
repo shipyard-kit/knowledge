@@ -3,7 +3,7 @@ title: "AI-SaaS Observability S1 · 13 (Finale): 15-Capability Acceptance Checkl
 description: "Closing out Season 1 (13 hands-on articles) of the Indie Developer Observer Program: a 15-item Guance capability acceptance matrix (11 production-verified + 4 closing-phase), MTTR gains across 8 live production battles, the four-pillar endgame architecture (Self-Hosted + Guance/Beakro + OpenCost + XWorkmate), and a 5-minute reversible exit drill."
 date: 2026-12-31
 author: Haitao Pan
-cover: /content/06-workshops/ai-saas-observability-s1/assets/series-cover.jpg
+cover: /content/06-workshops/ai-saas-observability-s1/assets/cover-s1-13-season-1-finale.webp
 entity: open-platform
 doc_type: blog
 lang: en

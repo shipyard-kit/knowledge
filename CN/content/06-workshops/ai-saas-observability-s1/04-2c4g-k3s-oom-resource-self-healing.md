@@ -3,7 +3,7 @@ title: "AI-SaaS 可观测首季 04：2C4G 云主机 K3s 隐形 OOM 排查、资�
 description: "复盘 2C4G Debian 13 生产节点（prod-k3s-v6）上线后 72 小时暴露的四类隐形资源隐患：通过观测云 DQL 一阶导数、OOMKilled 事件同轴关联与 Go Runtime 剖析，将 K3s RSS 从 955 MiB 降至 601 MiB、Goroutines 降低 54%，并落地 KillMode=process 13 秒零中断自愈。"
 date: 2026-11-23
 author: 潘海涛
-cover: /content/06-workshops/ai-saas-observability-s1/assets/series-cover.jpg
+cover: /content/06-workshops/ai-saas-observability-s1/assets/cover-s1-04-2c4g-k3s-oom-healing.webp
 entity: open-platform
 doc_type: blog
 lang: zh

@@ -3,7 +3,7 @@ title: "AI-SaaS 可观测首季 12：在 macOS 搭建 Chaos Mesh 与 GitOps 混�
 description: "在 Apple Silicon macOS OrbStack Kubernetes（v1.36.5+orb1）上以 helm + kubectl 声明式 CRD 部署 Chaos Mesh 2.8.10，用四道最小爆炸半径边界完成真实 OOMKilled（exitCode=137）与 45s TTL 自动恢复演练，并结合 DataKit Operator v1.10.x Beacon 探针、Webhook 原始体分诊与 dsh-mobile-plugin 手机端人工审批刹车。"
 date: 2026-12-30
 author: 潘海涛
-cover: /content/06-workshops/ai-saas-observability-s1/assets/series-cover.jpg
+cover: /content/06-workshops/ai-saas-observability-s1/assets/cover-s1-12-chaos-mesh-macos.webp
 entity: open-platform
 doc_type: blog
 lang: zh

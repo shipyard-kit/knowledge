@@ -3,7 +3,7 @@ title: "AI-SaaS 可观测首季 01：基于 AI 与 GitOps 的多云免费可观�
 description: "拆解独立开发者多云 SaaS 架构的监控痛点，界定观测云北京免费专区配额与合规边界，并通过 AI + IaC + GitOps + Playbook 完成 PROD/SIT 主机、K8s、PostgreSQL、Caddy 与 Cloudflare CDN 的全链路声明式接入。"
 date: 2026-11-08
 author: 潘海涛
-cover: /content/06-workshops/ai-saas-observability-s1/assets/w01-cover.jpg
+cover: /content/06-workshops/ai-saas-observability-s1/assets/cover-s1-01-multicloud-free-monitoring.webp
 entity: open-platform
 doc_type: blog
 lang: zh

@@ -3,7 +3,7 @@ title: "AI-SaaS 可观测首季 02：AI 辅助 Grafana 监控大盘迁移至观�
 description: "通过 Vault KV v2 凭据隔离、MetricMap 底层模型映射与 AI 转译，将生产级 Grafana 大盘平迁至观测云；复盘标题变量裸露、分组表格复合主键失配、主查询行丢失与幽灵时间戳四个代码级陷阱，并以 k6 2,000 VUs 30 分钟压测验证 QPS 偏差 ≤ 0.05% 与 5 分钟无损回退。"
 date: 2026-11-12
 author: 潘海涛
-cover: /content/06-workshops/ai-saas-observability-s1/assets/w02-cover.jpg
+cover: /content/06-workshops/ai-saas-observability-s1/assets/cover-s1-02-grafana-migration.webp
 entity: open-platform
 doc_type: blog
 lang: zh

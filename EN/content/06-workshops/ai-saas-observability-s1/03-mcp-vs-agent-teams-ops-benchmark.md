@@ -3,7 +3,7 @@ title: "AI-SaaS Observability S1 · 03: Self-Hosted MCP vs. Guance AI Agent Team
 description: "Designing a standardized four-case read-only SRE benchmark—covering identical prompts, evidence rules, privilege-escalation probes, and hallucination tests—and reporting the initial 70-call (~40s) self-hosted MCP baseline (13/20) along with two tool-layer hallucination triggers."
 date: 2026-11-16
 author: Haitao Pan
-cover: /content/06-workshops/ai-saas-observability-s1/assets/w03-cover.png
+cover: /content/06-workshops/ai-saas-observability-s1/assets/cover-s1-03-mcp-vs-agent-teams.webp
 entity: open-platform
 doc_type: blog
 lang: en
