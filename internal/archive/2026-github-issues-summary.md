@@ -1,6 +1,6 @@
 ---
 title: "2026 年度 GitHub Issues 全量汇总与归档报告（三组织）"
-description: "覆盖 shipyard-kit、shipyard-platform、shipyard-products 三个组织及全部 112 个子仓库的 2026 年 Issues 统计（已完成、历史关闭、年度统一归档关闭与已归档仓库只读保留）及完整索引。"
+description: "覆盖 shipyard-kit、shipyard-platform、shipyard-products 三个组织及全部 112 个子仓库的 2026 年 Issues 统计（已完成、历史关闭、年度统一归档关闭、周期性巡检保持开启与已归档仓库只读保留）及完整索引。"
 doc_type: internal
 lang: zh
 status: archived
@@ -23,7 +23,8 @@ tags:
 - **2026 年度相关 Issue 总数**：**459** 条（其中 2026 年创建 **457** 条，跨年于 2026 年关闭 **2** 条）。
   - 已完成（`completed`）：**100** 条
   - 历史已关闭（`not_planned`，批量归档前已关闭）：**19** 条
-  - 年度统一归档关闭（本次 `not_planned` + 评论「2026 年度统一归档关闭」）：**325** 条
+  - 年度统一归档关闭（本次 `not_planned` + 评论「2026 年度统一归档关闭」）：**261** 条
+  - 周期性巡检保持开启（`周度静态分析与技术债巡检` / `tech-debt-audit`，已恢复开启）：**64** 条
   - 已归档仓库只读保留（仓库已归档，Issue 维持 Open 只读状态）：**15** 条
 - **不在 2026 年度关闭范围内的遗留 Issue**：**1** 条
   - [`shipyard-products/isobuilder#1`](https://github.com/shipyard-products/isobuilder/issues/1)：please create deepin 23 iso builder（创建于 `2023-09-21`，维持原状）
@@ -33,12 +34,12 @@ tags:
 
 ## 二、全局与分组织汇总
 
-| 组织 | 仓库总数 | 活跃仓库 | 已归档仓库 | 2026 Issue 总数 | 已完成 (`completed`) | 历史已关闭 (`not_planned`) | 年度归档关闭 | 已归档仓库只读 | 活跃仓库剩余 Open |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `shipyard-kit` | 16 | 16 | 0 | 57 | 22 | 0 | 35 | 0 | 0 |
-| `shipyard-platform` | 20 | 18 | 2 | 218 | 51 | 1 | 165 | 1 | 0 |
-| `shipyard-products` | 76 | 74 | 2 | 184 | 27 | 18 | 125 | 14 | 0 |
-| **合计** | **112** | **108** | **4** | **459** | **100** | **19** | **325** | **15** | **0** |
+| 组织 | 仓库总数 | 活跃仓库 | 已归档仓库 | 2026 Issue 总数 | 已完成 (`completed`) | 历史已关闭 (`not_planned`) | 年度归档关闭 | 周期性巡检(保持开启) | 已归档仓库只读 | 活跃仓库剩余 Open |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| `shipyard-kit` | 16 | 16 | 0 | 57 | 22 | 0 | 29 | 6 | 0 | 6 |
+| `shipyard-platform` | 20 | 18 | 2 | 218 | 51 | 1 | 142 | 23 | 1 | 23 |
+| `shipyard-products` | 76 | 74 | 2 | 184 | 27 | 18 | 90 | 35 | 14 | 35 |
+| **合计** | **112** | **108** | **4** | **459** | **100** | **19** | **261** | **64** | **15** | **64** |
 
 ### 已归档仓库清单（保持只读，不临时解档）
 
@@ -51,98 +52,98 @@ tags:
 
 ## 三、2026 年月度分布统计
 
-> 注：「常规关闭」仅统计本次 2026-12-31 批量归档前已关闭的 Issue（不含本次统一归档关闭的 325 条）。
+> 注：「常规关闭」仅统计本次 2026-12-31 批量归档前已关闭的 Issue。
 
-| 月份 | 新建总数 | 其中：已完成 | 其中：历史已关闭 | 其中：本次归档关闭 | 其中：已归档只读 | 当月常规关闭（含跨年） |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| `2026-01` | 0 | 0 | 0 | 0 | 0 | 0 |
-| `2026-02` | 0 | 0 | 0 | 0 | 0 | 0 |
-| `2026-03` | 0 | 0 | 0 | 0 | 0 | 0 |
-| `2026-04` | 9 | 5 | 2 | 2 | 0 | 2 |
-| `2026-05` | 0 | 0 | 0 | 0 | 0 | 0 |
-| `2026-06` | 0 | 0 | 0 | 0 | 0 | 2 |
-| `2026-07` | 5 | 0 | 0 | 5 | 0 | 3 |
-| `2026-08` | 1 | 0 | 0 | 1 | 0 | 1 |
-| `2026-09` | 156 | 37 | 0 | 119 | 0 | 37 |
-| `2026-10` | 175 | 34 | 17 | 114 | 10 | 35 |
-| `2026-11` | 41 | 19 | 0 | 18 | 4 | 18 |
-| `2026-12` | 70 | 3 | 0 | 66 | 1 | 21 |
-| **合计** | **457** | **98** | **19** | **325** | **15** | **119** |
+| 月份 | 新建总数 | 已完成 | 历史已关闭 | 年度归档关闭 | 周期性巡检(保持开启) | 已归档只读 | 当月常规关闭（含跨年） |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| `2026-01` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| `2026-02` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| `2026-03` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| `2026-04` | 9 | 5 | 2 | 2 | 0 | 0 | 2 |
+| `2026-05` | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| `2026-06` | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
+| `2026-07` | 5 | 0 | 0 | 5 | 0 | 0 | 3 |
+| `2026-08` | 1 | 0 | 0 | 1 | 0 | 0 | 1 |
+| `2026-09` | 156 | 37 | 0 | 119 | 0 | 0 | 37 |
+| `2026-10` | 175 | 34 | 17 | 114 | 0 | 10 | 35 |
+| `2026-11` | 41 | 19 | 0 | 18 | 0 | 4 | 18 |
+| `2026-12` | 70 | 3 | 0 | 2 | 64 | 1 | 21 |
+| **合计** | **457** | **98** | **19** | **261** | **64** | **15** | **119** |
 
 ## 四、各子仓库汇总统计
 
 ### `shipyard-kit`（有 2026 Issue 仓库：8 个；0 Issue 仓库：8 个）
 
-| 仓库 | 仓库状态 | 总数 | 已完成 | 历史已关闭 | 年度归档关闭 | 已归档只读 |
-| --- | --- | ---: | ---: | ---: | ---: | ---: |
-| `shipyard-kit/portal` | 活跃 | 20 | 7 | 0 | 13 | 0 |
-| `shipyard-kit/.github` | 活跃 | 19 | 5 | 0 | 14 | 0 |
-| `shipyard-kit/knowledge` | 活跃 | 11 | 9 | 0 | 2 | 0 |
-| `shipyard-kit/billing-service` | 活跃 | 3 | 1 | 0 | 2 | 0 |
-| `shipyard-kit/accounts` | 活跃 | 1 | 0 | 0 | 1 | 0 |
-| `shipyard-kit/content-service` | 活跃 | 1 | 0 | 0 | 1 | 0 |
-| `shipyard-kit/dsh-workspace-templates` | 活跃 | 1 | 0 | 0 | 1 | 0 |
-| `shipyard-kit/frontend-router` | 活跃 | 1 | 0 | 0 | 1 | 0 |
+| 仓库 | 仓库状态 | 总数 | 已完成 | 历史已关闭 | 年度归档关闭 | 周期性巡检(保持开启) | 已归档只读 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| `shipyard-kit/portal` | 活跃 | 20 | 7 | 0 | 12 | 1 | 0 |
+| `shipyard-kit/.github` | 活跃 | 19 | 5 | 0 | 14 | 0 | 0 |
+| `shipyard-kit/knowledge` | 活跃 | 11 | 9 | 0 | 2 | 0 | 0 |
+| `shipyard-kit/billing-service` | 活跃 | 3 | 1 | 0 | 1 | 1 | 0 |
+| `shipyard-kit/accounts` | 活跃 | 1 | 0 | 0 | 0 | 1 | 0 |
+| `shipyard-kit/content-service` | 活跃 | 1 | 0 | 0 | 0 | 1 | 0 |
+| `shipyard-kit/dsh-workspace-templates` | 活跃 | 1 | 0 | 0 | 0 | 1 | 0 |
+| `shipyard-kit/frontend-router` | 活跃 | 1 | 0 | 0 | 0 | 1 | 0 |
 
 ### `shipyard-platform`（有 2026 Issue 仓库：13 个；0 Issue 仓库：7 个）
 
-| 仓库 | 仓库状态 | 总数 | 已完成 | 历史已关闭 | 年度归档关闭 | 已归档只读 |
-| --- | --- | ---: | ---: | ---: | ---: | ---: |
-| `shipyard-platform/orchestrator` | 活跃 | 98 | 16 | 0 | 82 | 0 |
-| `shipyard-platform/gitops` | 活跃 | 35 | 13 | 0 | 22 | 0 |
-| `shipyard-platform/playbooks` | 活跃 | 34 | 16 | 1 | 17 | 0 |
-| `shipyard-platform/iac_modules` | 活跃 | 25 | 4 | 0 | 21 | 0 |
-| `shipyard-platform/artifacts` | 活跃 | 10 | 2 | 0 | 8 | 0 |
-| `shipyard-platform/Infrastructure-MCP-Server` | 活跃 | 3 | 0 | 0 | 3 | 0 |
-| `shipyard-platform/.github` | 活跃 | 2 | 0 | 0 | 2 | 0 |
-| `shipyard-platform/diagram-generator` | 活跃 | 2 | 0 | 0 | 2 | 0 |
-| `shipyard-platform/fluxgate` | 活跃 | 2 | 0 | 0 | 2 | 0 |
-| `shipyard-platform/global-mesh` | 活跃 | 2 | 0 | 0 | 2 | 0 |
-| `shipyard-platform/observability` | 活跃 | 2 | 0 | 0 | 2 | 0 |
-| `shipyard-platform/observability-auth-proxy` | 活跃 | 2 | 0 | 0 | 2 | 0 |
-| `shipyard-platform/docs` | 已归档 | 1 | 0 | 0 | 0 | 1 |
+| 仓库 | 仓库状态 | 总数 | 已完成 | 历史已关闭 | 年度归档关闭 | 周期性巡检(保持开启) | 已归档只读 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| `shipyard-platform/orchestrator` | 活跃 | 98 | 16 | 0 | 80 | 2 | 0 |
+| `shipyard-platform/gitops` | 活跃 | 35 | 13 | 0 | 20 | 2 | 0 |
+| `shipyard-platform/playbooks` | 活跃 | 34 | 16 | 1 | 15 | 2 | 0 |
+| `shipyard-platform/iac_modules` | 活跃 | 25 | 4 | 0 | 19 | 2 | 0 |
+| `shipyard-platform/artifacts` | 活跃 | 10 | 2 | 0 | 6 | 2 | 0 |
+| `shipyard-platform/Infrastructure-MCP-Server` | 活跃 | 3 | 0 | 0 | 1 | 2 | 0 |
+| `shipyard-platform/.github` | 活跃 | 2 | 0 | 0 | 1 | 1 | 0 |
+| `shipyard-platform/diagram-generator` | 活跃 | 2 | 0 | 0 | 0 | 2 | 0 |
+| `shipyard-platform/fluxgate` | 活跃 | 2 | 0 | 0 | 0 | 2 | 0 |
+| `shipyard-platform/global-mesh` | 活跃 | 2 | 0 | 0 | 0 | 2 | 0 |
+| `shipyard-platform/observability` | 活跃 | 2 | 0 | 0 | 0 | 2 | 0 |
+| `shipyard-platform/observability-auth-proxy` | 活跃 | 2 | 0 | 0 | 0 | 2 | 0 |
+| `shipyard-platform/docs` | 已归档 | 1 | 0 | 0 | 0 | 0 | 1 |
 
 ### `shipyard-products`（有 2026 Issue 仓库：37 个；0 Issue 仓库：39 个）
 
-| 仓库 | 仓库状态 | 总数 | 已完成 | 历史已关闭 | 年度归档关闭 | 已归档只读 |
-| --- | --- | ---: | ---: | ---: | ---: | ---: |
-| `shipyard-products/xconnect-edge-agent` | 活跃 | 70 | 13 | 0 | 57 | 0 |
-| `shipyard-products/xworkmate-app` | 活跃 | 31 | 3 | 18 | 10 | 0 |
-| `shipyard-products/xconnect-one` | 活跃 | 19 | 4 | 0 | 15 | 0 |
-| `shipyard-products/xconnect-docs` | 已归档 | 14 | 0 | 0 | 0 | 14 |
-| `shipyard-products/xconnect-gateway` | 活跃 | 7 | 1 | 0 | 6 | 0 |
-| `shipyard-products/xconnect-app` | 活跃 | 5 | 4 | 0 | 1 | 0 |
-| `shipyard-products/xworkmate-bridge` | 活跃 | 5 | 0 | 0 | 5 | 0 |
-| `shipyard-products/qmd` | 活跃 | 2 | 1 | 0 | 1 | 0 |
-| `shipyard-products/xconnect-proxy` | 活跃 | 2 | 0 | 0 | 2 | 0 |
-| `shipyard-products/xworkspace-core-skills` | 活跃 | 2 | 1 | 0 | 1 | 0 |
-| `shipyard-products/.github` | 活跃 | 1 | 0 | 0 | 1 | 0 |
-| `shipyard-products/X-Memory-Hub` | 活跃 | 1 | 0 | 0 | 1 | 0 |
-| `shipyard-products/XDock` | 活跃 | 1 | 0 | 0 | 1 | 0 |
-| `shipyard-products/XLaunch` | 活跃 | 1 | 0 | 0 | 1 | 0 |
-| `shipyard-products/Xworkmate-mobile` | 活跃 | 1 | 0 | 0 | 1 | 0 |
-| `shipyard-products/ai-aggregator` | 活跃 | 1 | 0 | 0 | 1 | 0 |
-| `shipyard-products/ai-aggregator-gateway` | 活跃 | 1 | 0 | 0 | 1 | 0 |
-| `shipyard-products/ai-desktop` | 活跃 | 1 | 0 | 0 | 1 | 0 |
-| `shipyard-products/dsh-a2a-bridge` | 活跃 | 1 | 0 | 0 | 1 | 0 |
-| `shipyard-products/dsh-aistudio-cloud-provider` | 活跃 | 1 | 0 | 0 | 1 | 0 |
-| `shipyard-products/dsh-client-ui-task-board` | 活跃 | 1 | 0 | 0 | 1 | 0 |
-| `shipyard-products/dsh-connector-otel-prom` | 活跃 | 1 | 0 | 0 | 1 | 0 |
-| `shipyard-products/dsh-connector-owl` | 活跃 | 1 | 0 | 0 | 1 | 0 |
-| `shipyard-products/dsh-profile-backup-rollback-and-cloud-sync` | 活跃 | 1 | 0 | 0 | 1 | 0 |
-| `shipyard-products/dsh-release-agent-loop` | 活跃 | 1 | 0 | 0 | 1 | 0 |
-| `shipyard-products/dsh-release-orchestrator` | 活跃 | 1 | 0 | 0 | 1 | 0 |
-| `shipyard-products/dsh-sre-agent-loop` | 活跃 | 1 | 0 | 0 | 1 | 0 |
-| `shipyard-products/dsh-subagent-acp` | 活跃 | 1 | 0 | 0 | 1 | 0 |
-| `shipyard-products/dsh-subagent-antigravity` | 活跃 | 1 | 0 | 0 | 1 | 0 |
-| `shipyard-products/dsh-workbench-analytics` | 活跃 | 1 | 0 | 0 | 1 | 0 |
-| `shipyard-products/isobuilder` | 活跃 | 1 | 0 | 0 | 1 | 0 |
-| `shipyard-products/litellm-rs` | 活跃 | 1 | 0 | 0 | 1 | 0 |
-| `shipyard-products/task-session-orchestrator` | 活跃 | 1 | 0 | 0 | 1 | 0 |
-| `shipyard-products/xconnect-controller` | 活跃 | 1 | 0 | 0 | 1 | 0 |
-| `shipyard-products/xworkmate-profile-bridge` | 活跃 | 1 | 0 | 0 | 1 | 0 |
-| `shipyard-products/xworkmate-remote-desktop` | 活跃 | 1 | 0 | 0 | 1 | 0 |
-| `shipyard-products/xworkspace-console` | 活跃 | 1 | 0 | 0 | 1 | 0 |
+| 仓库 | 仓库状态 | 总数 | 已完成 | 历史已关闭 | 年度归档关闭 | 周期性巡检(保持开启) | 已归档只读 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| `shipyard-products/xconnect-edge-agent` | 活跃 | 70 | 13 | 0 | 56 | 1 | 0 |
+| `shipyard-products/xworkmate-app` | 活跃 | 31 | 3 | 18 | 9 | 1 | 0 |
+| `shipyard-products/xconnect-one` | 活跃 | 19 | 4 | 0 | 14 | 1 | 0 |
+| `shipyard-products/xconnect-docs` | 已归档 | 14 | 0 | 0 | 0 | 0 | 14 |
+| `shipyard-products/xconnect-gateway` | 活跃 | 7 | 1 | 0 | 5 | 1 | 0 |
+| `shipyard-products/xconnect-app` | 活跃 | 5 | 4 | 0 | 0 | 1 | 0 |
+| `shipyard-products/xworkmate-bridge` | 活跃 | 5 | 0 | 0 | 4 | 1 | 0 |
+| `shipyard-products/qmd` | 活跃 | 2 | 1 | 0 | 1 | 0 | 0 |
+| `shipyard-products/xconnect-proxy` | 活跃 | 2 | 0 | 0 | 1 | 1 | 0 |
+| `shipyard-products/xworkspace-core-skills` | 活跃 | 2 | 1 | 0 | 0 | 1 | 0 |
+| `shipyard-products/.github` | 活跃 | 1 | 0 | 0 | 0 | 1 | 0 |
+| `shipyard-products/X-Memory-Hub` | 活跃 | 1 | 0 | 0 | 0 | 1 | 0 |
+| `shipyard-products/XDock` | 活跃 | 1 | 0 | 0 | 0 | 1 | 0 |
+| `shipyard-products/XLaunch` | 活跃 | 1 | 0 | 0 | 0 | 1 | 0 |
+| `shipyard-products/Xworkmate-mobile` | 活跃 | 1 | 0 | 0 | 0 | 1 | 0 |
+| `shipyard-products/ai-aggregator` | 活跃 | 1 | 0 | 0 | 0 | 1 | 0 |
+| `shipyard-products/ai-aggregator-gateway` | 活跃 | 1 | 0 | 0 | 0 | 1 | 0 |
+| `shipyard-products/ai-desktop` | 活跃 | 1 | 0 | 0 | 0 | 1 | 0 |
+| `shipyard-products/dsh-a2a-bridge` | 活跃 | 1 | 0 | 0 | 0 | 1 | 0 |
+| `shipyard-products/dsh-aistudio-cloud-provider` | 活跃 | 1 | 0 | 0 | 0 | 1 | 0 |
+| `shipyard-products/dsh-client-ui-task-board` | 活跃 | 1 | 0 | 0 | 0 | 1 | 0 |
+| `shipyard-products/dsh-connector-otel-prom` | 活跃 | 1 | 0 | 0 | 0 | 1 | 0 |
+| `shipyard-products/dsh-connector-owl` | 活跃 | 1 | 0 | 0 | 0 | 1 | 0 |
+| `shipyard-products/dsh-profile-backup-rollback-and-cloud-sync` | 活跃 | 1 | 0 | 0 | 0 | 1 | 0 |
+| `shipyard-products/dsh-release-agent-loop` | 活跃 | 1 | 0 | 0 | 0 | 1 | 0 |
+| `shipyard-products/dsh-release-orchestrator` | 活跃 | 1 | 0 | 0 | 0 | 1 | 0 |
+| `shipyard-products/dsh-sre-agent-loop` | 活跃 | 1 | 0 | 0 | 0 | 1 | 0 |
+| `shipyard-products/dsh-subagent-acp` | 活跃 | 1 | 0 | 0 | 0 | 1 | 0 |
+| `shipyard-products/dsh-subagent-antigravity` | 活跃 | 1 | 0 | 0 | 0 | 1 | 0 |
+| `shipyard-products/dsh-workbench-analytics` | 活跃 | 1 | 0 | 0 | 0 | 1 | 0 |
+| `shipyard-products/isobuilder` | 活跃 | 1 | 0 | 0 | 0 | 1 | 0 |
+| `shipyard-products/litellm-rs` | 活跃 | 1 | 0 | 0 | 0 | 1 | 0 |
+| `shipyard-products/task-session-orchestrator` | 活跃 | 1 | 0 | 0 | 0 | 1 | 0 |
+| `shipyard-products/xconnect-controller` | 活跃 | 1 | 0 | 0 | 0 | 1 | 0 |
+| `shipyard-products/xworkmate-profile-bridge` | 活跃 | 1 | 0 | 0 | 0 | 1 | 0 |
+| `shipyard-products/xworkmate-remote-desktop` | 活跃 | 1 | 0 | 0 | 0 | 1 | 0 |
+| `shipyard-products/xworkspace-console` | 活跃 | 1 | 0 | 0 | 0 | 1 | 0 |
 
 ## 五、2026 年度完整 Issue 明细清单
 
@@ -176,7 +177,7 @@ tags:
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#415](https://github.com/shipyard-kit/accounts/issues/415) | 周度静态分析与技术债巡检 — shipyard-kit/accounts (滚动趋势汇总 / 最新: 2026-W53) [shipyard-kit/accounts] [rolling-audit] | 2026-12-22 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#415](https://github.com/shipyard-kit/accounts/issues/415) | 周度静态分析与技术债巡检 — shipyard-kit/accounts (滚动趋势汇总 / 最新: 2026-W53) [shipyard-kit/accounts] [rolling-audit] | 2026-12-22 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-kit/billing-service`（3 条）
 
@@ -184,25 +185,25 @@ tags:
 | --- | --- | --- | --- | --- | --- |
 | [#1](https://github.com/shipyard-kit/billing-service/issues/1) | feat(rating): implement replay-safe minute traffic rating into accounts postgresql schema | 2026-04-09 | 2026-08-10 | 已完成 | - |
 | [#43](https://github.com/shipyard-kit/billing-service/issues/43) | P3-4 edition → 计量档案映射（账单结果零变化） | 2026-09-20 | 2026-12-31 | 年度归档关闭 | - |
-| [#74](https://github.com/shipyard-kit/billing-service/issues/74) | 周度静态分析与技术债巡检 — shipyard-kit/billing-service (滚动趋势汇总 / 最新: 2026-W53) [shipyard-kit/billing-service] [rolling-audit] | 2026-12-22 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#74](https://github.com/shipyard-kit/billing-service/issues/74) | 周度静态分析与技术债巡检 — shipyard-kit/billing-service (滚动趋势汇总 / 最新: 2026-W53) [shipyard-kit/billing-service] [rolling-audit] | 2026-12-22 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-kit/content-service`（1 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#64](https://github.com/shipyard-kit/content-service/issues/64) | 周度静态分析与技术债巡检 — shipyard-kit/content-service (滚动趋势汇总 / 最新: 2026-W53) [shipyard-kit/content-service] [rolling-audit] | 2026-12-22 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#64](https://github.com/shipyard-kit/content-service/issues/64) | 周度静态分析与技术债巡检 — shipyard-kit/content-service (滚动趋势汇总 / 最新: 2026-W53) [shipyard-kit/content-service] [rolling-audit] | 2026-12-22 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-kit/dsh-workspace-templates`（1 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#3](https://github.com/shipyard-kit/dsh-workspace-templates/issues/3) | 周度静态分析与技术债巡检 — shipyard-kit/dsh-workspace-templates (滚动趋势汇总 / 最新: 2026-W53) [shipyard-kit/dsh-workspace-templates] [rolling-audit] | 2026-12-31 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#3](https://github.com/shipyard-kit/dsh-workspace-templates/issues/3) | 周度静态分析与技术债巡检 — shipyard-kit/dsh-workspace-templates (滚动趋势汇总 / 最新: 2026-W53) [shipyard-kit/dsh-workspace-templates] [rolling-audit] | 2026-12-31 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-kit/frontend-router`（1 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#6](https://github.com/shipyard-kit/frontend-router/issues/6) | 周度静态分析与技术债巡检 — shipyard-kit/frontend-router (滚动趋势汇总 / 最新: 2026-W53) [shipyard-kit/frontend-router] [rolling-audit] | 2026-12-31 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#6](https://github.com/shipyard-kit/frontend-router/issues/6) | 周度静态分析与技术债巡检 — shipyard-kit/frontend-router (滚动趋势汇总 / 最新: 2026-W53) [shipyard-kit/frontend-router] [rolling-audit] | 2026-12-31 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-kit/knowledge`（11 条）
 
@@ -243,7 +244,7 @@ tags:
 | [#534](https://github.com/shipyard-kit/portal/issues/534) | [Prototype] 将组织提交历史改编为可探索的 Web 3D 赛博武侠编年史 | 2026-11-19 | 2026-12-31 | 年度归档关闭 | - |
 | [#570](https://github.com/shipyard-kit/portal/issues/570) | XConnect 独立产品站：移动端三页与产品域名模板 | 2026-12-02 | 2026-12-03 | 已完成 | - |
 | [#624](https://github.com/shipyard-kit/portal/issues/624) | fix(seo): xworktech.com sitemap fetch fails in Search Console | 2026-12-16 | 2026-12-31 | 年度归档关闭 | - |
-| [#664](https://github.com/shipyard-kit/portal/issues/664) | 周度静态分析与技术债巡检 — shipyard-kit/portal (滚动趋势汇总 / 最新: 2026-W53) [shipyard-kit/portal] [rolling-audit] | 2026-12-22 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#664](https://github.com/shipyard-kit/portal/issues/664) | 周度静态分析与技术债巡检 — shipyard-kit/portal (滚动趋势汇总 / 最新: 2026-W53) [shipyard-kit/portal] [rolling-audit] | 2026-12-22 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 ### shipyard-platform（218 条）
 
@@ -252,15 +253,15 @@ tags:
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
 | [#5](https://github.com/shipyard-platform/.github/issues/5) | Epic: Akamai Cloud/Linode IAC 对接与统一状态管理 | 2026-09-20 | 2026-12-31 | 年度归档关闭 | - |
-| [#9](https://github.com/shipyard-platform/.github/issues/9) | 周度静态分析与技术债巡检 — shipyard-platform/.github (滚动趋势汇总 / 最新: 2026-W53) [shipyard-platform/.github] [rolling-audit] | 2026-12-31 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#9](https://github.com/shipyard-platform/.github/issues/9) | 周度静态分析与技术债巡检 — shipyard-platform/.github (滚动趋势汇总 / 最新: 2026-W53) [shipyard-platform/.github] [rolling-audit] | 2026-12-31 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-platform/Infrastructure-MCP-Server`（3 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
 | [#15](https://github.com/shipyard-platform/Infrastructure-MCP-Server/issues/15) | Add default SSH auditor MCP client configuration | 2026-11-11 | 2026-12-31 | 年度归档关闭 | - |
-| [#22](https://github.com/shipyard-platform/Infrastructure-MCP-Server/issues/22) | 周度静态分析与技术债巡检 — cloud-neutral-infra/Infrastructure-MCP-Server (滚动趋势汇总 / 最新: 2026-W52) [cloud-neutral-infra/Infrastructure-MCP-Server] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
-| [#23](https://github.com/shipyard-platform/Infrastructure-MCP-Server/issues/23) | 周度静态分析与技术债巡检 — shipyard-platform/Infrastructure-MCP-Server (滚动趋势汇总 / 最新: 2026-W53) [shipyard-platform/Infrastructure-MCP-Server] [rolling-audit] | 2026-12-27 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#22](https://github.com/shipyard-platform/Infrastructure-MCP-Server/issues/22) | 周度静态分析与技术债巡检 — cloud-neutral-infra/Infrastructure-MCP-Server (滚动趋势汇总 / 最新: 2026-W52) [cloud-neutral-infra/Infrastructure-MCP-Server] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
+| [#23](https://github.com/shipyard-platform/Infrastructure-MCP-Server/issues/23) | 周度静态分析与技术债巡检 — shipyard-platform/Infrastructure-MCP-Server (滚动趋势汇总 / 最新: 2026-W53) [shipyard-platform/Infrastructure-MCP-Server] [rolling-audit] | 2026-12-27 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-platform/artifacts`（10 条）
 
@@ -274,15 +275,15 @@ tags:
 | [#230](https://github.com/shipyard-platform/artifacts/issues/230) | fix(observability): make kubeletstats metric groups explicit before cAdvisor activation | 2026-10-25 | 2026-12-31 | 年度归档关闭 | - |
 | [#232](https://github.com/shipyard-platform/artifacts/issues/232) | fix(observability): decouple process exporter health probes from synchronous collection | 2026-10-25 | 2026-10-25 | 已完成 | - |
 | [#234](https://github.com/shipyard-platform/artifacts/issues/234) | fix(grafana): accept verified plugin archives within a bounded 64MiB limit | 2026-10-25 | 2026-12-31 | 年度归档关闭 | - |
-| [#316](https://github.com/shipyard-platform/artifacts/issues/316) | 周度静态分析与技术债巡检 — cloud-neutral-infra/artifacts (滚动趋势汇总 / 最新: 2026-W52) [cloud-neutral-infra/artifacts] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
-| [#321](https://github.com/shipyard-platform/artifacts/issues/321) | 周度静态分析与技术债巡检 — shipyard-platform/artifacts (滚动趋势汇总 / 最新: 2026-W53) [shipyard-platform/artifacts] [rolling-audit] | 2026-12-27 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#316](https://github.com/shipyard-platform/artifacts/issues/316) | 周度静态分析与技术债巡检 — cloud-neutral-infra/artifacts (滚动趋势汇总 / 最新: 2026-W52) [cloud-neutral-infra/artifacts] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
+| [#321](https://github.com/shipyard-platform/artifacts/issues/321) | 周度静态分析与技术债巡检 — shipyard-platform/artifacts (滚动趋势汇总 / 最新: 2026-W53) [shipyard-platform/artifacts] [rolling-audit] | 2026-12-27 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-platform/diagram-generator`（2 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#5](https://github.com/shipyard-platform/diagram-generator/issues/5) | 周度静态分析与技术债巡检 — cloud-neutral-infra/diagram-generator (滚动趋势汇总 / 最新: 2026-W52) [cloud-neutral-infra/diagram-generator] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
-| [#6](https://github.com/shipyard-platform/diagram-generator/issues/6) | 周度静态分析与技术债巡检 — shipyard-platform/diagram-generator (滚动趋势汇总 / 最新: 2026-W53) [shipyard-platform/diagram-generator] [rolling-audit] | 2026-12-27 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#5](https://github.com/shipyard-platform/diagram-generator/issues/5) | 周度静态分析与技术债巡检 — cloud-neutral-infra/diagram-generator (滚动趋势汇总 / 最新: 2026-W52) [cloud-neutral-infra/diagram-generator] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
+| [#6](https://github.com/shipyard-platform/diagram-generator/issues/6) | 周度静态分析与技术债巡检 — shipyard-platform/diagram-generator (滚动趋势汇总 / 最新: 2026-W53) [shipyard-platform/diagram-generator] [rolling-audit] | 2026-12-27 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-platform/docs`（1 条）（仓库已归档 · 只读）
 
@@ -294,8 +295,8 @@ tags:
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#25](https://github.com/shipyard-platform/fluxgate/issues/25) | 周度静态分析与技术债巡检 — cloud-neutral-infra/fluxgate (滚动趋势汇总 / 最新: 2026-W52) [cloud-neutral-infra/fluxgate] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
-| [#31](https://github.com/shipyard-platform/fluxgate/issues/31) | 周度静态分析与技术债巡检 — shipyard-platform/fluxgate (滚动趋势汇总 / 最新: 2026-W53) [shipyard-platform/fluxgate] [rolling-audit] | 2026-12-27 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#25](https://github.com/shipyard-platform/fluxgate/issues/25) | 周度静态分析与技术债巡检 — cloud-neutral-infra/fluxgate (滚动趋势汇总 / 最新: 2026-W52) [cloud-neutral-infra/fluxgate] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
+| [#31](https://github.com/shipyard-platform/fluxgate/issues/31) | 周度静态分析与技术债巡检 — shipyard-platform/fluxgate (滚动趋势汇总 / 最新: 2026-W53) [shipyard-platform/fluxgate] [rolling-audit] | 2026-12-27 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-platform/gitops`（35 条）
 
@@ -334,15 +335,15 @@ tags:
 | [#936](https://github.com/shipyard-platform/gitops/issues/936) | prod-k3s-v6: idle accounts-migration to 0 and retire caddy ingress | 2026-11-15 | 2026-11-15 | 已完成 | - |
 | [#990](https://github.com/shipyard-platform/gitops/issues/990) | Deploy SIT K3s V6 replacement candidate on Fedora 44 | 2026-11-26 | 2026-12-31 | 年度归档关闭 | - |
 | [#1093](https://github.com/shipyard-platform/gitops/issues/1093) | SIT K3s V6 迁移到 Home-Lab Windows WSL2 | 2026-12-05 | 2026-12-31 | 年度归档关闭 | - |
-| [#1269](https://github.com/shipyard-platform/gitops/issues/1269) | 周度静态分析与技术债巡检 — cloud-neutral-infra/gitops (滚动趋势汇总 / 最新: 2026-W52) [cloud-neutral-infra/gitops] [rolling-audit] | 2026-12-22 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
-| [#1332](https://github.com/shipyard-platform/gitops/issues/1332) | 周度静态分析与技术债巡检 — shipyard-platform/gitops (滚动趋势汇总 / 最新: 2026-W53) [shipyard-platform/gitops] [rolling-audit] | 2026-12-27 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#1269](https://github.com/shipyard-platform/gitops/issues/1269) | 周度静态分析与技术债巡检 — cloud-neutral-infra/gitops (滚动趋势汇总 / 最新: 2026-W52) [cloud-neutral-infra/gitops] [rolling-audit] | 2026-12-22 | - | 周期性巡检(保持开启) | tech-debt-audit |
+| [#1332](https://github.com/shipyard-platform/gitops/issues/1332) | 周度静态分析与技术债巡检 — shipyard-platform/gitops (滚动趋势汇总 / 最新: 2026-W53) [shipyard-platform/gitops] [rolling-audit] | 2026-12-27 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-platform/global-mesh`（2 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#3](https://github.com/shipyard-platform/global-mesh/issues/3) | 周度静态分析与技术债巡检 — cloud-neutral-infra/global-mesh (滚动趋势汇总 / 最新: 2026-W52) [cloud-neutral-infra/global-mesh] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
-| [#4](https://github.com/shipyard-platform/global-mesh/issues/4) | 周度静态分析与技术债巡检 — shipyard-platform/global-mesh (滚动趋势汇总 / 最新: 2026-W53) [shipyard-platform/global-mesh] [rolling-audit] | 2026-12-27 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#3](https://github.com/shipyard-platform/global-mesh/issues/3) | 周度静态分析与技术债巡检 — cloud-neutral-infra/global-mesh (滚动趋势汇总 / 最新: 2026-W52) [cloud-neutral-infra/global-mesh] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
+| [#4](https://github.com/shipyard-platform/global-mesh/issues/4) | 周度静态分析与技术债巡检 — shipyard-platform/global-mesh (滚动趋势汇总 / 最新: 2026-W53) [shipyard-platform/global-mesh] [rolling-audit] | 2026-12-27 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-platform/iac_modules`（25 条）
 
@@ -371,22 +372,22 @@ tags:
 | [#431](https://github.com/shipyard-platform/iac_modules/issues/431) | Guance 07: PROD 推广门禁 | 2026-10-12 | 2026-12-31 | 年度归档关闭 | - |
 | [#462](https://github.com/shipyard-platform/iac_modules/issues/462) | Support isolated candidate compute cleanup for clean-room validation | 2026-10-23 | 2026-12-31 | 年度归档关闭 | - |
 | [#471](https://github.com/shipyard-platform/iac_modules/issues/471) | [OBS-01] IaC / CMDB / Serverless 事实修复与跨环境对账契约 | 2026-10-25 | 2026-12-31 | 年度归档关闭 | - |
-| [#520](https://github.com/shipyard-platform/iac_modules/issues/520) | 周度静态分析与技术债巡检 — cloud-neutral-infra/iac_modules (滚动趋势汇总 / 最新: 2026-W52) [cloud-neutral-infra/iac_modules] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
-| [#521](https://github.com/shipyard-platform/iac_modules/issues/521) | 周度静态分析与技术债巡检 — shipyard-platform/iac_modules (滚动趋势汇总 / 最新: 2026-W53) [shipyard-platform/iac_modules] [rolling-audit] | 2026-12-27 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#520](https://github.com/shipyard-platform/iac_modules/issues/520) | 周度静态分析与技术债巡检 — cloud-neutral-infra/iac_modules (滚动趋势汇总 / 最新: 2026-W52) [cloud-neutral-infra/iac_modules] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
+| [#521](https://github.com/shipyard-platform/iac_modules/issues/521) | 周度静态分析与技术债巡检 — shipyard-platform/iac_modules (滚动趋势汇总 / 最新: 2026-W53) [shipyard-platform/iac_modules] [rolling-audit] | 2026-12-27 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-platform/observability`（2 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#21](https://github.com/shipyard-platform/observability/issues/21) | 周度静态分析与技术债巡检 — cloud-neutral-infra/observability (滚动趋势汇总 / 最新: 2026-W52) [cloud-neutral-infra/observability] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
-| [#22](https://github.com/shipyard-platform/observability/issues/22) | 周度静态分析与技术债巡检 — shipyard-platform/observability (滚动趋势汇总 / 最新: 2026-W53) [shipyard-platform/observability] [rolling-audit] | 2026-12-27 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#21](https://github.com/shipyard-platform/observability/issues/21) | 周度静态分析与技术债巡检 — cloud-neutral-infra/observability (滚动趋势汇总 / 最新: 2026-W52) [cloud-neutral-infra/observability] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
+| [#22](https://github.com/shipyard-platform/observability/issues/22) | 周度静态分析与技术债巡检 — shipyard-platform/observability (滚动趋势汇总 / 最新: 2026-W53) [shipyard-platform/observability] [rolling-audit] | 2026-12-27 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-platform/observability-auth-proxy`（2 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#3](https://github.com/shipyard-platform/observability-auth-proxy/issues/3) | 周度静态分析与技术债巡检 — cloud-neutral-infra/observability-auth-proxy (滚动趋势汇总 / 最新: 2026-W52) [cloud-neutral-infra/observability-auth-proxy] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
-| [#4](https://github.com/shipyard-platform/observability-auth-proxy/issues/4) | 周度静态分析与技术债巡检 — shipyard-platform/observability-auth-proxy (滚动趋势汇总 / 最新: 2026-W53) [shipyard-platform/observability-auth-proxy] [rolling-audit] | 2026-12-27 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#3](https://github.com/shipyard-platform/observability-auth-proxy/issues/3) | 周度静态分析与技术债巡检 — cloud-neutral-infra/observability-auth-proxy (滚动趋势汇总 / 最新: 2026-W52) [cloud-neutral-infra/observability-auth-proxy] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
+| [#4](https://github.com/shipyard-platform/observability-auth-proxy/issues/4) | 周度静态分析与技术债巡检 — shipyard-platform/observability-auth-proxy (滚动趋势汇总 / 最新: 2026-W53) [shipyard-platform/observability-auth-proxy] [rolling-audit] | 2026-12-27 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-platform/orchestrator`（98 条）
 
@@ -488,8 +489,8 @@ tags:
 | [#1468](https://github.com/shipyard-platform/orchestrator/issues/1468) | Trigger Serverless UAT from complete Main candidates | 2026-10-28 | 2026-12-31 | 年度归档关闭 | - |
 | [#1483](https://github.com/shipyard-platform/orchestrator/issues/1483) | test: Feature ID 驱动的 SIT 到 UAT 发布流验证 | 2026-10-28 | 2026-10-29 | 已完成 | - |
 | [#1602](https://github.com/shipyard-platform/orchestrator/issues/1602) | Prepare AI Aggregator prod single-node deployment to ai-gateway.svc.plus | 2026-11-01 | 2026-12-31 | 年度归档关闭 | - |
-| [#1633](https://github.com/shipyard-platform/orchestrator/issues/1633) | 周度静态分析与技术债巡检 — cloud-neutral-infra/orchestrator (滚动趋势汇总 / 最新: 2026-W52) [cloud-neutral-infra/orchestrator] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
-| [#1634](https://github.com/shipyard-platform/orchestrator/issues/1634) | 周度静态分析与技术债巡检 — shipyard-platform/orchestrator (滚动趋势汇总 / 最新: 2026-W53) [shipyard-platform/orchestrator] [rolling-audit] | 2026-12-27 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#1633](https://github.com/shipyard-platform/orchestrator/issues/1633) | 周度静态分析与技术债巡检 — cloud-neutral-infra/orchestrator (滚动趋势汇总 / 最新: 2026-W52) [cloud-neutral-infra/orchestrator] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
+| [#1634](https://github.com/shipyard-platform/orchestrator/issues/1634) | 周度静态分析与技术债巡检 — shipyard-platform/orchestrator (滚动趋势汇总 / 最新: 2026-W53) [shipyard-platform/orchestrator] [rolling-audit] | 2026-12-27 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-platform/playbooks`（34 条）
 
@@ -527,8 +528,8 @@ tags:
 | [#998](https://github.com/shipyard-platform/playbooks/issues/998) | Constrain desktop ingress to an internal backend path | 2026-11-09 | 2026-12-31 | 年度归档关闭 | - |
 | [#999](https://github.com/shipyard-platform/playbooks/issues/999) | Install pinned official Antigravity CLI in AI Desktop addon | 2026-11-09 | 2026-11-09 | 已完成 | - |
 | [#1029](https://github.com/shipyard-platform/playbooks/issues/1029) | flux controllers: bound resource limits and add ansible-pull convergence entrypoint | 2026-11-15 | 2026-11-15 | 已完成 | - |
-| [#1113](https://github.com/shipyard-platform/playbooks/issues/1113) | 周度静态分析与技术债巡检 — cloud-neutral-infra/playbooks (滚动趋势汇总 / 最新: 2026-W52) [cloud-neutral-infra/playbooks] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
-| [#1118](https://github.com/shipyard-platform/playbooks/issues/1118) | 周度静态分析与技术债巡检 — shipyard-platform/playbooks (滚动趋势汇总 / 最新: 2026-W53) [shipyard-platform/playbooks] [rolling-audit] | 2026-12-27 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#1113](https://github.com/shipyard-platform/playbooks/issues/1113) | 周度静态分析与技术债巡检 — cloud-neutral-infra/playbooks (滚动趋势汇总 / 最新: 2026-W52) [cloud-neutral-infra/playbooks] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
+| [#1118](https://github.com/shipyard-platform/playbooks/issues/1118) | 周度静态分析与技术债巡检 — shipyard-platform/playbooks (滚动趋势汇总 / 最新: 2026-W53) [shipyard-platform/playbooks] [rolling-audit] | 2026-12-27 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 ### shipyard-products（184 条）
 
@@ -536,133 +537,133 @@ tags:
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#6](https://github.com/shipyard-products/.github/issues/6) | 周度静态分析与技术债巡检 — shipyard-products/.github (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/.github] [rolling-audit] | 2026-12-31 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#6](https://github.com/shipyard-products/.github/issues/6) | 周度静态分析与技术债巡检 — shipyard-products/.github (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/.github] [rolling-audit] | 2026-12-31 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-products/X-Memory-Hub`（1 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#5](https://github.com/shipyard-products/X-Memory-Hub/issues/5) | 周度静态分析与技术债巡检 — shipyard-products/X-Memory-Hub (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/X-Memory-Hub] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#5](https://github.com/shipyard-products/X-Memory-Hub/issues/5) | 周度静态分析与技术债巡检 — shipyard-products/X-Memory-Hub (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/X-Memory-Hub] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-products/XDock`（1 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#9](https://github.com/shipyard-products/XDock/issues/9) | 周度静态分析与技术债巡检 — shipyard-products/XDock (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/XDock] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#9](https://github.com/shipyard-products/XDock/issues/9) | 周度静态分析与技术债巡检 — shipyard-products/XDock (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/XDock] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-products/XLaunch`（1 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#38](https://github.com/shipyard-products/XLaunch/issues/38) | 周度静态分析与技术债巡检 — shipyard-products/XLaunch (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/XLaunch] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#38](https://github.com/shipyard-products/XLaunch/issues/38) | 周度静态分析与技术债巡检 — shipyard-products/XLaunch (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/XLaunch] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-products/Xworkmate-mobile`（1 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#6](https://github.com/shipyard-products/Xworkmate-mobile/issues/6) | 周度静态分析与技术债巡检 — shipyard-products/Xworkmate-mobile (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/Xworkmate-mobile] [rolling-audit] | 2026-12-31 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#6](https://github.com/shipyard-products/Xworkmate-mobile/issues/6) | 周度静态分析与技术债巡检 — shipyard-products/Xworkmate-mobile (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/Xworkmate-mobile] [rolling-audit] | 2026-12-31 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-products/ai-aggregator`（1 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#6](https://github.com/shipyard-products/ai-aggregator/issues/6) | 周度静态分析与技术债巡检 — shipyard-products/ai-aggregator (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/ai-aggregator] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#6](https://github.com/shipyard-products/ai-aggregator/issues/6) | 周度静态分析与技术债巡检 — shipyard-products/ai-aggregator (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/ai-aggregator] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-products/ai-aggregator-gateway`（1 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#10](https://github.com/shipyard-products/ai-aggregator-gateway/issues/10) | 周度静态分析与技术债巡检 — shipyard-products/ai-aggregator-gateway (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/ai-aggregator-gateway] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#10](https://github.com/shipyard-products/ai-aggregator-gateway/issues/10) | 周度静态分析与技术债巡检 — shipyard-products/ai-aggregator-gateway (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/ai-aggregator-gateway] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-products/ai-desktop`（1 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#8](https://github.com/shipyard-products/ai-desktop/issues/8) | 周度静态分析与技术债巡检 — shipyard-products/ai-desktop (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/ai-desktop] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#8](https://github.com/shipyard-products/ai-desktop/issues/8) | 周度静态分析与技术债巡检 — shipyard-products/ai-desktop (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/ai-desktop] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-products/dsh-a2a-bridge`（1 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#7](https://github.com/shipyard-products/dsh-a2a-bridge/issues/7) | 周度静态分析与技术债巡检 — shipyard-products/dsh-a2a-bridge (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/dsh-a2a-bridge] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#7](https://github.com/shipyard-products/dsh-a2a-bridge/issues/7) | 周度静态分析与技术债巡检 — shipyard-products/dsh-a2a-bridge (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/dsh-a2a-bridge] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-products/dsh-aistudio-cloud-provider`（1 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#5](https://github.com/shipyard-products/dsh-aistudio-cloud-provider/issues/5) | 周度静态分析与技术债巡检 — shipyard-products/dsh-aistudio-cloud-provider (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/dsh-aistudio-cloud-provider] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#5](https://github.com/shipyard-products/dsh-aistudio-cloud-provider/issues/5) | 周度静态分析与技术债巡检 — shipyard-products/dsh-aistudio-cloud-provider (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/dsh-aistudio-cloud-provider] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-products/dsh-client-ui-task-board`（1 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#3](https://github.com/shipyard-products/dsh-client-ui-task-board/issues/3) | 周度静态分析与技术债巡检 — shipyard-products/dsh-client-ui-task-board (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/dsh-client-ui-task-board] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#3](https://github.com/shipyard-products/dsh-client-ui-task-board/issues/3) | 周度静态分析与技术债巡检 — shipyard-products/dsh-client-ui-task-board (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/dsh-client-ui-task-board] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-products/dsh-connector-otel-prom`（1 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#4](https://github.com/shipyard-products/dsh-connector-otel-prom/issues/4) | 周度静态分析与技术债巡检 — shipyard-products/dsh-connector-otel-prom (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/dsh-connector-otel-prom] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#4](https://github.com/shipyard-products/dsh-connector-otel-prom/issues/4) | 周度静态分析与技术债巡检 — shipyard-products/dsh-connector-otel-prom (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/dsh-connector-otel-prom] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-products/dsh-connector-owl`（1 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#4](https://github.com/shipyard-products/dsh-connector-owl/issues/4) | 周度静态分析与技术债巡检 — shipyard-products/dsh-connector-owl (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/dsh-connector-owl] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#4](https://github.com/shipyard-products/dsh-connector-owl/issues/4) | 周度静态分析与技术债巡检 — shipyard-products/dsh-connector-owl (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/dsh-connector-owl] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-products/dsh-profile-backup-rollback-and-cloud-sync`（1 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#4](https://github.com/shipyard-products/dsh-profile-backup-rollback-and-cloud-sync/issues/4) | 周度静态分析与技术债巡检 — shipyard-products/dsh-profile-backup-rollback-and-cloud-sync (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/dsh-profile-backup-rollback-and-cloud-sync] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#4](https://github.com/shipyard-products/dsh-profile-backup-rollback-and-cloud-sync/issues/4) | 周度静态分析与技术债巡检 — shipyard-products/dsh-profile-backup-rollback-and-cloud-sync (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/dsh-profile-backup-rollback-and-cloud-sync] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-products/dsh-release-agent-loop`（1 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#8](https://github.com/shipyard-products/dsh-release-agent-loop/issues/8) | 周度静态分析与技术债巡检 — shipyard-products/dsh-release-agent-loop (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/dsh-release-agent-loop] [rolling-audit] | 2026-12-31 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#8](https://github.com/shipyard-products/dsh-release-agent-loop/issues/8) | 周度静态分析与技术债巡检 — shipyard-products/dsh-release-agent-loop (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/dsh-release-agent-loop] [rolling-audit] | 2026-12-31 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-products/dsh-release-orchestrator`（1 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#9](https://github.com/shipyard-products/dsh-release-orchestrator/issues/9) | 周度静态分析与技术债巡检 — shipyard-products/dsh-release-orchestrator (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/dsh-release-orchestrator] [rolling-audit] | 2026-12-31 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#9](https://github.com/shipyard-products/dsh-release-orchestrator/issues/9) | 周度静态分析与技术债巡检 — shipyard-products/dsh-release-orchestrator (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/dsh-release-orchestrator] [rolling-audit] | 2026-12-31 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-products/dsh-sre-agent-loop`（1 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#4](https://github.com/shipyard-products/dsh-sre-agent-loop/issues/4) | 周度静态分析与技术债巡检 — shipyard-products/dsh-sre-agent-loop (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/dsh-sre-agent-loop] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#4](https://github.com/shipyard-products/dsh-sre-agent-loop/issues/4) | 周度静态分析与技术债巡检 — shipyard-products/dsh-sre-agent-loop (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/dsh-sre-agent-loop] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-products/dsh-subagent-acp`（1 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#4](https://github.com/shipyard-products/dsh-subagent-acp/issues/4) | 周度静态分析与技术债巡检 — shipyard-products/dsh-subagent-acp (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/dsh-subagent-acp] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#4](https://github.com/shipyard-products/dsh-subagent-acp/issues/4) | 周度静态分析与技术债巡检 — shipyard-products/dsh-subagent-acp (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/dsh-subagent-acp] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-products/dsh-subagent-antigravity`（1 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#4](https://github.com/shipyard-products/dsh-subagent-antigravity/issues/4) | 周度静态分析与技术债巡检 — shipyard-products/dsh-subagent-antigravity (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/dsh-subagent-antigravity] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#4](https://github.com/shipyard-products/dsh-subagent-antigravity/issues/4) | 周度静态分析与技术债巡检 — shipyard-products/dsh-subagent-antigravity (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/dsh-subagent-antigravity] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-products/dsh-workbench-analytics`（1 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#5](https://github.com/shipyard-products/dsh-workbench-analytics/issues/5) | 周度静态分析与技术债巡检 — shipyard-products/dsh-workbench-analytics (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/dsh-workbench-analytics] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#5](https://github.com/shipyard-products/dsh-workbench-analytics/issues/5) | 周度静态分析与技术债巡检 — shipyard-products/dsh-workbench-analytics (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/dsh-workbench-analytics] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-products/isobuilder`（1 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#10](https://github.com/shipyard-products/isobuilder/issues/10) | 周度静态分析与技术债巡检 — shipyard-products/isobuilder (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/isobuilder] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#10](https://github.com/shipyard-products/isobuilder/issues/10) | 周度静态分析与技术债巡检 — shipyard-products/isobuilder (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/isobuilder] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-products/litellm-rs`（1 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#4](https://github.com/shipyard-products/litellm-rs/issues/4) | 周度静态分析与技术债巡检 — shipyard-products/litellm-rs (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/litellm-rs] [rolling-audit] | 2026-12-31 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#4](https://github.com/shipyard-products/litellm-rs/issues/4) | 周度静态分析与技术债巡检 — shipyard-products/litellm-rs (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/litellm-rs] [rolling-audit] | 2026-12-31 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-products/qmd`（2 条）
 
@@ -675,7 +676,7 @@ tags:
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#3](https://github.com/shipyard-products/task-session-orchestrator/issues/3) | 周度静态分析与技术债巡检 — shipyard-products/task-session-orchestrator (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/task-session-orchestrator] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#3](https://github.com/shipyard-products/task-session-orchestrator/issues/3) | 周度静态分析与技术债巡检 — shipyard-products/task-session-orchestrator (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/task-session-orchestrator] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-products/xconnect-app`（5 条）
 
@@ -684,14 +685,14 @@ tags:
 | [#31](https://github.com/shipyard-products/xconnect-app/issues/31) | macOS Compatibility Issue | 2025-06-02 | 2026-12-22 | 已完成 | - |
 | [#321](https://github.com/shipyard-products/xconnect-app/issues/321) | Add a read-only app privacy check | 2026-11-20 | 2026-12-01 | 已完成 | - |
 | [#343](https://github.com/shipyard-products/xconnect-app/issues/343) | Release pipeline rejects vMAJOR.MINOR-YYYY.M.D-rN revision tags | 2026-12-01 | 2026-12-22 | 已完成 | - |
-| [#411](https://github.com/shipyard-products/xconnect-app/issues/411) | 周度静态分析与技术债巡检 — shipyard-products/xconnect-app (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/xconnect-app] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#411](https://github.com/shipyard-products/xconnect-app/issues/411) | 周度静态分析与技术债巡检 — shipyard-products/xconnect-app (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/xconnect-app] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
 | [#434](https://github.com/shipyard-products/xconnect-app/issues/434) | chore(apple,privacy): [1.2.2] drop Darwin CSQLite, add iOS PacketTunnel PrivacyInfo, and bundle macOS PrivacyInfo | 2026-12-27 | 2026-12-27 | 已完成 | - |
 
 #### `shipyard-products/xconnect-controller`（1 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#22](https://github.com/shipyard-products/xconnect-controller/issues/22) | 周度静态分析与技术债巡检 — shipyard-products/xconnect-controller (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/xconnect-controller] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#22](https://github.com/shipyard-products/xconnect-controller/issues/22) | 周度静态分析与技术债巡检 — shipyard-products/xconnect-controller (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/xconnect-controller] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-products/xconnect-docs`（14 条）（仓库已归档 · 只读）
 
@@ -785,7 +786,7 @@ tags:
 | [#150](https://github.com/shipyard-products/xconnect-edge-agent/issues/150) | XConnect Agent 配置收敛与 Free 临时白名单 | 2026-11-06 | 2026-12-31 | 年度归档关闭 | - |
 | [#152](https://github.com/shipyard-products/xconnect-edge-agent/issues/152) | 验证 Free 临时授权的零 schema 持久化路径 | 2026-11-06 | 2026-12-31 | 年度归档关闭 | - |
 | [#161](https://github.com/shipyard-products/xconnect-edge-agent/issues/161) | [ZERO-AGENT][P0] xconnect-edge-agent Gateway 控制面同步与数据面遥测上报 | 2026-11-18 | 2026-11-18 | 已完成 | - |
-| [#177](https://github.com/shipyard-products/xconnect-edge-agent/issues/177) | 周度静态分析与技术债巡检 — shipyard-products/xconnect-edge-agent (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/xconnect-edge-agent] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#177](https://github.com/shipyard-products/xconnect-edge-agent/issues/177) | 周度静态分析与技术债巡检 — shipyard-products/xconnect-edge-agent (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/xconnect-edge-agent] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-products/xconnect-gateway`（7 条）
 
@@ -797,7 +798,7 @@ tags:
 | [#22](https://github.com/shipyard-products/xconnect-gateway/issues/22) | [MESH-06][P1] 实现 relay 准入、队列限流、撤销与真实健康 | 2026-10-03 | 2026-12-31 | 年度归档关闭 | - |
 | [#23](https://github.com/shipyard-products/xconnect-gateway/issues/23) | [MESH-18][P5] 实现 VLESS Gateway 联邦与最多两跳中继 | 2026-10-03 | 2026-12-31 | 年度归档关闭 | - |
 | [#27](https://github.com/shipyard-products/xconnect-gateway/issues/27) | [ZERO-GW][P0] XConnect-Gateway 纯数据面化改造与本地非敏感遥测导出 | 2026-11-18 | 2026-11-18 | 已完成 | - |
-| [#37](https://github.com/shipyard-products/xconnect-gateway/issues/37) | 周度静态分析与技术债巡检 — shipyard-products/xconnect-gateway (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/xconnect-gateway] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#37](https://github.com/shipyard-products/xconnect-gateway/issues/37) | 周度静态分析与技术债巡检 — shipyard-products/xconnect-gateway (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/xconnect-gateway] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-products/xconnect-one`（19 条）
 
@@ -821,14 +822,14 @@ tags:
 | [#49](https://github.com/shipyard-products/xconnect-one/issues/49) | [MESH-16][P4] 实现 IPv6／STUN／ICE 公网直连与 NAT 打洞 | 2026-10-03 | 2026-12-31 | 年度归档关闭 | - |
 | [#50](https://github.com/shipyard-products/xconnect-one/issues/50) | [MESH-19][P5] 实现单／双 relay 候选探测和跨地域自适应 | 2026-10-03 | 2026-12-31 | 年度归档关闭 | - |
 | [#54](https://github.com/shipyard-products/xconnect-one/issues/54) | [ZERO-ONE][P0] XConnect-One 统一登录 (CLI/Web)、Gateway 选点与 SignedConfig v2 入网 | 2026-11-18 | 2026-11-18 | 已完成 | - |
-| [#90](https://github.com/shipyard-products/xconnect-one/issues/90) | 周度静态分析与技术债巡检 — shipyard-products/xconnect-one (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/xconnect-one] [rolling-audit] | 2026-12-25 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#90](https://github.com/shipyard-products/xconnect-one/issues/90) | 周度静态分析与技术债巡检 — shipyard-products/xconnect-one (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/xconnect-one] [rolling-audit] | 2026-12-25 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-products/xconnect-proxy`（2 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
 | [#1](https://github.com/shipyard-products/xconnect-proxy/issues/1) | feat(control-plane): stabilize xray traffic snapshot and metric contract for billing v1 | 2026-04-09 | 2026-12-31 | 年度归档关闭 | - |
-| [#27](https://github.com/shipyard-products/xconnect-proxy/issues/27) | 周度静态分析与技术债巡检 — shipyard-products/xconnect-proxy (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/xconnect-proxy] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#27](https://github.com/shipyard-products/xconnect-proxy/issues/27) | 周度静态分析与技术债巡检 — shipyard-products/xconnect-proxy (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/xconnect-proxy] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-products/xworkmate-app`（31 条）
 
@@ -864,7 +865,7 @@ tags:
 | [#294](https://github.com/shipyard-products/xworkmate-app/issues/294) | [MEM-P9] 三级记忆 Home-Lab 部署 | 2026-10-12 | 2026-12-31 | 年度归档关闭 | enhancement, phase:MEM, repo:box-ops |
 | [#295](https://github.com/shipyard-products/xworkmate-app/issues/295) | [MEM-P10] 三级记忆 可选收敛：X-Memory-Hub / rag-server / pgmq | 2026-10-12 | 2026-12-30 | 历史已关闭(not_planned) | enhancement, phase:MEM, repo:qmd |
 | [#305](https://github.com/shipyard-products/xworkmate-app/issues/305) | [MEM-APP] App 只读同步 QMD 聚合的 Code Agent 任务会话（UI 不变） | 2026-10-22 | 2026-10-22 | 已完成 | - |
-| [#341](https://github.com/shipyard-products/xworkmate-app/issues/341) | 周度静态分析与技术债巡检 — shipyard-products/xworkmate-app (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/xworkmate-app] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#341](https://github.com/shipyard-products/xworkmate-app/issues/341) | 周度静态分析与技术债巡检 — shipyard-products/xworkmate-app (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/xworkmate-app] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-products/xworkmate-bridge`（5 条）
 
@@ -874,45 +875,41 @@ tags:
 | [#36](https://github.com/shipyard-products/xworkmate-bridge/issues/36) | [H2] Restore native collector repository resolution in local QMD image | 2026-10-23 | 2026-12-31 | 年度归档关闭 | - |
 | [#37](https://github.com/shipyard-products/xworkmate-bridge/issues/37) | [H3] Implement OpenCode v2 and Grok report adapters with real fixtures | 2026-10-23 | 2026-12-31 | 年度归档关闭 | - |
 | [#38](https://github.com/shipyard-products/xworkmate-bridge/issues/38) | [H5] Expose archived session references in Bridge catalog and verify App history | 2026-10-23 | 2026-12-31 | 年度归档关闭 | - |
-| [#45](https://github.com/shipyard-products/xworkmate-bridge/issues/45) | 周度静态分析与技术债巡检 — shipyard-products/xworkmate-bridge (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/xworkmate-bridge] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#45](https://github.com/shipyard-products/xworkmate-bridge/issues/45) | 周度静态分析与技术债巡检 — shipyard-products/xworkmate-bridge (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/xworkmate-bridge] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-products/xworkmate-profile-bridge`（1 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#4](https://github.com/shipyard-products/xworkmate-profile-bridge/issues/4) | 周度静态分析与技术债巡检 — shipyard-products/xworkmate-profile-bridge (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/xworkmate-profile-bridge] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#4](https://github.com/shipyard-products/xworkmate-profile-bridge/issues/4) | 周度静态分析与技术债巡检 — shipyard-products/xworkmate-profile-bridge (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/xworkmate-profile-bridge] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-products/xworkmate-remote-desktop`（1 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#13](https://github.com/shipyard-products/xworkmate-remote-desktop/issues/13) | 周度静态分析与技术债巡检 — shipyard-products/xworkmate-remote-desktop (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/xworkmate-remote-desktop] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#13](https://github.com/shipyard-products/xworkmate-remote-desktop/issues/13) | 周度静态分析与技术债巡检 — shipyard-products/xworkmate-remote-desktop (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/xworkmate-remote-desktop] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-products/xworkspace-console`（1 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
-| [#4](https://github.com/shipyard-products/xworkspace-console/issues/4) | 周度静态分析与技术债巡检 — shipyard-products/xworkspace-console (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/xworkspace-console] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#4](https://github.com/shipyard-products/xworkspace-console/issues/4) | 周度静态分析与技术债巡检 — shipyard-products/xworkspace-console (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/xworkspace-console] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
 #### `shipyard-products/xworkspace-core-skills`（2 条）
 
 | #编号 | 标题 | 创建日期 | 关闭日期 | 最终分类 | 标签 |
 | --- | --- | --- | --- | --- | --- |
 | [#68](https://github.com/shipyard-products/xworkspace-core-skills/issues/68) | 建立并验证实用型开发规范 skills | 2026-11-13 | 2026-11-13 | 已完成 | - |
-| [#89](https://github.com/shipyard-products/xworkspace-core-skills/issues/89) | 周度静态分析与技术债巡检 — shipyard-products/xworkspace-core-skills (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/xworkspace-core-skills] [rolling-audit] | 2026-12-23 | 2026-12-31 | 年度归档关闭 | tech-debt-audit |
+| [#89](https://github.com/shipyard-products/xworkspace-core-skills/issues/89) | 周度静态分析与技术债巡检 — shipyard-products/xworkspace-core-skills (滚动趋势汇总 / 最新: 2026-W53) [shipyard-products/xworkspace-core-skills] [rolling-audit] | 2026-12-23 | - | 周期性巡检(保持开启) | tech-debt-audit |
 
-## 六、本次批量归档关闭执行核验记录
+## 六、本次批量归档关闭与周期性巡检恢复核验记录
 
 - **执行日期**：`2026-12-31`
-- **关闭命令规范**：`gh issue close <number> --repo <org>/<repo> --reason "not planned" --comment "2026 年度统一归档关闭"`
-- **目标筛选条件**：`state == open` ∧ `repo_archived == false` ∧ `created_at ∈ [2026-01-01, 2026-12-31]`
-- **执行结果**：目标总数 **325**，成功关闭 **325**（新关闭 **325**，已关闭跳过 **0**），最终失败 **0**。
-- **直接仓库复核**：重新拉取全部 **56** 个目标活跃仓库的 Open Issues，剩余 2026 Open Issue = **0**，拉取错误 = **0**。
-- **Search API 复核**：
-  - `shipyard-kit`：活跃仓库 Open 2026 = **0**，已归档仓库只读 Open 2026 = **0**（Search `total_count` = 0）
-  - `shipyard-platform`：活跃仓库 Open 2026 = **0**，已归档仓库只读 Open 2026 = **1**（Search `total_count` = 1）
-  - `shipyard-products`：活跃仓库 Open 2026 = **0**，已归档仓库只读 Open 2026 = **14**（Search `total_count` = 14）
-- **保留未动范围**：
-  - `shipyard-platform/docs`（已归档仓库）：1 条 2026 Open Issue 维持只读。
-  - `shipyard-products/xconnect-docs`（已归档仓库）：14 条 2026 Open Issue 维持只读。
-  - `shipyard-products/isobuilder#1`（创建于 2023-09-21）：非 2026 年度 Issue，维持 Open 原状。
+- **批量归档关闭**：最初关闭全部 **325** 条活跃仓库 2026 Open Issues（`--reason "not planned" --comment "2026 年度统一归档关闭"`），成功 325/325，失败 0。
+- **周期性巡检恢复开启**：按确认，将 **64** 条 `周度静态分析与技术债巡检`（`tech-debt-audit` / `[rolling-audit]`）恢复开启（评论：「恢复开启：周度静态分析与技术债巡检为周期性滚动巡检 Issue，不随 2026 年度归档关闭」），成功 **64/64**，失败 0。
+- **最终 GitHub Search API 复核**：
+  - `shipyard-kit`：活跃仓库 Open 2026 = **6**（全部为周期性巡检，非巡检 = **0**），已归档仓库只读 = **0**
+  - `shipyard-platform`：活跃仓库 Open 2026 = **23**（全部为周期性巡检，非巡检 = **0**），已归档仓库只读 = **1**（`shipyard-platform/docs#17`）
+  - `shipyard-products`：活跃仓库 Open 2026 = **35**（全部为周期性巡检，非巡检 = **0**），已归档仓库只读 = **14**（`shipyard-products/xconnect-docs`）
+  - **合计**：活跃仓库剩余非巡检 2026 Open Issue = **0**；周期性巡检保持开启 = **64**；已归档仓库只读保留 = **15**。
+- **保留未动范围**：`shipyard-products/isobuilder#1`（创建于 `2023-09-21`）非 2026 年度 Issue，维持 Open 原状。
