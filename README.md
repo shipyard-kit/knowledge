@@ -175,7 +175,7 @@
 - `content/03-observability/`：VictoriaMetrics / VictoriaLogs / Vector / OTel 架构与 AI Agent 可观测性
 - `content/04-infra-platform/`：云中立参考架构、APISIX 网关、Global Mesh 与 Serverless 边缘调度
 - `content/05-data-ai/`：PostgreSQL AI 数据底座、QMD 三级记忆与多 Agent MCP/A2A 协同
-- `content/06-workshops/`：AWS OIDC Bootstrap、2C4G K3s 自建底座与 Vault + GitOps SRE 实战工作坊
+- `content/06-workshops/`：AWS OIDC Bootstrap、2C4G K3s 自建底座、Vault + GitOps SRE 与[《独立开发观察者计划：AI-SaaS 可观测（首季）》13 篇双语实战工作坊](CN/content/06-workshops/ai-saas-observability-s1/README.md)（[English](EN/content/06-workshops/ai-saas-observability-s1/README.md)）
 
 ---
 
