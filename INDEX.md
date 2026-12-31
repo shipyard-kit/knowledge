@@ -2,10 +2,10 @@
 
 > 面向 AI Bot、搜索引擎爬虫与 QMD 知识检索的全量公开内容清单（由脚本基于 `content-sync` 实际发布结果生成）。
 
-- 公开文档（`/docs/`）：**609** 篇
+- 公开文档（`/docs/`）：**611** 篇
 - 公开博客（`/blogs/`）：**237** 篇
 - 开源电子书（`/ebooks/`）：**14** 本
-- 内部与归档（`internal/`，不发布、不索引）：**368** 篇 Markdown（共 778 个文件）
+- 内部与归档（`internal/`，不发布、不索引）：**369** 篇 Markdown（共 779 个文件）
 
 ## Public Documentation (`/docs/`)
 
@@ -516,6 +516,8 @@
 | `docs/whitepapers/cloud-neutral-saas-architecture-whitepaper.zh.md` | https://xworktech.com/docs/whitepapers/cloud-neutral-saas-architecture-whitepaper/ | open-platform | whitepaper | zh | published-baseline |
 | `docs/whitepapers/cloud-neutral-well-architected-review-cases-2026.zh.md` | https://xworktech.com/docs/whitepapers/cloud-neutral-well-architected-review-cases-2026/ | open-platform | whitepaper | zh | review-draft |
 | `docs/whitepapers/cloud-neutral-well-architected-review.zh.md` | https://xworktech.com/docs/whitepapers/cloud-neutral-well-architected-review/ | open-platform | whitepaper | zh | review-draft |
+| `EN/docs/whitepapers/content-edge-cumulative-page-views-whitepaper.md` | https://xworktech.com/docs/en/whitepapers/content-edge-cumulative-page-views-whitepaper/ | open-platform | whitepaper | en | published |
+| `CN/docs/whitepapers/content-edge-cumulative-page-views-whitepaper.md` | https://xworktech.com/docs/whitepapers/content-edge-cumulative-page-views-whitepaper/ | open-platform | whitepaper | zh | published |
 | `docs/whitepapers/datakit-multi-cloud-observability-otel-gateway-whitepaper.zh.md` | https://xworktech.com/docs/whitepapers/datakit-multi-cloud-observability-otel-gateway-whitepaper/ | open-platform | whitepaper | zh | published |
 | `docs/whitepapers/feature-environments-traffic-lanes-k3s-whitepaper.zh.md` | https://xworktech.com/docs/whitepapers/feature-environments-traffic-lanes-k3s-whitepaper/ | open-platform | whitepaper | zh | research-proposal |
 | `docs/whitepapers/full-stack-three-tier-fallback-matrix.en.md` | https://xworktech.com/docs/whitepapers/full-stack-three-tier-fallback-matrix/ | open-platform | whitepaper | en | published |
