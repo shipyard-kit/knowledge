@@ -93,6 +93,7 @@ tags:
 | [09-xconnect-one-embedded-runtime-libxray-wireguard-go.md](09-xconnect-one-embedded-runtime-libxray-wireguard-go.md) | `XConnect-One` Phase 1 单二进制内嵌运行时规划（`--runtime=embedded\|external`：最小化注册 `xray-core` / `libXray` 协同、内嵌 `wireguard-go` UAPI 与 Level-1 热重启、Linux/macOS/Windows 三端 `NetConfigurator` 替代 `wg-quick`） |
 | [10-jp-xconnect-02-monolithic-optimization-and-capacity-report.md](10-jp-xconnect-02-monolithic-optimization-and-capacity-report.md)（[PDF](10-jp-xconnect-02-monolithic-optimization-and-capacity-report.pdf) · [拓扑图](xconnect-core-topology.html)） | **`jp-xconnect-02.svc.plus` 单体聚合架构实战汇总报告**：五大核心服务拓扑、Xray-core+stats.Manager 内嵌合并、Fluxgate 0.2.1/sysctl/journald/Vector THP 极致内存优化、40/500 VU × 30m k6 全周期实测、Little's Law 拐点与 2C1G AWS Lightsail ROI 定标 |
 | [11-xconnect-controller-accounts-split-and-persistence-plan.md](11-xconnect-controller-accounts-split-and-persistence-plan.md) | **`xconnect-controller` 与 `accounts` 核心服务按业务域拆分与状态持久化规划**：完整 API 域归属矩阵（Overlay V1/Admin/Legacy + Agent-Server）、Ed25519 签名密钥环持久化与平滑轮换、One 节点幂等重入（Re-join 保留 IP/ACL）、Go 自部署 + JS/TS Cloudflare Worker（Hyperdrive + PostgreSQL）双形态架构与 4 阶段路线图 |
+| [12-2026-12-31-edge-hygiene-and-gateway-changelog.md](12-2026-12-31-edge-hygiene-and-gateway-changelog.md) | **2026-12-30/31 边缘节点变更记录**：8 节点独立 Xray TLS 路径迁移（GitOps #1392 / Playbooks #1131）、无关服务声明式清理（GitOps #1393 / Playbooks #1132）、Fluxgate `0.2.3` 对齐（Playbooks #1135）、`us-xconnect-gateway-01` DNS 及三节点 `init.sh` `with-gateway` 执行结果 |
 
 ---
 
