@@ -6,7 +6,7 @@ doc_type: whitepaper
 lang: zh
 slug: shipyard-next-core-edge-fluxgate-mcp-whitepaper
 status: target-roadmap
-updated: 2026-12-25
+updated: 2027-01-01
 date: 2026-12-25
 category: reference
 tags:
@@ -277,6 +277,20 @@ edge-services/
 - [ ] **P4.2 `Fleet`（All-in-K8s）容器化边缘编排**：已在 `shipyard-kit/.github` `templates/flagger/six-chain-canary-checks.yaml` 补齐可选 `mcpFacade` 免密钥 `/mcp` 探针模板；待完成 `mcp-facade` Helm / GitOps 清单接入与线上演练。
 - [ ] **P4.3 `Fleet + Self-Edge`（自建分布式边缘节点）演练**：在区域边缘 VPS 基于 `Fluxgate` + Vault CAS 共享证书 + 本地 UDS `edge-services` 验证就近静态缓存、离线 JWKS 验签与 MCP 读聚合，确认写请求严格回源中心单写者。
 - [ ] **P4.4 `Horizon`（Core + Edge 混合弹性调度）双活演练**：基于 `RuntimeSelection`、`EdgeRoutingConfig` 与 `Fluxgate` 多级有序回退链（含 UTC `daily_budget` 配额阈值模拟与上游注入故障），验收 Cloudflare / 自建边缘 / 核心集群之间的零双写无感切流。
+
+---
+
+## 六、AI Agent 工程闭环与离线静态门禁
+
+面向多智能体协作与单人高密度交付，Shipyard 将开发、编排、记忆、验收与安全门禁收敛为可复用的最小闭环：
+
+| 层级 | 组件 / 机制 | 职责与边界 |
+| --- | --- | --- |
+| **插件化运行底座** | `DSH`（Cordis 插件架构） | 以可插拔扩展承载工具接入、工作区上下文与运行时生命周期，避免把业务逻辑硬编码进内核。 |
+| **跨智能体调度** | `dsh-a2a-bridge`（A2A RPC + 只读默认） | 负责跨智能体实时轮次委派与评审；未获显式写授权时默认 `sandbox: "read-only"`，HTTP 服务默认仅绑定回环地址 `127.0.0.1`。 |
+| **共享任务板与记忆** | `QMD` | 承担跨智能体持久化任务认领（`task_claim`/`task_handoff`/`task_note`）与长期记忆召回，避免状态仅散落在单次对话上下文。 |
+| **真机与登录态验收** | `cua-driver` | 线上控制台与鉴权页面验收优先使用原生桌面 `cua-driver` 复用真实登录态，而非无状态无头浏览器子智能体；若无法访问真实会话则如实标记验收边界并辅以服务端日志取证。 |
+| **三层离线静态 CLI 门禁** | 依赖 / 安全 / 契约静态扫描 + 隔离备份恢复演练 | 合并与切换前依次执行依赖可达性检查、安全策略扫描（如 `opengrep`、`check_sql_migration_safety.py`、`fluxgate validate --strict-gitops --offline`）以及同版本数据库备份恢复 + allow/deny 权限矩阵核验，不依赖高成本常驻扫描平台。 |
 
 ---
 
