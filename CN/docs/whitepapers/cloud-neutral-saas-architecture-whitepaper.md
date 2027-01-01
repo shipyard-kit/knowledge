@@ -6,7 +6,7 @@ doc_type: whitepaper
 lang: zh
 slug: cloud-neutral-saas-architecture-whitepaper
 status: published-baseline
-updated: 2026-12-27
+updated: 2027-01-01
 date: 2026-12-04
 category: reference
 tags:
@@ -962,6 +962,15 @@ Fluxgate 向轻量 Service Mesh Gateway 演进时，从一条内部服务调用�
 | **缓存** | 公开内容按产品、语言与版本隔离，缓存采用明确 TTL、失效与降级策略。应用内先试一个可重建的读缓存，命中失败返回权威源。共享缓存按跨副本需求引入。会话等身份状态遵循自己的持久化和撤销策略，账户、订阅与账单响应设置私有缓存策略。 |
 | **队列** | 先抽取邮件任务接口并复用数据库租约，验证领取、租约到期重领、幂等、退避、失败可见性和积压。任务会话保持 PostgreSQL 领取路径。Billing 的 PGMQ 等实现独立核对事务与投递，消费者按可重复交付设计，并通过对账恢复遗漏。[任务会话存储](https://github.com/shipyard-kit/accounts/blob/120d9c53203b3f45f256758ee3dd9a4f9ddc32c1/internal/tasksession/postgres_store.go) · [Billing 事件存储](https://github.com/shipyard-kit/accounts/blob/120d9c53203b3f45f256758ee3dd9a4f9ddc32c1/internal/store/billing_postgres.go) |
 
+### PostgreSQL 18.7 三角色最小权限隔离与外部 Schema 管控生产实证（2026-12-31 / 2027-01-01）
+
+为消除应用运行时共用超级用户凭据与启动期自动 DDL 带来的越权风险，`prod-k3s-v6` 已完成 `accounts` 工作负载向最小权限非属主角色 `accounts_runtime` 的灰度切换与 MFA 审核队列恢复：
+
+- **三角色分离与最小授权矩阵**：由 [`playbooks#1137`](https://github.com/shipyard-platform/playbooks/pull/1137)（`roles/k8s_helm/accounts_database_identity`）收敛 `admin` / `runtime` / `auditor` 三角色职责，覆盖 55 张非 RLS 表、12 张 RLS 表（按语句区分 permissive 策略）、3 个序列与 9 个必需公有函数（另有 3 个可选触发器函数）；加固 `auditor` 只读边界且**不轮换**其他服务仍在消费的现有 `auditor` 密码。
+- **Fail-Closed 外部 Schema 管控**：[`accounts#448`](https://github.com/shipyard-kit/accounts/pull/448) 新增 `ACCOUNTS_SCHEMA_MANAGED=true` 开关，启动期显式跳过全部 5 处 DDL 钩子（`AutoMigrate`、`applyRBACSchema`、`applyBillingSchema`、`tasksession.ApplyPostgresSchema`、`EnsureBillingEventQueue`）并记录日志存证；[`accounts#447`](https://github.com/shipyard-kit/accounts/pull/447) 的受保护修复 SQL（`sql/repairs/mfa-reset-requests.sql`）随不可变镜像打包至 `/app/sql/repairs`，[`accounts#449`](https://github.com/shipyard-kit/accounts/pull/449) 仅修正 3 条跨年日期耦合单测夹具。
+- **共享 Vault 路径解耦与灰度切换**：[`gitops#1403`](https://github.com/shipyard-platform/gitops/pull/1403) 新建独立 Vault 策略/JWT Role `prod-k3s-v6-accounts-db-reader`、KV v2 路径 `kv/data/prod/services/web-saas-prod/prod-k3s-v6/accounts-db` 与 `ExternalSecret/accounts-service-db-runtime`，仅切换 `accounts.workload` 至 `accounts_runtime`；`billing` 与 `xconnect-controller` 延续 legacy Secret 且健康运行不受影响。
+- **隔离恢复演练、一次性修复 Job 与线上验收**：切换前基于冻结生产备份 `pg_all_databases_20261231_110001.sql.gz` 在同版本 PG 18.7 镜像中完成隔离演练（`RESTORE_RC=0`），并通过 TCP/TLS `sslmode=require` 权限核验（**52/52 PASS**，`secret_leaked=False`）。随后 [`gitops#1404`](https://github.com/shipyard-platform/gitops/pull/1404) 以 `backoffLimit: 0` 一次性 Job（`accounts-mfa-reset-requests-repair-20261231`）补建 `public.mfa_reset_requests`（启用 RLS 与 `mfa_reset_runtime` 策略，`accounts_runtime` 具备 `SELECT/INSERT/UPDATE` 而无 `DELETE`，`auditor` 无 `SELECT`）。线上 Root 会话实测 `GET /api/auth/admin/mfa-recovery` 返回 **HTTP 200**（`3.39ms` / `11.95ms`，启动后零 `42P01`/`42501`/`50x`），未鉴权探测返回 `401`。
+
 ## APM、发布与可观测性
 
 入口、网关、Portal 和服务统一传播 W3C Trace Context，以 OpenTelemetry SDK 和 OTLP 为首选。构建产物声明编入的 SDK，可通过编译参数选择其他适配器或关闭 SDK。运行配置独立控制开关、端点和采样。Accounts 已有 OTLP 与 `no_apm` 构建边界，可作为起点。[Accounts OTel 实现](https://github.com/shipyard-kit/accounts/blob/120d9c53203b3f45f256758ee3dd9a4f9ddc32c1/internal/observability/otel.go) · [W3C Trace Context](https://www.w3.org/TR/trace-context/) · [OTLP](https://opentelemetry.io/docs/specs/otlp/)
@@ -1175,3 +1184,29 @@ Shipyard 坚持**纯开源 CLI + GitHub Actions 驱动、零常驻分析服务�
 | **2026-12-25（晚间闭环）· 弹性灰度实机验收、观测云零硬编码旁路与 CoreV1 / 遗留路由收敛** | 合入 [`billing-service#84`](https://github.com/shipyard-kit/billing-service/pull/84)（原生 `BILLING_INGEST_MODE=disabled` 与移除 `:latest`）、[`.github#84`](https://github.com/shipyard-kit/.github/pull/84)、[`#85`](https://github.com/shipyard-kit/.github/pull/85)（默认 `cleanup_after_probe: true`、`verify_canary_cleanup.py`、对齐 `xworktech-canary` 与 `/healthz` + `?sslmode=disable` 避坑）、[`portal#684`](https://github.com/shipyard-kit/portal/pull/684)（零硬编码 Guance RUM + `@cloudcare/gfeature-web` / OFREP 旁路层，默认关闭零请求）、[`distribution#11`](https://github.com/shipyard-kit/distribution/pull/11)、[`gitops#1305`](https://github.com/shipyard-platform/gitops/pull/1305)、[`#1306`](https://github.com/shipyard-platform/gitops/pull/1306)、[`#1307`](https://github.com/shipyard-platform/gitops/pull/1307)、[`knowledge#516`](https://github.com/shipyard-kit/knowledge/pull/516)、[`#517`](https://github.com/shipyard-kit/knowledge/pull/517) 及 [`xworkspace-core-skills#90`](https://github.com/shipyard-products/xworkspace-core-skills/pull/90)。完成 GCP `astral3100-org`（`556846462145`）/ `xworktech-canary`（`799190557803`）WIF 与 AR `serverless` 实机配置（`haitaopan@xworktech.com` 仅 `roles/viewer`），跑通 `canary-billing-a3870b1b` 部署 → `/api/ping` 200 → 立即销毁 `VERIFIED_ABSENT` 全链路；随后通过 Swarm A+B 收口 [`gitops#1310`](https://github.com/shipyard-platform/gitops/pull/1310)（`prod-k3s-v6` 线上 `web-saas-billing` 开启 `CORE_V1_POSTGRES_ENABLED: "true"`，Canary `Succeeded` / `weight=0` / `replicas=0`，`/readyz` 与 `/api/ping` 全 `200`）与 [`accounts#429`](https://github.com/shipyard-kit/accounts/pull/429)（补齐 10 条 legacy agent-server 门控路由 404 测试、`ACCOUNTS_ENABLE_LEGACY_AGENT_SERVER_ROUTES=false` 启动兼容测试及依赖图文档，CI 9/9 全绿）。 |
 | **2026-12-27 · XWorkmate Remote Desktop 多租户交付与 AI Gateway 归档** | 完成纯 systemd（零 Docker）`xworkmate-remote-desktop.svc.plus` 7 服务拓扑、JuiceFS R2、`litellm-rs`（No Claude 策略）、5 个 Forked DSH 插件、Vault KV v2 契约、`portal#710`（BFF `/api/ops/ai-gateway`）与 `gitops#1340`（`BRIDGE_CREDENTIAL_TOKEN_PEPPER` 已生效，遗留 `public.bridge_credentials` DB 迁移）。完整归档见 [XWorkmate Remote Desktop 多租户交付与 AI Gateway 归档记录](../reference/xworkmate-remote-desktop-multitenant-delivery.md)。 |
 | **2026-12-28 · 统一 OpenFeature (OFREP v1) 特性开关网关与多后端路由白皮书** | 发布 [统一 OpenFeature (OFREP v1) 特性开关网关与多后端路由架构白皮书](openfeature-ofrep-feature-flag-gateway-whitepaper.md)，定义公网零第三方 SDK/Token 暴露的 OFREP v1 Facade 网关、`flags.schema.yaml` 单一契约、`SelfHosted`/`Cloudflare Flagship`/`Guance GFeature` 三后端适配器、Web/Flutter 客户端参考实现与 11 项验收矩阵（关联 [`gitops#1350`](https://github.com/shipyard-platform/gitops/pull/1350)、[`#1353`](https://github.com/shipyard-platform/gitops/pull/1353)、[`portal#716`](https://github.com/shipyard-kit/portal/pull/716)、[`#717`](https://github.com/shipyard-kit/portal/pull/717)、[`#720`](https://github.com/shipyard-kit/portal/pull/720)、[`frontend-router#3`](https://github.com/shipyard-kit/frontend-router/pull/3)、[`playbooks#1122`](https://github.com/shipyard-platform/playbooks/pull/1122)）。 |
+| **2026-12-31 ~ 2027-01-01 · Beacon 克制推荐位上线与 PG 18.7 最小权限身份隔离闭环** | 合入 Beacon / House Ad 链路（[`gitops#1406`](https://github.com/shipyard-platform/gitops/pull/1406)、[`accounts#450`](https://github.com/shipyard-kit/accounts/pull/450)、[`content-service#92`](https://github.com/shipyard-kit/content-service/pull/92)、[`#94`](https://github.com/shipyard-kit/content-service/pull/94)、[`portal#748`](https://github.com/shipyard-kit/portal/pull/748)、[`gitops#1407`](https://github.com/shipyard-platform/gitops/pull/1407)、[`#1408`](https://github.com/shipyard-platform/gitops/pull/1408)）以及 Accounts 最小权限隔离与 MFA 审核队列恢复链路（[`playbooks#1137`](https://github.com/shipyard-platform/playbooks/pull/1137)、[`accounts#447`](https://github.com/shipyard-kit/accounts/pull/447)、[`#448`](https://github.com/shipyard-kit/accounts/pull/448)、[`#449`](https://github.com/shipyard-kit/accounts/pull/449)、[`gitops#1403`](https://github.com/shipyard-platform/gitops/pull/1403)、[`#1404`](https://github.com/shipyard-platform/gitops/pull/1404)），完成 PG 18.7 备份恢复演练（`RESTORE_RC=0`）、TCP/TLS 52/52 核验与 Root `GET /api/auth/admin/mfa-recovery` HTTP 200 验收。 |
+
+## Content-Led Growth（`Beacon`）与跨站统一会话
+
+在技术文档与内容站持续沉淀自然流量的前提下，`Beacon`（内容驱动增长）以“零干扰、默认自有产品、可秒级止血”为第一原则落地：
+
+| 维度 | 生产契约与设计约束 |
+| --- | --- |
+| **默认模式与轮换策略** | 默认 `house` 模式，仅推荐自有产品（`XWorkmate APP`、`XConnect APP`、`XConnect One/Zero` 三卡片随机轮换，保持既有 HTML/CSS 布局不变）；配置原生支持 `killSwitch` 与 `holdoutPercent` 实时灰度切换（线上已由 `100` 调整为 `0` 放量）。 |
+| **槽位白名单与零干扰红线** | 仅在桌面端已存在右侧栏的 `/blogs/*` 详情页与 `/ebooks/*` 章节页开放推荐位；`/docs/` 全站保持 **100% 零广告**（`/docs/_api/ads-config` 保持 `404`）。卡片提供 `×` 关闭按钮，写入 24 小时冷却期 Cookie `xw_ad_dismissed_until`。 |
+| **零 PII 跨站统一会话** | `/`、`/docs/`、`/blogs/`、`/ebooks/` 共享导航会话态与零 PII 签名的首方 `xw_ad_tier` Cookie；签名密钥 `AD_TIER_SIGNING_SECRET` 独立存放于 Vault KV v2 `kv/prod/services/ads/runtime/ad-tier-signing`，通过 `ExternalSecret/portal-ads-handoff-secrets` 独立交付，禁止混入共享凭据对象。 |
+| **匿名安全与跳转校验** | `GET /api/public/ads-config` 走 `ETag` + `s-maxage=300`（0 SQL）；`GET /api/auth/ad-tier` 对未登录访客安全返回（0 条 `401` 日志噪声）；`ad-tier-handoff` 强制执行严格的同源 `return_to` 白名单校验。 |
+
+已验证 PR 链：[`gitops#1406`](https://github.com/shipyard-platform/gitops/pull/1406)、[`accounts#450`](https://github.com/shipyard-kit/accounts/pull/450)、[`content-service#92`](https://github.com/shipyard-kit/content-service/pull/92)（及三卡片随机轮换 [`#94`](https://github.com/shipyard-kit/content-service/pull/94)）、[`portal#748`](https://github.com/shipyard-kit/portal/pull/748)、[`gitops#1407`](https://github.com/shipyard-platform/gitops/pull/1407)、[`gitops#1408`](https://github.com/shipyard-platform/gitops/pull/1408)。
+
+## 附录：2027 独立开发者内容主权与多平台分发矩阵
+
+为降低单一内容平台审核波动与账号门槛风险，2027 年起 Shipyard 内容与传播体系遵循“独立站为源、平台为分发”的内容主权原则：
+
+| 层级 | 阵地 / 平台 | 定位与执行纪律 |
+| --- | --- | --- |
+| **权威源站（主权阵地）** | `xworktech.com`（`/docs/`、`/blogs/`、`/ebooks/`、RSS） | 唯一长期内容真源，兼顾 SEO / GEO / RSS 订阅沉淀（自然流量复利周期约 1 年）；所有公开发布内容先落 Git Markdown 并由静态流水线构建。 |
+| **海外主力分发** | `X` / `GitHub` | `X` 作为海外主力分发渠道（无 Karma / 账号年龄限制，不依赖付费 Reddit Premium）；`GitHub` 承担开源 Release Notes、Discussion 与结构化 GEO 说明。 |
+| **国内主力分发** | `公众号` / `知乎` / `V2EX` | 公众号承接深度长文与排版稿；知乎承接问答型技术复盘；V2EX 严格控制篇幅（单图 + 600–1000 字干货 + 1 个真问题）并避免重复编辑。 |
+| **已停更平台** | 小红书 | 2027 年起全面停更，不再生成 `xhs/` 目录与相关封面/标题物料。 |
+| **双归档与脱敏红线** | `自媒体/` + `自媒体文案备份/` + `INDEX.md` | 每次发布物料同步复制双归档并登记索引；支持通过 `generate_geo_kit.py` 生成脱敏 GEO 物料；入库前严禁包含密钥、Token、邮箱、未脱敏 IPv4、`VPN` 字样（统一使用零信任 Overlay / 网络加速）及受限供应商名称。 |

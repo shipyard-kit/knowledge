@@ -6,7 +6,7 @@ doc_type: whitepaper
 lang: en
 slug: shipyard-next-core-edge-fluxgate-mcp-whitepaper
 status: target-roadmap
-updated: 2026-12-25
+updated: 2027-01-01
 date: 2026-12-25
 category: reference
 tags:
@@ -277,6 +277,20 @@ edge-services/
 - [ ] **P4.2 `Fleet` (All-in-K8s) containerized edge orchestration**: optional secretless `mcpFacade` `/mcp` probe template has been added to `shipyard-kit/.github` `templates/flagger/six-chain-canary-checks.yaml`; Helm / GitOps manifest integration and live drill for `mcp-facade` remain to be completed.
 - [ ] **P4.3 `Fleet + Self-Edge` (self-hosted distributed edge nodes) drill**: verify local static caching, offline JWKS verification, and MCP read aggregation on regional edge VPSes using `Fluxgate` + Vault CAS shared certs + local UDS `edge-services`, confirming writes strictly origin back to the central single writer.
 - [ ] **P4.4 `Horizon` (Core + Edge hybrid elastic scheduling) active-active drill**: verify zero-dual-write seamless failover across Cloudflare / self-hosted edge / core cluster using `RuntimeSelection`, `EdgeRoutingConfig`, and `Fluxgate` ordered multi-tier fallback chains (including UTC `daily_budget` quota-threshold simulation and injected upstream faults).
+
+---
+
+## 6. AI Agent Engineering Loop and Offline Static Gates
+
+For multi-agent collaboration and solo high-leverage delivery, Shipyard consolidates orchestration, memory, live UI verification, and safety gates into a minimal reusable loop:
+
+| Layer | Component / Mechanism | Responsibility & Guardrails |
+| --- | --- | --- |
+| **Plugin runtime core** | `DSH` (Cordis plugins) | Hosts tool integrations, workspace context, and lifecycle hooks as composable plugins rather than hardcoding product logic into the core. |
+| **Cross-agent delegation** | `dsh-a2a-bridge` (A2A RPC, read-only default) | Handles live turn-level delegation and peer review; defaults to `sandbox: "read-only"` unless writes are explicitly approved and binds loopback `127.0.0.1` by default. |
+| **Shared task board & memory** | `QMD` | Stores durable cross-agent task ownership (`task_claim`/`task_handoff`/`task_note`) and long-term memory outside single-conversation context. |
+| **Live authenticated UI checks** | `cua-driver` | Prefers native desktop `cua-driver` to preserve real logged-in browser state over headless browser subagents; states the exact verification boundary honestly when no live session is available and corroborates via authorized server telemetry. |
+| **3-tier offline static CLI gates** | Dependency / security / contract scanners + isolated backup drills | Runs dependency reachability, security policy checks (e.g., `opengrep`, `check_sql_migration_safety.py`, `fluxgate validate --strict-gitops --offline`), and same-version DB backup restore + allow/deny permission matrix verification before cutovers, avoiding heavy always-on scanning clusters. |
 
 ---
 
