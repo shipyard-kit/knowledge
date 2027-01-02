@@ -12,7 +12,7 @@ category: essays
 tags:
 - ai-gateway
 - operations
-- home-lab
+- k3s
 - observability
 cover: /content/00-global/assets/cover-column.webp
 ---

@@ -10,7 +10,7 @@ date: 2026-12-03 00:00:00+08:00
 author: shenlan
 category: guide
 tags:
-- ai-tools
+- ai-collaboration
 ---
 
 # 海外 AI 服务注册与订阅实践攻略

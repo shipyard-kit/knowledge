@@ -8,10 +8,9 @@ slug: xworkmate-a2a-agent-mesh-01-protocol-bridge
 status: proposed-not-applied
 date: 2026-12-16
 tags:
-- a2a
 - mcp
-- engineering
-- qmd
+- operations
+- ai-workspace
 - docs
 ---
 

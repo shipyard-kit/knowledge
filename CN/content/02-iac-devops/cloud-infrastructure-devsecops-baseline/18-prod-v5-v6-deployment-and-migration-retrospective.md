@@ -10,7 +10,7 @@ lang: zh
 status: published
 tags:
   - architecture
-  - migration
+  - operations
   - k3s
   - sre
 legacy_suffix: zh

@@ -11,7 +11,7 @@ updated: 2026-12-29
 tags:
   - xworkmate
   - docs
-  - iac
+  - gitops
 ---
 
 # XWorkmate 内容工厂与 GitHub Actions 多渠道 API 自动发布指南

@@ -10,7 +10,7 @@ tags:
 - docs
 - open-platform
 - operations
-- iac
+- gitops
 ---
 
 # Platform Ops Toolkit 运维体系参考文档汇编

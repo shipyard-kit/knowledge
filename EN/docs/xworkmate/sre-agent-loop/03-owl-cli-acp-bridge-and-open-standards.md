@@ -9,10 +9,9 @@ status: proposed-not-applied
 date: 2026-12-02
 tags:
 - mcp
-- acp
-- opentelemetry
+- observability
 - agent-teams
-- ai-tools
+- ai-collaboration
 - docs
 ---
 

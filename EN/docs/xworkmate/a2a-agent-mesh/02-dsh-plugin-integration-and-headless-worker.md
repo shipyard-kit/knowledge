@@ -12,7 +12,7 @@ author: Haitao Pan / XWork Technologies LLC
 tags:
 - deepseek-harness
 - xworkmate
-- a2a
+- mcp
 - agent-teams
 - docs
 ---

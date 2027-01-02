@@ -14,8 +14,7 @@ series: shipyard-2026-notes
 weight: 3
 cover: /content/00-global/assets/cover-shipyard-frontend-kernel.webp
 tags:
-  - shipyard
-  - frontend
+  - open-platform
   - architecture
 ---
 # Shipyard 2026 Architecture Notes (3/4): Strict Next.js 16 Frontend Kernel & Docker Containerization Postmortem

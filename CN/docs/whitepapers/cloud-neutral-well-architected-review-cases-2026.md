@@ -10,10 +10,9 @@ date: 2026-12-19
 category: reference
 tags:
 - architecture
-- cloud-neutral
+- multi-cloud
 - xconnect
 - xworkmate
-- finops
 ---
 
 # 个人开发者架构评审案例集 · 2026

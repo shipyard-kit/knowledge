@@ -10,7 +10,6 @@ author: shenlan
 category: essays
 tags:
 - xworkmate
-- ai-workspace
 cover: /content/00-global/assets/cover-column.webp
 ---
 

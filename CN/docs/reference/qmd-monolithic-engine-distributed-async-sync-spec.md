@@ -9,9 +9,9 @@ status: release
 date: 2026-11-14
 category: reference
 tags:
-- qmd
+- ai-workspace
 - postgresql
-- cloud-storage
+- cloudflare
 version: '1.2'
 ---
 

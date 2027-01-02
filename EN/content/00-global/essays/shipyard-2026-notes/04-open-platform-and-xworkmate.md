@@ -14,12 +14,9 @@ series: shipyard-2026-notes
 weight: 4
 cover: /content/00-global/assets/cover-shipyard-2026-notes-series.webp
 tags:
-  - shipyard
-  - xworkmate
   - open-platform
-  - ai-workspace
+  - xworkmate
   - mcp
-  - open-source
 ---
 # Shipyard 2026 Architecture Notes (4/4): Cloud-Neutral Decoupling & Open Platform / XWorkMate Boundaries
 

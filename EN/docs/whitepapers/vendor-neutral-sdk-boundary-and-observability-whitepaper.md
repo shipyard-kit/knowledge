@@ -12,11 +12,10 @@ status: published
 updated: 2026-12-28
 tags:
   - architecture
-  - cloud-neutral
-  - opentelemetry
-  - openfeature
-  - fluxgate
+  - multi-cloud
   - observability
+  - gitops
+  - fluxgate
 ---
 
 # Vendor-Neutral SDK Boundary, Unified Observability & Feature Flag Architecture Whitepaper

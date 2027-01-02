@@ -9,9 +9,9 @@ status: published
 tags:
 - xworkmate
 - agent-teams
-- engineering
+- operations
 - architecture
-- open-source
+- open-platform
 ---
 
 # 场景白皮书（`engineering`）：静态分析、代码质量与架构约束治理闭环（`static-analysis-arch-governance`）

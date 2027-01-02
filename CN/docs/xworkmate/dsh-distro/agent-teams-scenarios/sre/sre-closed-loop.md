@@ -9,10 +9,8 @@ status: published
 tags:
 - xworkmate
 - agent-teams
-- sre
+- operations
 - observability
-- opentelemetry
-- incident
 - architecture
 ---
 

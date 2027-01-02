@@ -9,7 +9,7 @@ status: published
 date: 2026-11-03
 category: cloud-infrastructure
 tags:
-- devops
+- operations
 - architecture
 - k3s
 - gitops

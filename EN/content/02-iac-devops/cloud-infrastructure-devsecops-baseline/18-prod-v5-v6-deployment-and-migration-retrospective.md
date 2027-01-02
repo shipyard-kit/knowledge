@@ -10,7 +10,7 @@ lang: en
 status: published
 tags:
   - architecture
-  - migration
+  - operations
   - k3s
   - sre
 ---

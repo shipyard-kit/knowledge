@@ -8,7 +8,7 @@ status: published
 date: 2026-09-22 00:00:00+00:00
 category: products
 tags:
-- ai-workspace
+- xworkmate
 - open-platform
 excerpt: How AI Workspace organizes conversations, tasks, tool calls, and durable delivery into one flow.
 cover: /content/00-global/assets/cover-column.webp

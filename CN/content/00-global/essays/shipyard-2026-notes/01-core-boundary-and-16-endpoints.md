@@ -14,7 +14,7 @@ series: shipyard-2026-notes
 weight: 1
 cover: /content/00-global/assets/cover-shipyard-surface-inventory.webp
 tags:
-  - shipyard
+  - open-platform
   - architecture
 legacy_suffix: zh
 ---

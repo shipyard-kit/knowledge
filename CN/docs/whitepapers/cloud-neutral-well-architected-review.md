@@ -10,12 +10,11 @@ updated: 2026-12-19
 date: 2026-12-19
 category: reference
 tags:
-- cloud-neutral
+- multi-cloud
 - architecture
 - open-platform
 - xworkmate
 - xconnect
-- self-host
 ---
 
 # 云中立架构评审指南 · 个人开发者版

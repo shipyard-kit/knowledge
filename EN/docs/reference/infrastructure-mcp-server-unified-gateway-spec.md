@@ -11,7 +11,6 @@ category: reference
 tags:
 - mcp
 - observability
-- grafana
 - ai-collaboration
 version: '1.0'
 ---

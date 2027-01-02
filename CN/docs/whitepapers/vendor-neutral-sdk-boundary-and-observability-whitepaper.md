@@ -12,11 +12,10 @@ status: published
 updated: 2026-12-29
 tags:
   - architecture
-  - cloud-neutral
-  - opentelemetry
-  - openfeature
-  - fluxgate
+  - multi-cloud
   - observability
+  - gitops
+  - fluxgate
 ---
 
 # 厂商中立 SDK 边界、统一可观测性与特性开关架构白皮书

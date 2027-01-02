@@ -11,7 +11,6 @@ status: published
 tags:
   - observability
   - sre
-  - opentelemetry
   - cloud-neutral
 legacy_suffix: zh
 ---

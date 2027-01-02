@@ -9,9 +9,9 @@ status: published
 tags:
 - xworkmate
 - agent-teams
-- finops
+- multi-cloud
 - vault
-- acp
+- mcp
 - architecture
 ---
 

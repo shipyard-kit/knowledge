@@ -7,11 +7,9 @@ tags:
 - xconnect
 - release
 - website
-- cloud-storage
 - cloudflare
 - vault
 - gitops
-- iac
 entity: xconnect
 doc_type: reference
 status: published

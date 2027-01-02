@@ -11,7 +11,7 @@ category: cloud-infrastructure
 tags:
 - architecture
 - k3s
-- devsecops
+- security
 cover: /content/00-global/assets/cover-column.webp
 ---
 # V1→V6 Deployment Architecture Evolution (1/7) · Selection Philosophy & V1/V2 Origins

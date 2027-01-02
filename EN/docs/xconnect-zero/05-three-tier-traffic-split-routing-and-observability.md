@@ -10,7 +10,6 @@ tags:
 - xconnect
 - networking
 - observability
-- grafana
 ---
 
 # XConnect Three-Tier Smart Split Routing, 5+1 Node Pool Tag Groups, and Grafana Traffic Scheduling Monitoring Plan

@@ -11,7 +11,7 @@ author: shenlan
 category: essays
 tags:
 - ai-gateway
-- home-lab
+- k3s
 - architecture
 cover: /content/00-global/assets/cover-column.webp
 ---

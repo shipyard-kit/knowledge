@@ -10,8 +10,8 @@ category: reference
 tags:
 - multi-cloud
 - postgresql
-- grafana
-- serverless
+- observability
+- cloudflare
 entity: open-platform
 doc_type: reference
 ---

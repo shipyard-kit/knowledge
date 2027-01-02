@@ -9,7 +9,6 @@ date: 2026-07-05
 category: reference
 tags:
 - xconnect
-- incident
 - operations
 ---
 

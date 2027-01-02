@@ -11,11 +11,10 @@ updated: 2026-12-30
 author: Haitao Pan / XWork Technologies LLC
 tags:
 - xworkmate
-- a2a
 - mcp
 - deepseek-harness
 - agent-teams
-- qmd
+- ai-workspace
 - fluxgate
 - docs
 ---

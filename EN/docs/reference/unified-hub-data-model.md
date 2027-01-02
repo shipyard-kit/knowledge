@@ -11,7 +11,6 @@ category: design
 tags:
 - multi-cloud
 - open-platform
-- finops
 version: '0.1'
 ---
 

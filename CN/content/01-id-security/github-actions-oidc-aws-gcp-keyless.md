@@ -9,8 +9,8 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - identity
-  - iac
+  - security
+  - gitops
   - multi-cloud
   - zero-trust
 legacy_suffix: zh

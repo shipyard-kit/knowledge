@@ -11,7 +11,6 @@ status: published
 tags:
   - ai-agents
   - mcp
-  - a2a
 legacy_suffix: zh
 ---
 ## 单个“全能 Agent”的天花板在哪里？

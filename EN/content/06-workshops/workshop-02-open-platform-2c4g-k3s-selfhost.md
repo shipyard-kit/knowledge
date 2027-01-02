@@ -12,7 +12,6 @@ tags:
   - workshop
   - k3s
   - open-platform
-  - self-host
 ---
 ## Lab Objectives and Resource Budget
 

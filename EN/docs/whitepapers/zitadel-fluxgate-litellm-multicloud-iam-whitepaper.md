@@ -13,10 +13,10 @@ author: Haitao Pan / XWork Technologies LLC
 category: reference
 tags:
   - security
-  - open-source
+  - open-platform
   - fluxgate
   - networking
-  - ai-gateway
+  - ai-collaboration
   - vault
   - k3s
   - gitops

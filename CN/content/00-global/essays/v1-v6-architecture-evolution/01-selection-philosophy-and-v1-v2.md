@@ -11,7 +11,7 @@ category: cloud-infrastructure
 tags:
 - architecture
 - k3s
-- devsecops
+- security
 cover: /content/00-global/assets/cover-column.webp
 legacy_suffix: zh
 ---

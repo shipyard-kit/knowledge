@@ -9,7 +9,7 @@ status: published
 tags:
 - xconnect
 - xconnect-zero
-- accounts
+- security
 - cloudflare
 - architecture
 ---

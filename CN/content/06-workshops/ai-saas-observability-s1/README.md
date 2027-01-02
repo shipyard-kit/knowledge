@@ -13,7 +13,7 @@ categories:
 tags:
   - workshop
   - ai-saas-observability
-  - guance
+  - observability
 ---
 
 ## 系列定位与阅读路径

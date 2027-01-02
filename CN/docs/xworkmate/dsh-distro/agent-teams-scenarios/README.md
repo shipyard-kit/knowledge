@@ -12,7 +12,7 @@ tags:
 - xworkmate
 - deepseek-harness
 - agent-teams
-- open-source
+- open-platform
 ---
 
 # XWorkmate AgentTeams 12 大通用场景模板目录与开源依赖治理总览

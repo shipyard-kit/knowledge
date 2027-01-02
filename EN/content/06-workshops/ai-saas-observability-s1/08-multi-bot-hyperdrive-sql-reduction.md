@@ -13,10 +13,9 @@ categories:
 tags:
   - workshop
   - ai-saas-observability
-  - cloudflare
+  - multi-cloud
   - ai-agents
   - observability
-  - guance
 ---
 
 ## 1. Incident Context: Four Compounding Multipliers

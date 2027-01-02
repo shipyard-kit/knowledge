@@ -11,9 +11,8 @@ author: shenlan
 category: reference
 tags:
 - multi-cloud
-- iac
-- security
 - gitops
+- security
 version: '0.7'
 ---
 

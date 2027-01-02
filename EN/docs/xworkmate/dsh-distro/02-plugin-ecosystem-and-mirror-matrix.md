@@ -11,7 +11,7 @@ author: Haitao Pan / XWork Technologies LLC
 tags:
 - xworkmate
 - deepseek-harness
-- ai-gateway
+- ai-collaboration
 ---
 
 # 02. Dual-Edition Plugin Matrix, LiteLLM Resource Center, and GitHub Repository Index

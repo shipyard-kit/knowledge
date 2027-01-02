@@ -12,9 +12,8 @@ category: essays
 tags:
 - ai-gateway
 - gitops
-- ansible
-- frontend
-- ai-tools
+- architecture
+- xworkmate
 cover: /content/00-global/assets/cover-column.webp
 ---
 

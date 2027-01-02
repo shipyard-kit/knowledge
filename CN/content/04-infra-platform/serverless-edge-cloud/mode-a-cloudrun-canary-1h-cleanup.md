@@ -8,8 +8,7 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-- serverless
-- cloud-run
+- multi-cloud
 - gitops
 - finops
 - indie-dev

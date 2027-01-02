@@ -10,7 +10,6 @@ lang: zh
 status: published
 tags:
   - zero-trust
-  - identity
   - security
 legacy_suffix: zh
 ---

@@ -10,8 +10,7 @@ date: '2027-01-02'
 author: shenlan
 category: infra-platform
 tags:
-- serverless
-- cloud-run
+- multi-cloud
 - gitops
 - finops
 - architecture

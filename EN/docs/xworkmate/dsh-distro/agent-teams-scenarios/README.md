@@ -12,7 +12,7 @@ tags:
 - xworkmate
 - deepseek-harness
 - agent-teams
-- open-source
+- open-platform
 ---
 
 # XWorkmate AgentTeams 12 Curated Scenario Templates Catalog and Open-Source Dependency Governance

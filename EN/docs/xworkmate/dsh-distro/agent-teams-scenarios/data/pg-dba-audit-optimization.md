@@ -11,7 +11,7 @@ tags:
 - agent-teams
 - postgresql
 - mcp
-- open-source
+- open-platform
 ---
 
 # Scenario Whitepaper (`data`): Open-Source PostgreSQL DBA Audit & Optimization Loop (`pg-dba-audit-optimization`)

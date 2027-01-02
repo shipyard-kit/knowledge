@@ -9,7 +9,7 @@ doc_type: blog
 lang: en
 status: published
 tags:
-  - global-mesh
+  - networking
   - k3s
 ---
 ## The "Last Mile" of Hybrid Multi-Cloud: How Do Clusters Talk Securely?

@@ -11,7 +11,6 @@ category: cloud-infrastructure
 tags:
 - sre
 - operations
-- migration
 cover: /content/00-global/assets/cover-column.webp
 legacy_suffix: zh
 ---

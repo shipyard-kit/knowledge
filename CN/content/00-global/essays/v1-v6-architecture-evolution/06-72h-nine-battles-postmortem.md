@@ -11,7 +11,7 @@ category: cloud-infrastructure
 tags:
 - sre
 - operations
-- devsecops
+- security
 - k3s
 cover: /content/00-global/assets/cover-column.webp
 legacy_suffix: zh

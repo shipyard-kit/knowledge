@@ -9,7 +9,7 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - global-mesh
+  - networking
   - k3s
 legacy_suffix: zh
 ---

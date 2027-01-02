@@ -10,7 +10,6 @@ lang: en
 status: published
 tags:
   - observability
-  - opentelemetry
 ---
 ## Why "Intermittently Slow or Failing Logins" Are Among the Hardest Production Issues to Debug
 

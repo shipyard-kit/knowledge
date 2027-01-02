@@ -6,7 +6,6 @@ lang: en
 tags:
 - release
 - cloudflare
-- cloud-storage
 - vault
 - gitops
 entity: xconnect

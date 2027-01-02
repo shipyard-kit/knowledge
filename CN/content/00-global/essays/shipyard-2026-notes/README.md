@@ -14,13 +14,11 @@ series: shipyard-2026-notes
 weight: 0
 cover: /content/00-global/assets/cover-shipyard-2026-notes-series.webp
 tags:
-  - shipyard
+  - open-platform
   - cloud-neutral
   - architecture
-  - frontend
   - xconnect
   - xworkmate
-  - open-platform
 ---
 
 # 2026年沉淀笔记：Shipyard 云中立白皮书与三产品体系（系列导读）

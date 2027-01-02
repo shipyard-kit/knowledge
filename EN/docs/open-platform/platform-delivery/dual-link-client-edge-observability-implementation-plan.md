@@ -11,7 +11,6 @@ tags:
 - observability
 - performance
 - networking
-- opentelemetry
 - xconnect
 entity: open-platform
 doc_type: reference

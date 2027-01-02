@@ -13,8 +13,8 @@ categories:
 tags:
   - workshop
   - ai-saas-observability
-  - deepseek-harness
-  - agent-teams
+  - xworkmate
+  - ai-agents
   - sre
 ---
 

@@ -9,8 +9,8 @@ doc_type: blog
 lang: en
 status: published
 tags:
-  - identity
-  - iac
+  - security
+  - gitops
   - multi-cloud
   - zero-trust
 ---

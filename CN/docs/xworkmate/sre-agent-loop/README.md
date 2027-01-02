@@ -11,8 +11,7 @@ tags:
 - xworkmate
 - deepseek-harness
 - agent-teams
-- sre
-- acp
+- operations
 - mcp
 - vault
 - docs

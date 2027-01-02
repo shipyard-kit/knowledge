@@ -12,7 +12,7 @@ category: design
 tags:
 - architecture
 - website
-- iac
+- gitops
 - release
 - operations
 ---

@@ -14,7 +14,7 @@ series: shipyard-2026-notes
 weight: 1
 cover: /content/00-global/assets/cover-shipyard-surface-inventory.webp
 tags:
-  - shipyard
+  - open-platform
   - architecture
 ---
 # Shipyard 2026 Architecture Notes (1/4): Converging 925 Routes Down to 16 Core API Contracts

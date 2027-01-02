@@ -15,7 +15,7 @@ tags:
   - ai-saas-observability
   - k3s
   - gitops
-  - self-healing
+  - sre
 ---
 
 ## 引言：独立开发者的“2C4G 算力账本”

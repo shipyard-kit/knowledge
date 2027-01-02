@@ -11,8 +11,8 @@ category: reference
 tags:
 - performance
 - observability
-- sre
-- finops
+- operations
+- multi-cloud
 - xconnect
 - xworkmate
 version: '1.0'

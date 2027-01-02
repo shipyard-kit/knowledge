@@ -15,8 +15,8 @@ tags:
   - ai-saas-observability
   - ai-agents
   - observability
-  - ansible
-  - self-healing
+  - gitops
+  - sre
 ---
 
 ## 一、故障现场：业务正常，计费大盘为何归零？

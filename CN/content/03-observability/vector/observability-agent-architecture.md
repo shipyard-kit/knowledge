@@ -10,7 +10,6 @@ lang: zh
 status: published
 tags:
   - observability
-  - opentelemetry
 legacy_suffix: zh
 ---
 

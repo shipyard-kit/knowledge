@@ -9,8 +9,7 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - serverless
-  - cloudflare
+  - multi-cloud
   - finops
   - indie-dev
 legacy_suffix: zh

@@ -11,7 +11,7 @@ status: published
 tags:
   - postgresql
   - operations
-  - iac
+  - gitops
 ---
 ## Why Is "Quickly Dumping Prod Into Staging" Guaranteed to Cause an Incident?
 

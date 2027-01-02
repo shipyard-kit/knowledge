@@ -10,9 +10,7 @@ lang: zh
 status: published
 tags:
   - xworkmate
-  - ai-workspace
-  - a2a
-  - qmd
+  - ai-agents
 legacy_suffix: zh
 categories:
   - 产品动态

@@ -11,7 +11,6 @@ category: product
 tags:
 - networking
 - multi-cloud
-- cloud-neutral
 - architecture
 ---
 

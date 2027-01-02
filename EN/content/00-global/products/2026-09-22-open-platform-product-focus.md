@@ -10,7 +10,6 @@ date: 2026-09-22 00:00:00+00:00
 category: products
 tags:
 - open-platform
-- open-source
 excerpt: 'The boundary and intended audience for XWork Open Platform: self-hosting, integration, and control.'
 categories:
   - Product Updates

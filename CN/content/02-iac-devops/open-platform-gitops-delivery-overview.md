@@ -10,8 +10,6 @@ lang: zh
 status: published
 tags:
   - gitops
-  - terraform
-  - ansible
   - k3s
   - open-platform
 legacy_suffix: zh

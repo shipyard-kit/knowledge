@@ -12,7 +12,6 @@ tags:
   - workshop
   - k3s
   - open-platform
-  - self-host
 legacy_suffix: zh
 ---
 ## 实验目标与资源预算

@@ -14,8 +14,7 @@ tags:
 - zero-trust
 - vault
 - ai-agents
-- migration
-- devops
+- operations
 cover: /content/00-global/assets/cover-column.webp
 legacy_suffix: zh
 ---

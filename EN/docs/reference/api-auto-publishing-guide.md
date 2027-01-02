@@ -11,7 +11,7 @@ updated: 2026-12-29
 tags:
   - xworkmate
   - docs
-  - iac
+  - gitops
 ---
 
 # XWorkmate Content Factory and GitHub Actions Multi-Channel API Auto-Publishing Guide

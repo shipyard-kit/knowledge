@@ -9,7 +9,7 @@ date: 2026-07-05
 category: reference
 tags:
 - xconnect
-- accounts
+- security
 - architecture
 ---
 

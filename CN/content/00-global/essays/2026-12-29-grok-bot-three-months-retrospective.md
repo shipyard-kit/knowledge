@@ -12,12 +12,11 @@ updated: 2026-12-30
 author: 潘海涛
 cover: /content/00-global/assets/cover-grok-bot-three-months.webp
 tags:
-  - ai-workspace
+  - xworkmate
   - sre
   - ai-agents
-  - ebooks
+  - indie-dev
   - fluxgate
-  - deepseek-harness
 ---
 
 # Grok 系列除了写代码不怎样，其他都挺好：三个月实测 Grok Bot

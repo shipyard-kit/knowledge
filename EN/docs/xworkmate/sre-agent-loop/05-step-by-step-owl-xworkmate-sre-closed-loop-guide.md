@@ -13,10 +13,8 @@ tags:
 - agent-teams
 - observability
 - vault
-- sre
-- acp
-- mcp
 - operations
+- mcp
 - release
 ---
 

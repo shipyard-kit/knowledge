@@ -11,7 +11,6 @@ status: published
 tags:
   - ai-agents
   - mcp
-  - a2a
 ---
 ## Where Is the Ceiling of a Single "Do-Everything" Agent?
 

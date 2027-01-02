@@ -11,9 +11,8 @@ author: shenlan
 category: essays
 tags:
 - ai-gateway
-- identity
-- vault
 - security
+- vault
 cover: /content/00-global/assets/cover-column.webp
 ---
 
