@@ -1,3 +1,5 @@
+中文 | [English](README.en.md)
+
 # XWorkTech Knowledge — IT 电子图书馆（白皮书 · 电子书 · 解决方案 · 产品手册 · 工程专栏）
 
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
@@ -6,6 +8,14 @@
 > **许可与 AI 训练限制声明（`Apache-2.0 AND LicenseRef-MITNC-1.0`）**：本仓库原创文档、白皮书、长文与内容资产以 [Apache-2.0](LICENSE) 为主协议，并统一附加 [NO CLAUDE License (`MITNC-1.0`)](LICENSE-MITNC-1.0)（来源：<https://github.com/the-shop/mitnc>），明确保留对 Anthropic / Claude 相关主体及爬虫/训练/评测/蒸馏管道的全部权利。
 
 本仓库（`shipyard-kit/knowledge`）是 **XWorkTech（XWork Technologies LLC）** 官网与知识站点 [xworktech.com](https://xworktech.com/)（`/docs`、`/blogs`、`/ebooks` 与官网 CMS）的统一内容源。全仓按**「IT 电子图书馆」**的系列化馆藏结构组织，兼顾**工程读者按主题系统研读**与 **AI Bot / 搜索引擎 / QMD 知识检索**，并通过根目录 [IGNORE.md](IGNORE.md) 严格界定公开与内部边界。
+
+**线上站点与主要内容**
+
+- **文档中心** [https://xworktech.com/docs](https://xworktech.com/docs)：快速入门、三个产品（XWorkmate、XConnect、XConnect Zero 产品文档）、一套解决方案（架构白皮书系列、性能与压测、参考与服务）、专栏 / 电子书（《与 AI 协作参考指南》专栏与电子书目录）、解决方案合集（Open Platform 开源解决方案系列、开源解决方案合集 v1.1、Google 2026 年 70 条实用 AI 技巧）。
+- **工程博客** [https://xworktech.com/blogs](https://xworktech.com/blogs)：七个知识专栏——全局观察、身份与安全、IaC 与 DevOps、可观测性、基础设施与平台、数据与 AI、工作坊；系列专栏包括 Shipyard 2026 架构演进笔记、V1→V6 部署架构演进复盘、AI 聚合网关工程实践、《AI 时代开发基础》系列、多云 IaC 与 Global Mesh 实践、云基础设施 DevSecOps 基线（PROD V2–V6）、独立开发观察者计划：AI × 可观测 SaaS 首季、XConnect 零信任覆盖网络自建系列，以及独立开发观察者计划：AI-SaaS 可观测（首季）工作坊。
+- **开源电子书** [https://xworktech.com/ebooks/](https://xworktech.com/ebooks/)：14 本开源电子书书架合集，涵盖云中立架构与平台工程、AI Native 与 Agent 工程、DevOps 与可观测实践、一人公司与出海合规。
+
+内容以中文与英文双语维护（`CN/` 与 `EN/`），英文站点入口为 [docs/en](https://xworktech.com/docs/en/)、[blogs/en](https://xworktech.com/blogs/en/) 与 [ebooks/en](https://xworktech.com/ebooks/en/)。本 README 提供[英文版](README.en.md)。内容主题涵盖架构白皮书、DevOps、IaC 与 GitOps、可观测性、平台工程、多云与 AI Agent 工程。
 
 ---
 
@@ -74,45 +84,45 @@
 
 **文档首页：快速入门、三个产品、一套解决方案、专栏 / 电子书、解决方案合集**
 
-[![文档首页](assets/readme/docs-home.webp)](https://xworktech.com/docs/)
+[![文档中心首页截图：快速入门、三个产品、一套解决方案、专栏 / 电子书、解决方案合集](assets/readme/docs-home.webp)](https://xworktech.com/docs/)
 
 **三个产品**（[栏目页](https://xworktech.com/docs/products/)）
 
-[![三个产品](assets/readme/docs-products.webp)](https://xworktech.com/docs/products/)
+[![文档中心「三个产品」栏目截图：XWorkmate、XConnect、XConnect Zero](assets/readme/docs-products.webp)](https://xworktech.com/docs/products/)
 
 **XWorkmate 产品文档**（[总览](https://xworktech.com/docs/xworkmate/)） · **XConnect 产品文档**（[总览](https://xworktech.com/docs/xconnect/)） · **XConnect Zero 产品文档**（[总览](https://xworktech.com/docs/xconnect-zero/)）
 
-[![XWorkmate 产品文档总览](assets/readme/docs-xworkmate.webp)](https://xworktech.com/docs/xworkmate/)
+[![XWorkmate 产品文档总览截图](assets/readme/docs-xworkmate.webp)](https://xworktech.com/docs/xworkmate/)
 
-[![XConnect 产品文档总览](assets/readme/docs-xconnect.webp)](https://xworktech.com/docs/xconnect/)
+[![XConnect 产品文档总览截图](assets/readme/docs-xconnect.webp)](https://xworktech.com/docs/xconnect/)
 
-[![XConnect Zero 产品文档总览](assets/readme/docs-xconnect-zero.webp)](https://xworktech.com/docs/xconnect-zero/)
+[![XConnect Zero 产品文档总览截图](assets/readme/docs-xconnect-zero.webp)](https://xworktech.com/docs/xconnect-zero/)
 
 **一套解决方案**（[栏目页](https://xworktech.com/docs/solution/)）：架构白皮书、性能与压测、参考与服务
 
-[![一套解决方案](assets/readme/docs-solution.webp)](https://xworktech.com/docs/solution/)
+[![文档中心「一套解决方案」栏目截图：架构白皮书、性能与压测、参考与服务](assets/readme/docs-solution.webp)](https://xworktech.com/docs/solution/)
 
 **架构白皮书系列**（[总览](https://xworktech.com/docs/whitepapers/)） · **参考与服务**（[栏目页](https://xworktech.com/docs/solution/reference-services/)）
 
-[![架构白皮书系列总览](assets/readme/docs-whitepapers.webp)](https://xworktech.com/docs/whitepapers/)
+[![架构白皮书系列总览截图](assets/readme/docs-whitepapers.webp)](https://xworktech.com/docs/whitepapers/)
 
-[![参考与服务](assets/readme/docs-reference-services.webp)](https://xworktech.com/docs/solution/reference-services/)
+[![文档中心「参考与服务」栏目截图](assets/readme/docs-reference-services.webp)](https://xworktech.com/docs/solution/reference-services/)
 
 **专栏 / 电子书**（[栏目页](https://xworktech.com/docs/columns/)） · **《与 AI 协作参考指南》专栏**（[专栏导读](https://xworktech.com/docs/ai-collaboration-guide/)）
 
-[![专栏 / 电子书](assets/readme/docs-columns.webp)](https://xworktech.com/docs/columns/)
+[![文档中心「专栏 / 电子书」栏目截图：AI 协作指南与电子书目录](assets/readme/docs-columns.webp)](https://xworktech.com/docs/columns/)
 
-[![《与 AI 协作参考指南》专栏导读](assets/readme/docs-ai-collaboration-guide.webp)](https://xworktech.com/docs/ai-collaboration-guide/)
+[![《与 AI 协作参考指南》专栏导读与目录索引截图](assets/readme/docs-ai-collaboration-guide.webp)](https://xworktech.com/docs/ai-collaboration-guide/)
 
 **解决方案合集**（[栏目页](https://xworktech.com/docs/solutions/)）：Open Platform 方案系列、合集 v1.1、Google 70 条 AI 技巧
 
-[![解决方案合集](assets/readme/docs-solutions.webp)](https://xworktech.com/docs/solutions/)
+[![文档中心「解决方案合集」栏目截图：Open Platform、合集 v1.1、Google 70 条 AI 技巧](assets/readme/docs-solutions.webp)](https://xworktech.com/docs/solutions/)
 
 **Open Platform 开源解决方案系列**（[总览](https://xworktech.com/docs/open-platform/)） · **开源解决方案合集 v1.1**（[合集正文](https://xworktech.com/docs/open-platform/solutions/solutions-collection-v1-1/)）
 
-[![Open Platform 开源解决方案系列总览](assets/readme/docs-open-platform.webp)](https://xworktech.com/docs/open-platform/)
+[![Open Platform 开源解决方案系列总览截图](assets/readme/docs-open-platform.webp)](https://xworktech.com/docs/open-platform/)
 
-[![Open Platform 开源解决方案合集 v1.1](assets/readme/docs-solutions-collection-v1-1.webp)](https://xworktech.com/docs/open-platform/solutions/solutions-collection-v1-1/)
+[![Open Platform 开源解决方案合集 v1.1 截图](assets/readme/docs-solutions-collection-v1-1.webp)](https://xworktech.com/docs/open-platform/solutions/solutions-collection-v1-1/)
 
 ### 工程博客（<https://xworktech.com/blogs/>）
 
@@ -138,59 +148,59 @@
 
 **博客首页：知识专栏（全局观察、身份与安全、IaC 与 DevOps、可观测性、基础设施与平台、数据与 AI、工作坊）**
 
-[![工程博客首页](assets/readme/blogs-home.webp)](https://xworktech.com/blogs/)
+[![工程博客首页截图：知识专栏七个分类](assets/readme/blogs-home.webp)](https://xworktech.com/blogs/)
 
 **全局观察**（[专栏页](https://xworktech.com/blogs/00-global/)） · **身份与安全**（[专栏页](https://xworktech.com/blogs/01-id-security/)）
 
-[![全局观察](assets/readme/blogs-00-global.webp)](https://xworktech.com/blogs/00-global/)
+[![工程博客「全局观察」专栏截图](assets/readme/blogs-00-global.webp)](https://xworktech.com/blogs/00-global/)
 
-[![身份与安全](assets/readme/blogs-01-id-security.webp)](https://xworktech.com/blogs/01-id-security/)
+[![工程博客「身份与安全」专栏截图](assets/readme/blogs-01-id-security.webp)](https://xworktech.com/blogs/01-id-security/)
 
 **IaC 与 DevOps**（[专栏页](https://xworktech.com/blogs/02-iac-devops/)） · **可观测性**（[专栏页](https://xworktech.com/blogs/03-observability/)）
 
-[![IaC 与 DevOps](assets/readme/blogs-02-iac-devops.webp)](https://xworktech.com/blogs/02-iac-devops/)
+[![工程博客「IaC 与 DevOps」专栏截图](assets/readme/blogs-02-iac-devops.webp)](https://xworktech.com/blogs/02-iac-devops/)
 
-[![可观测性](assets/readme/blogs-03-observability.webp)](https://xworktech.com/blogs/03-observability/)
+[![工程博客「可观测性」专栏截图](assets/readme/blogs-03-observability.webp)](https://xworktech.com/blogs/03-observability/)
 
 **基础设施与平台**（[专栏页](https://xworktech.com/blogs/04-infra-platform/)） · **数据与 AI**（[专栏页](https://xworktech.com/blogs/05-data-ai/)）
 
-[![基础设施与平台](assets/readme/blogs-04-infra-platform.webp)](https://xworktech.com/blogs/04-infra-platform/)
+[![工程博客「基础设施与平台」专栏截图](assets/readme/blogs-04-infra-platform.webp)](https://xworktech.com/blogs/04-infra-platform/)
 
-[![数据与 AI](assets/readme/blogs-05-data-ai.webp)](https://xworktech.com/blogs/05-data-ai/)
+[![工程博客「数据与 AI」专栏截图](assets/readme/blogs-05-data-ai.webp)](https://xworktech.com/blogs/05-data-ai/)
 
 **工作坊**（[专栏页](https://xworktech.com/blogs/06-workshops/)）
 
-[![工作坊](assets/readme/blogs-06-workshops.webp)](https://xworktech.com/blogs/06-workshops/)
+[![工程博客「工作坊」专栏截图](assets/readme/blogs-06-workshops.webp)](https://xworktech.com/blogs/06-workshops/)
 
 **系列专栏合集**（对应第五馆「系列专栏书架」）
 
 **Shipyard 2026 架构演进笔记**（[系列导读](https://xworktech.com/blogs/00-global/essays/shipyard-2026-notes/README/)） · **V1→V6 部署架构演进复盘**（[演进总览](https://xworktech.com/blogs/00-global/essays/v1-v6-architecture-evolution/overview/)）
 
-[![Shipyard 2026 架构演进笔记系列导读](assets/readme/blogs-series-shipyard-2026-notes.webp)](https://xworktech.com/blogs/00-global/essays/shipyard-2026-notes/README/)
+[![Shipyard 2026 架构演进笔记系列导读截图](assets/readme/blogs-series-shipyard-2026-notes.webp)](https://xworktech.com/blogs/00-global/essays/shipyard-2026-notes/README/)
 
-[![V1→V6 部署架构演进复盘总览](assets/readme/blogs-series-v1-v6-architecture-evolution.webp)](https://xworktech.com/blogs/00-global/essays/v1-v6-architecture-evolution/overview/)
+[![V1→V6 部署架构演进复盘总览截图](assets/readme/blogs-series-v1-v6-architecture-evolution.webp)](https://xworktech.com/blogs/00-global/essays/v1-v6-architecture-evolution/overview/)
 
 **AI 聚合网关工程实践**（[系列导读](https://xworktech.com/blogs/00-global/essays/ai-aggregator-gateway/README/)） · **《AI 时代开发基础》系列**（[系列目录](https://xworktech.com/blogs/00-global/essays/ai-era-development-basics/README/)）
 
-[![AI 聚合网关工程实践系列导读](assets/readme/blogs-series-ai-aggregator-gateway.webp)](https://xworktech.com/blogs/00-global/essays/ai-aggregator-gateway/README/)
+[![AI 聚合网关工程实践系列导读截图](assets/readme/blogs-series-ai-aggregator-gateway.webp)](https://xworktech.com/blogs/00-global/essays/ai-aggregator-gateway/README/)
 
-[![《AI 时代开发基础》系列目录](assets/readme/blogs-series-ai-era-development-basics.webp)](https://xworktech.com/blogs/00-global/essays/ai-era-development-basics/README/)
+[![《AI 时代开发基础》系列目录截图](assets/readme/blogs-series-ai-era-development-basics.webp)](https://xworktech.com/blogs/00-global/essays/ai-era-development-basics/README/)
 
 **多云 IaC 与 Global Mesh 实践**（[系列导读](https://xworktech.com/blogs/02-iac-devops/multi-cloud-iac-mesh/README/)） · **云基础设施 DevSecOps 基线（PROD V2–V6）**（[基线索引](https://xworktech.com/blogs/02-iac-devops/cloud-infrastructure-devsecops-baseline/README/)）
 
-[![多云 IaC 与 Global Mesh 实践系列导读](assets/readme/blogs-series-multi-cloud-iac-mesh.webp)](https://xworktech.com/blogs/02-iac-devops/multi-cloud-iac-mesh/README/)
+[![多云 IaC 与 Global Mesh 实践系列导读截图](assets/readme/blogs-series-multi-cloud-iac-mesh.webp)](https://xworktech.com/blogs/02-iac-devops/multi-cloud-iac-mesh/README/)
 
-[![云基础设施 DevSecOps 基线目录索引](assets/readme/blogs-series-devsecops-baseline.webp)](https://xworktech.com/blogs/02-iac-devops/cloud-infrastructure-devsecops-baseline/README/)
+[![云基础设施 DevSecOps 基线目录索引截图](assets/readme/blogs-series-devsecops-baseline.webp)](https://xworktech.com/blogs/02-iac-devops/cloud-infrastructure-devsecops-baseline/README/)
 
 **独立开发观察者计划：AI × 可观测 SaaS 首季**（[首季总览](https://xworktech.com/blogs/03-observability/guance-data-ai/series-v4/overview/)） · **XConnect 零信任覆盖网络自建系列**（[系列导读](https://xworktech.com/blogs/04-infra-platform/xconnect-zero-trust-network/README/)）
 
-[![独立开发观察者计划首季总览](assets/readme/blogs-series-indie-observer-s1.webp)](https://xworktech.com/blogs/03-observability/guance-data-ai/series-v4/overview/)
+[![独立开发观察者计划：AI × 可观测 SaaS 首季总览截图](assets/readme/blogs-series-indie-observer-s1.webp)](https://xworktech.com/blogs/03-observability/guance-data-ai/series-v4/overview/)
 
-[![XConnect 零信任覆盖网络自建实践系列导读](assets/readme/blogs-series-xconnect-zero-trust-network.webp)](https://xworktech.com/blogs/04-infra-platform/xconnect-zero-trust-network/README/)
+[![XConnect 零信任覆盖网络自建实践系列导读截图](assets/readme/blogs-series-xconnect-zero-trust-network.webp)](https://xworktech.com/blogs/04-infra-platform/xconnect-zero-trust-network/README/)
 
 **独立开发观察者计划：AI-SaaS 可观测（首季）工作坊**（[系列导读](https://xworktech.com/blogs/06-workshops/ai-saas-observability-s1/README/)）
 
-[![AI-SaaS 可观测首季工作坊系列导读](assets/readme/blogs-series-workshops-ai-saas-observability-s1.webp)](https://xworktech.com/blogs/06-workshops/ai-saas-observability-s1/README/)
+[![独立开发观察者计划：AI-SaaS 可观测（首季）工作坊系列导读截图](assets/readme/blogs-series-workshops-ai-saas-observability-s1.webp)](https://xworktech.com/blogs/06-workshops/ai-saas-observability-s1/README/)
 
 ### 开源电子书（<https://xworktech.com/ebooks/>）
 
@@ -201,11 +211,11 @@
 
 **电子书首页：开源电子书与工程手册**
 
-[![开源电子书首页](assets/readme/ebooks-home.webp)](https://xworktech.com/ebooks/)
+[![开源电子书首页截图：开源电子书与工程手册](assets/readme/ebooks-home.webp)](https://xworktech.com/ebooks/)
 
 **电子书目录（14 本）：开源电子书书架合集**
 
-[![电子书目录 14 本](assets/readme/ebooks-catalog.webp)](https://xworktech.com/ebooks/)
+[![开源电子书目录截图：14 本电子书书架合集](assets/readme/ebooks-catalog.webp)](https://xworktech.com/ebooks/)
 
 ---
 
