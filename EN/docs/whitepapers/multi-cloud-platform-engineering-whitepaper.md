@@ -9,12 +9,11 @@ status: review-draft
 date: 2026-10-05
 category: reference
 tags:
-- platform-engineering
+- operations
 - multi-cloud
 - gitops
 - iac
 - vault
-- delivery-governance
 version: '1.5'
 ---
 

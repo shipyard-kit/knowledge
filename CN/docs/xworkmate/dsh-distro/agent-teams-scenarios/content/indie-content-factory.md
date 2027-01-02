@@ -9,12 +9,9 @@ status: published
 tags:
 - xworkmate
 - agent-teams
-- content
-- tech-writing
-- wechat
-- xiaohongshu
-- dsh-deja
-- whitepaper
+- docs
+- deepseek-harness
+- architecture
 ---
 
 # 场景白皮书（`content`）：技术内容多端创作工厂（`indie-content-factory`）

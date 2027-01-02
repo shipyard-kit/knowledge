@@ -11,12 +11,12 @@ status: published
 categories:
   - Workshop
 tags:
-  - Workshop
-  - AI-SaaS Observability S1
-  - Observability Architecture
-  - Acceptance Checklist
-  - SRE
-  - Guance
+  - workshop
+  - ai-saas-observability
+  - observability
+  - operations
+  - sre
+  - guance
 ---
 
 ## Introduction: What Did Commercial Observability + AI Agents Actually Deliver?

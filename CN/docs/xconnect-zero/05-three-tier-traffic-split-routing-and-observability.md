@@ -8,10 +8,7 @@ slug: xconnect-zero-three-tier-traffic-split-routing-and-observability
 status: published
 tags:
 - xconnect
-- routing
-- traffic-split
-- media-pool
-- pro-ec2-pool
+- networking
 - observability
 - grafana
 ---

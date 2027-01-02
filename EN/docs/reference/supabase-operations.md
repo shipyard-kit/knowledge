@@ -9,11 +9,8 @@ status: review-draft
 date: 2026-10-07
 category: reference
 tags:
-- supabase
 - postgresql
-- rls
-- least-privilege
-- data-migration
+- security
 ---
 
 # Supabase Operations Reference: Dedicated Read-only Role, RLS, and Controlled Connections

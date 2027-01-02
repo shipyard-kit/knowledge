@@ -9,9 +9,8 @@ status: review-draft
 date: 2026-12-19
 category: reference
 tags:
-- well-architected
+- architecture
 - cloud-neutral
-- indie-dev
 - xconnect
 - xworkmate
 - finops

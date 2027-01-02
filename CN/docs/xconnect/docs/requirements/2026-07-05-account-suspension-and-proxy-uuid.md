@@ -10,7 +10,7 @@ category: reference
 tags:
 - xconnect
 - accounts
-- requirements
+- architecture
 ---
 
 # 下一版本账户暂停与代理 UUID 管理需求

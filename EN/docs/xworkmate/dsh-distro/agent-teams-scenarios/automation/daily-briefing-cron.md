@@ -9,13 +9,8 @@ status: published
 tags:
 - xworkmate
 - agent-teams
-- automation
-- cron
 - observability
-- daily-briefing
-- owl
-- slack
-- whitepaper
+- architecture
 ---
 
 # Scenario Whitepaper (`automation`): Daily Ops Inspection & Briefing (`daily-briefing-cron`)

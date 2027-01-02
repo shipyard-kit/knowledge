@@ -9,12 +9,7 @@ status: proposed-not-applied
 date: 2026-12-02
 tags:
 - agent-teams
-- sre-bot
-- ops-bot
-- alert-bot
-- codeagent
-- task-board
-- reference
+- docs
 ---
 
 # 02 · 4-Bot 角色契约、AgentTeams 编排与全链路闭环

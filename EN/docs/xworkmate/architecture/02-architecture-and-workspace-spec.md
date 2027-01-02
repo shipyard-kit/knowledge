@@ -12,8 +12,6 @@ category: design
 tags:
 - ai-workspace
 - architecture
-- vision
-- roadmap
 weight: 2
 series: ai-workspace-architecture-vision
 ---

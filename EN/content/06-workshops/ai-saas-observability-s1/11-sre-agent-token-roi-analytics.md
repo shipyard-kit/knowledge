@@ -11,12 +11,12 @@ status: published
 categories:
   - Workshop
 tags:
-  - Workshop
-  - AI-SaaS Observability S1
-  - Agent Observability
-  - Token ROI
-  - BYOK
-  - XWorkmate
+  - workshop
+  - ai-saas-observability
+  - observability
+  - sre
+  - vault
+  - xworkmate
 ---
 
 ## Introduction: Opening the Black Box of AI Operations Spend

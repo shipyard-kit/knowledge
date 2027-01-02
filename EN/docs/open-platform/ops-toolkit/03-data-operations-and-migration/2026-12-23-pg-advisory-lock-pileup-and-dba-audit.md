@@ -12,13 +12,7 @@ category: reference
 tags:
 - postgresql
 - incident
-- postmortem
-- dba
-- audit
-- advisory-lock
 - accounts
-- prod-k3s-v6
-- supabase-best-practices
 ---
 
 # 2026-12-23 PostgreSQL Advisory Lock Pileup Causing Accounts Service 502/504 Postmortem and DBA Audit

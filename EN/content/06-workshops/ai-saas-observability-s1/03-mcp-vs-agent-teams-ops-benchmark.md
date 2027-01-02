@@ -11,11 +11,11 @@ status: published
 categories:
   - Workshop
 tags:
-  - Workshop
-  - AI-SaaS Observability S1
-  - MCP
-  - Agent Teams
-  - SRE Benchmark
+  - workshop
+  - ai-saas-observability
+  - mcp
+  - agent-teams
+  - sre
 ---
 
 ## 1. The Problem: How Do You Fairly Compare AI Operations Tools?

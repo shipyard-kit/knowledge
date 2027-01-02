@@ -9,11 +9,8 @@ status: published
 updated: 2026-12-30
 tags:
 - xworkmate
-- build
-- verification
-- troubleshooting
-- macos
-- runbook
+- release
+- operations
 ---
 
 # 05. 构建打包、自动化验收与排障实战手册

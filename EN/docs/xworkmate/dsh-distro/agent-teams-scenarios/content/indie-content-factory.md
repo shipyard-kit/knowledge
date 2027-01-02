@@ -9,12 +9,9 @@ status: published
 tags:
 - xworkmate
 - agent-teams
-- content
-- tech-writing
-- wechat
-- xiaohongshu
-- dsh-deja
-- whitepaper
+- docs
+- deepseek-harness
+- architecture
 ---
 
 # Scenario Whitepaper (`content`): Multi-Channel Tech Content Factory (`indie-content-factory`)

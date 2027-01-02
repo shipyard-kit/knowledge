@@ -10,9 +10,8 @@ date: 2026-11-03
 category: cloud-infrastructure
 tags:
 - architecture
-- docker
+- k3s
 - devsecops
-- philosophy
 cover: /content/00-global/assets/cover-column.webp
 legacy_suffix: zh
 ---

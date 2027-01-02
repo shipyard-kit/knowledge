@@ -8,7 +8,6 @@ slug: information-architecture
 status: published
 tags:
 - docs
-- ia
 ---
 
 # Information architecture

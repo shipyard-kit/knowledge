@@ -8,10 +8,9 @@ slug: xconnect-zero-wire-contracts-and-apis
 status: published
 tags:
 - xconnect-zero
-- api-contract
-- telemetry
+- architecture
 - accounts
-- portal
+- website
 ---
 
 # 全链路接口契约、数据模型与控制台对齐规范

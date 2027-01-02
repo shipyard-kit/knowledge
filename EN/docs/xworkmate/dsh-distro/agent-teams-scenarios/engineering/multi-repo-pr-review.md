@@ -10,11 +10,9 @@ tags:
 - xworkmate
 - agent-teams
 - engineering
-- code-review
-- multi-repo
-- security-gate
-- github-mcp
-- whitepaper
+- security
+- mcp
+- architecture
 ---
 
 # Scenario Whitepaper (`engineering`): Multi-Repo PR Review & Security Gate (`multi-repo-pr-review`)

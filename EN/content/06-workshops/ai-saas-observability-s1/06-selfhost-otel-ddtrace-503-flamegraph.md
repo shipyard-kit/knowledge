@@ -11,12 +11,10 @@ status: published
 categories:
   - Workshop
 tags:
-  - Workshop
-  - AI-SaaS Observability S1
-  - OpenTelemetry
-  - DDTrace
-  - APM
-  - Flamegraph
+  - workshop
+  - ai-saas-observability
+  - opentelemetry
+  - observability
 ---
 
 ## 1. The Pain Point: A Green Canary Does Not Guarantee 24/7 Stability

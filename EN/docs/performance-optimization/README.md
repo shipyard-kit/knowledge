@@ -9,7 +9,6 @@ status: published
 category: performance-optimization
 tags:
 - performance
-- optimization
 - operations
 ---
 

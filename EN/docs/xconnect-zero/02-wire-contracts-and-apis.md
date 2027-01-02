@@ -8,10 +8,9 @@ slug: xconnect-zero-wire-contracts-and-apis
 status: published
 tags:
 - xconnect-zero
-- api-contract
-- telemetry
+- architecture
 - accounts
-- portal
+- website
 ---
 
 # End-to-End Wire Contracts, Data Models, and Console Alignment Specification

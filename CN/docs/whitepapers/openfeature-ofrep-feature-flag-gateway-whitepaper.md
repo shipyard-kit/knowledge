@@ -11,16 +11,12 @@ date: 2026-12-28
 category: reference
 tags:
   - openfeature
-  - ofrep-v1
-  - feature-flags
-  - flagd
-  - cloudflare-flagship
-  - guance-gfeature
+  - cloudflare
   - opentelemetry
   - vault
-  - frontend-router
-  - portal
-  - flutter
+  - architecture
+  - website
+  - frontend
   - xworkmate
 ---
 

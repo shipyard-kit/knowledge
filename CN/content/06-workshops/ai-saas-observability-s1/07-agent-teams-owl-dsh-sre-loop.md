@@ -11,12 +11,11 @@ status: published
 categories:
   - 工作坊
 tags:
-  - Workshop
-  - AI-SaaS 可观测首季
-  - DeepSeek Harness
-  - Agent Teams
-  - ACP
-  - SRE
+  - workshop
+  - ai-saas-observability
+  - deepseek-harness
+  - agent-teams
+  - sre
 ---
 
 ## 一、从 15 分钟假象到 7 小时真相：接入观测云 Owl 与多数据源

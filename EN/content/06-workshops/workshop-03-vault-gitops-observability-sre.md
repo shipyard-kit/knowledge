@@ -9,11 +9,11 @@ doc_type: blog
 lang: en
 status: published
 tags:
-  - Workshop
-  - Vault
-  - GitOps
-  - Observability
-  - SRE
+  - workshop
+  - vault
+  - gitops
+  - observability
+  - sre
 ---
 ## Lab Goal: Close the "Secure Release → Live Observability → Fast Rollback" Loop
 

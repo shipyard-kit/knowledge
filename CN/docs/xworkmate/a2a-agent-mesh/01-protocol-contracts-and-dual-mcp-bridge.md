@@ -9,12 +9,10 @@ status: proposed-not-applied
 date: 2026-12-16
 tags:
 - a2a
-- mcp-bridge
-- agent-card
-- golang
-- typescript
+- mcp
+- engineering
 - qmd
-- reference
+- docs
 ---
 
 # 01 · A2A 协议契约、双语言 MCP Bridge 与 QMD 协作时序规范

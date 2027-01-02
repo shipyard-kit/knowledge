@@ -9,7 +9,6 @@ status: published
 category: reference
 tags:
 - multi-cloud
-- cmdb
 - postgresql
 - grafana
 - serverless

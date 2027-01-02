@@ -9,10 +9,8 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - 链路追踪
-  - OpenTelemetry
-  - 跨云排障
-  - W3C Trace Context
+  - observability
+  - opentelemetry
 legacy_suffix: zh
 ---
 ## 为什么“登录偶尔很慢或失败”是最难排查的线上问题之一？

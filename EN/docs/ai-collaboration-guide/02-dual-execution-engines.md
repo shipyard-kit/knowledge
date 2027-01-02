@@ -11,9 +11,6 @@ author: shenlan
 category: ai-architecture
 tags:
 - ai-collaboration
-- chat-orchestration
-- worker-execution
-- local-models
 ---
 
 # Part 2: Dual Execution Engines

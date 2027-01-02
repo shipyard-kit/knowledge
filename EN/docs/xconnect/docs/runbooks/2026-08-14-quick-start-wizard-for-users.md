@@ -9,8 +9,8 @@ date: 2026-08-14
 category: reference
 tags:
 - xconnect
-- runbook
-- quickstart
+- operations
+- docs
 ---
 
 # Wizard-Based Acceleration Node and Client Setup Guide for End Users

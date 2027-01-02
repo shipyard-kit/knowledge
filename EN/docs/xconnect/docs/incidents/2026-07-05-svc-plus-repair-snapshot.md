@@ -10,7 +10,7 @@ category: reference
 tags:
 - xconnect
 - incident
-- snapshot
+- operations
 ---
 
 # svc-plus-20260705-repair-snapshot Environment Notes

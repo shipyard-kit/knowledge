@@ -10,13 +10,11 @@ lang: en
 translationKey: zitadel-zero-fork-k3s-litellm-iam
 status: published
 tags:
-  - ZITADEL
-  - FluxGate
-  - LiteLLM
-  - Vault
-  - OIDC
-  - K3s
-  - Multi-Cloud-IAM
+  - identity
+  - fluxgate
+  - ai-gateway
+  - vault
+  - k3s
 ---
 
 # Zero-Fork ZITADEL v4 in Practice: Kernel Trimming, FluxGate Edge Proxy, and LiteLLM Multi-Cloud IAM Guide

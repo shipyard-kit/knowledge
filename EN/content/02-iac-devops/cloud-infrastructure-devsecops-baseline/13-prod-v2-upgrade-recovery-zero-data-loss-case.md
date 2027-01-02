@@ -9,10 +9,8 @@ doc_type: blog
 lang: en
 status: published
 tags:
-  - Zero Data Loss
-  - Production Recovery
-  - PostgreSQL
-  - SRE
+  - postgresql
+  - sre
 ---
 ## Why Do Upgrade Incidents Turn Into "Data Disasters"?
 

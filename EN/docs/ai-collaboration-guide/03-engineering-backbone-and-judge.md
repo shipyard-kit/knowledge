@@ -11,10 +11,7 @@ author: shenlan
 category: ai-architecture
 tags:
 - ai-collaboration
-- engineer-agent
-- architect-judge
-- code-review
-- deepseek-v4
+- engineering
 ---
 
 # Part 3: The Engineering Backbone

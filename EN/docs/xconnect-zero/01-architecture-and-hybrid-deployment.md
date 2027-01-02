@@ -8,9 +8,8 @@ slug: xconnect-zero-architecture-and-hybrid-deployment
 status: published
 tags:
 - xconnect-zero
-- hybrid-deployment
-- xray
 - architecture
+- networking
 ---
 
 # Target Architecture, Control/Data Plane Boundaries, and Agent Proxy Hybrid Deployment Spec

@@ -9,10 +9,7 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - AI Gateway
-  - 多模型路由
-  - APISIX
-  - 配额治理
+  - ai-gateway
 legacy_suffix: zh
 ---
 ## 为什么每个 AI 工程团队最终都会建一个统一 AI 网关？

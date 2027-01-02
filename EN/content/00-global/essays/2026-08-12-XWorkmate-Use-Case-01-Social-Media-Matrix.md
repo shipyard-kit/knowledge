@@ -11,7 +11,6 @@ category: essays
 tags:
 - xworkmate
 - ai-workspace
-- content-matrix
 cover: /content/00-global/assets/cover-column.webp
 ---
 

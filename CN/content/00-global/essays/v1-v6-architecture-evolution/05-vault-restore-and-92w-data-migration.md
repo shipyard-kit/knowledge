@@ -11,9 +11,6 @@ category: cloud-infrastructure
 tags:
 - vault
 - postgresql
-- database-migration
-- raft
-- idempotent
 cover: /content/00-global/assets/cover-column.webp
 legacy_suffix: zh
 ---

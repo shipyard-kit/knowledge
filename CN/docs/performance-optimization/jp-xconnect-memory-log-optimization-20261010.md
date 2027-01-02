@@ -11,11 +11,9 @@ author: Haitao Pan
 category: performance-optimization
 tags:
 - xconnect
-- xray
-- caddy
-- vector
+- networking
 - observability
-- linux-runtime
+- operations
 ---
 
 # jp-xconnect 内存与日志优化分析报告

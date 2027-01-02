@@ -7,11 +7,9 @@ lang: en
 slug: stripe-multi-entity-architecture
 status: published
 tags:
-- reference
+- docs
 - billing
-- stripe
 - vault
-- multi-entity
 ---
 
 # Stripe Multi-Entity Hybrid Architecture and Migration Guide (HK + US)

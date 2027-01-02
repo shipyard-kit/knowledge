@@ -9,10 +9,10 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - XWorkmate
-  - Agent Workspace
-  - A2A
-  - QMD
+  - xworkmate
+  - ai-workspace
+  - a2a
+  - qmd
 legacy_suffix: zh
 ---
 

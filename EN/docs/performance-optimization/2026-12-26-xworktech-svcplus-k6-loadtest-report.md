@@ -9,11 +9,9 @@ status: published
 category: performance-optimization
 tags:
 - performance
-- k6
-- load-testing
 - k3s
 - postgresql
-- edge-architecture
+- architecture
 ---
 
 # xworktech.com and svc.plus End-to-End Read-Only Load Test Report (2026-12-26)

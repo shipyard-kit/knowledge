@@ -11,12 +11,12 @@ status: published
 categories:
   - 工作坊
 tags:
-  - Workshop
-  - AI-SaaS 可观测首季
-  - Cloudflare Hyperdrive
-  - Multi-Bot SRE
-  - Obsy AI
-  - 观测云
+  - workshop
+  - ai-saas-observability
+  - cloudflare
+  - ai-agents
+  - observability
+  - guance
 ---
 
 ## 一、故障背景：4 层叠加放大导致连续 8 天触顶

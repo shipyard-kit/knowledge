@@ -11,12 +11,11 @@ status: published
 categories:
   - 工作坊
 tags:
-  - Workshop
-  - AI-SaaS 可观测首季
-  - Chaos Mesh
-  - GitOps
-  - OrbStack
-  - 自愈演练
+  - workshop
+  - ai-saas-observability
+  - self-healing
+  - gitops
+  - k3s
 ---
 
 ## 引言：把混沌演练搬到最小爆炸半径的本机考场

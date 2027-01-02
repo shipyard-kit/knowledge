@@ -11,16 +11,12 @@ category: architecture-standard
 status: published
 updated: 2026-12-29
 tags:
-  - whitepaper
-  - architecture-standard
-  - vendor-neutral
+  - architecture
+  - cloud-neutral
   - opentelemetry
-  - otlp
   - openfeature
-  - ofrep
   - fluxgate
   - observability
-  - guance
 ---
 
 # 厂商中立 SDK 边界、统一可观测性与特性开关架构白皮书

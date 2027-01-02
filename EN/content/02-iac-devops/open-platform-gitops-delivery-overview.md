@@ -9,11 +9,11 @@ doc_type: blog
 lang: en
 status: published
 tags:
-  - GitOps
-  - Terraform
-  - Ansible
+  - gitops
+  - terraform
+  - ansible
   - k3s
-  - Open Platform
+  - open-platform
 ---
 ## Why Decouple Infrastructure, Node Configuration, and Application Delivery?
 

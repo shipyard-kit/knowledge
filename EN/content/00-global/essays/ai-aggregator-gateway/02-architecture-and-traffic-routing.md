@@ -11,8 +11,7 @@ author: shenlan
 category: essays
 tags:
 - ai-gateway
-- caddy
-- apisix
+- networking
 - architecture
 - security
 cover: /content/00-global/assets/cover-column.webp

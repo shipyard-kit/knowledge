@@ -9,9 +9,9 @@ status: published
 date: 2026-09-22 00:00:00+00:00
 category: products
 tags:
-- XConnect
-- connectivity
-- product focus
+- xconnect
+- networking
+- open-platform
 excerpt: A practical look at how XConnect connects AI workspaces, remote environments, and collaboration.
 ---
 

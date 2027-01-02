@@ -11,16 +11,9 @@ date: 2026-12-23
 category: reference
 tags:
 - postgresql
-- pg18
-- rfc
-- rls
+- architecture
 - security
-- least-privilege
-- numeric
-- partitioning
-- retention
-- upgrade
-- prod-k3s-v6
+- operations
 ---
 
 # 2026-12-23 PostgreSQL 17 Batch 5 Architecture Evolution RFCs

@@ -9,11 +9,8 @@ status: review-draft
 date: 2026-10-07
 category: reference
 tags:
-- supabase
 - postgresql
-- rls
-- least-privilege
-- data-migration
+- security
 ---
 
 # Supabase 操作参考：专用只读角色、RLS 与受控连接

@@ -10,16 +10,14 @@ date: 2026-12-02
 tags:
 - xworkmate
 - deepseek-harness
-- dsh
-- owl
-- guance
-- vault
 - agent-teams
+- observability
+- vault
 - sre
 - acp
 - mcp
-- deployment
-- test-cases
+- operations
+- release
 ---
 
 # Guance Owl + XWorkmate Virtual AI Operations Team (4-Bot SRE Closed Loop) Step-by-Step Implementation, Deployment, and Agent Teams Verification Guide

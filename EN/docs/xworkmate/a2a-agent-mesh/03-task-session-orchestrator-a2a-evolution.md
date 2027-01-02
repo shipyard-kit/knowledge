@@ -8,14 +8,14 @@ slug: xworkmate-a2a-agent-mesh-03-orchestrator-a2a
 status: proposed-not-applied
 date: 2026-12-16
 tags:
-- task-session-orchestrator
+- agent-teams
 - a2a
-- golang
+- engineering
 - postgresql
-- durable-objects
+- cloudflare
 - sre
-- infrastructure-mcp-server
-- reference
+- mcp
+- docs
 ---
 
 # 03 · `task-session-orchestrator` A2A Protocol Evolution and Go SRE Persistent Agent Design

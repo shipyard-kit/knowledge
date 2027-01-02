@@ -8,7 +8,6 @@ slug: docs-svc-plus
 status: published
 tags:
 - docs
-- service
 ---
 
 # docs.svc.plus

@@ -9,10 +9,9 @@ doc_type: blog
 lang: en
 status: published
 tags:
-  - Zero Trust
-  - IAM
-  - Multi-Cloud Security
-  - Identity Governance
+  - zero-trust
+  - identity
+  - security
 ---
 ## Why Must Multi-Cloud Architectures Use "Identity" Instead of "Internal IP" as the Perimeter?
 

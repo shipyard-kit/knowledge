@@ -12,10 +12,8 @@ category: reference
 tags:
 - multi-cloud
 - iac
-- pipeline
-- oidc
+- security
 - gitops
-- terraform
 version: '0.7'
 ---
 

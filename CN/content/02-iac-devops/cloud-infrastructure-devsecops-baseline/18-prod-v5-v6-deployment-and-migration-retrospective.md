@@ -9,10 +9,10 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - 架构演进
-  - 生产迁移
-  - K3s
-  - 复盘
+  - architecture
+  - migration
+  - k3s
+  - sre
 legacy_suffix: zh
 ---
 ## 六代生产基线的演进脉络

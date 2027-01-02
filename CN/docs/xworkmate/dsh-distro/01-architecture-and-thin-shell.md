@@ -9,9 +9,8 @@ status: published
 updated: 2026-12-30
 tags:
 - xworkmate
-- flutter
+- frontend
 - deepseek-harness
-- runtime
 - security
 ---
 

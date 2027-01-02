@@ -8,7 +8,6 @@ slug: publishing-workflow
 status: published
 tags:
 - docs
-- workflow
 ---
 
 # 发布流程

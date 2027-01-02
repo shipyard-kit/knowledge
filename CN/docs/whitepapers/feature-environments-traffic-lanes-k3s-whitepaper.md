@@ -10,11 +10,9 @@ date: 2026-10-26 00:00:00+08:00
 author: shenlan
 category: technical-research
 tags:
-- technical-research
-- whitepaper
-- kubernetes
-- preview-environments
-- progressive-delivery
+- architecture
+- k3s
+- gitops
 ---
 
 # 轻量全栈系统的特性环境、全链路泳道与渐进发布

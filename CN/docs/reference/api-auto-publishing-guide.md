@@ -10,10 +10,8 @@ status: published
 updated: 2026-12-29
 tags:
   - xworkmate
-  - indie-content-factory
-  - github-actions
-  - api-syndication
-  - mcp-registry
+  - docs
+  - iac
 ---
 
 # XWorkmate 内容工厂与 GitHub Actions 多渠道 API 自动发布指南

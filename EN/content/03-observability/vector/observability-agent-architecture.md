@@ -12,10 +12,7 @@ author: shenlan
 category: observability
 tags:
 - observability
-- vector
-- exporters
 - architecture
-- pipeline
 ---
 
 # Cloud-Native Observability Agent Architecture: High-Performance Data Pipeline and Billing Fan-out via Vector (v0.41.1) and Exporters

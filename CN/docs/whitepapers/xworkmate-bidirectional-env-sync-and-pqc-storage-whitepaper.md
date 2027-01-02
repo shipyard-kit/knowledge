@@ -11,16 +11,13 @@ date: 2026-12-29
 category: reference
 tags:
   - xworkmate
-  - cloud-web
-  - env-sync
-  - ansible-pull
+  - frontend
   - gitops
+  - iac
   - vault
   - postgresql
-  - juicefs
-  - post-quantum
-  - ml-kem
-  - ml-dsa
+  - cloud-storage
+  - security
   - openfeature
 ---
 

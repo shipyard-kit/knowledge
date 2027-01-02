@@ -10,7 +10,7 @@ category: reference
 tags:
 - xconnect
 - accounts
-- requirements
+- architecture
 ---
 
 # Next-Version Account Suspension and Proxy UUID Management Requirements

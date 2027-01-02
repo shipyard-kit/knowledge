@@ -10,14 +10,12 @@ date: 2026-12-02
 tags:
 - xworkmate
 - deepseek-harness
-- dsh
 - agent-teams
 - sre
 - acp
 - mcp
-- owl
 - vault
-- reference
+- docs
 ---
 
 # XWorkmate 可组合 SRE / OPS / Alert / CodeAgent 闭环插件规划总览

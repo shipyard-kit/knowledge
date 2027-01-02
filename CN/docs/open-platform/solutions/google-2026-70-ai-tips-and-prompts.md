@@ -10,10 +10,8 @@ status: published
 updated: 2026-12-27
 tags:
   - open-platform
-  - solution
-  - ai-tips
-  - prompts
-  - gemini
+  - ai-collaboration
+  - ai-tools
 ---
 
 # Google 2026 年 70 条实用 AI 技巧与提示词：单篇解决方案

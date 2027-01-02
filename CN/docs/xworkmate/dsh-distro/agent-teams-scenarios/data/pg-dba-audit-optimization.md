@@ -10,9 +10,7 @@ tags:
 - xworkmate
 - agent-teams
 - postgresql
-- dba
-- postgres-mcp
-- squawk
+- mcp
 - open-source
 ---
 

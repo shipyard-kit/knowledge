@@ -8,7 +8,6 @@ slug: overview
 status: published
 tags:
 - docs
-- reference
 ---
 
 # Reference overview

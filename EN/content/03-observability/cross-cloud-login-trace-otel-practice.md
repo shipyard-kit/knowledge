@@ -9,10 +9,8 @@ doc_type: blog
 lang: en
 status: published
 tags:
-  - Distributed Tracing
-  - OpenTelemetry
-  - Cross-Cloud Troubleshooting
-  - W3C Trace Context
+  - observability
+  - opentelemetry
 ---
 ## Why "Intermittently Slow or Failing Logins" Are Among the Hardest Production Issues to Debug
 

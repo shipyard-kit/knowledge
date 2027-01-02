@@ -11,12 +11,12 @@ status: published
 categories:
   - 工作坊
 tags:
-  - Workshop
-  - AI-SaaS 可观测首季
-  - 可观测性架构
-  - 验收清单
-  - SRE
-  - 观测云
+  - workshop
+  - ai-saas-observability
+  - observability
+  - operations
+  - sre
+  - guance
 ---
 
 ## 引言：引入商业可观测平台与 AI Agent 究竟换来了什么？

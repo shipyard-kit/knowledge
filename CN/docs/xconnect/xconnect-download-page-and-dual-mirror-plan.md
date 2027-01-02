@@ -7,14 +7,13 @@ slug: xconnect-download-page-and-dual-mirror-plan
 lang: zh
 tags:
 - xconnect
-- download
-- portal
-- release-matrix
-- aliyun-oss
-- cloudflare-r2
+- release
+- website
+- cloud-storage
+- cloudflare
 - vault
 - gitops
-- ci-cd
+- iac
 entity: xconnect
 doc_type: reference
 status: published

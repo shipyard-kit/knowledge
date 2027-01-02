@@ -11,10 +11,7 @@ author: shenlan
 category: ai-architecture
 tags:
 - ai-collaboration
-- development-loop
-- human-in-the-loop
 - ai-workspace
-- model-routing
 ---
 
 # AI 协作参考指南（5/5）：研发闭环与系统级混合 Model Routing

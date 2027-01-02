@@ -9,12 +9,9 @@ status: published
 tags:
 - xworkmate
 - agent-teams
-- data
-- reconciliation
-- data-cleaning
-- python-shell
 - postgresql
-- whitepaper
+- gitops
+- architecture
 ---
 
 # Scenario Whitepaper (`data`): Multi-Format File Cleaning & Reconciliation (`data-reconciliation-clean`)

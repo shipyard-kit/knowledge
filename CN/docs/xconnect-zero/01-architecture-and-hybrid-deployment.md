@@ -8,9 +8,8 @@ slug: xconnect-zero-architecture-and-hybrid-deployment
 status: published
 tags:
 - xconnect-zero
-- hybrid-deployment
-- xray
 - architecture
+- networking
 ---
 
 # 目标架构、控制/数据面边界与 Agent Proxy 混合部署规范

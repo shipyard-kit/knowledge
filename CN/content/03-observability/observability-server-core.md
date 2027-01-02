@@ -9,10 +9,8 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - 可观测性
-  - VictoriaMetrics
-  - VictoriaLogs
-  - OpenTelemetry
+  - observability
+  - opentelemetry
 legacy_suffix: zh
 ---
 

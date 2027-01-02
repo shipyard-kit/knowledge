@@ -9,10 +9,10 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - 云中立
-  - SaaS 架构
-  - 多云容灾
-  - 平台工程
+  - cloud-neutral
+  - architecture
+  - multi-cloud
+  - platform-engineering
 legacy_suffix: zh
 ---
 ## 云中立不是“同时把所有云都买一遍”，而是“随时能走”

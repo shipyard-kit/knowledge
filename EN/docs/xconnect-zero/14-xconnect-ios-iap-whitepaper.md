@@ -8,8 +8,8 @@ slug: xconnect-ios-iap-whitepaper
 status: published
 tags:
 - xconnect
-- ios
-- storekit
+- networking
+- billing
 - accounts
 - postgresql
 - gitops

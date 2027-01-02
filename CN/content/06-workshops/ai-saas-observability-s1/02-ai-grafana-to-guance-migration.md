@@ -11,12 +11,11 @@ status: published
 categories:
   - 工作坊
 tags:
-  - Workshop
-  - AI-SaaS 可观测首季
-  - Grafana
-  - PromQL
-  - 观测云
-  - Vault
+  - workshop
+  - ai-saas-observability
+  - observability
+  - guance
+  - vault
 ---
 
 ## 一、背景：为什么还要把 Grafana 大盘搬到一体化 SaaS？

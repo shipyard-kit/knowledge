@@ -9,9 +9,9 @@ status: published
 date: 2026-11-03
 category: cloud-infrastructure
 tags:
-- disaster-recovery
-- runbook
-- otel
+- multi-cloud
+- operations
+- opentelemetry
 - observability
 cover: /content/00-global/assets/cover-column.webp
 ---

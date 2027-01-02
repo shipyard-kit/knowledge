@@ -11,7 +11,7 @@ tags:
 - xconnect
 - incident
 - billing
-- xray-exporter
+- observability
 ---
 
 > **归并说明**：迁移自 `shipyard-products/xconnect-docs`（`main` 分支）；对应基础设施处置手册见 [platform-delivery/observability/2026-11-23-exporter-node-id-uniqueness-and-billing-pingpong.md](../../../open-platform/platform-delivery/exporter-node-id-uniqueness-and-billing-pingpong.md)。

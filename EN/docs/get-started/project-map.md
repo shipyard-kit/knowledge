@@ -8,7 +8,6 @@ slug: project-map
 status: published
 tags:
 - docs
-- map
 ---
 
 # Project map

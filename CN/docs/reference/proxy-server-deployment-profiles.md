@@ -10,8 +10,8 @@ date: 2026-10-25
 category: reference
 tags:
 - xconnect
-- proxy-server
-- platform-engineering
+- networking
+- operations
 ---
 
 # Proxy Server 三种部署形态与控制面边界

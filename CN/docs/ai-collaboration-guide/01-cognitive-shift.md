@@ -11,9 +11,6 @@ author: shenlan
 category: ai-architecture
 tags:
 - ai-collaboration
-- cognitive-shift
-- model-routing
-- hybrid-ai
 ---
 
 ## 别再死磕模型跑分了！从“单兵打字”到“混合 AI 虚拟战队”

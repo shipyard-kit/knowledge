@@ -8,7 +8,6 @@ slug: overview
 status: published
 tags:
 - docs
-- foundations
 ---
 
 # 基础认知总览

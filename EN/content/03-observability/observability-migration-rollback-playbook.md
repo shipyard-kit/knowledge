@@ -9,10 +9,10 @@ doc_type: blog
 lang: en
 status: published
 tags:
-  - Observability Migration
-  - Rollback Strategy
-  - OpenTelemetry
-  - Cloud Neutral
+  - observability
+  - sre
+  - opentelemetry
+  - cloud-neutral
 ---
 ## The Biggest Mistake in Observability Migration: Hard Cutover
 

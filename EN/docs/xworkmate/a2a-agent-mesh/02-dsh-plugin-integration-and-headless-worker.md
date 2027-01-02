@@ -10,14 +10,11 @@ date: 2026-12-16
 updated: 2026-12-30
 author: Haitao Pan / XWork Technologies LLC
 tags:
-- dsh
+- deepseek-harness
 - xworkmate
-- cordis
 - a2a
-- dsh-connectors
-- dsh-task-board
-- headless-worker
-- reference
+- agent-teams
+- docs
 ---
 
 # 02 · DSH Plugin Integration, Community A2A Evaluation, and DSH Headless Worker Design

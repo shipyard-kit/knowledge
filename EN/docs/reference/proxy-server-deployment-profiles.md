@@ -10,8 +10,8 @@ date: 2026-10-25
 category: reference
 tags:
 - xconnect
-- proxy-server
-- platform-engineering
+- networking
+- operations
 ---
 
 # Proxy Server deployment profiles and control-plane boundaries

@@ -8,8 +8,7 @@ slug: company-homepage-and-product-verification-specification
 status: published
 tags:
 - website
-- branding
-- compliance
+- security
 ---
 
 # XWork Technologies LLC 公司主页、产品矩阵与合规审核规范

@@ -9,15 +9,8 @@ status: published
 tags:
 - xworkmate
 - agent-teams
-- growth
-- seo
-- geo
-- aeo
-- paid-ads
-- modern-web-guidance
 - gitops
-- flagger
-- whitepaper
+- architecture
 ---
 
 # 场景白皮书（`growth`）：官网增长、SEO/GEO 与投放交付闭环（`web-growth-seo-ads-loop`）

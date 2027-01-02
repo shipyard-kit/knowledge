@@ -11,12 +11,12 @@ status: published
 categories:
   - Workshop
 tags:
-  - Workshop
-  - AI-SaaS Observability S1
-  - Cloudflare Hyperdrive
-  - Multi-Bot SRE
-  - Obsy AI
-  - Guance
+  - workshop
+  - ai-saas-observability
+  - cloudflare
+  - ai-agents
+  - observability
+  - guance
 ---
 
 ## 1. Incident Context: Four Compounding Multipliers

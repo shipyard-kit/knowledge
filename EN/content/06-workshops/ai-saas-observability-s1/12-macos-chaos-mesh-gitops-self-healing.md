@@ -11,12 +11,11 @@ status: published
 categories:
   - Workshop
 tags:
-  - Workshop
-  - AI-SaaS Observability S1
-  - Chaos Mesh
-  - GitOps
-  - OrbStack
-  - Self-Healing
+  - workshop
+  - ai-saas-observability
+  - self-healing
+  - gitops
+  - k3s
 ---
 
 ## Introduction: Moving Chaos Drills to a Zero-Risk Local Lab

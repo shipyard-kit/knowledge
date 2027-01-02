@@ -13,11 +13,8 @@ author: 潘海涛
 tags:
 - xworkmate
 - deepseek-harness
-- agent-plugin-center
-- plugins
-- download
-- antigravity
-- codex
+- release
+- ai-tools
 ---
 
 

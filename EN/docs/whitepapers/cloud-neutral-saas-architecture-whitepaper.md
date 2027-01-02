@@ -10,26 +10,22 @@ updated: 2027-01-01
 date: 2026-12-04
 category: reference
 tags:
-- portal
+- website
 - accounts
 - billing
-- content-service
-- distribution
+- docs
+- release
 - xconnect
 - xconnect-zero
 - xworkmate
 - ai-workspace
 - fluxgate
 - opentelemetry
-- core-api-v1
-- postgresql-18
-- cloud-run
-- surface-manifest
-- frontend-kernel
-- homepage-manifest
-- rls
-- static-analysis
-- architecture-governance
+- open-platform
+- postgresql
+- serverless
+- architecture
+- engineering
 ---
 
 # Cloud-Neutral SaaS Platform Architecture and Evolution Whitepaper
