@@ -2,7 +2,7 @@
 
 > 面向 AI Bot、搜索引擎爬虫与 QMD 知识检索的全量公开内容清单（由脚本基于 `content-sync` 实际发布结果生成）。
 
-- 公开文档（`/docs/`）：**613** 篇
+- 公开文档（`/docs/`）：**615** 篇
 - 公开博客（`/blogs/`）：**239** 篇
 - 开源电子书（`/ebooks/`）：**14** 本
 - 内部与归档（`internal/`，不发布、不索引）：**369** 篇 Markdown（共 779 个文件）
@@ -534,6 +534,8 @@
 | `docs/whitepapers/multi-cluster-network-global-cidr-whitepaper.zh.md` | https://xworktech.com/docs/whitepapers/multi-cluster-network-global-cidr-whitepaper/ | open-platform | whitepaper | zh | published |
 | `docs/whitepapers/network-full-path-performance-whitepaper.zh.md` | https://xworktech.com/docs/whitepapers/network-full-path-performance-whitepaper/ | open-platform | whitepaper | zh | diagnostic-reference-partial-evidence |
 | `docs/whitepapers/observability-data-ingestion-archiving-whitepaper.zh.md` | https://xworktech.com/docs/whitepapers/observability-data-ingestion-archiving-whitepaper/ | open-platform | whitepaper | zh | published |
+| `EN/docs/whitepapers/oidc-first-multicloud-iam-and-zitadel-capacity-whitepaper.md` | https://xworktech.com/docs/en/whitepapers/oidc-first-multicloud-iam-and-zitadel-capacity-whitepaper/ | open-platform | whitepaper | en | published |
+| `CN/docs/whitepapers/oidc-first-multicloud-iam-and-zitadel-capacity-whitepaper.md` | https://xworktech.com/docs/whitepapers/oidc-first-multicloud-iam-and-zitadel-capacity-whitepaper/ | open-platform | whitepaper | zh | published |
 | `docs/whitepapers/overview.zh.md` | https://xworktech.com/docs/whitepapers/overview/ | open-platform | whitepaper | zh | published |
 | `docs/whitepapers/performance-optimization-whitepaper.zh.md` | https://xworktech.com/docs/whitepapers/performance-optimization-whitepaper/ | open-platform | whitepaper | zh | review-draft |
 | `docs/whitepapers/shipyard-next-core-edge-fluxgate-mcp-whitepaper.zh.md` | https://xworktech.com/docs/whitepapers/shipyard-next-core-edge-fluxgate-mcp-whitepaper/ | open-platform | whitepaper | zh | target-roadmap |

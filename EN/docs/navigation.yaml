@@ -41,6 +41,8 @@ sections:
         href: /docs/whitepapers/content-edge-cumulative-page-views-whitepaper
       - title: ZITADEL v4 Zero-Fork, FluxGate & LiteLLM Multi-Cloud IAM Whitepaper
         href: /docs/whitepapers/zitadel-fluxgate-litellm-multicloud-iam-whitepaper
+      - title: OIDC-First Multi-Cloud IAM & ZITADEL v4 Capacity Whitepaper
+        href: /docs/whitepapers/oidc-first-multicloud-iam-and-zitadel-capacity-whitepaper
   - title: XWorkmate
     items:
       - title: XWorkmate Overview

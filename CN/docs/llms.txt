@@ -2,7 +2,7 @@
 
 > 按高价值主线（白皮书、三大核心产品、Open Platform 解决方案）与底层微服务参考分组的完整文档索引。
 
-## Architecture Whitepapers（架构白皮书系列） (26)
+## Architecture Whitepapers（架构白皮书系列） (27)
 - [开源自主 AI Bot、云桌面与三级记忆全栈自建技术白皮书](https://xworktech.com/docs/whitepapers/ai-bot-desktop-qmd-selfhost-whitepaper/)
 - [云中立 SaaS 平台架构与演进白皮书](https://xworktech.com/docs/whitepapers/cloud-neutral-saas-architecture-whitepaper/)
 - [云中立架构评审指南 · 个人开发者版](https://xworktech.com/docs/whitepapers/cloud-neutral-well-architected-review/)
@@ -29,6 +29,7 @@
 - [XWorkmate Cloud-Web 与本地客户端双向环境感知、跨平台 Ansible Pull 对齐与四层安全存储架构白皮书](https://xworktech.com/docs/whitepapers/xworkmate-bidirectional-env-sync-and-pqc-storage-whitepaper/)
 - [内容边缘累积阅读量统计架构白皮书：OINK 统一渲染、Cloudflare D1 日聚合与四源去重](https://xworktech.com/docs/whitepapers/content-edge-cumulative-page-views-whitepaper/)
 - [ZITADEL v4 零分叉内核、FluxGate 边缘代理与 LiteLLM 多云 IAM 统一架构白皮书](https://xworktech.com/docs/whitepapers/zitadel-fluxgate-litellm-multicloud-iam-whitepaper/)
+- [OIDC-First 多云统一身份架构与 ZITADEL v4 容量基线白皮书](https://xworktech.com/docs/whitepapers/oidc-first-multicloud-iam-and-zitadel-capacity-whitepaper/)
 
 ## XWorkmate 核心产品文档 (39)
 - [AI Workspace 顶层架构与远景项目设计：系列导读与目录](https://xworktech.com/docs/xworkmate/ai-workspace-architecture-vision/)
