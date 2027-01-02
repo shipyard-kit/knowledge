@@ -10,13 +10,12 @@ updated: 2026-12-28
 date: 2026-12-28
 category: reference
 tags:
-  - openfeature
+  - gitops
   - cloudflare
-  - opentelemetry
+  - observability
   - vault
   - architecture
   - website
-  - frontend
   - xworkmate
 ---
 

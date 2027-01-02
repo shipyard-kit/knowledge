@@ -10,7 +10,7 @@ tags:
 - docs
 - open-platform
 - operations
-- iac
+- gitops
 ---
 
 # Platform Ops Toolkit Reference Documentation Index

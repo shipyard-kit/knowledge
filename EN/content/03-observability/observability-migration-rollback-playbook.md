@@ -11,7 +11,6 @@ status: published
 tags:
   - observability
   - sre
-  - opentelemetry
   - cloud-neutral
 ---
 ## The Biggest Mistake in Observability Migration: Hard Cutover

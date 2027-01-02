@@ -13,9 +13,7 @@ author: 潘海涛
 cover: /content/00-global/assets/cover-17-dsh-plugins-live.webp
 tags:
   - xworkmate
-  - deepseek-harness
-  - shipyard
-  - open-source
+  - open-platform
 ---
 
 # 2026 收官：围绕 XWorkmate APP 的 17 个 DeepSeek Harness (DSH) 插件全部上架社区商店

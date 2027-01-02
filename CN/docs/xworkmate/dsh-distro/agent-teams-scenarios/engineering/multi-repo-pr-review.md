@@ -9,7 +9,7 @@ status: published
 tags:
 - xworkmate
 - agent-teams
-- engineering
+- operations
 - security
 - mcp
 - architecture

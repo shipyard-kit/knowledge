@@ -8,7 +8,7 @@ status: published
 date: 2026-09-22 00:00:00+00:00
 category: products
 tags:
-- ai-workspace
+- xworkmate
 - open-platform
 excerpt: AI Workspace 如何把对话、任务、工具调用和成果交付组织成连续流程。
 cover: /content/00-global/assets/cover-column.webp

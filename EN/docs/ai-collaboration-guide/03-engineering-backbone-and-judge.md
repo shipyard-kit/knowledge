@@ -11,7 +11,7 @@ author: shenlan
 category: ai-architecture
 tags:
 - ai-collaboration
-- engineering
+- operations
 ---
 
 # Part 3: The Engineering Backbone

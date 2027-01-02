@@ -9,7 +9,6 @@ lang: zh
 tags:
 - release
 - cloudflare
-- cloud-storage
 - vault
 - gitops
 entity: xconnect

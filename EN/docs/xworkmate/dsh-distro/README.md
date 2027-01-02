@@ -11,7 +11,6 @@ author: Haitao Pan / XWork Technologies LLC
 tags:
 - xworkmate
 - deepseek-harness
-- frontend
 - architecture
 - docs
 ---

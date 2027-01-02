@@ -10,7 +10,7 @@ lang: en
 status: published
 tags:
   - vault
-  - devsecops
+  - security
 ---
 ## The Hidden Cost of Static `.env` Files and Hardcoded Secrets
 

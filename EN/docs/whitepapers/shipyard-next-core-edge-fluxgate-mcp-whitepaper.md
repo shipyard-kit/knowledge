@@ -14,7 +14,7 @@ tags:
 - architecture
 - fluxgate
 - mcp
-- cloud-neutral
+- multi-cloud
 ---
 
 # Shipyard Next-Release Target Architecture Whitepaper: Cloud-Neutral Core + Edge Elastic Tiering, Fluxgate API Gateway, and Dual REST/MCP Exposure

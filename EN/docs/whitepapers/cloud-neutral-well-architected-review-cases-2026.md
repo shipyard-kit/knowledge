@@ -10,10 +10,9 @@ date: 2026-12-19
 category: reference
 tags:
 - architecture
-- cloud-neutral
+- multi-cloud
 - xconnect
 - xworkmate
-- finops
 ---
 
 # Indie Developer Architecture Review Casebook · 2026

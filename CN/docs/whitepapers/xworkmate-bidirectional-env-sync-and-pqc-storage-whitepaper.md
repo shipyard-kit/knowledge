@@ -11,14 +11,12 @@ date: 2026-12-29
 category: reference
 tags:
   - xworkmate
-  - frontend
+  - architecture
   - gitops
-  - iac
   - vault
   - postgresql
-  - cloud-storage
+  - cloudflare
   - security
-  - openfeature
 ---
 
 # XWorkmate Cloud-Web 与本地客户端双向环境感知、跨平台 Ansible Pull 对齐与四层安全存储架构白皮书

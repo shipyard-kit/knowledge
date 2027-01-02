@@ -10,8 +10,7 @@ lang: zh
 status: published
 tags:
   - multi-cloud
-  - iac
-  - terraform
+  - gitops
   - finops
 legacy_suffix: zh
 ---

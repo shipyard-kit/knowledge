@@ -13,7 +13,7 @@ categories:
 tags:
   - workshop
   - ai-saas-observability
-  - feature-flags
+  - observability
 ---
 
 ## 一、背景与痛点

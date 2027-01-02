@@ -9,9 +9,9 @@ status: published
 tags:
 - xworkmate
 - agent-teams
-- engineering
+- operations
 - architecture
-- open-source
+- open-platform
 ---
 
 # Scenario Whitepaper (`engineering`): Static Analysis, Code Quality & Architecture Governance Loop (`static-analysis-arch-governance`)

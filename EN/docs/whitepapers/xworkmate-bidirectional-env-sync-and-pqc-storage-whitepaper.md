@@ -11,14 +11,12 @@ date: 2026-12-29
 category: reference
 tags:
   - xworkmate
-  - frontend
+  - architecture
   - gitops
-  - iac
   - vault
   - postgresql
-  - cloud-storage
+  - cloudflare
   - security
-  - openfeature
 ---
 
 # XWorkmate Bidirectional Environment Sync, Cross-Platform Ansible Pull Reconciliation & Four-Tier PQC Storage Architecture Whitepaper

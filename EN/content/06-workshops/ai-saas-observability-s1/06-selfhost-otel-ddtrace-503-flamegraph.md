@@ -13,7 +13,6 @@ categories:
 tags:
   - workshop
   - ai-saas-observability
-  - opentelemetry
   - observability
 ---
 

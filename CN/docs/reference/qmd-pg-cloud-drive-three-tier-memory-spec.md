@@ -11,7 +11,6 @@ category: reference
 tags:
 - ai-workspace
 - xworkmate
-- qmd
 - postgresql
 - gitops
 version: 1.0-release

@@ -15,7 +15,7 @@ tags:
   - ai-saas-observability
   - k3s
   - gitops
-  - self-healing
+  - sre
 ---
 
 ## Introduction: The Indie Developer's 2C4G Compute Ledger

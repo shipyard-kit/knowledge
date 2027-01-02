@@ -10,7 +10,7 @@ lang: zh
 translationKey: zitadel-zero-fork-k3s-litellm-iam
 status: published
 tags:
-  - identity
+  - security
   - fluxgate
   - ai-gateway
   - vault

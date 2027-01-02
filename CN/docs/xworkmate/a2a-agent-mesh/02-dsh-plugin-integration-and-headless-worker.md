@@ -12,7 +12,7 @@ author: 潘海涛
 tags:
 - deepseek-harness
 - xworkmate
-- a2a
+- mcp
 - agent-teams
 - docs
 ---

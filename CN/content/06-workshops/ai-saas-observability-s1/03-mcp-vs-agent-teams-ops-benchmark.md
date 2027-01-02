@@ -14,7 +14,7 @@ tags:
   - workshop
   - ai-saas-observability
   - mcp
-  - agent-teams
+  - ai-agents
   - sre
 ---
 

@@ -9,13 +9,13 @@ status: approved
 date: 2026-11-14
 category: reference
 tags:
-- ai-gateway
+- ai-collaboration
 - deepseek-harness
 - xworkmate
-- qmd
+- ai-workspace
 - postgresql
 - xconnect
-- self-host
+- open-platform
 - security
 version: 1.0-release
 ---

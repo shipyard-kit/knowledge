@@ -12,17 +12,13 @@ date: 2027-01-02
 author: Haitao Pan / XWork Technologies LLC
 category: reference
 tags:
-  - zitadel
-  - oidc
-  - iam
-  - cloudflare-zero-trust
-  - cloud-run
-  - capacity-planning
+  - security
+  - cloudflare
+  - performance
   - k3s
   - vault
   - gitops
-  - shipyard-platform
-  - macos-cli
+  - open-platform
 ---
 
 # OIDC-First Multi-Cloud Unified IAM Architecture & ZITADEL v4 Capacity Baseline Whitepaper

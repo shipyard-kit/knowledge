@@ -10,8 +10,6 @@ lang: en
 status: published
 tags:
   - gitops
-  - terraform
-  - ansible
   - k3s
   - open-platform
 ---

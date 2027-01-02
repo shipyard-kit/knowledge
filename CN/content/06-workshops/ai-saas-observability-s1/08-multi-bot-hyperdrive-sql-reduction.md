@@ -13,10 +13,9 @@ categories:
 tags:
   - workshop
   - ai-saas-observability
-  - cloudflare
+  - multi-cloud
   - ai-agents
   - observability
-  - guance
 ---
 
 ## 一、故障背景：4 层叠加放大导致连续 8 天触顶

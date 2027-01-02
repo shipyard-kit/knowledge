@@ -10,7 +10,6 @@ tags:
 - xconnect
 - networking
 - observability
-- grafana
 ---
 
 # XConnect 三层智能分流路由、5+1 节点池标签分组与 Grafana 流量调度监控规划

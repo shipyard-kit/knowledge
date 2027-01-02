@@ -14,10 +14,9 @@ series: shipyard-2026-notes
 weight: 2
 cover: /content/00-global/assets/cover-shipyard-hybrid-vps.webp
 tags:
-  - shipyard
+  - open-platform
   - fluxgate
-  - cloudflare
-  - cloud-run
+  - multi-cloud
   - xconnect
   - xconnect-zero
 ---

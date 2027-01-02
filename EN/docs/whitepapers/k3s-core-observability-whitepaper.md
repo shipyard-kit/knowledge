@@ -9,7 +9,6 @@ status: published
 tags:
 - observability
 - k3s
-- grafana
 - networking
 - postgresql
 - gitops

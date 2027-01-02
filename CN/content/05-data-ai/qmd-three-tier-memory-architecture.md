@@ -9,7 +9,7 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - qmd
+  - ai-agents
 legacy_suffix: zh
 ---
 ## 为什么 AI 的“长期记忆”不能只是一个黑盒向量库？

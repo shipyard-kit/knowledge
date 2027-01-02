@@ -8,7 +8,7 @@ slug: stripe-multi-entity-architecture
 status: published
 tags:
 - docs
-- billing
+- website
 - vault
 ---
 

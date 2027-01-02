@@ -10,7 +10,7 @@ category: reference
 tags:
 - xconnect
 - gitops
-- serverless
+- cloudflare
 - multi-cloud
 - release
 ---

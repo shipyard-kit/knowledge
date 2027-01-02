@@ -14,8 +14,7 @@ series: shipyard-2026-notes
 weight: 3
 cover: /content/00-global/assets/cover-shipyard-frontend-kernel.webp
 tags:
-  - shipyard
-  - frontend
+  - open-platform
   - architecture
 legacy_suffix: zh
 ---

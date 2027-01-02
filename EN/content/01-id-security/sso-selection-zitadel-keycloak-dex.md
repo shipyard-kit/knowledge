@@ -9,7 +9,7 @@ doc_type: blog
 lang: en
 status: published
 tags:
-  - identity
+  - security
 ---
 ## Why Does a Multi-Product Matrix Need a Unified SSO Control Plane?
 

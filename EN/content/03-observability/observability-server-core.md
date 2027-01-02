@@ -14,7 +14,7 @@ tags:
 - observability
 - mcp
 - networking
-- ansible
+- gitops
 ---
 
 # Demystifying Centralized Observability Architecture: VictoriaMetrics, VictoriaLogs, VictoriaTraces Suite, and Integrated MCP Server

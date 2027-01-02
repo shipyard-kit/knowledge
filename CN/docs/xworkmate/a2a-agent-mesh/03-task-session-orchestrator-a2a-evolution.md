@@ -9,12 +9,10 @@ status: proposed-not-applied
 date: 2026-12-16
 tags:
 - agent-teams
-- a2a
-- engineering
+- mcp
+- operations
 - postgresql
 - cloudflare
-- sre
-- mcp
 - docs
 ---
 

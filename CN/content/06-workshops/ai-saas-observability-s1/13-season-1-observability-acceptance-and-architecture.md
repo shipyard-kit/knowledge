@@ -16,7 +16,6 @@ tags:
   - observability
   - operations
   - sre
-  - guance
 ---
 
 ## 引言：引入商业可观测平台与 AI Agent 究竟换来了什么？

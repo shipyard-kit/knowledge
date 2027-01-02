@@ -10,7 +10,6 @@ date: 2026-12-02
 tags:
 - xworkmate
 - deepseek-harness
-- acp
 - mcp
 - agent-teams
 - docs

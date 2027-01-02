@@ -11,9 +11,7 @@ date: 2026-08-19 00:00:00+00:00
 author: shenlan
 category: infra-platform
 tags:
-- serverless
-- cloudflare
-- cloud-run
+- multi-cloud
 - postgresql
 - observability
 - architecture

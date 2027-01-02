@@ -12,17 +12,13 @@ date: 2027-01-02
 author: 潘海涛
 category: reference
 tags:
-  - zitadel
-  - oidc
-  - iam
-  - cloudflare-zero-trust
-  - cloud-run
-  - capacity-planning
+  - security
+  - cloudflare
+  - performance
   - k3s
   - vault
   - gitops
-  - shipyard-platform
-  - macos-cli
+  - open-platform
 ---
 
 # OIDC-First 多云统一身份架构与 ZITADEL v4 容量基线白皮书

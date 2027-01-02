@@ -11,8 +11,8 @@ tags:
 - operations
 - agent-teams
 - deepseek-harness
-- qmd
-- a2a
+- ai-workspace
+- mcp
 - fluxgate
 - docs
 ---

@@ -11,7 +11,6 @@ category: cloud-infrastructure
 tags:
 - sre
 - operations
-- migration
 cover: /content/00-global/assets/cover-column.webp
 ---
 # V1→V6 Deployment Architecture Evolution (7/7) · Acceptance Matrix, SRE Rules & Migration Runbook

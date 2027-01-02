@@ -15,8 +15,8 @@ tags:
   - ai-saas-observability
   - ai-agents
   - observability
-  - ansible
-  - self-healing
+  - gitops
+  - sre
 ---
 
 ## 1. The Incident: Live Traffic Works, Billing Dashboard Shows 0 B

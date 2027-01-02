@@ -12,7 +12,7 @@ tags:
 - mcp
 - observability
 - multi-cloud
-- qmd
+- ai-workspace
 - postgresql
 - operations
 version: '1.0'

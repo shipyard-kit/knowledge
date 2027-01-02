@@ -11,8 +11,8 @@ status: published
 tags:
   - workshop
   - multi-cloud
-  - identity
-  - terraform
+  - security
+  - gitops
   - zero-trust
 ---
 

@@ -11,8 +11,8 @@ date: 2026-12-23
 category: reference
 tags:
 - postgresql
-- incident
-- accounts
+- operations
+- security
 ---
 
 # 2026-12-23 PostgreSQL Advisory Lock Pileup Causing Accounts Service 502/504 Postmortem and DBA Audit

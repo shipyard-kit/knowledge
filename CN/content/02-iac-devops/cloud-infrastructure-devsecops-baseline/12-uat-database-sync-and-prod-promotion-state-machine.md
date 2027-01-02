@@ -11,7 +11,7 @@ status: published
 tags:
   - postgresql
   - operations
-  - iac
+  - gitops
 legacy_suffix: zh
 ---
 ## 为什么“临时导一份库到测试环境”注定出事故？

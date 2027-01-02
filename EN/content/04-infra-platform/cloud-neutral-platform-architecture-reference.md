@@ -12,7 +12,7 @@ tags:
   - cloud-neutral
   - architecture
   - multi-cloud
-  - platform-engineering
+  - operations
 ---
 ## Cloud-Neutral Doesn't Mean "Buying Every Cloud at Once"—It Means "Being Able to Leave Anytime"
 

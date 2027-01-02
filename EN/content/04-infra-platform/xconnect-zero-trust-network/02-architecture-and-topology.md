@@ -13,7 +13,6 @@ category: infra-cloud
 tags:
 - xconnect
 - zero-trust
-- wireguard
 - networking
 - indie-dev
 weight: 2

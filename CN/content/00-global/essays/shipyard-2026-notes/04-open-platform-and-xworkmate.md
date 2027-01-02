@@ -14,12 +14,9 @@ series: shipyard-2026-notes
 weight: 4
 cover: /content/00-global/assets/cover-shipyard-2026-notes-series.webp
 tags:
-  - shipyard
-  - xworkmate
   - open-platform
-  - ai-workspace
+  - xworkmate
   - mcp
-  - open-source
 legacy_suffix: zh
 ---
 # Shipyard 2026 架构笔记（4/4）：云中立底座解耦设计与 Open Platform / XWorkmate 边界

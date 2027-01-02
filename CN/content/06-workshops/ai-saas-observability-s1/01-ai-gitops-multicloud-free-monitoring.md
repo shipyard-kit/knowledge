@@ -14,7 +14,6 @@ tags:
   - workshop
   - ai-saas-observability
   - gitops
-  - guance
   - observability
 ---
 

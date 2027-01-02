@@ -16,7 +16,6 @@ tags:
   - observability
   - operations
   - sre
-  - guance
 ---
 
 ## Introduction: What Did Commercial Observability + AI Agents Actually Deliver?

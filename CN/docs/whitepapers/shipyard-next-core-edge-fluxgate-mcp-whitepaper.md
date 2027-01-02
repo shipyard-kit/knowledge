@@ -14,7 +14,7 @@ tags:
 - architecture
 - fluxgate
 - mcp
-- cloud-neutral
+- multi-cloud
 ---
 
 # Shipyard 下一版规划目标白皮书：云中立 Core + Edge 弹性分层、Fluxgate API 网关与 REST/MCP 双暴露

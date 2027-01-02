@@ -11,8 +11,7 @@ status: published
 tags:
   - open-platform
   - cloud-neutral
-  - self-host
-  - platform-engineering
+  - operations
 legacy_suffix: zh
 categories:
   - 产品动态

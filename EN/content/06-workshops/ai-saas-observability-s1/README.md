@@ -13,7 +13,7 @@ categories:
 tags:
   - workshop
   - ai-saas-observability
-  - guance
+  - observability
 ---
 
 ## Series Scope & Engineering Principles

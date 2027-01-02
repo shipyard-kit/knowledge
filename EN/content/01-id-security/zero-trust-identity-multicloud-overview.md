@@ -10,7 +10,6 @@ lang: en
 status: published
 tags:
   - zero-trust
-  - identity
   - security
 ---
 ## Why Must Multi-Cloud Architectures Use "Identity" Instead of "Internal IP" as the Perimeter?

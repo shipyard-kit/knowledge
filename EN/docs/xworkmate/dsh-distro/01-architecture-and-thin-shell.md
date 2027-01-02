@@ -9,7 +9,7 @@ status: published
 updated: 2026-12-30
 tags:
 - xworkmate
-- frontend
+- architecture
 - deepseek-harness
 - security
 ---

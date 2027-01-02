@@ -10,7 +10,7 @@ lang: zh
 status: published
 tags:
   - vault
-  - devsecops
+  - security
 legacy_suffix: zh
 ---
 ## 静态 `.env` 与硬编码密钥的隐性代价

@@ -9,11 +9,10 @@ status: release
 date: 2026-11-10
 category: platform-delivery
 tags:
-- grafana
-- gitops
 - observability
+- gitops
 - security
-- frontend
+- architecture
 version: '1.0'
 ---
 

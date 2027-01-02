@@ -11,7 +11,7 @@ tags:
 - agent-teams
 - postgresql
 - mcp
-- open-source
+- open-platform
 ---
 
 # 场景白皮书（`data`）：开源 PostgreSQL DBA 工具矩阵审计与优化闭环（`pg-dba-audit-optimization`）

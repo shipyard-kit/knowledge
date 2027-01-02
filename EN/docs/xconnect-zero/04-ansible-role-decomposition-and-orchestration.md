@@ -12,7 +12,7 @@ tags:
 - networking
 - observability
 - fluxgate
-- iac
+- gitops
 - architecture
 ---
 

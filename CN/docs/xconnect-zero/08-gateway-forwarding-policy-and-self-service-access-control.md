@@ -9,9 +9,8 @@ status: published
 tags:
 - xconnect
 - xconnect-zero
-- accounts
-- website
 - security
+- website
 - architecture
 ---
 

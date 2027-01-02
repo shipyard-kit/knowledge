@@ -12,11 +12,10 @@ author: shenlan
 category: iac-devops
 tags:
 - multi-cloud
-- iac
-- terraform
+- gitops
 - vault
 - finops
-- global-mesh
+- networking
 weight: 4
 series: multi-cloud-iac-mesh
 ---

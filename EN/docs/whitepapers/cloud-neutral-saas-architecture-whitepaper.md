@@ -11,8 +11,7 @@ date: 2026-12-04
 category: reference
 tags:
 - website
-- accounts
-- billing
+- security
 - docs
 - release
 - xconnect
@@ -20,12 +19,12 @@ tags:
 - xworkmate
 - ai-workspace
 - fluxgate
-- opentelemetry
+- observability
 - open-platform
 - postgresql
-- serverless
+- cloudflare
 - architecture
-- engineering
+- operations
 ---
 
 # Cloud-Neutral SaaS Platform Architecture and Evolution Whitepaper

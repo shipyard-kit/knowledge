@@ -13,9 +13,7 @@ author: Haitao Pan / XWork Technologies LLC
 cover: /content/00-global/assets/cover-17-dsh-plugins-live.webp
 tags:
   - xworkmate
-  - deepseek-harness
-  - shipyard
-  - open-source
+  - open-platform
 ---
 
 # 2026 Wrap-Up: All 17 DeepSeek Harness (DSH) Plugins for XWorkmate APP Are Now Live on the Community Store

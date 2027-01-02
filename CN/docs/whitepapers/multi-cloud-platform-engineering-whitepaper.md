@@ -12,7 +12,6 @@ tags:
 - operations
 - multi-cloud
 - gitops
-- iac
 - vault
 version: '1.5'
 ---

@@ -10,7 +10,7 @@ status: published
 tags:
 - ai-workspace
 - deepseek-harness
-- ai-tools
+- ai-collaboration
 - architecture
 - operations
 category: reference

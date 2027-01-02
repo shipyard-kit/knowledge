@@ -13,7 +13,7 @@ categories:
 tags:
   - workshop
   - ai-saas-observability
-  - self-healing
+  - sre
   - gitops
   - k3s
 ---
