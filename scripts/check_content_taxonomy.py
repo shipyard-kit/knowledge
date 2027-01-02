@@ -114,10 +114,17 @@ def main():
     docs_top = set(vocab["docs_top_level"])
     mirrors = set(vocab["readonly_mirrors"])
     blog_dirs = {c["dir"] for c in vocab["blog_columns"]}
+    blog_col_names = {
+        "CN": {c["dir"]: {c["zh"]} for c in vocab["blog_columns"]},
+        "EN": {c["dir"]: {c["en"]} for c in vocab["blog_columns"]},
+    }
+    blog_col_names["EN"].setdefault("06-workshops", set()).add("Workshop")
     categories = {
         "CN": set(vocab["blog_categories"]["zh"]),
         "EN": set(vocab["blog_categories"]["en"]),
     }
+    rec_min = int(vocab["tag_count"]["recommended_min"])
+    rec_max = int(vocab["tag_count"]["recommended_max"])
     hard_max = int(vocab["tag_count"]["hard_max"])
 
     errors = []
@@ -181,12 +188,12 @@ def main():
             errors.append(f"{path}: 标签 `{tag}` 不在词表中")
 
         if is_new and site in ("docs", "content") and not tags:
-            errors.append(f"{path}: 新的公开文章需要 2 到 4 个标签")
+            errors.append(f"{path}: 新的公开文章需要 {rec_min} 到 {rec_max} 个标签")
         elif tags and len(tags) > hard_max and (is_new or len(tags) > len(base_tags) or set(tags) != base_tags):
             if is_new or set(tags) != base_tags:
                 errors.append(f"{path}: 标签 {len(tags)} 个，超过上限 {hard_max}")
-        elif tags and not (2 <= len(tags) <= 4):
-            warnings.append(f"{path}: 标签 {len(tags)} 个，建议 2 到 4 个")
+        elif tags and not (rec_min <= len(tags) <= rec_max):
+            warnings.append(f"{path}: 标签 {len(tags)} 个，建议 {rec_min} 到 {rec_max} 个")
 
         if tags:
             if not (set(tags) & products) and is_new:
@@ -194,10 +201,17 @@ def main():
             if len(set(tags) & forms) > 1:
                 errors.append(f"{path}: 内容形态标签最多 1 个")
 
-        if site == "content" and "categories" in fm:
-            for cat in as_list(fm.get("categories")):
-                if cat not in categories[lang_dir]:
-                    errors.append(f"{path}: categories `{cat}` 不是 {lang_dir} 的现有专栏名")
+        if "categories" in fm:
+            cats = as_list(fm.get("categories"))
+            if len(cats) > 1:
+                errors.append(f"{path}: 每篇文章只属于一个分类，categories 不能超过 1 个")
+            if site == "content":
+                allowed_for_dir = blog_col_names[lang_dir].get(top, set())
+                for cat in cats:
+                    if cat not in categories[lang_dir]:
+                        errors.append(f"{path}: categories `{cat}` 不是 {lang_dir} 的现有专栏名")
+                    elif allowed_for_dir and cat not in allowed_for_dir:
+                        errors.append(f"{path}: categories `{cat}` 与目录 `{top}` 所属专栏不一致，不得跨专栏重复归类")
 
         other = counterpart(path)
         if other and os.path.isfile(os.path.join(ROOT, other)):

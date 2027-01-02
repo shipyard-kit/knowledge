@@ -281,8 +281,8 @@
 
 1. 中文内容在 `CN/`，英文内容在 `EN/`。同一篇的中英文使用相同相对路径，标签使用同一套英文小写 slug。
 2. 产品或服务标签只使用：`xworkmate`、`xconnect`、`xconnect-zero`、`open-platform`、`ai-workspace`、`fluxgate`。
-3. 博客专栏只使用现有八个目录：`00-global` 全局观察、`01-id-security` 身份与安全、`02-iac-devops` IaC 与 DevOps、`03-observability` 可观测性、`04-infra-platform` 基础设施与平台、`05-data-ai` 数据与 AI、`06-workshops` 工作坊、`07-product-updates` 产品动态。额外专栏用 `categories` 表达，不移动文件。
-4. 技术领域与内容形态标签见词表。每篇建议 2 到 4 个标签，上限 5 个。不要新写入 `docs`、`website`、`release`、`indie-dev`、`ai-saas-observability`。
+3. 每篇文章只属于一个分类。博客专栏只使用现有八个目录：`00-global` 全局观察、`01-id-security` 身份与安全、`02-iac-devops` IaC 与 DevOps、`03-observability` 可观测性、`04-infra-platform` 基础设施与平台、`05-data-ai` 数据与 AI、`06-workshops` 工作坊、`07-product-updates` 产品动态。目录决定分类，不再用 `categories` 跨专栏重复归类。
+4. 技术领域与内容形态标签见词表。每篇建议 2 到 5 个标签，上限 6 个。不要新写入 `docs`、`website`、`release`、`indie-dev`、`ai-saas-observability`。
 5. 电子书目录契约保持冻结。中英文 `catalog.json` 的 `slug` 必须一致，不要为了分类去改目录字段。
 6. 提交前运行 `python3 scripts/check_content_taxonomy.py --base origin/main`。Pull Request 由 `.github/workflows/content-taxonomy-check.yml` 做同样检查。
 

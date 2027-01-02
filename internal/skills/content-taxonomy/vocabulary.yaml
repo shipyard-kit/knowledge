@@ -72,9 +72,9 @@ blog_columns:
     zh: 产品动态
     en: Product Updates
 
-# 博客 categories 只能使用已有专栏名。中文文件用中文名，英文文件用英文名。
+# 每篇文章只属于一个分类，由所在专栏目录决定，不再用 categories 跨专栏重复归类。
+# 博客如显式填写 categories，最多 1 个，且必须与所在目录对应的专栏名一致（中文用中文名，英文用英文名）。
 # 英文工作坊专栏的已有写法是 Workshop，与目录名 Workshops 并存，两者都保留。
-# 目录已经决定主专栏；categories 只用于让文章额外出现在另一个专栏，不移动文件。
 blog_categories:
   zh:
     - 全局观察
@@ -124,5 +124,5 @@ readonly_mirrors:
 
 tag_count:
   recommended_min: 2
-  recommended_max: 4
-  hard_max: 5
+  recommended_max: 5
+  hard_max: 6

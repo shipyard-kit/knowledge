@@ -14,8 +14,6 @@ tags:
   - zero-trust
   - networking
 excerpt: A practical look at how XConnect connects AI workspaces, remote environments, and collaboration.
-categories:
-  - Product Updates
 ---
 
 # Product focus: XConnect provides reliable AI connectivity

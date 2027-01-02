@@ -12,8 +12,6 @@ tags:
 - open-platform
 excerpt: How AI Workspace organizes conversations, tasks, tool calls, and durable delivery into one flow.
 cover: /content/00-global/assets/cover-column.webp
-categories:
-  - Product Updates
 ---
 
 # Product focus: AI Workspace moves from conversation to delivery
