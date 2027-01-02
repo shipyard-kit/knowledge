@@ -10,14 +10,11 @@ date: 2026-12-16
 updated: 2026-12-30
 author: 潘海涛
 tags:
-- dsh
+- deepseek-harness
 - xworkmate
-- cordis
 - a2a
-- dsh-connectors
-- dsh-task-board
-- headless-worker
-- reference
+- agent-teams
+- docs
 ---
 
 # 02 · DSH 插件集成、社区 A2A 方案评估与 DSH Headless Worker 设计

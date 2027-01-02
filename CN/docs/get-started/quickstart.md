@@ -8,7 +8,6 @@ slug: quickstart
 status: published
 tags:
 - docs
-- quickstart
 ---
 
 # 快速开始

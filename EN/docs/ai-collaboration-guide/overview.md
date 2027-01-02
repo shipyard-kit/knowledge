@@ -11,9 +11,7 @@ author: shenlan
 category: ai-architecture
 tags:
 - ai-collaboration
-- series-index
-- model-routing
-- hybrid-ai
+- docs
 ---
 
 # AI Collaboration Reference Guide: Table of Contents & Series Index

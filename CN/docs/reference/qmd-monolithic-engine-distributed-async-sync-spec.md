@@ -10,16 +10,8 @@ date: 2026-11-14
 category: reference
 tags:
 - qmd
-- sqlite
 - postgresql
-- pgvector
-- google-drive
-- s3
-- monolithic-runtime
-- simple-distributed
-- hub-spoke
-- distributed-async-sync
-- ai-memory-hub
+- cloud-storage
 version: '1.2'
 ---
 

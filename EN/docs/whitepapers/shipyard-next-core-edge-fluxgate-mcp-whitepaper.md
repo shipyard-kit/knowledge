@@ -10,13 +10,10 @@ updated: 2027-01-01
 date: 2026-12-25
 category: reference
 tags:
-- shipyard
-- architecture-roadmap
-- core-api-v1
-- edge-services
+- open-platform
+- architecture
 - fluxgate
 - mcp
-- multi-topology
 - cloud-neutral
 ---
 

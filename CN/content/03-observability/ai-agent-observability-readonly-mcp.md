@@ -9,10 +9,10 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - AI 可观测性
-  - MCP
-  - Agent
-  - SRE
+  - observability
+  - mcp
+  - ai-agents
+  - sre
 legacy_suffix: zh
 ---
 ## 为什么 AI 应用不能只用传统 APM 来监控？

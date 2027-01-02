@@ -9,12 +9,9 @@ status: published
 tags:
 - xworkmate
 - agent-teams
-- data
-- reconciliation
-- data-cleaning
-- python-shell
 - postgresql
-- whitepaper
+- gitops
+- architecture
 ---
 
 # 场景白皮书（`data`）：多格式文件清洗 & 账单/日志对账（`data-reconciliation-clean`）

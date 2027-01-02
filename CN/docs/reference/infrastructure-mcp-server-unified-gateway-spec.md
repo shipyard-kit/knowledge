@@ -9,15 +9,10 @@ status: release
 date: 2026-11-10
 category: reference
 tags:
-- infrastructure-mcp-server
-- mcp-gateway
+- mcp
 - observability
-- ssh-mcp-server
-- victoriametrics
-- victorialogs
-- victoriatraces
 - grafana
-- ai-agents
+- ai-collaboration
 version: '1.0'
 ---
 

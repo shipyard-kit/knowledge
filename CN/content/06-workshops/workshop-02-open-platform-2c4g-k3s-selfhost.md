@@ -9,10 +9,10 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - Workshop
-  - K3s
-  - Open Platform
-  - 自主部署
+  - workshop
+  - k3s
+  - open-platform
+  - self-host
 legacy_suffix: zh
 ---
 ## 实验目标与资源预算

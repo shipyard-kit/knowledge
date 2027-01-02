@@ -10,10 +10,8 @@ date: 2026-10-23
 category: reference
 tags:
 - performance
-- tcp
+- networking
 - observability
-- xhttp
-- deepflow
 version: '1.1'
 ---
 

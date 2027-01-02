@@ -9,10 +9,10 @@ doc_type: blog
 lang: en
 status: published
 tags:
-  - Architecture Evolution
-  - Production Migration
+  - architecture
+  - migration
   - k3s
-  - Retrospective
+  - sre
 ---
 ## Evolution Across Six Production Baselines
 

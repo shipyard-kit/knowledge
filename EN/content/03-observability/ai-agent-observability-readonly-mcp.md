@@ -9,10 +9,10 @@ doc_type: blog
 lang: en
 status: published
 tags:
-  - AI Observability
-  - MCP
-  - Agent
-  - SRE
+  - observability
+  - mcp
+  - ai-agents
+  - sre
 ---
 ## Why Traditional APM Isn't Enough for AI Applications
 

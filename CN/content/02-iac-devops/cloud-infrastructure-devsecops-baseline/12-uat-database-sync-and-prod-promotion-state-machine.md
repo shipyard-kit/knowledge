@@ -9,10 +9,9 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - 数据库同步
-  - 状态机
-  - UAT
-  - CI/CD
+  - postgresql
+  - operations
+  - iac
 legacy_suffix: zh
 ---
 ## 为什么“临时导一份库到测试环境”注定出事故？

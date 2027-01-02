@@ -11,12 +11,10 @@ status: published
 categories:
   - Workshop
 tags:
-  - Workshop
-  - AI-SaaS Observability S1
-  - FinOps
-  - OpenCost
-  - Beakro
-  - XWorkmate
+  - workshop
+  - ai-saas-observability
+  - finops
+  - xworkmate
 ---
 
 ## Introduction: Putting Every Tool in Its Rightful Seat

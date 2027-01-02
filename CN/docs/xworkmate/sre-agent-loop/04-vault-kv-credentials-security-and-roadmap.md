@@ -9,12 +9,10 @@ status: proposed-not-applied
 date: 2026-12-02
 tags:
 - vault
-- kv-v2
 - security
-- least-privilege
-- owl
-- roadmap
-- reference
+- agent-teams
+- architecture
+- docs
 ---
 
 # 04 · Vault KV v2 凭据治理、安全红线与分阶段落地路线图

@@ -8,9 +8,7 @@ slug: index
 status: published
 tags:
 - docs
-- reference
 - multi-cloud
-- pdf
 ---
 
 # Reference Index and PDF Compilation Plan

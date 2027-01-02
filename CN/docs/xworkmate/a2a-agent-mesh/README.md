@@ -13,12 +13,11 @@ tags:
 - xworkmate
 - a2a
 - mcp
-- dsh
+- deepseek-harness
 - agent-teams
 - qmd
 - fluxgate
-- task-session-orchestrator
-- reference
+- docs
 ---
 
 # XWorkmate 多 Agent 跨语言协同网络与标准 A2A 服务网格架构规划总览

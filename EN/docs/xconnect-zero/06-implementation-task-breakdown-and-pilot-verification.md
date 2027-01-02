@@ -8,12 +8,10 @@ slug: xconnect-zero-implementation-task-breakdown-and-pilot-verification
 status: published
 tags:
 - xconnect
-- task-breakdown
-- pilot-verification
-- xconnect-edge-agent
-- xconnect-app
+- architecture
+- release
 - accounts
-- portal
+- website
 - gitops
 ---
 

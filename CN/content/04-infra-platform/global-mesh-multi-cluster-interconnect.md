@@ -9,10 +9,8 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - Global Mesh
-  - 多集群
-  - K3s
-  - 跨云网络
+  - global-mesh
+  - k3s
 legacy_suffix: zh
 ---
 ## 多云混合部署的“最后一公里”：集群之间怎么安全通信？

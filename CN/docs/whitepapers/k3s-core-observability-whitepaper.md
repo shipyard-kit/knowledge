@@ -9,10 +9,8 @@ status: published
 tags:
 - observability
 - k3s
-- victoriametrics
 - grafana
-- blackbox
-- caddy
+- networking
 - postgresql
 - gitops
 ---

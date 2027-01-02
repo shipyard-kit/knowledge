@@ -10,8 +10,7 @@ date: 2026-10-18
 category: performance-optimization
 tags:
 - xconnect
-- xhttp
-- upload
+- networking
 - performance
 - operations
 version: '1.1'

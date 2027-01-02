@@ -17,7 +17,7 @@ tags:
   - shipyard
   - cloud-neutral
   - architecture
-  - nextjs
+  - frontend
   - xconnect
   - xworkmate
   - open-platform

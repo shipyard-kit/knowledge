@@ -9,14 +9,10 @@ status: published
 tags:
 - xconnect
 - xconnect-zero
-- xconnect-gateway
-- xconnect-edge-agent
 - accounts
-- portal
-- policy
-- firewall
+- website
+- security
 - architecture
-- planning
 ---
 
 # XConnect Zero Gateway Inter-Node Forwarding Policy Enforcer and Console Self-Service Access Control Plan

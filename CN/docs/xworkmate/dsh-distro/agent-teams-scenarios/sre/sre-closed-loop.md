@@ -11,11 +11,9 @@ tags:
 - agent-teams
 - sre
 - observability
-- owl
 - opentelemetry
-- prometheus
-- incident-response
-- whitepaper
+- incident
+- architecture
 ---
 
 # 场景白皮书（`sre`）：观测驱动 SRE 自动闭环（`sre-closed-loop`）

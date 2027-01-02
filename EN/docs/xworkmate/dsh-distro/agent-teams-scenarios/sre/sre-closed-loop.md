@@ -11,11 +11,9 @@ tags:
 - agent-teams
 - sre
 - observability
-- owl
 - opentelemetry
-- prometheus
-- incident-response
-- whitepaper
+- incident
+- architecture
 ---
 
 # Scenario Whitepaper (`sre`): Observability-Driven SRE Closed-Loop (`sre-closed-loop`)

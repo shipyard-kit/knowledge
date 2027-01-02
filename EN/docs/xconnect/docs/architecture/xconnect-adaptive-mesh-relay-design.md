@@ -9,7 +9,7 @@ date: 2026-10-03
 category: reference
 tags:
 - xconnect
-- mesh
+- networking
 - architecture
 slug: docs/architecture/xconnect-adaptive-mesh-relay-design.zh-CN
 ---

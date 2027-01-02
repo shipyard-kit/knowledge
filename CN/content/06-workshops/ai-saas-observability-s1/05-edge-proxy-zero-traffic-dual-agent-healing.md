@@ -11,12 +11,12 @@ status: published
 categories:
   - 工作坊
 tags:
-  - Workshop
-  - AI-SaaS 可观测首季
-  - Agent 协同
-  - Vector
-  - Ansible
-  - 自愈
+  - workshop
+  - ai-saas-observability
+  - ai-agents
+  - observability
+  - ansible
+  - self-healing
 ---
 
 ## 一、故障现场：业务正常，计费大盘为何归零？

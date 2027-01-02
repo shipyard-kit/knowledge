@@ -10,9 +10,8 @@ date: 2026-11-03
 category: cloud-infrastructure
 tags:
 - k3s
-- cost-reduction
+- finops
 - gitops
-- flux
 - vault
 cover: /content/00-global/assets/cover-column.webp
 legacy_suffix: zh

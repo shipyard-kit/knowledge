@@ -11,9 +11,6 @@ author: shenlan
 category: ai-architecture
 tags:
 - ai-collaboration
-- chat-orchestration
-- worker-execution
-- local-models
 ---
 
 # AI 协作参考指南（2/5）：执行双核——Chat 控制面与 Worker 批量执行机制

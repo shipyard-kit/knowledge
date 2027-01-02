@@ -12,8 +12,7 @@ tags:
 - performance
 - observability
 - sre
-- capacity-planning
-- cost-optimization
+- finops
 - xconnect
 - xworkmate
 version: '1.0'

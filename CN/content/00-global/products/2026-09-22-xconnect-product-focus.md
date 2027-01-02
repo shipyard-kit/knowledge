@@ -9,10 +9,9 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - XConnect
-  - XConnect Zero
-  - 零信任网络
-  - 产品路线
+  - xconnect
+  - xconnect-zero
+  - zero-trust
 legacy_suffix: zh
 ---
 

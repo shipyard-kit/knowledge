@@ -10,16 +10,14 @@ date: 2026-12-02
 tags:
 - xworkmate
 - deepseek-harness
-- dsh
-- owl
-- guance
-- vault
 - agent-teams
+- observability
+- vault
 - sre
 - acp
 - mcp
-- deployment
-- test-cases
+- operations
+- release
 ---
 
 # 观测云 Owl + XWorkmate 虚拟 AI 运维团队（4-Bot SRE 闭环）Step-by-Step 实施、部署配置与 Agent Teams 测试验证指南

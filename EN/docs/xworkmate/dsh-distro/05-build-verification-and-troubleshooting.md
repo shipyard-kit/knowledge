@@ -9,11 +9,8 @@ status: published
 updated: 2026-12-30
 tags:
 - xworkmate
-- build
-- verification
-- troubleshooting
-- macos
-- runbook
+- release
+- operations
 ---
 
 # 05. Build, Packaging, Automated Verification, and Troubleshooting Playbook

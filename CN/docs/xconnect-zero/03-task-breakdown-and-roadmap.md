@@ -8,9 +8,7 @@ slug: xconnect-zero-task-breakdown-and-roadmap
 status: published
 tags:
 - xconnect-zero
-- roadmap
-- wbs
-- tasks
+- architecture
 ---
 
 # 后续任务拆解与跨仓并行调度矩阵

@@ -13,11 +13,8 @@ author: Haitao Pan / XWork Technologies LLC
 tags:
 - xworkmate
 - deepseek-harness
-- agent-plugin-center
-- plugins
-- download
-- antigravity
-- codex
+- release
+- ai-tools
 ---
 
 

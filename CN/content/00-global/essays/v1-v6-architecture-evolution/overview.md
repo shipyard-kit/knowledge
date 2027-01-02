@@ -10,13 +10,12 @@ date: 2026-11-03
 category: cloud-infrastructure
 tags:
 - devops
-- cloud-native
+- architecture
 - k3s
 - gitops
 - vault
 - postgresql
-- datakit
-- architecture
+- observability
 cover: /content/00-global/assets/cover-column.webp
 ---
 

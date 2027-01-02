@@ -9,11 +9,11 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - Workshop
-  - Vault
-  - GitOps
-  - 可观测性
-  - SRE
+  - workshop
+  - vault
+  - gitops
+  - observability
+  - sre
 legacy_suffix: zh
 ---
 ## 实验目标：打通“安全发版 → 实时观测 → 快速回滚”闭环

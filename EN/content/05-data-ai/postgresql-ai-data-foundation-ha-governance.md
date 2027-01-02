@@ -9,10 +9,7 @@ doc_type: blog
 lang: en
 status: published
 tags:
-  - PostgreSQL
-  - Database Governance
-  - Lock Diagnostics
-  - AI Data Foundation
+  - postgresql
 ---
 ## Why Do We Unify Transactions and AI Metadata on One Standard PostgreSQL?
 

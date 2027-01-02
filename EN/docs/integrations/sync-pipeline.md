@@ -8,7 +8,6 @@ slug: sync-pipeline
 status: published
 tags:
 - docs
-- sync
 ---
 
 # Sync pipeline

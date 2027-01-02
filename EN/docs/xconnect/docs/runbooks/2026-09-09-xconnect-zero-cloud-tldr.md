@@ -10,7 +10,7 @@ category: reference
 tags:
 - xconnect
 - xconnect-zero
-- runbook
+- operations
 ---
 
 # XConnect Zero Cloud: Self-Hosted Gateway / One Onboarding TL;DR

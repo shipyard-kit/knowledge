@@ -9,10 +9,10 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - XConnect Zero
-  - 零信任网络
-  - Overlay
-  - 架构拓扑
+  - xconnect-zero
+  - zero-trust
+  - networking
+  - architecture
 legacy_suffix: zh
 ---
 

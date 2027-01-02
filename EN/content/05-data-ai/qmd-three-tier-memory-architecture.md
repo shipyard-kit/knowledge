@@ -9,10 +9,7 @@ doc_type: blog
 lang: en
 status: published
 tags:
-  - QMD
-  - AI Memory
-  - Vector Search
-  - Knowledge Base
+  - qmd
 ---
 ## Why Can't Long-Term AI Memory Be Just a Black-Box Vector Database?
 

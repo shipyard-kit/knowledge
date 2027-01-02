@@ -9,10 +9,10 @@ status: published
 author: shenlan
 category: product
 tags:
-- global-mesh
-- cloud-hub
+- networking
+- multi-cloud
 - cloud-neutral
-- whitepaper
+- architecture
 ---
 
 # Global Mesh (Cloud Hub) Product Guide & Cloud-Neutral Modern Architecture Whitepaper

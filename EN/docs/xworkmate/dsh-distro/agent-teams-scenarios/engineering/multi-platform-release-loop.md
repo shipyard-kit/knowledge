@@ -10,11 +10,8 @@ tags:
 - xworkmate
 - agent-teams
 - engineering
-- fastforge
-- multi-platform
 - release
-- app-store-compliance
-- whitepaper
+- architecture
 ---
 
 # Scenario Whitepaper (`engineering`): 5-Platform Build, Test & Release Loop (`multi-platform-release-loop`)

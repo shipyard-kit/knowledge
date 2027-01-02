@@ -11,11 +11,11 @@ status: published
 categories:
   - 工作坊
 tags:
-  - Workshop
-  - AI-SaaS 可观测首季
-  - GitOps
-  - 观测云
-  - 多云监控
+  - workshop
+  - ai-saas-observability
+  - gitops
+  - guance
+  - observability
 ---
 
 ## 一、当下痛点：现代多云架构的“监控刺客”

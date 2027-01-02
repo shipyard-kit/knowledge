@@ -10,16 +10,7 @@ date: 2026-12-03 00:00:00+08:00
 author: shenlan
 category: guide
 tags:
-- overseas-services
-- account-registration
-- ChatGPT
-- Claude
-- Grok
-- Gemini
-- Antigravity
-- Maya
-- Apple Pay
-- Google Play
+- ai-tools
 ---
 
 # Overseas AI Service Registration and Subscription Practical Guide

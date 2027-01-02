@@ -12,13 +12,12 @@ updated: 2026-12-30
 author: Haitao Pan / XWork Technologies LLC
 cover: /content/00-global/assets/cover-grok-bot-three-months-en.webp
 tags:
-  - grok-bot
-  - ai-workflow
-  - retrospective
-  - multi-agent
+  - ai-workspace
+  - sre
+  - ai-agents
   - ebooks
   - fluxgate
-  - dsh-chat-import
+  - deepseek-harness
 ---
 
 # Grok Is Weak at Coding, Good at Everything Else: Three Months with Grok Bot

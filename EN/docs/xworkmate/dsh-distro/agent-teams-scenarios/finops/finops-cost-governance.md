@@ -10,12 +10,9 @@ tags:
 - xworkmate
 - agent-teams
 - finops
-- opencost
-- aws-cur2
-- athena
 - vault
 - acp
-- whitepaper
+- architecture
 ---
 
 # Scenario Whitepaper (`finops`): FinOps Multi-Cloud Cost Attribution & Agent Loop (`finops-cost-governance`)

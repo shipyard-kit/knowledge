@@ -9,10 +9,9 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - 零信任
-  - IAM
-  - 多云安全
-  - 身份治理
+  - zero-trust
+  - identity
+  - security
 legacy_suffix: zh
 ---
 ## 为什么多云架构必须以“身份”而非“内网 IP”作为边界？

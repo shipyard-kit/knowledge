@@ -10,13 +10,11 @@ lang: zh
 translationKey: zitadel-zero-fork-k3s-litellm-iam
 status: published
 tags:
-  - ZITADEL
-  - FluxGate
-  - LiteLLM
-  - Vault
-  - OIDC
-  - K3s
-  - Multi-Cloud-IAM
+  - identity
+  - fluxgate
+  - ai-gateway
+  - vault
+  - k3s
 ---
 
 # ZITADEL v4 零分叉实战：内核裁剪、FluxGate 边缘代理与 LiteLLM 多云 IAM 接入指南

@@ -9,10 +9,8 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - FluxGate
-  - SNI 分流
-  - REALITY
-  - 边缘路由
+  - fluxgate
+  - networking
 legacy_suffix: zh
 ---
 ## 为什么所有流量都应该收敛到标准 443 端口？

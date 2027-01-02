@@ -9,11 +9,10 @@ version: 0.1-variants
 status: published
 tags:
 - ai-workspace
-- dsh
-- opencode
-- codex-cli
-- architecture-variants
-- migration
+- deepseek-harness
+- ai-tools
+- architecture
+- operations
 category: reference
 entity: xworkmate
 doc_type: reference

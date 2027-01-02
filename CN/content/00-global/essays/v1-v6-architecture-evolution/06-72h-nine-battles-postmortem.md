@@ -9,11 +9,10 @@ status: published
 date: 2026-11-03
 category: cloud-infrastructure
 tags:
-- postmortem
-- troubleshooting
+- sre
+- operations
 - devsecops
 - k3s
-- rca
 cover: /content/00-global/assets/cover-column.webp
 legacy_suffix: zh
 ---

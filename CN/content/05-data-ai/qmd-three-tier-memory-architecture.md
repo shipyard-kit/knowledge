@@ -9,10 +9,7 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - QMD
-  - AI Memory
-  - 向量检索
-  - 知识库
+  - qmd
 legacy_suffix: zh
 ---
 ## 为什么 AI 的“长期记忆”不能只是一个黑盒向量库？

@@ -11,10 +11,9 @@ author: shenlan
 category: essays
 tags:
 - ai-gateway
-- troubleshooting
 - operations
-- homelab
-- monitoring
+- home-lab
+- observability
 cover: /content/00-global/assets/cover-column.webp
 legacy_suffix: zh
 ---

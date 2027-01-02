@@ -11,12 +11,10 @@ status: published
 categories:
   - 工作坊
 tags:
-  - Workshop
-  - AI-SaaS 可观测首季
-  - FinOps
-  - OpenCost
-  - Beakro
-  - XWorkmate
+  - workshop
+  - ai-saas-observability
+  - finops
+  - xworkmate
 ---
 
 ## 引言：让每一类工具站在最合适的位置

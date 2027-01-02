@@ -9,10 +9,9 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - Multi-Agent
-  - MCP
-  - A2A
-  - 共享上下文
+  - ai-agents
+  - mcp
+  - a2a
 legacy_suffix: zh
 ---
 ## 单个“全能 Agent”的天花板在哪里？

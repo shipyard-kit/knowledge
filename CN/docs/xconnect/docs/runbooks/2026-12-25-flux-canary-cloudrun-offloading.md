@@ -10,12 +10,9 @@ category: reference
 tags:
 - xconnect
 - gitops
-- flux
-- flagger
-- canary
-- cloud-run
-- offloading
-- distribution
+- serverless
+- multi-cloud
+- release
 ---
 
 # Flux / Flagger Canary 外部弹性卸载白皮书（Cloud Run + 15–60 min TTL 自动清理）

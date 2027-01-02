@@ -11,11 +11,9 @@ author: 潘海涛
 tags:
 - xworkmate
 - deepseek-harness
-- dsh
-- distro
-- cloud-web
+- frontend
 - architecture
-- reference
+- docs
 ---
 
 # XWorkmate（开箱即用的 DeepSeek Harness 发行版）工程参考与架构总览

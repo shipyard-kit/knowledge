@@ -15,10 +15,7 @@ weight: 1
 cover: /content/00-global/assets/cover-shipyard-surface-inventory.webp
 tags:
   - shipyard
-  - saas-architecture
-  - openapi
-  - core-api-v1
-  - modularization
+  - architecture
 legacy_suffix: zh
 ---
 # Shipyard 2026 架构笔记（1/4）：从 925 条路由收敛到 16 个核心 API 契约

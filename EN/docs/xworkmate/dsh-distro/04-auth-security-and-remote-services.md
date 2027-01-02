@@ -11,10 +11,7 @@ tags:
 - xworkmate
 - accounts
 - security
-- bridge
-- ai-desktop
-- mausbot
-- xconnect-one
+- xconnect
 ---
 
 # 04. Unified Auth, Security Guardrails, and Three Independent Remote Service Contracts

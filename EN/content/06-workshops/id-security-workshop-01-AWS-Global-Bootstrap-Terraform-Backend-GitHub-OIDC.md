@@ -9,11 +9,11 @@ doc_type: blog
 lang: en
 status: published
 tags:
-  - Workshop
-  - AWS
-  - OIDC
-  - Terraform
-  - Zero Trust
+  - workshop
+  - multi-cloud
+  - identity
+  - terraform
+  - zero-trust
 ---
 
 ## Lab Objectives and Deliverables

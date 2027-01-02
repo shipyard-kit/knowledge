@@ -10,10 +10,8 @@ status: published
 updated: 2026-12-27
 tags:
   - open-platform
-  - solution
-  - ai-tips
-  - prompts
-  - gemini
+  - ai-collaboration
+  - ai-tools
 ---
 
 # Google 2026: 70 Practical AI Tips and Prompts (Single-Article Solution)

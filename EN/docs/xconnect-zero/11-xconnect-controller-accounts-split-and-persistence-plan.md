@@ -8,14 +8,10 @@ slug: xconnect-controller-accounts-split-and-persistence-plan
 status: published
 tags:
 - xconnect
-- xconnect-controller
 - xconnect-zero
-- xconnect-one
 - accounts
-- cloudflare-workers
-- hyperdrive
+- cloudflare
 - architecture
-- planning
 ---
 
 # XConnect Control Plane (`xconnect-controller`) and `accounts` Core Service Domain Split, State Persistence, and Dual-Form Deployment Plan

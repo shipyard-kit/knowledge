@@ -9,12 +9,11 @@ status: proposed-not-applied
 date: 2026-12-02
 tags:
 - xworkmate
-- plugin-architecture
-- cordis
+- deepseek-harness
 - acp
 - mcp
-- owl
-- reference
+- agent-teams
+- docs
 ---
 
 # 01 · Composable Plugin Architecture and Decoupled Extension Specification

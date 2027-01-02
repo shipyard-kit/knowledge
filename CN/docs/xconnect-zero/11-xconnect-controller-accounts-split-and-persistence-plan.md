@@ -8,14 +8,10 @@ slug: xconnect-controller-accounts-split-and-persistence-plan
 status: published
 tags:
 - xconnect
-- xconnect-controller
 - xconnect-zero
-- xconnect-one
 - accounts
-- cloudflare-workers
-- hyperdrive
+- cloudflare
 - architecture
-- planning
 ---
 
 # XConnect 控制面（`xconnect-controller`）与 `accounts` 核心服务按业务域拆分、状态持久化及双形态部署规划

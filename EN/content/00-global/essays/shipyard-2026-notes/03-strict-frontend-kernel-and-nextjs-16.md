@@ -15,11 +15,8 @@ weight: 3
 cover: /content/00-global/assets/cover-shipyard-frontend-kernel.webp
 tags:
   - shipyard
-  - nextjs
-  - frontend-architecture
-  - rsc
-  - homepage-manifest
-  - plugin-system
+  - frontend
+  - architecture
 ---
 # Shipyard 2026 Architecture Notes (3/4): Strict Next.js 16 Frontend Kernel & Docker Containerization Postmortem
 

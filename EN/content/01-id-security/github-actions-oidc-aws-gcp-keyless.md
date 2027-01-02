@@ -9,11 +9,10 @@ doc_type: blog
 lang: en
 status: published
 tags:
-  - OIDC
-  - GitHub Actions
-  - AWS
-  - GCP
-  - Zero Trust
+  - identity
+  - iac
+  - multi-cloud
+  - zero-trust
 ---
 ## Why Must Long-Lived AK/SK Be Eliminated from CI/CD?
 

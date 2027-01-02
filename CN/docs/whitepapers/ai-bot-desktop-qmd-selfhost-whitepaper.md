@@ -9,17 +9,14 @@ status: approved
 date: 2026-11-14
 category: reference
 tags:
-- ai-bot
+- ai-gateway
 - deepseek-harness
-- ai-desktop
+- xworkmate
 - qmd
 - postgresql
-- pgvector
-- ai-aggregator
 - xconnect
-- xworkmate-app
 - self-host
-- zero-trust
+- security
 version: 1.0-release
 ---
 

@@ -10,12 +10,8 @@ tags:
 - xworkmate
 - agent-teams
 - engineering
-- static-analysis
-- architecture-governance
-- code-quality
-- tech-debt
+- architecture
 - open-source
-- whitepaper
 ---
 
 # Scenario Whitepaper (`engineering`): Static Analysis, Code Quality & Architecture Governance Loop (`static-analysis-arch-governance`)

@@ -9,11 +9,10 @@ status: published
 date: 2026-11-03
 category: cloud-infrastructure
 tags:
-- postmortem
-- troubleshooting
+- sre
+- operations
 - devsecops
 - k3s
-- rca
 cover: /content/00-global/assets/cover-column.webp
 ---
 # V1→V6 Deployment Architecture Evolution (6/7) · Cold-Start 72 Hours: 9 Troubleshooting Battles

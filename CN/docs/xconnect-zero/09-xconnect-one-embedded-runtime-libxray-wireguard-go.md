@@ -9,14 +9,8 @@ status: published
 tags:
 - xconnect
 - xconnect-zero
-- xconnect-one
-- libxray
-- xray-core
-- wireguard-go
-- tun
-- embedded-runtime
-- cross-platform
-- planning
+- networking
+- architecture
 ---
 
 # XConnect-One Phase 1 内嵌运行时（精简 xray-core / libXray + wireguard-go + 跨平台 netConfigurator）架构规划

@@ -9,8 +9,8 @@ date: 2026-10-03
 category: reference
 tags:
 - xconnect
-- mesh
-- tasks
+- networking
+- architecture
 ---
 
 # XConnect Adaptive Mesh and Multi-Region VLESS Relay Implementation Tasks

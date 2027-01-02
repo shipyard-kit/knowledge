@@ -10,11 +10,8 @@ date: 2026-10-26
 category: 技术选型
 tags:
 - xconnect
-- easytier
-- tailscale
-- netbird
-- technology-selection
-- hybrid-smart-edge-routing
+- networking
+- architecture
 ---
 
 # XConnect 与 EasyTier、Tailscale、NetBird 技术选型分析

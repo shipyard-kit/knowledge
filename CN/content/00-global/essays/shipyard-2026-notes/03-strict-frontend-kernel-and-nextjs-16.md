@@ -15,11 +15,8 @@ weight: 3
 cover: /content/00-global/assets/cover-shipyard-frontend-kernel.webp
 tags:
   - shipyard
-  - nextjs
-  - frontend-architecture
-  - rsc
-  - homepage-manifest
-  - plugin-system
+  - frontend
+  - architecture
 legacy_suffix: zh
 ---
 # Shipyard 2026 架构笔记（3/4）：Next.js 16 严格前端内核与 Docker 容器化排障复盘

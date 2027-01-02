@@ -9,10 +9,7 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - PostgreSQL
-  - 数据库治理
-  - 锁诊断
-  - AI 数据底座
+  - postgresql
 legacy_suffix: zh
 ---
 ## 为什么我们坚持用“一套标准 PostgreSQL”统一事务与 AI 元数据？

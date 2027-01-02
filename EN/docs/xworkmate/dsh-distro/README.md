@@ -11,11 +11,9 @@ author: Haitao Pan / XWork Technologies LLC
 tags:
 - xworkmate
 - deepseek-harness
-- dsh
-- distro
-- cloud-web
+- frontend
 - architecture
-- reference
+- docs
 ---
 
 # XWorkmate (Out-of-the-Box DeepSeek Harness Distribution) Engineering Reference and Architecture Overview

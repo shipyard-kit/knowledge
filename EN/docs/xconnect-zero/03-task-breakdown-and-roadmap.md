@@ -8,9 +8,7 @@ slug: xconnect-zero-task-breakdown-and-roadmap
 status: published
 tags:
 - xconnect-zero
-- roadmap
-- wbs
-- tasks
+- architecture
 ---
 
 # Follow-Up Task Breakdown and Cross-Repository Parallel Scheduling Matrix

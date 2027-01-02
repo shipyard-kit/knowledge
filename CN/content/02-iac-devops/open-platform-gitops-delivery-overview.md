@@ -9,11 +9,11 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - GitOps
-  - Terraform
-  - Ansible
-  - K3s
-  - Open Platform
+  - gitops
+  - terraform
+  - ansible
+  - k3s
+  - open-platform
 legacy_suffix: zh
 ---
 ## 为什么必须把“基础设施、节点配置与应用交付”分层解耦？

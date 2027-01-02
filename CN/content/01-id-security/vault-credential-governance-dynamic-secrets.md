@@ -9,10 +9,8 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - Vault
-  - 凭据治理
-  - ESO
-  - DevSecOps
+  - vault
+  - devsecops
 legacy_suffix: zh
 ---
 ## 静态 `.env` 与硬编码密钥的隐性代价

@@ -11,12 +11,11 @@ status: published
 categories:
   - 工作坊
 tags:
-  - Workshop
-  - AI-SaaS 可观测首季
-  - K3s
-  - OOM
-  - Flux CD
-  - 自愈
+  - workshop
+  - ai-saas-observability
+  - k3s
+  - gitops
+  - self-healing
 ---
 
 ## 引言：独立开发者的“2C4G 算力账本”

@@ -11,12 +11,11 @@ status: published
 categories:
   - Workshop
 tags:
-  - Workshop
-  - AI-SaaS Observability S1
-  - DeepSeek Harness
-  - Agent Teams
-  - ACP
-  - SRE
+  - workshop
+  - ai-saas-observability
+  - deepseek-harness
+  - agent-teams
+  - sre
 ---
 
 ## 1. From a 15-Minute Illusion to a 7-Hour Truth: Guance Owl & Multi-Source Connectors

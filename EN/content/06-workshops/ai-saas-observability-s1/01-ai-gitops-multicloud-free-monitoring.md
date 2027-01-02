@@ -11,11 +11,11 @@ status: published
 categories:
   - Workshop
 tags:
-  - Workshop
-  - AI-SaaS Observability S1
-  - GitOps
-  - Guance
-  - Multi-Cloud Monitoring
+  - workshop
+  - ai-saas-observability
+  - gitops
+  - guance
+  - observability
 ---
 
 ## 1. The Pain Point: Monitoring Overhead in Modern Multi-Cloud SaaS

@@ -10,14 +10,9 @@ date: 2026-11-16 18:00:00+08:00
 author: Haitao Pan
 category: performance-optimization
 tags:
-- reverse-proxy
+- networking
 - performance
-- haproxy
 - fluxgate
-- pingora
-- caddy
-- http2
-- streaming
 - observability
 ---
 

@@ -9,13 +9,12 @@ status: release
 date: 2026-10-28
 category: reference
 tags:
-- infrastructure-mcp-server
+- mcp
 - observability
-- cmdb
-- qmd
-- graph-database
 - multi-cloud
-- safe-cli
+- qmd
+- postgresql
+- operations
 version: '1.0'
 ---
 

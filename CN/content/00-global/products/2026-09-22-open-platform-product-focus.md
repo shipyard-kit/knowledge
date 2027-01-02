@@ -9,10 +9,10 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - Open Platform
-  - 云中立
-  - 自主部署
-  - 平台工程
+  - open-platform
+  - cloud-neutral
+  - self-host
+  - platform-engineering
 legacy_suffix: zh
 ---
 

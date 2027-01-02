@@ -8,7 +8,6 @@ slug: bilingual-support
 status: published
 tags:
 - docs
-- i18n
 ---
 
 # 双语支持

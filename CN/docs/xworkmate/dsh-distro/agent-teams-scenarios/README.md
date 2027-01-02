@@ -12,9 +12,6 @@ tags:
 - xworkmate
 - deepseek-harness
 - agent-teams
-- dsh-workspace-templates
-- scenario-catalog
-- growth
 - open-source
 ---
 

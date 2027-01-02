@@ -13,13 +13,7 @@ category: reference
 tags:
 - postgresql
 - incident
-- postmortem
-- dba
-- audit
-- advisory-lock
 - accounts
-- prod-k3s-v6
-- supabase-best-practices
 ---
 
 # 2026-12-23 PostgreSQL 咨询锁堆积导致账号服务 502/504 故障复盘与 DBA 审计

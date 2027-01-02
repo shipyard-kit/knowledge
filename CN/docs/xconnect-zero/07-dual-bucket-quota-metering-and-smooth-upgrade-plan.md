@@ -9,12 +9,9 @@ status: published
 tags:
 - xconnect
 - billing
-- quota
-- dual-bucket
-- pro-ec2-pool
-- media-pool
-- migration
-- rollout
+- networking
+- operations
+- gitops
 ---
 
 # XConnect 双桶配额（高速流量 + VPS 流量）分池计费采集与平滑升级工程规划

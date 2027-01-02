@@ -8,7 +8,6 @@ slug: coverage-matrix
 status: published
 tags:
 - docs
-- coverage
 ---
 
 # Coverage matrix

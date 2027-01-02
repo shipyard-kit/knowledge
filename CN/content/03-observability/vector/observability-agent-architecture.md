@@ -9,10 +9,8 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - Vector
-  - OpenTelemetry
-  - 数据管道
-  - 日志治理
+  - observability
+  - opentelemetry
 legacy_suffix: zh
 ---
 

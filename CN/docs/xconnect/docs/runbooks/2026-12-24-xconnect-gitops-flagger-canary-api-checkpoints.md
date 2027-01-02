@@ -10,9 +10,6 @@ category: reference
 tags:
 - xconnect
 - gitops
-- flagger
-- canary
-- api-checkpoints
 - release
 ---
 

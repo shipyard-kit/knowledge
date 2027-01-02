@@ -11,8 +11,6 @@ author: shenlan
 category: essays
 tags:
 - ai-gateway
-- apisix
-- kong
 - home-lab
 - architecture
 cover: /content/00-global/assets/cover-column.webp

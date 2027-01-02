@@ -9,11 +9,10 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - OIDC
-  - GitHub Actions
-  - AWS
-  - GCP
-  - 零信任
+  - identity
+  - iac
+  - multi-cloud
+  - zero-trust
 legacy_suffix: zh
 ---
 ## 为什么必须淘汰 CI/CD 中的长期 AK/SK？

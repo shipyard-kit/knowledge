@@ -9,17 +9,11 @@ status: published
 tags:
 - xconnect
 - xconnect-zero
-- xconnect-edge-agent
-- xconnect-gateway
-- xconnect-proxy
-- xray-core
-- xray-exporter
+- networking
+- observability
 - fluxgate
-- caddy
-- haproxy
-- ansible
+- iac
 - architecture
-- planning
 ---
 
 # XConnect 边缘节点 8 个 Role 职责边界、归属矩阵与组合编排规划

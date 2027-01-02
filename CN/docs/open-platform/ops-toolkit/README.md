@@ -8,9 +8,8 @@ slug: platform-ops-toolkit
 status: published
 tags:
 - docs
-- reference
-- platform-ops-toolkit
-- devops
+- open-platform
+- operations
 - iac
 ---
 

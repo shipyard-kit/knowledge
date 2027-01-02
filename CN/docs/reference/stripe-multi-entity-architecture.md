@@ -7,11 +7,9 @@ lang: zh
 slug: stripe-multi-entity-architecture
 status: published
 tags:
-- reference
+- docs
 - billing
-- stripe
 - vault
-- multi-entity
 ---
 
 # Stripe 多主体混合架构与平迁指南（HK + US）

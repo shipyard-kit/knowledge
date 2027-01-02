@@ -11,10 +11,8 @@ category: cloud-infrastructure
 tags:
 - k3s
 - gitops
-- flux
-- datakit
+- observability
 - security
-- debian13
 cover: /content/00-global/assets/cover-column.webp
 ---
 # V1→V6 Deployment Architecture Evolution (4/7) · V6's Four Pillars & Lightweight Separation of Powers

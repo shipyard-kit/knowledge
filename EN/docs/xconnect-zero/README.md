@@ -9,11 +9,7 @@ status: published
 tags:
 - xconnect
 - xconnect-zero
-- xconnect-edge-agent
-- xconnect-gateway
-- xconnect-one
 - architecture
-- planning
 ---
 
 # XConnect Zero Control/Data Plane Decoupling, Hybrid Deployment, and End-to-End Console Plan

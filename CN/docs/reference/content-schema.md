@@ -8,7 +8,6 @@ slug: content-schema
 status: published
 tags:
 - docs
-- schema
 ---
 
 # 内容规范

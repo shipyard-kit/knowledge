@@ -9,9 +9,8 @@ date: 2026-09-09
 category: reference
 tags:
 - xconnect
-- xconnect-one
-- gateway
-- plan
+- networking
+- architecture
 ---
 
 # XConnect One：一条命令接入 Gateway 的产品化计划

@@ -11,10 +11,9 @@ author: shenlan
 category: essays
 tags:
 - ai-gateway
-- oauth
+- identity
 - vault
 - security
-- cpa
 cover: /content/00-global/assets/cover-column.webp
 ---
 

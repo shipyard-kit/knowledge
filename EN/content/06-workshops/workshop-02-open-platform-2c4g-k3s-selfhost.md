@@ -9,10 +9,10 @@ doc_type: blog
 lang: en
 status: published
 tags:
-  - Workshop
+  - workshop
   - k3s
-  - Open Platform
-  - Self-Host
+  - open-platform
+  - self-host
 ---
 ## Lab Objectives and Resource Budget
 

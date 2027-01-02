@@ -9,11 +9,11 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - Workshop
-  - AWS
-  - OIDC
-  - Terraform
-  - 零信任
+  - workshop
+  - multi-cloud
+  - identity
+  - terraform
+  - zero-trust
 ---
 
 ## 实验目标与交付成果

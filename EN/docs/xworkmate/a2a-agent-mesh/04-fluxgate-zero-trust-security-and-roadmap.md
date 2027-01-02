@@ -9,12 +9,11 @@ status: proposed-not-applied
 date: 2026-12-16
 tags:
 - fluxgate
-- zero-trust
+- security
 - vault
-- jwks
 - observability
-- roadmap
-- reference
+- architecture
+- docs
 ---
 
 # 04 · Fluxgate Edge Gateway, Zero-Trust Security Model, and Phased Delivery Roadmap

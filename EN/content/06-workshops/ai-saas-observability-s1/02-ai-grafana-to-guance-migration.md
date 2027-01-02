@@ -11,12 +11,11 @@ status: published
 categories:
   - Workshop
 tags:
-  - Workshop
-  - AI-SaaS Observability S1
-  - Grafana
-  - PromQL
-  - Guance
-  - Vault
+  - workshop
+  - ai-saas-observability
+  - observability
+  - guance
+  - vault
 ---
 
 ## 1. Why Migrate Working Grafana Dashboards to a Unified SaaS?

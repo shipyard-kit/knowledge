@@ -9,14 +9,10 @@ status: published
 tags:
 - xconnect
 - xconnect-zero
-- xconnect-gateway
-- xconnect-edge-agent
 - accounts
-- portal
-- policy
-- firewall
+- website
+- security
 - architecture
-- planning
 ---
 
 # XConnect Zero Gateway 节点间转发策略执行器与控制台自助管控架构规划

@@ -9,10 +9,8 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - 零数据丢失
-  - 生产恢复
-  - PostgreSQL
-  - SRE
+  - postgresql
+  - sre
 legacy_suffix: zh
 ---
 ## 升级事故为什么往往演变成“数据灾难”？

@@ -13,7 +13,7 @@ tags:
 - fluxgate
 - cloudflare
 - gitops
-- failover
+- networking
 version: '0.1'
 ---
 
