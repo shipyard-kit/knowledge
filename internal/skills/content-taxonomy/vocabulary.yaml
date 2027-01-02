@@ -1,0 +1,126 @@
+# docs / blogs / ebooks 分类词表。AGENTS.md、本目录 SKILL.md 与 scripts/check_content_taxonomy.py 共用这一份。
+# 标签一律使用英文小写 kebab-case。中文文章和英文文章使用同一套标签。
+
+products:
+  - xworkmate
+  - xconnect
+  - xconnect-zero
+  - open-platform
+  - ai-workspace
+  - fluxgate
+
+technical_domains:
+  - architecture
+  - gitops
+  - observability
+  - security
+  - zero-trust
+  - networking
+  - multi-cloud
+  - cloud-neutral
+  - cloudflare
+  - k3s
+  - vault
+  - postgresql
+  - mcp
+  - agent-teams
+  - ai-agents
+  - ai-gateway
+  - ai-collaboration
+  - deepseek-harness
+  - sre
+  - finops
+  - performance
+  - operations
+
+content_forms:
+  - workshop
+  - whitepaper
+  - runbook
+
+# 历史标签：已有文件可以保留，新增文件和本次新加的标签不得再使用。
+legacy_tags:
+  docs: 没有主题含义，改为具体主题，或删除
+  website: 含义模糊，按内容改为 architecture 或具体主题
+  release: 过程描述，按内容改为 gitops 或 operations
+  indie-dev: 受众视角，不是主题
+  ai-saas-observability: 系列名，与 observability 重叠；可保留在未改动的旧文，新写入改用 workshop 与 observability
+
+blog_columns:
+  - dir: 00-global
+    zh: 全局观察
+    en: Global Perspectives
+  - dir: 01-id-security
+    zh: 身份与安全
+    en: Identity & Security
+  - dir: 02-iac-devops
+    zh: IaC 与 DevOps
+    en: IaC & DevOps
+  - dir: 03-observability
+    zh: 可观测性
+    en: Observability
+  - dir: 04-infra-platform
+    zh: 基础设施与平台
+    en: Infrastructure & Platforms
+  - dir: 05-data-ai
+    zh: 数据与 AI
+    en: Data & AI
+  - dir: 06-workshops
+    zh: 工作坊
+    en: Workshops
+  - dir: 07-product-updates
+    zh: 产品动态
+    en: Product Updates
+
+# 博客 categories 只能使用已有专栏名。中文文件用中文名，英文文件用英文名。
+# 目录已经决定主专栏；categories 只用于让文章额外出现在另一个专栏，不移动文件。
+blog_categories:
+  zh:
+    - 全局观察
+    - 身份与安全
+    - IaC 与 DevOps
+    - 可观测性
+    - 基础设施与平台
+    - 数据与 AI
+    - 工作坊
+    - 产品动态
+  en:
+    - Global Perspectives
+    - Identity & Security
+    - IaC & DevOps
+    - Observability
+    - Infrastructure & Platforms
+    - Data & AI
+    - Workshops
+    - Product Updates
+
+docs_top_level:
+  - get-started
+  - xworkmate
+  - xconnect
+  - xconnect-zero
+  - whitepapers
+  - performance-optimization
+  - reference
+  - core-concepts
+  - integrations
+  - website
+  - design
+  - 01-console
+  - 02-accounts
+  - 03-rag-server
+  - 04-postgresql
+  - ai-collaboration-guide
+  - open-platform
+  - assets
+
+readonly_mirrors:
+  - 01-console
+  - 02-accounts
+  - 03-rag-server
+  - 04-postgresql
+
+tag_count:
+  recommended_min: 2
+  recommended_max: 4
+  hard_max: 5

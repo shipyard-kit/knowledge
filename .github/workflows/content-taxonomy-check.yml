@@ -1,0 +1,33 @@
+name: Content Taxonomy Check
+
+on:
+  pull_request:
+    paths:
+      - "CN/docs/**"
+      - "EN/docs/**"
+      - "CN/content/**"
+      - "EN/content/**"
+      - "CN/ebooks/**"
+      - "EN/ebooks/**"
+      - "AGENTS.md"
+      - "internal/skills/content-taxonomy/**"
+      - "scripts/check_content_taxonomy.py"
+      - ".github/workflows/content-taxonomy-check.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  taxonomy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install PyYAML
+        run: python3 -m pip install pyyaml
+      - name: Check taxonomy constraints
+        run: python3 scripts/check_content_taxonomy.py --base "origin/${{ github.base_ref }}"

@@ -274,11 +274,24 @@
 
 ---
 
+
+## 分类词表、双语标签与 PR 检查
+
+后续写入 docs、blogs、ebooks 时，先读 [internal/skills/content-taxonomy/SKILL.md](internal/skills/content-taxonomy/SKILL.md)。词表以 [internal/skills/content-taxonomy/vocabulary.yaml](internal/skills/content-taxonomy/vocabulary.yaml) 为准。
+
+1. 中文内容在 `CN/`，英文内容在 `EN/`。同一篇的中英文使用相同相对路径，标签使用同一套英文小写 slug。
+2. 产品或服务标签只使用：`xworkmate`、`xconnect`、`xconnect-zero`、`open-platform`、`ai-workspace`、`fluxgate`。
+3. 博客专栏只使用现有八个目录：`00-global` 全局观察、`01-id-security` 身份与安全、`02-iac-devops` IaC 与 DevOps、`03-observability` 可观测性、`04-infra-platform` 基础设施与平台、`05-data-ai` 数据与 AI、`06-workshops` 工作坊、`07-product-updates` 产品动态。额外专栏用 `categories` 表达，不移动文件。
+4. 技术领域与内容形态标签见词表。每篇建议 2 到 4 个标签，上限 5 个。不要新写入 `docs`、`website`、`release`、`indie-dev`、`ai-saas-observability`。
+5. 电子书目录契约保持冻结。中英文 `catalog.json` 的 `slug` 必须一致，不要为了分类去改目录字段。
+6. 提交前运行 `python3 scripts/check_content_taxonomy.py --base origin/main`。Pull Request 由 `.github/workflows/content-taxonomy-check.yml` 做同样检查。
+
 ## 八、提交前自检清单（Checklist）
 
 - [ ] 已按第三节判定内容类别，目标位于第二节列出的已有目录，未在 `docs/` 下新建一级目录，未新建博客分类。
 - [ ] 未修改 `docs/01-console/`、`docs/02-accounts/`、`docs/03-rag-server/`、`docs/04-postgresql/`、`content/website/` 等只读或冻结路径。
 - [ ] 内部草稿、评审、验证报告位于 `internal/` 或符合 `IGNORE.md`，没有进入公开导航。
+- [ ] 分类、标签与双语符合「分类词表、双语标签与 PR 检查」，并已运行 `python3 scripts/check_content_taxonomy.py --base origin/main`。
 - [ ] Frontmatter 满足第五节：`title`、`description`、`entity`、`doc_type`、`lang`、`status` 齐全；`linkTitle` 简短且无 emoji、BOM、零宽字符；署名符合 5.3；博客配有 WebP `cover`。
 - [ ] 文件名为英文小写 kebab-case 加语言后缀，正文只有一个 H1。
 - [ ] 没有移动、改名已发布文档或改变其 `slug`；如有，已保持公开 URL 或在 `content-service` 补充 301。
