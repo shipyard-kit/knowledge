@@ -13,6 +13,8 @@ tags:
   - xconnect-zero
   - zero-trust
 legacy_suffix: zh
+categories:
+  - 产品动态
 ---
 
 ## 为什么拆分为 XConnect 与 XConnect Zero 两条产品线？
