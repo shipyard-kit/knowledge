@@ -6,6 +6,9 @@ doc_type: blog
 lang: zh
 status: published
 cover: /content/03-observability/assets/cover-column.webp
+tags:
+  - open-platform
+  - observability
 ---
 
 # 独立开发观察者计划（11/12）：自建监控体系的高可用互监与外部拨测方案

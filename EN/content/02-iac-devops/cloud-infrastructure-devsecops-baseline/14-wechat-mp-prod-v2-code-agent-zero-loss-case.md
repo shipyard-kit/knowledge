@@ -6,6 +6,10 @@ doc_type: blog
 lang: en
 status: published
 cover: /content/02-iac-devops/assets/cover-column.webp
+tags:
+  - open-platform
+  - ai-agents
+  - gitops
 ---
 # Production v2 Multi-Point Failure Recovery Retrospective: AI Agent Safeguarding 300 Tenants and 120K Ledger Rows With Zero Data Loss
 

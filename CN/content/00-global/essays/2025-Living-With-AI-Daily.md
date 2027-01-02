@@ -6,6 +6,9 @@ doc_type: blog
 lang: zh
 status: published
 cover: /content/00-global/assets/cover-column.webp
+tags:
+  - open-platform
+  - architecture
 ---
 
 # 2025 年，我已经把 AI 当成了生活的一部分

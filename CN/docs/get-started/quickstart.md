@@ -7,7 +7,8 @@ lang: zh
 slug: quickstart
 status: published
 tags:
-- docs
+- open-platform
+- architecture
 ---
 
 # 快速开始

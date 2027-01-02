@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: blog
 lang: en
 status: published
+tags:
+  - open-platform
+  - observability
 ---
 
 # Fact sheet | How Many Tools Did One Codex Task Actually Call?

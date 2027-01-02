@@ -12,7 +12,6 @@ categories:
   - 工作坊
 tags:
   - workshop
-  - ai-saas-observability
   - observability
 ---
 

@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: whitepaper
 lang: en
 status: published
+tags:
+  - open-platform
+  - networking
+  - whitepaper
 ---
 
 # Web Console Full Frontend Route and Backend Microservice API Catalog Statistics Whitepaper

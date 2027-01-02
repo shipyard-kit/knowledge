@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: whitepaper
 lang: zh
 status: published
+tags:
+  - open-platform
+  - observability
+  - whitepaper
 ---
 
 # 可观测数据接入、归档与存算分离白皮书

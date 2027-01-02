@@ -6,6 +6,9 @@ doc_type: blog
 lang: zh
 status: published
 cover: /content/00-global/assets/cover-column.webp
+tags:
+  - open-platform
+  - multi-cloud
 ---
 
 # 2025：在多云现实中重建工程认知体系

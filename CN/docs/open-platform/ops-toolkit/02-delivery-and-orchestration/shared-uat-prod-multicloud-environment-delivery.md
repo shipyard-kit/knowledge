@@ -6,6 +6,10 @@ doc_type: reference
 lang: zh
 status: published
 slug: shared-uat-prod-multicloud-environment-delivery
+tags:
+  - open-platform
+  - multi-cloud
+  - gitops
 ---
 
 # Shared / UAT / PROD 多云环境与发布链路规划

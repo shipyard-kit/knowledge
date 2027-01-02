@@ -10,7 +10,6 @@ category: reference
 tags:
 - xconnect
 - operations
-- docs
 ---
 
 # Wizard-Based Acceleration Node and Client Setup Guide for End Users

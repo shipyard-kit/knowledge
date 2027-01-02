@@ -13,13 +13,10 @@ author: Haitao Pan / XWork Technologies LLC
 category: reference
 tags:
   - security
-  - open-platform
   - fluxgate
   - networking
   - ai-collaboration
   - vault
-  - k3s
-  - gitops
 ---
 
 # ZITADEL v4 Zero-Fork Kernel, FluxGate Edge Proxy, and LiteLLM Multi-Cloud IAM Architecture Whitepaper

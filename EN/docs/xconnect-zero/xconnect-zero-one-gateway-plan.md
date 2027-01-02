@@ -6,6 +6,9 @@ doc_type: reference
 lang: en
 status: published
 slug: xconnect-zero-one-gateway-plan
+tags:
+  - xconnect-zero
+  - architecture
 ---
 
 # XConnect Zero / Gateway / One Phase 1 Closed-Loop Plan and Implementation Record

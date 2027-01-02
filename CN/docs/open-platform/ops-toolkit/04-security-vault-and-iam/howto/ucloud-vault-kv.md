@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - open-platform
+  - vault
+  - security
 ---
 
 # Vault 中的 UCloud 云厂商凭据

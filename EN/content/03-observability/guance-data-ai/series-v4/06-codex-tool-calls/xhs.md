@@ -1,10 +1,13 @@
 ---
 title: "AI Said 'Done'—I Want to See What It Did"
-description: "Status: Outline (evidence pending, not ready for final draft)"
+description: 'Explains how to check what an AI actually did, using tool-call records, after it says the work is done.'
 entity: open-platform
 doc_type: blog
 lang: en
 status: published
+tags:
+  - open-platform
+  - observability
 ---
 
 # AI Said 'Done'—I Want to See What It Did

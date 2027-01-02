@@ -5,6 +5,11 @@ entity: open-platform
 doc_type: runbook
 lang: en
 status: published
+tags:
+  - open-platform
+  - postgresql
+  - operations
+  - runbook
 ---
 
 # Unified Database Backup and Disaster Recovery Plan (PostgreSQL)

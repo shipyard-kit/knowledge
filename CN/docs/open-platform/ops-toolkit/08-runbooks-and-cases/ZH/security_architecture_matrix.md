@@ -5,6 +5,11 @@ entity: open-platform
 doc_type: runbook
 lang: zh
 status: published
+tags:
+  - open-platform
+  - security
+  - architecture
+  - runbook
 ---
 
 # 全站服务架构与安全基线矩阵 (Security & Architecture Matrix)

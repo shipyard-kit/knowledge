@@ -6,6 +6,11 @@ doc_type: blog
 lang: zh
 status: published
 cover: /content/03-observability/assets/cover-column.webp
+tags:
+  - open-platform
+  - cloudflare
+  - postgresql
+  - observability
 ---
 
 # 独立开发观察者计划（01/12）：Cloudflare + Cloud Run + Supabase 架构接入观测云免费专区

@@ -7,7 +7,8 @@ lang: en
 slug: information-architecture
 status: published
 tags:
-- docs
+- open-platform
+- architecture
 ---
 
 # Information architecture

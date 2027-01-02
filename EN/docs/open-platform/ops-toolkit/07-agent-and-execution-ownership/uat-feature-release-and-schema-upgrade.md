@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: reference
 lang: en
 status: published
+tags:
+  - open-platform
+  - architecture
 ---
 
 # UAT Feature Acceptance and In-Place Schema Upgrade Workflow

@@ -7,8 +7,8 @@ lang: en
 slug: index
 status: published
 tags:
-- docs
 - multi-cloud
+- architecture
 ---
 
 # Reference Index and PDF Compilation Plan

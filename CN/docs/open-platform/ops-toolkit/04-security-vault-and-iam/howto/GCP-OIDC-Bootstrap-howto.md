@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - open-platform
+  - vault
+  - security
 ---
 
 # GCP OIDC Bootstrap 操作指南

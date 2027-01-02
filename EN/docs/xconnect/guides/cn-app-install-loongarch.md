@@ -5,6 +5,9 @@ entity: xconnect
 doc_type: guide
 lang: en
 status: published
+tags:
+  - xconnect
+  - architecture
 ---
 
 # CN Environment LoongArch Overseas Software Installation and Repository Extension Guide (Reserved)

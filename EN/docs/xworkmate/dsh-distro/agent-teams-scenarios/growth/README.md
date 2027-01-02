@@ -11,7 +11,6 @@ author: Haitao Pan / XWork Technologies LLC
 tags:
 - xworkmate
 - agent-teams
-- docs
 ---
 
 # Scenario Whitepaper (growth) Directory & `xworkmate-dsh-distro` Documentation Index

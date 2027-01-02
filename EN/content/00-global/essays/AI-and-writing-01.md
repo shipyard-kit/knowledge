@@ -6,6 +6,9 @@ doc_type: blog
 lang: en
 status: published
 cover: /content/00-global/assets/cover-column.webp
+tags:
+  - open-platform
+  - architecture
 ---
 
 # AI and Everyday Life · From Topic Selection to AI-Assisted Writing

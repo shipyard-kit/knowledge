@@ -10,6 +10,7 @@ date: 2026-09-22 00:00:00+00:00
 category: products
 tags:
 - xworkmate
+- ai-agents
 - open-platform
 excerpt: Understand the product boundary and workflow behind XWorkmate, from context to durable delivery.
 categories:

@@ -12,10 +12,10 @@ categories:
   - 工作坊
 tags:
   - workshop
-  - ai-saas-observability
   - k3s
   - gitops
   - sre
+  - observability
 ---
 
 ## 引言：独立开发者的“2C4G 算力账本”

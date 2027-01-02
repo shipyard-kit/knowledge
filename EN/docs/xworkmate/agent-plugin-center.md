@@ -13,8 +13,8 @@ author: Haitao Pan / XWork Technologies LLC
 tags:
 - xworkmate
 - deepseek-harness
-- release
 - ai-collaboration
+- operations
 ---
 
 

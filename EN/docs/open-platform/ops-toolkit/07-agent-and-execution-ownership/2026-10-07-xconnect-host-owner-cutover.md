@@ -5,6 +5,9 @@ entity: xconnect
 doc_type: reference
 lang: en
 status: published
+tags:
+  - xconnect
+  - open-platform
 ---
 
 # XConnect host owner cutover gate (2026-10-07)

@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: blog
 lang: en
 status: published
+tags:
+  - open-platform
+  - observability
+  - sre
 ---
 
 # Fact sheet | How Can AI-Generated Alerts Actually Deserve to Interrupt Me?

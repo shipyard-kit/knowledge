@@ -1,11 +1,14 @@
 ---
 title: "独立开发观察者计划（07/12）：从 Token 消耗到工程交付的 ROI 量化观测"
-description: 状态：大纲（证据未就绪，暂不成稿）｜模板：成本账本型
+description: '独立开发观察者计划第 7 篇大纲：从 Token 消耗到工程交付，量化观测投入产出。'
 entity: open-platform
 doc_type: blog
 lang: zh
 status: published
 cover: /content/03-observability/assets/cover-column.webp
+tags:
+  - open-platform
+  - observability
 ---
 
 # 独立开发观察者计划（07/12）：从 Token 消耗到工程交付的 ROI 量化观测

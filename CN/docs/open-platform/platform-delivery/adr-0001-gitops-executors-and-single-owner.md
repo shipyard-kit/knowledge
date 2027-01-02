@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: architecture
 lang: zh
 status: published
+tags:
+  - open-platform
+  - gitops
 ---
 
 # ADR-0001：GitOps 三类执行器与单一配置负责人

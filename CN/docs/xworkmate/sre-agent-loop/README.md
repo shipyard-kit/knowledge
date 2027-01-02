@@ -13,8 +13,6 @@ tags:
 - agent-teams
 - operations
 - mcp
-- vault
-- docs
 ---
 
 # XWorkmate 可组合 SRE / OPS / Alert / CodeAgent 闭环插件规划总览

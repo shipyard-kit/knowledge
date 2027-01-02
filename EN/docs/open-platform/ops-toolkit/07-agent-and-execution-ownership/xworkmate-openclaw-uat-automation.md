@@ -5,6 +5,9 @@ entity: xworkmate
 doc_type: reference
 lang: en
 status: published
+tags:
+  - xworkmate
+  - open-platform
 ---
 
 # XWorkMate / OpenClaw UAT Automation Boundaries

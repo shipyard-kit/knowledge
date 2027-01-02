@@ -12,7 +12,6 @@ tags:
 - observability
 - agent-teams
 - ai-collaboration
-- docs
 ---
 
 # 03 · De Facto Standards Alignment, Owl CLI Reuse, and ACP Local Code Agent Bridging

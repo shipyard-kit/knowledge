@@ -1,10 +1,13 @@
 ---
 title: R1｜换平台演练：同一份 OTel 数据，能不能同时送进自建和观测云？
-description: '状态：替补大纲（不额外增加篇数；可替换 #08）｜模板：动手实操型｜XHS 标题：换平台要重写代码吗？先做一次双目标演练'
+description: '替补大纲：演练同一份 OTel 数据能否同时送进自建观测系统和观测云。'
 entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+tags:
+  - open-platform
+  - observability
 ---
 
 # R1｜换平台演练：同一份 OTel 数据，能不能同时送进自建和观测云？

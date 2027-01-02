@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: solution
 lang: zh
 status: published
+tags:
+  - open-platform
+  - observability
+  - architecture
 ---
 
 # 可观测数据解决方案

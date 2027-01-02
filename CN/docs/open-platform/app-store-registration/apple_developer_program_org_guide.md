@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: guide
 lang: zh
 status: published
+tags:
+  - open-platform
+  - architecture
 ---
 
 # Apple Developer Program（组织号）注册攻略模板

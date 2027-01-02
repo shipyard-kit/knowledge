@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - open-platform
+  - multi-cloud
+  - gitops
 ---
 
 # 多云 Terraform IAC State 存储规范

@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - open-platform
+  - operations
 ---
 
 # 后续执行职责迁移合同草案（P3 / P4 / 横向收敛）

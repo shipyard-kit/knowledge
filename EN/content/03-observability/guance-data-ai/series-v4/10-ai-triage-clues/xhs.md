@@ -1,10 +1,13 @@
 ---
 title: "No On-Call Team—What Does AI Check First?"
-description: "Status: Outline (evidence pending, not ready for final draft)"
+description: 'Discusses how AI can gather troubleshooting clues from observability data when there is no on-call team.'
 entity: open-platform
 doc_type: blog
 lang: en
 status: published
+tags:
+  - open-platform
+  - observability
 ---
 
 # No On-Call Team—What Does AI Check First?

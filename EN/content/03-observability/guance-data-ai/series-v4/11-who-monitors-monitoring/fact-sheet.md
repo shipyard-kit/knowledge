@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: blog
 lang: en
 status: published
+tags:
+  - open-platform
+  - observability
 ---
 
 # Fact sheet | When Self-Hosted Monitoring Dies, Who Alerts Me?

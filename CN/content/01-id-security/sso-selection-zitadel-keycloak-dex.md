@@ -10,6 +10,7 @@ lang: zh
 status: published
 tags:
   - security
+  - cloud-neutral
 legacy_suffix: zh
 ---
 ## 为什么多产品矩阵需要统一 SSO 控制面？

@@ -5,6 +5,9 @@ entity: xconnect
 doc_type: guide
 lang: zh
 status: published
+tags:
+  - xconnect
+  - architecture
 ---
 
 # CN 环境 LoongArch（龙芯架构）海外软件安装与仓库扩展指南（预留）

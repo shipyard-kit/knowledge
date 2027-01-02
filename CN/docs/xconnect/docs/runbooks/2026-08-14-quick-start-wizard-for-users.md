@@ -10,7 +10,6 @@ category: reference
 tags:
 - xconnect
 - operations
-- docs
 ---
 
 # 普通用户向导式加速节点与客户端配置手册

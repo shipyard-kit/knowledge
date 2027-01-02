@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: runbook
 lang: zh
 status: published
+tags:
+  - open-platform
+  - operations
+  - runbook
 ---
 
 # Akamai UAT 迁移预检

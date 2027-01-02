@@ -5,6 +5,11 @@ entity: open-platform
 doc_type: runbook
 lang: zh
 status: published
+tags:
+  - open-platform
+  - vault
+  - security
+  - runbook
 ---
 
 # Vault KV 布局梳理与迁移计划

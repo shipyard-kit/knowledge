@@ -12,7 +12,6 @@ tags:
 - deepseek-harness
 - mcp
 - agent-teams
-- docs
 ---
 
 # 01 · Composable Plugin Architecture and Decoupled Extension Specification

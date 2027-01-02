@@ -11,7 +11,6 @@ tags:
 - mcp
 - operations
 - ai-workspace
-- docs
 ---
 
 # 01 · A2A Protocol Contracts, Dual-Language MCP Bridge, and QMD Collaboration Sequence Specification

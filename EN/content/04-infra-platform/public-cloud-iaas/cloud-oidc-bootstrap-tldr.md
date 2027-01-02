@@ -6,6 +6,10 @@ doc_type: blog
 lang: en
 status: published
 cover: /content/04-infra-platform/assets/cover-column.webp
+tags:
+  - open-platform
+  - security
+  - architecture
 ---
 # Cloud OIDC Bootstrap: Operations TLDR
 

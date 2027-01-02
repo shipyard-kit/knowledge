@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: solution
 lang: en
 status: published
+tags:
+  - open-platform
+  - multi-cloud
+  - gitops
 ---
 
 # Open Platform Solutions Collection v1.1

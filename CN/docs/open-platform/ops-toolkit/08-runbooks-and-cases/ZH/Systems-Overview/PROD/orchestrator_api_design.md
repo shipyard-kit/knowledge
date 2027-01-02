@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: runbook
 lang: zh
 status: published
+tags:
+  - open-platform
+  - architecture
+  - runbook
 ---
 
 # Orchestrator API Design (后端调度 API 设计)

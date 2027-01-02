@@ -12,7 +12,6 @@ tags:
 - xworkmate
 - deepseek-harness
 - architecture
-- docs
 ---
 
 # XWorkmate (Out-of-the-Box DeepSeek Harness Distribution) Engineering Reference and Architecture Overview

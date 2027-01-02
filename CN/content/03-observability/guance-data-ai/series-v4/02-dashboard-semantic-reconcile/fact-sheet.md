@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+tags:
+  - open-platform
+  - observability
 ---
 
 # Fact sheet｜AI 辅助 Grafana 面板搬家：从 JSON 到观测云配置，保留回退

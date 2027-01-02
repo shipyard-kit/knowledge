@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+tags:
+  - open-platform
+  - observability
 ---
 
 # Fact sheet｜自建监控自己挂了，谁来提醒我？

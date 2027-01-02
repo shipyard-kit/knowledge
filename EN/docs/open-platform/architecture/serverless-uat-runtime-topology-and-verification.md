@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: architecture
 lang: en
 status: published
+tags:
+  - open-platform
+  - networking
+  - architecture
 ---
 
 # UAT Serverless Runtime Topology, Routing Contract, and Verification Guide

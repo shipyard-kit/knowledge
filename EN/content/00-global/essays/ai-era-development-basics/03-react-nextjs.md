@@ -6,6 +6,9 @@ doc_type: blog
 lang: en
 status: published
 cover: /content/00-global/assets/cover-column.webp
+tags:
+  - open-platform
+  - architecture
 ---
 
 # AI-Era Dev Fundamentals (03/10): Dividing Responsibilities Between React & Next.js

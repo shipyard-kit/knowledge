@@ -6,6 +6,9 @@ doc_type: blog
 lang: en
 status: published
 cover: /content/02-iac-devops/assets/cover-column.webp
+tags:
+  - open-platform
+  - gitops
 ---
 # PROD V2 → V3: Snapshots, Cross-Host Recovery, and Upgrade Retrospective Index
 

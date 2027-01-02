@@ -5,6 +5,11 @@ entity: open-platform
 doc_type: whitepaper
 lang: en
 status: published
+tags:
+  - open-platform
+  - networking
+  - architecture
+  - whitepaper
 ---
 
 # Multi-Cluster Network Interconnect & Global CIDR Planning Architecture Whitepaper

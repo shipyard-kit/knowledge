@@ -5,6 +5,11 @@ entity: open-platform
 doc_type: runbook
 lang: en
 status: published
+tags:
+  - open-platform
+  - k3s
+  - networking
+  - runbook
 ---
 
 # SIT-K3S-V6 Host Migration, Redeployment, and DNS Cutover Runbook

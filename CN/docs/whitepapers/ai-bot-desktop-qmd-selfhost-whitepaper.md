@@ -11,10 +11,7 @@ category: reference
 tags:
 - ai-collaboration
 - deepseek-harness
-- xworkmate
-- ai-workspace
 - postgresql
-- xconnect
 - open-platform
 - security
 version: 1.0-release

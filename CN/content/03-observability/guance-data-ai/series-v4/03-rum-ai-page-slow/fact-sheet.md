@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+tags:
+  - open-platform
+  - observability
 ---
 
 # Fact sheet｜AI生成的页面上线后变卡，我先看用户体验而不是CPU

@@ -5,6 +5,11 @@ entity: open-platform
 doc_type: whitepaper
 lang: zh
 status: published
+tags:
+  - open-platform
+  - multi-cloud
+  - observability
+  - whitepaper
 ---
 
 # DataKit 跨云可观测性与 OpenTelemetry 数据网关交付白皮书

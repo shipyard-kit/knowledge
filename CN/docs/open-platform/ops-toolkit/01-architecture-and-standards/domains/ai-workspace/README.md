@@ -5,6 +5,10 @@ entity: xworkmate
 doc_type: architecture
 lang: zh
 status: published
+tags:
+  - ai-workspace
+  - architecture
+  - open-platform
 ---
 
 # AI Workspace 核心业务域 (Domain: ai-workspace)

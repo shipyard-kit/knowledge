@@ -7,6 +7,9 @@ lang: zh
 status: published
 cover: /content/02-iac-devops/assets/cover-column.webp
 legacy_suffix: zh
+tags:
+  - open-platform
+  - gitops
 ---
 # PROD V2 → V3：快照、跨机恢复与升级复盘索引
 

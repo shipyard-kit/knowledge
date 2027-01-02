@@ -1,11 +1,15 @@
 ---
 title: "Indie Developer Observer Program (03/12): Diagnosing AI-Generated Page Performance Bottlenecks with RUM"
-description: "Status: Outline (evidence pending, not ready for final draft) | Template: Myth-busting"
+description: 'Outline for episode 3 of the Indie Developer Observer Program: diagnose performance bottlenecks in AI-generated pages with RUM user-experience metrics.'
 entity: open-platform
 doc_type: blog
 lang: en
 status: published
 cover: /content/03-observability/assets/cover-column.webp
+tags:
+  - open-platform
+  - observability
+  - performance
 ---
 
 # Indie Developer Observer Program (03/12): Diagnosing AI-Generated Page Performance Bottlenecks with RUM

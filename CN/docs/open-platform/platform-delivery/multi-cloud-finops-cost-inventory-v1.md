@@ -1,11 +1,15 @@
 ---
 title: 多云 FinOps 统一资源与成本盘点台账（v1）
-description: '---'
+description: '第一版统一多云 FinOps 资源与成本盘点台账，基于只读采集快照与观测指标整理资源盘点和账单就绪基线。'
 entity: open-platform
 doc_type: reference
 lang: zh
 status: published
 slug: multi-cloud-finops-cost-inventory-v1
+tags:
+  - open-platform
+  - multi-cloud
+  - finops
 ---
 
 # 多云 FinOps 统一资源与成本盘点台账（v1）

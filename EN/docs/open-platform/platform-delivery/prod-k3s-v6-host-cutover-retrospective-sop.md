@@ -1,11 +1,15 @@
 ---
 title: PROD-K3S-V6 Production Node Seamless Host Cutover Retrospective and Standardized SOP Runbook
-description: '---'
+description: 'Retrospective and standardized SOP for the PROD-K3S-V6 production node host cutover, covering seamless cross-cloud replacement of a single-node K3s host, zero-loss state and data cutover, and incremental catch-up.'
 entity: open-platform
 doc_type: reference
 lang: en
 status: published
 slug: prod-k3s-v6-host-cutover-retrospective-sop
+tags:
+  - open-platform
+  - k3s
+  - operations
 ---
 
 # PROD-K3S-V6 Production Node Seamless Host Cutover Retrospective and Standardized SOP Runbook

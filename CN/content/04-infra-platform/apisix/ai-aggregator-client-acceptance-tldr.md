@@ -7,6 +7,10 @@ lang: zh
 status: published
 cover: /content/04-infra-platform/assets/cover-column.webp
 legacy_suffix: zh
+tags:
+  - open-platform
+  - ai-gateway
+  - architecture
 ---
 # AI Aggregator Gateway 对接与验证 TLDR
 

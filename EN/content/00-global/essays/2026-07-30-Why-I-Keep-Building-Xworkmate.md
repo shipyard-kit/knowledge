@@ -6,6 +6,9 @@ doc_type: blog
 lang: en
 status: published
 cover: /content/00-global/assets/cover-column.webp
+tags:
+  - xworkmate
+  - architecture
 ---
 
 # XWorkmate Engineering Rationale: Building a Composable AI Workspace in a Crowded Market

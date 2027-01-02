@@ -5,6 +5,9 @@ entity: xconnect
 doc_type: guide
 lang: en
 status: published
+tags:
+  - xconnect
+  - architecture
 ---
 
 # CN Environment Linux Overseas Software Installation and Mirror/Repository Configuration Guide

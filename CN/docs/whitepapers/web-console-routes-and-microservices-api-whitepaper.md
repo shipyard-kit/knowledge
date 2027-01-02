@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: whitepaper
 lang: zh
 status: published
+tags:
+  - open-platform
+  - networking
+  - whitepaper
 ---
 
 # Web Console 前端全量路由与后端微服务 API 目录统计白皮书

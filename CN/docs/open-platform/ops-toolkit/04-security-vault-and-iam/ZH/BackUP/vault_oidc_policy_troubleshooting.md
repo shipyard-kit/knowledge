@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - open-platform
+  - vault
+  - security
 ---
 
 # Vault OIDC 策略配置与 403 Forbidden 权限排障指南

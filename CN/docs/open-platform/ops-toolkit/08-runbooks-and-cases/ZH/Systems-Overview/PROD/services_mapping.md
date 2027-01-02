@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: runbook
 lang: zh
 status: published
+tags:
+  - open-platform
+  - architecture
+  - runbook
 ---
 
 # 控制面节点 (jp-xhttp-contabo) 服务链路与代理映射白皮书

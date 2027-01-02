@@ -7,7 +7,8 @@ lang: zh
 slug: overview
 status: published
 tags:
-- docs
+- open-platform
+- architecture
 ---
 
 # 基础认知总览

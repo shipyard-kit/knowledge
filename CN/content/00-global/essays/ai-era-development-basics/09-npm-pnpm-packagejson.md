@@ -6,6 +6,9 @@ doc_type: blog
 lang: zh
 status: published
 cover: /content/00-global/assets/cover-column.webp
+tags:
+  - open-platform
+  - architecture
 ---
 
 # AI 时代开发基础（09/10）：npm、pnpm 与依赖锁定的可复现构建

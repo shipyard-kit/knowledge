@@ -1,11 +1,14 @@
 ---
 title: "独立开发观察者计划（06/12）：Codex 任务工具调用链路观测与行为审计"
-description: 状态：大纲（证据未就绪，暂不成稿）｜模板：动手实操型
+description: '独立开发观察者计划第 6 篇大纲：观测 Codex 任务的工具调用链路，并做行为审计。'
 entity: open-platform
 doc_type: blog
 lang: zh
 status: published
 cover: /content/03-observability/assets/cover-column.webp
+tags:
+  - open-platform
+  - observability
 ---
 
 # 独立开发观察者计划（06/12）：Codex 任务工具调用链路观测与行为审计

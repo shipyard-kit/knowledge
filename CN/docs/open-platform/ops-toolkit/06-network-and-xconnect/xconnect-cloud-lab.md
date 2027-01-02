@@ -5,6 +5,10 @@ entity: xconnect
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - xconnect
+  - networking
+  - open-platform
 ---
 
 # 正式 XConnect UAT 集成验证

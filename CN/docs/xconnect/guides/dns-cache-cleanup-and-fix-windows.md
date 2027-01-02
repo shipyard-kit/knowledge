@@ -5,6 +5,10 @@ entity: xconnect
 doc_type: guide
 lang: zh
 status: published
+tags:
+  - xconnect
+  - networking
+  - operations
 ---
 
 # XConnect 排障指南：Windows DNS 缓存清理与解析修复

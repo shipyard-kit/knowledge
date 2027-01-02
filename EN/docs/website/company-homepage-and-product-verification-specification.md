@@ -7,8 +7,8 @@ lang: en
 slug: company-homepage-and-product-verification-specification
 status: published
 tags:
-- website
 - security
+- architecture
 ---
 
 # XWork Technologies LLC Company Homepage, Product Matrix, and Compliance Verification Specification

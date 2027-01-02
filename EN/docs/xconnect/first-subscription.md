@@ -5,6 +5,9 @@ entity: xconnect
 doc_type: reference
 lang: en
 status: published
+tags:
+  - xconnect
+  - architecture
 ---
 
 # Shipyard Phase 1 · XConnect Personal First Subscription and Activation

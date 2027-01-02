@@ -5,6 +5,11 @@ entity: open-platform
 doc_type: runbook
 lang: en
 status: published
+tags:
+  - open-platform
+  - observability
+  - k3s
+  - runbook
 ---
 
 # SIT-K3S-V6 VictoriaMetrics to Guance Cloud Dual-Track Collection and MetricMap Mapping Delivery Runbook

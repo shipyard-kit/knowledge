@@ -5,6 +5,10 @@ entity: xconnect
 doc_type: guide
 lang: en
 status: published
+tags:
+  - xconnect
+  - networking
+  - operations
 ---
 
 # XConnect Troubleshooting Guide: Windows DNS Cache Cleanup and Resolution Fix

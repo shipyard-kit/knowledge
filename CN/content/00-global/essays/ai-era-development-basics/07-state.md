@@ -6,6 +6,9 @@ doc_type: blog
 lang: zh
 status: published
 cover: /content/00-global/assets/cover-column.webp
+tags:
+  - open-platform
+  - architecture
 ---
 
 # AI 时代开发基础（07/10）：前端状态归属与数据流分层设计

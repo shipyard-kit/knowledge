@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: architecture
 lang: en
 status: published
+tags:
+  - open-platform
+  - architecture
 ---
 
 # Web SaaS Services & Ingress Domain (Domain: web-saas)

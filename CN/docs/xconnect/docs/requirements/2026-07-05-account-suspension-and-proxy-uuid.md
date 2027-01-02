@@ -1,6 +1,6 @@
 ---
 title: 下一版本账户暂停与代理 UUID 管理需求
-description: 状态：需求规划，当前版本不实施代码或数据库变更 日期：2026-07-05
+description: '下一版本账户暂停与代理 UUID 管理的需求规划。当前版本不实施代码或数据库变更。'
 entity: xconnect
 doc_type: reference
 lang: zh

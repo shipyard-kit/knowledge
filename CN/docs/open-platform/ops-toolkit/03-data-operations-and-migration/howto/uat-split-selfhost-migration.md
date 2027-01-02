@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: runbook
 lang: zh
 status: published
+tags:
+  - open-platform
+  - operations
+  - runbook
 ---
 
 # UAT 拆分 Selfhost 部署与迁移运行手册

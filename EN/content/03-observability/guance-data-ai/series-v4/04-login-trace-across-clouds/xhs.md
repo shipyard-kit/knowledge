@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: blog
 lang: en
 status: published
+tags:
+  - open-platform
+  - observability
 ---
 
 # Where Did One Login Request Actually Go? 🧭

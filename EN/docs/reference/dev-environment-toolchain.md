@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: reference
 lang: en
 status: published
+tags:
+  - open-platform
+  - architecture
 ---
 
 # Development Environment Toolchain (macOS / Windows / Linux / Grok Bot Remote Dev Host)

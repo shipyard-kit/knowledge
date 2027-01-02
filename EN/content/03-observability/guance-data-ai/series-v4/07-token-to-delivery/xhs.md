@@ -1,10 +1,13 @@
 ---
 title: "Spending More Tokens Doesn't Mean Getting More Done"
-description: "Status: Outline (evidence pending, not ready for final draft)"
+description: 'Explains why higher token usage does not mean delivery happened, and how observability data can check whether the spend produced a result.'
 entity: open-platform
 doc_type: blog
 lang: en
 status: published
+tags:
+  - open-platform
+  - observability
 ---
 
 # Spending More Tokens Doesn't Mean Getting More Done

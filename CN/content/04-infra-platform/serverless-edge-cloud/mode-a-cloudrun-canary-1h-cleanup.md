@@ -11,7 +11,7 @@ tags:
 - multi-cloud
 - gitops
 - finops
-- indie-dev
+- architecture
 legacy_suffix: zh
 ---
 

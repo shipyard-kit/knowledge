@@ -11,7 +11,6 @@ author: 潘海涛
 tags:
 - xworkmate
 - agent-teams
-- docs
 ---
 
 # 场景白皮书（growth）目录 & `xworkmate-dsh-distro` 文档索引

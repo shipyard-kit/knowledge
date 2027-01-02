@@ -5,6 +5,11 @@ entity: open-platform
 doc_type: reference
 lang: en
 status: published
+tags:
+  - open-platform
+  - multi-cloud
+  - vault
+  - security
 ---
 
 # Multi-Cloud CI/CD OIDC Passwordless Authentication Guide

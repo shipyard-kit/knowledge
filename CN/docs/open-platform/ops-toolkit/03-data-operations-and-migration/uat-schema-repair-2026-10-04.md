@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: runbook
 lang: zh
 status: published
+tags:
+  - open-platform
+  - operations
+  - runbook
 ---
 
 # UAT Accounts schema 修复 — 2026-10-04

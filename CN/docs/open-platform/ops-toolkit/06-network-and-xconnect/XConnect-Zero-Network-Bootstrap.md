@@ -5,6 +5,10 @@ entity: xconnect-zero
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - xconnect-zero
+  - networking
+  - open-platform
 ---
 
 # XConnect Zero 网络引导工作流

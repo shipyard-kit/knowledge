@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: solution
 lang: zh
 status: published
+tags:
+  - open-platform
+  - multi-cloud
+  - gitops
 ---
 
 # GCP Cloud IAC 方案：Bootstrap OIDC、凭据分层与多云 Landing Zone 接入

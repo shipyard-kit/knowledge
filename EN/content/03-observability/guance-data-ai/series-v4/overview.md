@@ -6,6 +6,9 @@ doc_type: blog
 lang: en
 status: published
 cover: /content/03-observability/assets/cover-column.webp
+tags:
+  - open-platform
+  - observability
 ---
 
 # Indie Developer Observer Program: AI × Observability SaaS Season 1 (v4)

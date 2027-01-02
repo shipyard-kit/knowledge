@@ -1,11 +1,15 @@
 ---
 title: Multi-Cloud FinOps Unified Resource and Cost Inventory Ledger (v1)
-description: '---'
+description: 'First edition of the unified multi-cloud FinOps resource and cost inventory ledger, a billing-readiness baseline built from read-only collection snapshots and observability metrics.'
 entity: open-platform
 doc_type: reference
 lang: en
 status: published
 slug: multi-cloud-finops-cost-inventory-v1
+tags:
+  - open-platform
+  - multi-cloud
+  - finops
 ---
 
 # Multi-Cloud FinOps Unified Resource and Cost Inventory Ledger (v1)

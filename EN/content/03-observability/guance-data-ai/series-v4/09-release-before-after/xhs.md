@@ -1,10 +1,13 @@
 ---
 title: "AI Finished Coding—How Do You Confirm Nothing Regressed?"
-description: "Status: Outline (evidence pending, not ready for final draft)"
+description: 'Explains how to use observability data from before and after a release to confirm an AI-written change did not make the system worse.'
 entity: open-platform
 doc_type: blog
 lang: en
 status: published
+tags:
+  - open-platform
+  - observability
 ---
 
 # AI Finished Coding—How Do You Confirm Nothing Regressed?

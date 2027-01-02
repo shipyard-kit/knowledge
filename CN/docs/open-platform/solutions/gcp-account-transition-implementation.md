@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: solution
 lang: zh
 status: published
+tags:
+  - open-platform
+  - operations
 ---
 
 # GCP 账号切换迁移实施文档（2026-09）

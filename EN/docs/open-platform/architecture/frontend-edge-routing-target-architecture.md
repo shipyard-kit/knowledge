@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: architecture
 lang: en
 status: published
+tags:
+  - open-platform
+  - architecture
 ---
 
 # Console Frontend Router and Edge Gateway Target Architecture and Implementation Plan

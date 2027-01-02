@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+tags:
+  - open-platform
+  - observability
+  - sre
 ---
 
 # 告警太多，AI能帮我筛吗？🔔

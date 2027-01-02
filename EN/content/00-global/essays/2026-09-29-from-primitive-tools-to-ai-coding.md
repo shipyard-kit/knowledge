@@ -6,6 +6,8 @@ entity: open-platform
 doc_type: blog
 lang: en
 status: published
+tags:
+  - ai-agents
 ---
 
 # From Primitive Tools to AI Coding: When Code Generation Costs Approach Zero, What Is the True Moat of an Engineer?

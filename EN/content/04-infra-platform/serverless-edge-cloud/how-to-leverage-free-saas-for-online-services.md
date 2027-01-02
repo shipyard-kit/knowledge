@@ -12,6 +12,7 @@ author: shenlan
 category: infra-platform
 tags:
 - multi-cloud
+- finops
 - postgresql
 - observability
 - architecture

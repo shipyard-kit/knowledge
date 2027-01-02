@@ -11,9 +11,7 @@ tags:
 - xconnect-zero
 - networking
 - observability
-- fluxgate
 - gitops
-- architecture
 ---
 
 # XConnect 边缘节点 8 个 Role 职责边界、归属矩阵与组合编排规划

@@ -7,6 +7,10 @@ doc_type: reference
 lang: zh
 status: published
 slug: prod-k3s-v6-accounts-migration-sync-plan
+tags:
+  - open-platform
+  - k3s
+  - operations
 ---
 
 # V5 → V6 Accounts 独立迁移 API 与快照对齐规划

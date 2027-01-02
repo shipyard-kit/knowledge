@@ -7,6 +7,10 @@ lang: zh
 status: published
 cover: /content/02-iac-devops/assets/cover-column.webp
 legacy_suffix: zh
+tags:
+  - open-platform
+  - gitops
+  - architecture
 ---
 # 个人 AI 聚合服务 v1：架构、选型与实施交付契约
 

@@ -12,10 +12,10 @@ categories:
   - Workshop
 tags:
   - workshop
-  - ai-saas-observability
   - k3s
   - gitops
   - sre
+  - observability
 ---
 
 ## Introduction: The Indie Developer's 2C4G Compute Ledger

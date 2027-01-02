@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: blog
 lang: en
 status: published
+tags:
+  - open-platform
+  - observability
+  - sre
 ---
 
 # Fact sheet | Alert at 2 A.M.? Let AI Gather Troubleshooting Clues First

@@ -12,9 +12,9 @@ categories:
   - Workshop
 tags:
   - workshop
-  - ai-saas-observability
   - finops
   - xworkmate
+  - observability
 ---
 
 ## Introduction: Putting Every Tool in Its Rightful Seat

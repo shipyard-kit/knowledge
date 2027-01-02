@@ -6,6 +6,10 @@ doc_type: blog
 lang: en
 status: published
 cover: /content/00-global/assets/cover-column.webp
+tags:
+  - open-platform
+  - zero-trust
+  - multi-cloud
 ---
 
 # From Single-Node to Multi-Cloud: Multi-Environment Delivery with Zero-Trust GitOps and AI

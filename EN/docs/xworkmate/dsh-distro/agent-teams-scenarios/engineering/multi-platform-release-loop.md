@@ -10,7 +10,6 @@ tags:
 - xworkmate
 - agent-teams
 - operations
-- release
 - architecture
 ---
 

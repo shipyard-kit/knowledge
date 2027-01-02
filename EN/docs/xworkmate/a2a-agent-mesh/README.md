@@ -15,8 +15,6 @@ tags:
 - deepseek-harness
 - agent-teams
 - ai-workspace
-- fluxgate
-- docs
 ---
 
 # XWorkmate Multi-Agent Cross-Language Collaboration Network and Standard A2A Service Mesh Architecture Overview

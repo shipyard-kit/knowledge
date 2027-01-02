@@ -5,6 +5,11 @@ entity: open-platform
 doc_type: runbook
 lang: zh
 status: published
+tags:
+  - open-platform
+  - observability
+  - operations
+  - runbook
 ---
 
 # P0a：Observability 本地 Grafana 健康检查归属迁移

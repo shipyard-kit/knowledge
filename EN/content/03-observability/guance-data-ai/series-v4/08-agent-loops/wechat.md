@@ -1,11 +1,14 @@
 ---
 title: "Indie Developer Observer Program (08/12): Observing and Locating Silent Agent Task Loops"
-description: "Status: Outline (evidence pending, not ready for final draft) | Template: Incident postmortem"
+description: 'Outline for episode 8 of the Indie Developer Observer Program: observe and locate silent agent task loops when no error is reported.'
 entity: open-platform
 doc_type: blog
 lang: en
 status: published
 cover: /content/03-observability/assets/cover-column.webp
+tags:
+  - open-platform
+  - observability
 ---
 
 # Indie Developer Observer Program (08/12): Observing and Locating Silent Agent Task Loops

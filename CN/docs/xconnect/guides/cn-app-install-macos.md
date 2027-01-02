@@ -5,6 +5,9 @@ entity: xconnect
 doc_type: guide
 lang: zh
 status: published
+tags:
+  - xconnect
+  - architecture
 ---
 
 # XConnect 指南：macOS 客户端下载与安装配置

@@ -6,6 +6,9 @@ doc_type: reference
 lang: zh
 status: published
 updated: 2026-12-29
+tags:
+  - open-platform
+  - architecture
 ---
 
 # XWorkTech Knowledge 内容与 Frontmatter 元数据规范

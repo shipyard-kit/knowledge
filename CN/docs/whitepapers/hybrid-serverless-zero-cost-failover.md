@@ -5,6 +5,11 @@ entity: open-platform
 doc_type: whitepaper
 lang: zh
 status: published
+tags:
+  - open-platform
+  - multi-cloud
+  - finops
+  - whitepaper
 ---
 
 # 控制面混合云弹性容灾与零成本流量调度架构实践

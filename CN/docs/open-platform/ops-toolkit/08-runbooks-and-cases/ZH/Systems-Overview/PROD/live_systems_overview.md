@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: runbook
 lang: zh
 status: published
+tags:
+  - open-platform
+  - architecture
+  - runbook
 ---
 
 # 线上环境全业务系统拓扑梳理 (Caddy)

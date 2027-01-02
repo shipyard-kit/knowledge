@@ -9,7 +9,6 @@ status: published
 tags:
 - xworkmate
 - agent-teams
-- docs
 - deepseek-harness
 - architecture
 ---

@@ -6,6 +6,9 @@ doc_type: blog
 lang: en
 status: published
 cover: /content/00-global/assets/cover-column.webp
+tags:
+  - open-platform
+  - architecture
 ---
 
 # In 2025, I Made AI Part of My Everyday Life

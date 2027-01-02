@@ -1,10 +1,13 @@
 ---
 title: AI说完成了，我想看它做了什么
-description: 状态：大纲（证据未就绪，暂不成稿）
+description: '说明 AI 声称完成后，如何通过工具调用记录核对它实际做了什么。'
 entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+tags:
+  - open-platform
+  - observability
 ---
 
 # AI说完成了，我想看它做了什么

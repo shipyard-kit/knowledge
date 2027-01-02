@@ -7,6 +7,10 @@ lang: en
 slug: overview
 status: published
 updated: 2026-12-27
+tags:
+  - xconnect-zero
+  - zero-trust
+  - networking
 ---
 
 # XConnect Zero Product Documentation Overview

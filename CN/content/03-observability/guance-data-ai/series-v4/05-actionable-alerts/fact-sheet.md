@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+tags:
+  - open-platform
+  - observability
+  - sre
 ---
 
 # Fact sheet｜AI帮我生成的告警，怎样才能真的值得打断我？

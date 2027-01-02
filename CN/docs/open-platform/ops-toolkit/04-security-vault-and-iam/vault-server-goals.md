@@ -1,10 +1,14 @@
 ---
 title: Vault Server 目标规划
-description: epic #958 的规划记录。目标由项目所有者设定；每个目标列出其任务以及标记完成的证据。
+description: 'epic #958 的规划记录。目标由项目所有者设定；每个目标列出其任务以及标记完成的证据。'
 entity: open-platform
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - open-platform
+  - vault
+  - security
 ---
 
 # Vault Server 目标规划

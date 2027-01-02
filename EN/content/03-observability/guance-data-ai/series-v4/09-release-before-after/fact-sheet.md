@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: blog
 lang: en
 status: published
+tags:
+  - open-platform
+  - observability
 ---
 
 # Fact sheet | Ship Right After AI Edits the Code? I Check the Release with Observability Data

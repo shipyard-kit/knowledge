@@ -11,7 +11,7 @@ author: shenlan
 category: ai-architecture
 tags:
 - ai-collaboration
-- docs
+- architecture
 ---
 
 # AI Collaboration Reference Guide: Table of Contents & Series Index

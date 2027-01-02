@@ -6,6 +6,11 @@ doc_type: runbook
 lang: zh
 status: published
 slug: ops-toolkit/04-security-vault-and-iam/2026-09-27-gcp-vault-migration-implementation-record-zh
+tags:
+  - open-platform
+  - vault
+  - security
+  - runbook
 ---
 # GCP Vault 迁移与资源对账实施记录
 

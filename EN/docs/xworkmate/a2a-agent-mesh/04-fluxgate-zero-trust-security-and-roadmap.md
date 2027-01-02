@@ -13,7 +13,6 @@ tags:
 - vault
 - observability
 - architecture
-- docs
 ---
 
 # 04 · Fluxgate Edge Gateway, Zero-Trust Security Model, and Phased Delivery Roadmap

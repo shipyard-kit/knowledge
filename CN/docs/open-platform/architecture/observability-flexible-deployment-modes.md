@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: architecture
 lang: zh
 status: published
+tags:
+  - open-platform
+  - observability
+  - architecture
 ---
 
 # Observability 多模式兼容与平滑演进指南

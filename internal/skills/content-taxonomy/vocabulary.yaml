@@ -73,6 +73,7 @@ blog_columns:
     en: Product Updates
 
 # 博客 categories 只能使用已有专栏名。中文文件用中文名，英文文件用英文名。
+# 英文工作坊专栏的已有写法是 Workshop，与目录名 Workshops 并存，两者都保留。
 # 目录已经决定主专栏；categories 只用于让文章额外出现在另一个专栏，不移动文件。
 blog_categories:
   zh:
@@ -92,6 +93,7 @@ blog_categories:
     - Infrastructure & Platforms
     - Data & AI
     - Workshops
+    - Workshop
     - Product Updates
 
 docs_top_level:

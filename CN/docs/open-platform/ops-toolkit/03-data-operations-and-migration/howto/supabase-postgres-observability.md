@@ -5,6 +5,11 @@ entity: open-platform
 doc_type: runbook
 lang: zh
 status: published
+tags:
+  - open-platform
+  - postgresql
+  - observability
+  - runbook
 ---
 
 # Supabase PostgreSQL → Observability

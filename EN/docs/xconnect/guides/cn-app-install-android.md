@@ -5,6 +5,9 @@ entity: xconnect
 doc_type: guide
 lang: en
 status: published
+tags:
+  - xconnect
+  - architecture
 ---
 
 # XConnect Guide: Android Cross-Region App Installation and Environment Setup

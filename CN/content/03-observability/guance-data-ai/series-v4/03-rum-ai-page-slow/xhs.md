@@ -1,10 +1,13 @@
 ---
 title: 用户说卡，AI写的页面哪里慢？
-description: 状态：大纲（证据未就绪，暂不成稿）
+description: '说明用户觉得页面卡顿时，如何从真实用户体验和调用链定位 AI 生成页面的性能问题。'
 entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+tags:
+  - open-platform
+  - observability
 ---
 
 # 用户说卡，AI写的页面哪里慢？

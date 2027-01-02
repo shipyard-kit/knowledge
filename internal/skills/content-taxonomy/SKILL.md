@@ -2,7 +2,7 @@
 
 在 `shipyard-kit/knowledge` 新增或修改 docs、blogs、ebooks 时使用。目标是让后续 Agent 按同一套目录、双语和分类约束写入，并由 Pull Request 检查兜底。
 
-词表只维护一份：[vocabulary.yaml](vocabulary.yaml)。检查脚本是 [scripts/check_content_taxonomy.py](../../../scripts/check_content_taxonomy.py)。仓库总规范是根目录 [AGENTS.md](../../../AGENTS.md)。
+词表只维护一份：[vocabulary.yaml](vocabulary.yaml)。标签现状与优化依据见 [analysis-report.md](analysis-report.md)。检查脚本是 [scripts/check_content_taxonomy.py](../../../scripts/check_content_taxonomy.py)。仓库总规范是根目录 [AGENTS.md](../../../AGENTS.md)。
 
 本 skill 不授权移动已发布文章、不授权改公开 URL，也不授权批量重写历史标签。
 

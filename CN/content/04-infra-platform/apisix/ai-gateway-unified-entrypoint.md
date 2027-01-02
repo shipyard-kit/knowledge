@@ -7,6 +7,10 @@ lang: zh
 status: published
 cover: /content/04-infra-platform/assets/cover-column.webp
 legacy_suffix: zh
+tags:
+  - open-platform
+  - ai-gateway
+  - architecture
 ---
 # AI Gateway 统一入口：设计、Home-Lab 状态与实施任务
 

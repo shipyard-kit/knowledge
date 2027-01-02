@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: reference
 lang: en
 status: published
+tags:
+  - open-platform
+  - cloud-neutral
+  - multi-cloud
 ---
 
 # Provider-neutral shared Vault IaC pipeline design

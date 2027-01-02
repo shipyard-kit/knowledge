@@ -6,6 +6,9 @@ doc_type: blog
 lang: zh
 status: published
 cover: /content/02-iac-devops/assets/cover-column.webp
+tags:
+  - open-platform
+  - gitops
 ---
 
 # Argo CD Application 与同步模型：声明式状态、比较与收敛

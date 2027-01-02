@@ -13,7 +13,6 @@ tags:
 - operations
 - postgresql
 - cloudflare
-- docs
 ---
 
 # 03 · `task-session-orchestrator` A2A Protocol Evolution and Go SRE Persistent Agent Design

@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: architecture
 lang: en
 status: published
+tags:
+  - open-platform
+  - gitops
 ---
 
 # ADR-0001: Three GitOps Executors and Single Configuration Owner

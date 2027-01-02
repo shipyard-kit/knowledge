@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: reference
 lang: en
 status: published
+tags:
+  - open-platform
+  - architecture
 ---
 
 # Toolkit Ownership Scanner Behavior Contract (2026-10-05)

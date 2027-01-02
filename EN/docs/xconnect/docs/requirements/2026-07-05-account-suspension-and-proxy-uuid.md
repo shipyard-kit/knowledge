@@ -1,6 +1,6 @@
 ---
 title: Next-Version Account Suspension and Proxy UUID Management Requirements
-description: 'Status: Requirements planning — no code or database changes in the current release. Date: 2026-07-05.'
+description: 'Requirements plan for account suspension and proxy UUID management in the next version. The current release does not implement code or database changes.'
 entity: xconnect
 doc_type: reference
 lang: en

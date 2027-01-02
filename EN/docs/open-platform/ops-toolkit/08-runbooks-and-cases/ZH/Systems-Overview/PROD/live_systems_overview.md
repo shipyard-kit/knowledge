@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: runbook
 lang: en
 status: published
+tags:
+  - open-platform
+  - architecture
+  - runbook
 ---
 
 # Production Environment Full Business System Topology Overview (Caddy)

@@ -5,6 +5,9 @@ entity: xconnect
 doc_type: reference
 lang: en
 status: published
+tags:
+  - xconnect
+  - architecture
 ---
 
 # Team Proxy Node Enrollment, Assignment, and Approval

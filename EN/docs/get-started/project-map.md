@@ -7,7 +7,8 @@ lang: en
 slug: project-map
 status: published
 tags:
-- docs
+- open-platform
+- architecture
 ---
 
 # Project map

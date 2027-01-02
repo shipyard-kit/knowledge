@@ -6,6 +6,11 @@ doc_type: runbook
 lang: zh
 status: published
 slug: ops-toolkit/04-security-vault-and-iam/howto/XConnect-Vault-Migration-Deployment-Scale-Rollback.zh-CN
+tags:
+  - xconnect
+  - vault
+  - security
+  - runbook
 ---
 # XConnect + Vault 迁移、部署、扩缩容与回滚运行手册
 

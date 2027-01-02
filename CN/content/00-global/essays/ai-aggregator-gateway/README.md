@@ -6,6 +6,9 @@ doc_type: blog
 lang: zh
 status: published
 cover: /content/00-global/assets/cover-column.webp
+tags:
+  - open-platform
+  - ai-gateway
 ---
 
 # 全能 AI 聚合网关实战系列（中英双语 · 多平台兼容版）

@@ -7,7 +7,8 @@ lang: en
 slug: docs-svc-plus
 status: published
 tags:
-- docs
+- open-platform
+- architecture
 ---
 
 # docs.svc.plus

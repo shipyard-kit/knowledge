@@ -10,8 +10,8 @@ date: 2026-08-05 00:00:00+00:00
 author: shenlan
 category: essays
 tags:
-- indie-dev
 - security
+- architecture
 cover: /content/00-global/assets/cover-column.webp
 legacy_suffix: zh
 ---

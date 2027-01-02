@@ -5,6 +5,11 @@ entity: open-platform
 doc_type: reference
 lang: en
 status: published
+tags:
+  - open-platform
+  - observability
+  - mcp
+  - gitops
 ---
 
 # Observability MCP TL;DR

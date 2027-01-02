@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: blog
 lang: en
 status: published
+tags:
+  - open-platform
+  - observability
+  - mcp
 ---
 
 # Fact sheet | R3 | Given Only Read-Only Tools, Can AI Explain Anomalies?

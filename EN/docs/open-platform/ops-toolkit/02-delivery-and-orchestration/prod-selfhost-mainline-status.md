@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: reference
 lang: en
 status: published
+tags:
+  - open-platform
+  - gitops
 ---
 
 # PROD Selfhost Mainline Delivery Status (2026-10-07)

@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: runbook
 lang: en
 status: published
+tags:
+  - open-platform
+  - operations
+  - runbook
 ---
 
 # Standalone UAT / PROD Upgrade Pipeline

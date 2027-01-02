@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: guide
 lang: zh
 status: published
+tags:
+  - open-platform
+  - architecture
 ---
 
 # Google Play Console（企业开发者号）注册攻略模板

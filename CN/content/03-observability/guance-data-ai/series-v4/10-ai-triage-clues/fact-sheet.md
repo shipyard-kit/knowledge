@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+tags:
+  - open-platform
+  - observability
+  - sre
 ---
 
 # Fact sheet｜凌晨收到告警，让AI先帮我整理排障线索

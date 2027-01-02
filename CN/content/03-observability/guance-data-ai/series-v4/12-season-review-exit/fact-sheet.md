@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+tags:
+  - open-platform
+  - observability
 ---
 
 # Fact sheet｜和AI一起运营个人SaaS一季，我还会继续用观测SaaS吗？

@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - open-platform
+  - gitops
 ---
 
 # 将 Web SaaS 部署统一为 Docker Compose 与 Helm Chart

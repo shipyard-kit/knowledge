@@ -4,7 +4,6 @@ description: Integrates the live direct-download dual mirrors (dl.svc.plus / cn-
 slug: unified-package-repository-plan
 lang: en
 tags:
-- release
 - cloudflare
 - vault
 - gitops

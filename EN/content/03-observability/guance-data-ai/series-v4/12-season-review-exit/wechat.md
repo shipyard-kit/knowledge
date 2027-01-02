@@ -6,6 +6,9 @@ doc_type: blog
 lang: en
 status: published
 cover: /content/03-observability/assets/cover-column.webp
+tags:
+  - open-platform
+  - observability
 ---
 
 # Indie Developer Observer Program (12/12): Quarterly Review and Exit Evaluation for Solo SaaS Observability

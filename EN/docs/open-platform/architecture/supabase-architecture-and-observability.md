@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: architecture
 lang: en
 status: published
+tags:
+  - open-platform
+  - postgresql
+  - observability
 ---
 
 # PostgreSQL Architecture Selection & Observability Integration Guide

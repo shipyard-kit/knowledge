@@ -5,6 +5,11 @@ entity: open-platform
 doc_type: runbook
 lang: en
 status: published
+tags:
+  - open-platform
+  - vault
+  - security
+  - runbook
 ---
 
 # Vault KV Layout Inventory and Migration Plan

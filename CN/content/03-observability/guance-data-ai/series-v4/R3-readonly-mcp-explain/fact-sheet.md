@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+tags:
+  - open-platform
+  - observability
+  - mcp
 ---
 
 # Fact sheet｜R3｜只给 AI 只读工具，它能解释异常吗？

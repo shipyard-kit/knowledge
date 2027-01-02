@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: runbook
 lang: zh
 status: published
+tags:
+  - open-platform
+  - networking
+  - runbook
 ---
 
 # Grok Bot 换机重部署与内网 DNS 切换手册

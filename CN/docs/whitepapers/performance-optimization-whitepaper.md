@@ -14,7 +14,6 @@ tags:
 - operations
 - multi-cloud
 - xconnect
-- xworkmate
 version: '1.0'
 ---
 

@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: architecture
 lang: en
 status: published
+tags:
+  - open-platform
+  - architecture
 ---
 
 # Development Tools Setup

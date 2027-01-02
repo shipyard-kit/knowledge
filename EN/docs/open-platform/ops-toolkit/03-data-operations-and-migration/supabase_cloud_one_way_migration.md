@@ -5,6 +5,11 @@ entity: open-platform
 doc_type: runbook
 lang: en
 status: published
+tags:
+  - open-platform
+  - postgresql
+  - operations
+  - runbook
 ---
 
 # VPS Data Migration Modes

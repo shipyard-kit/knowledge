@@ -7,7 +7,8 @@ lang: en
 slug: sync-pipeline
 status: published
 tags:
-- docs
+- open-platform
+- architecture
 ---
 
 # Sync pipeline

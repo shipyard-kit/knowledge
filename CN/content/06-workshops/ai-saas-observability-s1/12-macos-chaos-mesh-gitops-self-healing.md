@@ -12,10 +12,10 @@ categories:
   - 工作坊
 tags:
   - workshop
-  - ai-saas-observability
   - sre
   - gitops
   - k3s
+  - observability
 ---
 
 ## 引言：把混沌演练搬到最小爆炸半径的本机考场

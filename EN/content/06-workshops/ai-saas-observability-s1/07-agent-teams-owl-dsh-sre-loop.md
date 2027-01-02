@@ -12,10 +12,10 @@ categories:
   - Workshop
 tags:
   - workshop
-  - ai-saas-observability
   - xworkmate
   - ai-agents
   - sre
+  - observability
 ---
 
 ## 1. From a 15-Minute Illusion to a 7-Hour Truth: Guance Owl & Multi-Source Connectors

@@ -9,7 +9,6 @@ status: published
 tags:
 - xworkmate
 - agent-teams
-- open-platform
 - deepseek-harness
 - mcp
 - architecture

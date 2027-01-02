@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: runbook
 lang: en
 status: published
+tags:
+  - open-platform
+  - operations
+  - runbook
 ---
 
 # PROD to UAT Accounts Data One-Way Incremental Migration Plan and Operations Guide

@@ -13,8 +13,8 @@ category: iac-devops
 tags:
 - multi-cloud
 - gitops
-- vault
 - finops
+- vault
 - networking
 weight: 4
 series: multi-cloud-iac-mesh

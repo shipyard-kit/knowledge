@@ -7,7 +7,8 @@ lang: zh
 slug: coverage-matrix
 status: published
 tags:
-- docs
+- open-platform
+- architecture
 ---
 
 # 覆盖矩阵

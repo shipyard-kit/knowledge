@@ -16,8 +16,6 @@ tags:
   - cloudflare
   - performance
   - k3s
-  - vault
-  - gitops
   - open-platform
 ---
 

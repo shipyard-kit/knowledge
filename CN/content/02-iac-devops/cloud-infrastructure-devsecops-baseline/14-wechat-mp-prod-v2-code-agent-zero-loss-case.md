@@ -7,6 +7,10 @@ lang: zh
 status: published
 cover: /content/02-iac-devops/assets/cover-column.webp
 legacy_suffix: zh
+tags:
+  - open-platform
+  - ai-agents
+  - gitops
 ---
 # 生产环境 v2 升级多点故障恢复复盘：AI Agent 协同保障 300 租户与 12 万账本零丢失
 

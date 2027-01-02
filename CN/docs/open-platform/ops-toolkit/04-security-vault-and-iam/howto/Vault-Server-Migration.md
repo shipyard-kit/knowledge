@@ -1,10 +1,15 @@
 ---
 title: 将 vault.svc.plus 迁移至新 Raft 集群
-description: 目标与任务链接：docs/planning/vault-server-goals.md（epic #958）
+description: '目标与任务链接：docs/planning/vault-server-goals.md（epic #958）'
 entity: open-platform
 doc_type: runbook
 lang: zh
 status: published
+tags:
+  - open-platform
+  - vault
+  - security
+  - runbook
 ---
 
 # 将 vault.svc.plus 迁移至新 Raft 集群

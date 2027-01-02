@@ -7,6 +7,10 @@ lang: en
 slug: overview
 status: published
 updated: 2026-12-27
+tags:
+  - open-platform
+  - multi-cloud
+  - observability
 ---
 
 # Open Platform Open-Source Solutions Overview

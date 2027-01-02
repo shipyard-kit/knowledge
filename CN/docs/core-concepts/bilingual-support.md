@@ -7,7 +7,8 @@ lang: zh
 slug: bilingual-support
 status: published
 tags:
-- docs
+- open-platform
+- architecture
 ---
 
 # 双语支持

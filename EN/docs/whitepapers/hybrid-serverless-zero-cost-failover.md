@@ -5,6 +5,11 @@ entity: open-platform
 doc_type: whitepaper
 lang: en
 status: published
+tags:
+  - open-platform
+  - multi-cloud
+  - finops
+  - whitepaper
 ---
 
 # Control Plane Hybrid Cloud Elasticity & Zero-Cost Traffic Steering Architecture Practice

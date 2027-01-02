@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: runbook
 lang: en
 status: published
+tags:
+  - open-platform
+  - networking
+  - runbook
 ---
 
 # Grok Bot Host Migration, Redeployment, and Internal DNS Cutover Runbook

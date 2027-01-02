@@ -11,7 +11,7 @@ author: shenlan
 category: ai-architecture
 tags:
 - ai-collaboration
-- docs
+- architecture
 ---
 
 # 《与 AI 协作参考指南》专栏目录与全景索引

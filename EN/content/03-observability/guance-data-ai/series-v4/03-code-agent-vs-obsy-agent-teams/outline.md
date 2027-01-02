@@ -6,6 +6,11 @@ doc_type: blog
 lang: en
 status: planning-evidence-pending
 article_no: 3
+tags:
+  - open-platform
+  - agent-teams
+  - ai-agents
+  - observability
 ---
 
 # 03 | Same Production Incident: Coding Agent vs. Observability Agent for Indie Developers

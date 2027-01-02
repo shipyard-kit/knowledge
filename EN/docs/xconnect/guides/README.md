@@ -5,6 +5,10 @@ entity: xconnect
 doc_type: guide
 lang: en
 status: published
+tags:
+  - xconnect
+  - networking
+  - operations
 ---
 
 # XConnect User Guides and Troubleshooting

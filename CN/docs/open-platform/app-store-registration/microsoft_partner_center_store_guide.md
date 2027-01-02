@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: guide
 lang: zh
 status: published
+tags:
+  - open-platform
+  - architecture
 ---
 
 # Microsoft Partner Center / Microsoft Store（公司开发者号）注册攻略模板

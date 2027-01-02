@@ -6,6 +6,10 @@ doc_type: reference
 lang: en
 status: published
 slug: shared-uat-prod-multicloud-environment-delivery
+tags:
+  - open-platform
+  - multi-cloud
+  - gitops
 ---
 
 # Shared / UAT / PROD Multi-Cloud Environment and Release Pipeline Planning

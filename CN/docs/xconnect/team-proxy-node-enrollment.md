@@ -5,6 +5,9 @@ entity: xconnect
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - xconnect
+  - architecture
 ---
 
 # Team Proxy 节点登记、分配与审批

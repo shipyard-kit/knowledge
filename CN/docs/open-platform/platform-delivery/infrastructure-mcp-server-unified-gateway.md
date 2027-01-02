@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - open-platform
+  - ai-agents
+  - mcp
 ---
 
 # Infrastructure-MCP-Server (mcp.svc.plus) 统一入口与多模态智能体接入实施方案

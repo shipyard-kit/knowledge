@@ -13,10 +13,8 @@ tags:
   - xworkmate
   - ai-collaboration
   - cloudflare
-  - fluxgate
   - deepseek-harness
   - vault
-  - security
 ---
 
 # XWorkMate Remote Desktop Multi-Tenant Delivery and AI Gateway Archive Record

@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: architecture
 lang: en
 status: published
+tags:
+  - open-platform
+  - architecture
 ---
 
 # New-User Onboarding Email Automation Rules and Hybrid Scheduling Architecture

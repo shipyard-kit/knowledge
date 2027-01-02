@@ -5,6 +5,11 @@ entity: open-platform
 doc_type: whitepaper
 lang: en
 status: published
+tags:
+  - open-platform
+  - multi-cloud
+  - observability
+  - whitepaper
 ---
 
 # DataKit Multi-Cloud Observability & OpenTelemetry Data Gateway Delivery Whitepaper

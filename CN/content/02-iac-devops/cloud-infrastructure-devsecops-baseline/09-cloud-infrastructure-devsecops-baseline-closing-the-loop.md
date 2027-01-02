@@ -6,6 +6,9 @@ doc_type: blog
 lang: zh
 status: published
 cover: /content/02-iac-devops/assets/cover-column.webp
+tags:
+  - open-platform
+  - gitops
 ---
 
 # 云基础设施 DevSecOps 基线方法论

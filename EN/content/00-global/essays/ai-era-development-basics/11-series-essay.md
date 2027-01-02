@@ -6,6 +6,9 @@ doc_type: blog
 lang: en
 status: published
 cover: /content/00-global/assets/cover-column.webp
+tags:
+  - open-platform
+  - architecture
 ---
 
 # AI-Era Dev Fundamentals Closing Essay: Engineering Judgment From Hand-Coding to AI-Assisted Programming

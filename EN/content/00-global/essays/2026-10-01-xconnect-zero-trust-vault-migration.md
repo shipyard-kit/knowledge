@@ -6,6 +6,12 @@ doc_type: blog
 lang: en
 status: published
 cover: /content/00-global/assets/cover-column.webp
+tags:
+  - xconnect
+  - zero-trust
+  - vault
+  - ai-agents
+  - operations
 ---
 
 ---

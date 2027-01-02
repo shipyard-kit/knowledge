@@ -6,6 +6,10 @@ doc_type: runbook
 lang: zh
 status: published
 slug: ops-toolkit/03-data-operations-and-migration/accounts-bridge-credential-pepper-tldr.zh-CN
+tags:
+  - open-platform
+  - operations
+  - runbook
 ---
 # Accounts Bridge Credential Pepper：TL;DR
 

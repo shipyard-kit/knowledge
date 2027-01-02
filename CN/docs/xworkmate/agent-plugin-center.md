@@ -13,8 +13,8 @@ author: 潘海涛
 tags:
 - xworkmate
 - deepseek-harness
-- release
 - ai-collaboration
+- operations
 ---
 
 

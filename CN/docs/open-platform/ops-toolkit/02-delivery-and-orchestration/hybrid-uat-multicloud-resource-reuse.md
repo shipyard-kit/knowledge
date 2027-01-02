@@ -6,6 +6,10 @@ doc_type: reference
 lang: zh
 status: published
 slug: hybrid-uat-multicloud-resource-reuse
+tags:
+  - open-platform
+  - multi-cloud
+  - gitops
 ---
 
 # UAT Hybrid 多云资源复用与串行部署计划

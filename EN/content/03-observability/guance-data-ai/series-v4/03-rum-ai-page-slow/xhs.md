@@ -1,10 +1,13 @@
 ---
 title: "Users Say It's Laggy—Where Is the AI-Written Page Slow?"
-description: "Status: Outline (evidence pending, not ready for final draft)"
+description: 'Explains how to locate performance problems in an AI-generated page from real user experience and traces when users say it feels slow.'
 entity: open-platform
 doc_type: blog
 lang: en
 status: published
+tags:
+  - open-platform
+  - observability
 ---
 
 # Users Say It's Laggy—Where Is the AI-Written Page Slow?

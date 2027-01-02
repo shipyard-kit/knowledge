@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: runbook
 lang: en
 status: published
+tags:
+  - open-platform
+  - architecture
+  - runbook
 ---
 
 # Case Study: web-saas Wildcard Certificate Was Never Actually Reused (2026-07-28 ~ 2026-07-31)

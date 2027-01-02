@@ -5,6 +5,11 @@ entity: open-platform
 doc_type: whitepaper
 lang: zh
 status: published
+tags:
+  - fluxgate
+  - cloudflare
+  - k3s
+  - whitepaper
 ---
 
 # `marketing-email-service` 混合调度架构设计：Cloudflare Workers 主执行 + VPS/K3s Go 独立兜底（基于 Fluxgate `hybrid_proxy`）

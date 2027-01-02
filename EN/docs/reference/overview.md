@@ -7,7 +7,8 @@ lang: en
 slug: overview
 status: published
 tags:
-- docs
+- open-platform
+- architecture
 ---
 
 # Reference overview

@@ -7,7 +7,8 @@ lang: zh
 slug: content-schema
 status: published
 tags:
-- docs
+- open-platform
+- architecture
 ---
 
 # 内容规范

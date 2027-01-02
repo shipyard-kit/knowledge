@@ -14,7 +14,6 @@ tags:
 - xworkmate
 - mcp
 - agent-teams
-- docs
 ---
 
 # 02 · DSH 插件集成、社区 A2A 方案评估与 DSH Headless Worker 设计
