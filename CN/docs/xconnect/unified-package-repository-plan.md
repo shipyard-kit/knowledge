@@ -19,7 +19,7 @@ status: published
 
 > [!NOTE]
 > **现状基线与规划定位（2026-11-24）**：  
-> 1. **直装双镜像平面已上线**：面向 `xconnect` 的直装双镜像（`https://dl.svc.plus` Cloudflare R2 与 `https://cn-dl.svc.plus` 阿里云香港 OSS + CDN）以及 `https://console.svc.plus/download?product=xconnect` 下载页已在生产环境上线运行（详见 [01-xconnect-download-page-and-dual-mirror-plan.md](01-xconnect-download-page-and-dual-mirror-plan.md) 与 [02-client-mirrors-tldr-runbook.md](02-client-mirrors-tldr-runbook.md)）。  
+> 1. **直装双镜像平面已上线**：面向 `xconnect` 的直装双镜像（`https://dl.svc.plus` Cloudflare R2 与 `https://cn-dl.svc.plus` 阿里云香港 OSS + CDN）以及 `https://console.svc.plus/download?product=xconnect` 下载页已在生产环境上线运行（详见 `internal/ops/client-distribution/01-xconnect-download-page-and-dual-mirror-plan.md` 与 `internal/ops/client-distribution/02-client-mirrors-tldr-runbook.md`）。  
 > 2. **本文档定位**：在已有直装双镜像之上，新增**统一包仓库平面（`repo.svc.plus` / `cn-repo.svc.plus`）**与 **Hub-and-Spoke 发布编排中心（`ai-workspace-lab/distribution`）**，将 macOS（Homebrew）、Debian/Ubuntu（APT）、RHEL/Rocky/Fedora（YUM/DNF）、Windows（Scoop / Phase 2 WinGet）及跨平台一键脚本（`install.sh` / `install.ps1`）统一纳入多产品（`xconnect`、`xworkmate`、后续 CLI 工具）声明式分发体系。
 
 ---

@@ -16,7 +16,7 @@ status: published
 
 > [!NOTE]
 > **Baseline Status and Scope (2026-11-24)**:  
-> 1. **Direct-download dual-mirror plane is live**: The dual mirrors for `xconnect` (`https://dl.svc.plus` Cloudflare R2 and `https://cn-dl.svc.plus` Aliyun HK OSS + CDN) plus `https://console.svc.plus/download?product=xconnect` are running in production (see [01-xconnect-download-page-and-dual-mirror-plan.md](01-xconnect-download-page-and-dual-mirror-plan.md) and [02-client-mirrors-tldr-runbook.md](02-client-mirrors-tldr-runbook.md)).  
+> 1. **Direct-download dual-mirror plane is live**: The dual mirrors for `xconnect` (`https://dl.svc.plus` Cloudflare R2 and `https://cn-dl.svc.plus` Aliyun HK OSS + CDN) plus `https://console.svc.plus/download?product=xconnect` are running in production (see `internal/ops/client-distribution/01-xconnect-download-page-and-dual-mirror-plan.md` and `internal/ops/client-distribution/02-client-mirrors-tldr-runbook.md`).  
 > 2. **Scope of this doc**: Adds a **unified package repository plane (`repo.svc.plus` / `cn-repo.svc.plus`)** and a **Hub-and-Spoke release orchestration hub (`ai-workspace-lab/distribution`)** on top of the direct mirrors, bringing macOS (Homebrew), Debian/Ubuntu (APT), RHEL/Rocky/Fedora (YUM/DNF), Windows (Scoop / Phase 2 WinGet), and cross-platform one-liners (`install.sh` / `install.ps1`) into one declarative distribution stack for `xconnect`, `xworkmate`, and future CLIs.
 
 ---
