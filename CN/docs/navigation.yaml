@@ -61,6 +61,8 @@ sections:
         href: /docs/whitepapers/xworkmate-bidirectional-env-sync-and-pqc-storage-whitepaper
       - title: 内容边缘累积阅读量统计架构白皮书
         href: /docs/whitepapers/content-edge-cumulative-page-views-whitepaper
+      - title: ZITADEL v4 零分叉内核、FluxGate 边缘代理与 LiteLLM 多云 IAM 白皮书
+        href: /docs/whitepapers/zitadel-fluxgate-litellm-multicloud-iam-whitepaper
   - title: XWorkmate
     items:
       - title: XWorkmate 文档总览

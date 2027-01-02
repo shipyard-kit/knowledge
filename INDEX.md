@@ -2,8 +2,8 @@
 
 > 面向 AI Bot、搜索引擎爬虫与 QMD 知识检索的全量公开内容清单（由脚本基于 `content-sync` 实际发布结果生成）。
 
-- 公开文档（`/docs/`）：**611** 篇
-- 公开博客（`/blogs/`）：**237** 篇
+- 公开文档（`/docs/`）：**613** 篇
+- 公开博客（`/blogs/`）：**239** 篇
 - 开源电子书（`/ebooks/`）：**14** 本
 - 内部与归档（`internal/`，不发布、不索引）：**369** 篇 Markdown（共 779 个文件）
 
@@ -543,6 +543,8 @@
 | `docs/whitepapers/xconnect-vps-cloudflare-hybrid-whitepaper.zh.md` | https://xworktech.com/docs/whitepapers/xconnect-vps-cloudflare-hybrid-whitepaper/ | xconnect | whitepaper | zh | review-draft |
 | `docs/whitepapers/xworkmate-bidirectional-env-sync-and-pqc-storage-whitepaper.en.md` | https://xworktech.com/docs/whitepapers/xworkmate-bidirectional-env-sync-and-pqc-storage-whitepaper/ | open-platform | whitepaper | en | published |
 | `docs/whitepapers/xworkmate-bidirectional-env-sync-and-pqc-storage-whitepaper.zh.md` | https://xworktech.com/docs/whitepapers/xworkmate-bidirectional-env-sync-and-pqc-storage-whitepaper/ | open-platform | whitepaper | zh | published |
+| `EN/docs/whitepapers/zitadel-fluxgate-litellm-multicloud-iam-whitepaper.md` | https://xworktech.com/docs/en/whitepapers/zitadel-fluxgate-litellm-multicloud-iam-whitepaper/ | open-platform | whitepaper | en | published |
+| `CN/docs/whitepapers/zitadel-fluxgate-litellm-multicloud-iam-whitepaper.md` | https://xworktech.com/docs/whitepapers/zitadel-fluxgate-litellm-multicloud-iam-whitepaper/ | open-platform | whitepaper | zh | published |
 | `docs/xconnect-zero/01-architecture-and-hybrid-deployment.md` | https://xworktech.com/docs/xconnect-zero/xconnect-zero-architecture-and-hybrid-deployment/ | xconnect-zero | architecture | zh | published |
 | `docs/xconnect-zero/02-wire-contracts-and-apis.md` | https://xworktech.com/docs/xconnect-zero/xconnect-zero-wire-contracts-and-apis/ | xconnect-zero | reference | zh | published |
 | `docs/xconnect-zero/03-task-breakdown-and-roadmap.md` | https://xworktech.com/docs/xconnect-zero/xconnect-zero-task-breakdown-and-roadmap/ | xconnect-zero | reference | zh | published |
@@ -629,6 +631,8 @@
 
 | Repo Path | Public URL | Entity | Doc Type | Lang | Status |
 | --- | --- | --- | --- | --- | --- |
+| `EN/content/01-id-security/zitadel-zero-fork-k3s-litellm-iam.md` | https://xworktech.com/blogs/en/01-id-security/zitadel-zero-fork-k3s-litellm-iam/ | open-platform | blog | en | published |
+| `CN/content/01-id-security/zitadel-zero-fork-k3s-litellm-iam.md` | https://xworktech.com/blogs/01-id-security/zitadel-zero-fork-k3s-litellm-iam/ | open-platform | blog | zh | published |
 | `content/00-global/essays/2025-Living-With-AI-Daily.md` | https://xworktech.com/blogs/00-global/essays/2025-Living-With-AI-Daily/ | open-platform | blog | zh | published |
 | `content/00-global/essays/2025-Tech-Exploration-Reframing-Cloud-DevOps-Automation.md` | https://xworktech.com/blogs/00-global/essays/2025-Tech-Exploration-Reframing-Cloud-DevOps-Automation/ | open-platform | blog | zh | published |
 | `content/00-global/essays/2026-07-30-From-Single-Node-to-Multi-Cloud.en.md` | https://xworktech.com/blogs/00-global/essays/2026-07-30-From-Single-Node-to-Multi-Cloud.en/ | open-platform | blog | en | published |
