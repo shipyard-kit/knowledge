@@ -71,7 +71,7 @@
 └── llms.txt  README.md  CONTENT_SCHEMA.md  DOC_COVERAGE.md  (位于 CN/docs/)
 ```
 
-`{CN,EN}/content/` 下的博客分类目录：`00-global/`、`01-id-security/`、`02-iac-devops/`、`03-observability/`、`04-infra-platform/`、`05-data-ai/`、`06-workshops/`（以及 `CN/content/llms.txt`）；官网 CMS `content/website/` 保持在仓库根目录且冻结。
+`{CN,EN}/content/` 下的博客分类目录：`00-global/`、`01-id-security/`、`02-iac-devops/`、`03-observability/`、`04-infra-platform/`、`05-data-ai/`、`06-workshops/`、`07-product-updates/`（产品动态 / Product Updates；以及 `CN/content/llms.txt`）；官网 CMS `content/website/` 保持在仓库根目录且冻结。
 
 ### 2.2 `/docs/` 左侧边栏映射（由 `content-service/cmd/content-sync/docs_sidebar.go` 在构建期完成）
 
@@ -123,7 +123,7 @@
 | Open Platform 架构、平台交付、运维工具箱、应用商店注册 | `docs/open-platform/` 下对应子目录（`architecture/`、`platform-delivery/`、`ops-toolkit/`、`app-store-registration/`） | `internal/`（若需公开）或新建一级目录 | 保持现有子目录划分 |
 | 《与 AI 协作参考指南》专栏章节 | `docs/ai-collaboration-guide/` | 博客目录 | 中英双语成对维护 |
 | 多章节、系统化成书的电子书 | `shipyard-kit/ebooks` 书稿仓库；本仓库只维护 `ebooks/catalog.json` 与 `ebooks/covers/` | `docs/`、`content/` | 新书上架需更新目录与封面，并固定 `source.commit` |
-| 工程博客、技术长文、工作坊实录 | `content/<现有分类>/`，并配置 WebP 封面 `cover:` | `docs/`、`content/website/`、新建博客分类 | 分类限 `00-global` … `06-workshops` 七个现有目录 |
+| 工程博客、技术长文、工作坊实录 | `content/<现有分类>/`，并配置 WebP 封面 `cover:` | `docs/`、`content/website/`、新建博客分类 | 分类限 `00-global` … `07-product-updates` 八个现有目录 |
 | 官网 / 产品落地页文案 | `content/website/`（冻结，仅在明确要求时修改） | `content/` 其他目录 | 由 portal 消费 |
 | 内部规划、评审、交接、验证报告、草稿、社交短帖 | `internal/` 对应子目录 | 任何公开目录 | 受 `IGNORE.md` 约束，不进入公开导航 |
 | 设计与品牌素材 | `design/` | `docs/` | 不发布 |
