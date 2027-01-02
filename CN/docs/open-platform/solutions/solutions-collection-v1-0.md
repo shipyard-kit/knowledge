@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: solution
 lang: zh
 status: published
+tags:
+  - open-platform
+  - cloud-neutral
 ---
 
 # Open Platform 解决方案合集 v1.0

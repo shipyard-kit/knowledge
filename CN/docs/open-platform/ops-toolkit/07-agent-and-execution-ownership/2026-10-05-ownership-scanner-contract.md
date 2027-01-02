@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - open-platform
+  - architecture
 ---
 
 # Toolkit ownership scanner 行为合同（2026-10-05）

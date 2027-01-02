@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+tags:
+  - observability
+  - finops
 ---
 
 # AI、监控、账单：这一季到底值不值💰

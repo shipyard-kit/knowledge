@@ -5,6 +5,9 @@ entity: xconnect
 doc_type: guide
 lang: zh
 status: published
+tags:
+  - xconnect
+  - architecture
 ---
 
 # XConnect 指南：Android 跨区应用安装与环境配置

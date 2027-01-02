@@ -10,8 +10,7 @@ date: 2026-10-07 14:00:00+00:00
 author: shenlan
 category: ai-architecture
 tags:
-- ai-collaboration
-- docs
+  - ai-collaboration
 ---
 
 # 《与 AI 协作参考指南》专栏目录与全景索引

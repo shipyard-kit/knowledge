@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: reference
 lang: en
 status: published
+tags:
+  - open-platform
+  - k3s
 ---
 
 # K3s Role Responsibilities and Dependency Matrix

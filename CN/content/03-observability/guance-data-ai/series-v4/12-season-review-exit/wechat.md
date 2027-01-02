@@ -6,6 +6,8 @@ doc_type: blog
 lang: zh
 status: published
 cover: /content/03-observability/assets/cover-column.webp
+tags:
+  - observability
 ---
 
 # 独立开发观察者计划（12/12）：个人 SaaS 可观测 SaaS 季度运行复盘与退出评估

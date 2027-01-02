@@ -5,6 +5,11 @@ entity: open-platform
 doc_type: runbook
 lang: zh
 status: published
+tags:
+  - open-platform
+  - observability
+  - k3s
+  - runbook
 ---
 
 # SIT-K3S-V6 VictoriaMetrics 到观测云双轨采集与 MetricMap 映射交付手册

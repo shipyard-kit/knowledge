@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: solution
 lang: en
 status: published
+tags:
+  - open-platform
+  - operations
 ---
 
 # GCP Account Transition and Migration Implementation Guide (2026-09)

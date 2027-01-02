@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: reference
 lang: en
 status: published
+tags:
+  - open-platform
+  - architecture
 ---
 
 # UAT Web SaaS empty-host acceptance closure

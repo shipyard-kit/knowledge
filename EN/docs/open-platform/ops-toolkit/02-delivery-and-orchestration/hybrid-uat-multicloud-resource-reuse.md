@@ -6,6 +6,10 @@ doc_type: reference
 lang: en
 status: published
 slug: hybrid-uat-multicloud-resource-reuse
+tags:
+  - open-platform
+  - multi-cloud
+  - gitops
 ---
 
 # UAT Hybrid Multi-Cloud Resource Reuse and Serial Deployment Plan

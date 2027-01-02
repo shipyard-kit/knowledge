@@ -9,7 +9,7 @@ status: proposed-not-applied
 date: 2026-12-02
 tags:
 - agent-teams
-- docs
+- xworkmate
 ---
 
 # 02 · 4-Bot Role Contracts, AgentTeams Orchestration, and End-to-End Closed Loop

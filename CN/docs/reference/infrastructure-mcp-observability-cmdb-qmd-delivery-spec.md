@@ -14,7 +14,6 @@ tags:
 - multi-cloud
 - ai-workspace
 - postgresql
-- operations
 version: '1.0'
 ---
 

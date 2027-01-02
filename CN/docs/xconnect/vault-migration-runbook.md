@@ -5,6 +5,11 @@ entity: xconnect
 doc_type: runbook
 lang: zh
 status: published
+tags:
+  - xconnect
+  - vault
+  - operations
+  - runbook
 ---
 
 # XConnect + Vault 迁移、部署、扩缩容与回滚运行手册

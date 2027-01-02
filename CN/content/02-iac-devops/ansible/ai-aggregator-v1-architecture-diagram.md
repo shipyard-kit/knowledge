@@ -7,6 +7,9 @@ lang: zh
 status: published
 cover: /content/02-iac-devops/assets/cover-column.webp
 legacy_suffix: zh
+tags:
+  - ai-gateway
+  - gitops
 ---
 # AI Gateway v1 架构图
 

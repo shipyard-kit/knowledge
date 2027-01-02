@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: runbook
 lang: zh
 status: published
+tags:
+  - open-platform
+  - operations
+  - runbook
 ---
 
 # 独立 UAT / PROD 升级流水线

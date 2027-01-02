@@ -14,8 +14,6 @@ tags:
   - architecture
   - gitops
   - vault
-  - postgresql
-  - cloudflare
   - security
 ---
 

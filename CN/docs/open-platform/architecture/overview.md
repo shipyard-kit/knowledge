@@ -5,6 +5,8 @@ entity: open-platform
 doc_type: architecture
 lang: zh
 status: published
+tags:
+  - open-platform
 ---
 
 # XWorkTech 文档

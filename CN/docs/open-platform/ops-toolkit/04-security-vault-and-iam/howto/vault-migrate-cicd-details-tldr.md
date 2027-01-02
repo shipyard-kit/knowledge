@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - open-platform
+  - vault
+  - security
 ---
 
 # Vault CICD 凭据迁移 TL;DR

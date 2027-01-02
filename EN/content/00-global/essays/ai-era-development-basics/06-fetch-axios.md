@@ -6,6 +6,8 @@ doc_type: blog
 lang: en
 status: published
 cover: /content/00-global/assets/cover-column.webp
+tags:
+  - architecture
 ---
 
 # AI-Era Dev Fundamentals (06/10): Designing the Request Layer & Choosing Between fetch and Axios

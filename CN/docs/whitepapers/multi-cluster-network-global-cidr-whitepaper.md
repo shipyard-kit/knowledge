@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: whitepaper
 lang: zh
 status: published
+tags:
+  - networking
+  - architecture
+  - whitepaper
 ---
 
 # 多集群网络互联与全局 CIDR 规划架构规范白皮书

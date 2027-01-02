@@ -1,10 +1,12 @@
 ---
 title: "R2 | Slow AI Calls: Is It the Model or the Tool?"
-description: "Status: Backup outline (no extra episode count; can replace #08) | Template: Q&A breakdown | XHS title: AI is slow—don't rush to blame the model"
+description: 'Backup outline on telling whether a slow AI call comes from the model or from a tool, using observability data to locate the cause.'
 entity: open-platform
 doc_type: blog
 lang: en
 status: published
+tags:
+  - observability
 ---
 
 # R2 | Slow AI Calls: Is It the Model or the Tool?

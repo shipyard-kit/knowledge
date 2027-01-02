@@ -15,7 +15,6 @@ tags:
   - xworkmate
   - sre
   - ai-agents
-  - indie-dev
   - fluxgate
 ---
 

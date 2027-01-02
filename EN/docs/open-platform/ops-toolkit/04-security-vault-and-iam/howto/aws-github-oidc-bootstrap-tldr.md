@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: reference
 lang: en
 status: published
+tags:
+  - open-platform
+  - vault
+  - security
 ---
 
 # AWS GitHub OIDC Initial Bootstrap TL;DR

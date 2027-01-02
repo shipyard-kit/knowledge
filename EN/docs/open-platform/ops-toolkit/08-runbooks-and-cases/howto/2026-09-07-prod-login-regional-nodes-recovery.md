@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: runbook
 lang: en
 status: published
+tags:
+  - open-platform
+  - architecture
+  - runbook
 ---
 
 # PROD login and regional node recovery — 2026-09-07

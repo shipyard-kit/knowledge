@@ -5,6 +5,10 @@ entity: xconnect-zero
 doc_type: whitepaper
 lang: zh
 status: published
+tags:
+  - xconnect-zero
+  - vault
+  - whitepaper
 ---
 
 # XConnect 发布证书与 Vault 管理白皮书

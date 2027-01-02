@@ -1,10 +1,12 @@
 ---
 title: AI没崩，但一直在原地打转
-description: 状态：大纲（证据未就绪，暂不成稿）
+description: '说明 Agent 没有崩溃却一直原地打转时，如何用观测数据定位任务循环。'
 entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+tags:
+  - observability
 ---
 
 # AI没崩，但一直在原地打转

@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: runbook
 lang: zh
 status: published
+tags:
+  - open-platform
+  - architecture
+  - runbook
 ---
 
 # Web SaaS Legacy 旧环境链路资源与备份指南

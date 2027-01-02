@@ -5,6 +5,11 @@ entity: open-platform
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - open-platform
+  - ai-gateway
+  - vault
+  - security
 ---
 
 # AI Aggregator v1 最小 Vault KV 契约

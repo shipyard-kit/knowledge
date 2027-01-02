@@ -1,11 +1,13 @@
 ---
 title: "Indie Developer Observer Program (09/12): Before-and-After Observability Baseline Comparison for AI Releases"
-description: "Status: Outline (evidence pending, not ready for final draft) | Template: Comparison & selection"
+description: 'Outline for episode 9 of the Indie Developer Observer Program: compare observability baselines before and after an AI change is released, and check for regressions.'
 entity: open-platform
 doc_type: blog
 lang: en
 status: published
 cover: /content/03-observability/assets/cover-column.webp
+tags:
+  - observability
 ---
 
 # Indie Developer Observer Program (09/12): Before-and-After Observability Baseline Comparison for AI Releases

@@ -7,7 +7,7 @@ lang: zh
 slug: publishing-workflow
 status: published
 tags:
-- docs
+  - operations
 ---
 
 # 发布流程

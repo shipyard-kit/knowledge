@@ -10,6 +10,9 @@ lang: zh
 status: published
 tags:
   - observability
+  - mcp
+  - networking
+  - gitops
 legacy_suffix: zh
 ---
 

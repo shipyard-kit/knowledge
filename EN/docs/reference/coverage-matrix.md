@@ -7,7 +7,7 @@ lang: en
 slug: coverage-matrix
 status: published
 tags:
-- docs
+  - operations
 ---
 
 # Coverage matrix

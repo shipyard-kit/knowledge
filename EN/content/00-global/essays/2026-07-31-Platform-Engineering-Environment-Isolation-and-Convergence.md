@@ -6,6 +6,8 @@ doc_type: blog
 lang: en
 status: published
 cover: /content/00-global/assets/cover-column.webp
+tags:
+  - architecture
 ---
 
 # The Core Proposition of Platform Engineering: Development ≠ Build ≠ Runtime — Isolation and Convergence

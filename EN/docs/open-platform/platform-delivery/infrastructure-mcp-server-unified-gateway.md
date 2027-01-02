@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: reference
 lang: en
 status: published
+tags:
+  - open-platform
+  - ai-agents
+  - mcp
 ---
 
 # Infrastructure-MCP-Server (mcp.svc.plus) Unified Entrypoint and Multimodal Agent Onboarding Plan

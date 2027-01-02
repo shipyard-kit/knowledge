@@ -12,7 +12,6 @@ tags:
 - operations
 - security
 - mcp
-- architecture
 ---
 
 # Scenario Whitepaper (`engineering`): Multi-Repo PR Review & Security Gate (`multi-repo-pr-review`)

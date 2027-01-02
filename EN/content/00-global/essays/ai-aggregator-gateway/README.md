@@ -6,6 +6,8 @@ doc_type: blog
 lang: en
 status: published
 cover: /content/00-global/assets/cover-column.webp
+tags:
+  - ai-gateway
 ---
 
 # All-in-One AI Aggregator Gateway Series (Bilingual & Multi-Platform Ready)

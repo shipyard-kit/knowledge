@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - open-platform
+  - gitops
 ---
 
 # PROD Selfhost 主线交付状态（2026-10-07）

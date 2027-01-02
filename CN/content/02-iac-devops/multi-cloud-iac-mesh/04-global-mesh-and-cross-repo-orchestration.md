@@ -12,6 +12,8 @@ tags:
   - multi-cloud
   - gitops
   - finops
+  - vault
+  - networking
 legacy_suffix: zh
 ---
 

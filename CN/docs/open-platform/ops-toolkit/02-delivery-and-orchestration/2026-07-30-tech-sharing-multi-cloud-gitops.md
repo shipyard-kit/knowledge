@@ -7,6 +7,10 @@ doc_type: reference
 lang: zh
 status: published
 slug: 2026-07-30-tech-sharing-multi-cloud-gitops
+tags:
+  - open-platform
+  - multi-cloud
+  - gitops
 ---
 
 # 多云多环境 Docker + GitOps + Vault 自动化交付工程实践

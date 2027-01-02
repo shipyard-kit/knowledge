@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - open-platform
+  - gitops
 ---
 
 # 镜像 Tag 跨仓契约 (Image Tag Contract)

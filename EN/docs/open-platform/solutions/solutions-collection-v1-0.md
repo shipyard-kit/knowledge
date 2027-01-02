@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: solution
 lang: en
 status: published
+tags:
+  - open-platform
+  - cloud-neutral
 ---
 
 # Open Platform Solutions Collection v1.0

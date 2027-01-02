@@ -5,6 +5,11 @@ entity: open-platform
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - open-platform
+  - gitops
+  - vault
+  - security
 ---
 
 # GCP Terraform bootstrap 的 Vault KV 规划

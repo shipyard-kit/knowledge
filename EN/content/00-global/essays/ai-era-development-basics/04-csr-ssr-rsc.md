@@ -6,6 +6,8 @@ doc_type: blog
 lang: en
 status: published
 cover: /content/00-global/assets/cover-column.webp
+tags:
+  - architecture
 ---
 
 # AI-Era Dev Fundamentals (04/10): Choosing Rendering Models—CSR, SSR, and RSC

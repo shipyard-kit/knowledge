@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - open-platform
+  - gitops
 ---
 
 # 领域交付清单 (Domain Delivery Manifest)

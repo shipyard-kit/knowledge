@@ -5,6 +5,11 @@ entity: open-platform
 doc_type: runbook
 lang: zh
 status: published
+tags:
+  - open-platform
+  - k3s
+  - networking
+  - runbook
 ---
 
 # SIT-K3S-V6 换机重部署与 DNS 切换手册

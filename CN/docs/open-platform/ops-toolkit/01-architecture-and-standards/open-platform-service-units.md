@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: architecture
 lang: zh
 status: published
+tags:
+  - open-platform
+  - architecture
 ---
 
 # Open Platform 服务单元

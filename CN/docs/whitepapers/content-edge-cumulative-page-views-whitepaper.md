@@ -12,7 +12,6 @@ date: 2026-12-31
 author: 潘海涛
 category: reference
 tags:
-  - docs
   - cloudflare
   - fluxgate
   - observability

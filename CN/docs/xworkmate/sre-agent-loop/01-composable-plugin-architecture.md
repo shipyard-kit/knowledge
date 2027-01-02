@@ -12,7 +12,6 @@ tags:
 - deepseek-harness
 - mcp
 - agent-teams
-- docs
 ---
 
 # 01 · 可组合插件化架构与解耦扩展规范

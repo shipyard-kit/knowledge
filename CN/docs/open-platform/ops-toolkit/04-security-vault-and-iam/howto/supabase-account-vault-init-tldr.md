@@ -1,10 +1,15 @@
 ---
 title: Supabase 调试环境 Vault 初始化 TL;DR
-description: 调试环境按 dev 管理，对应 Supabase 项目
+description: 'Supabase 调试环境的 Vault 初始化 TL;DR。调试环境按 dev 管理，并对应到相应的 Supabase 项目。'
 entity: open-platform
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - open-platform
+  - postgresql
+  - vault
+  - security
 ---
 
 # Supabase 调试环境 Vault 初始化 TL;DR

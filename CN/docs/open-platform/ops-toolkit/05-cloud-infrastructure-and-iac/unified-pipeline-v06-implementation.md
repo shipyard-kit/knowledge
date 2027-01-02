@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - open-platform
+  - multi-cloud
+  - gitops
 ---
 
 # 多云 IaC pipeline v0.6 实施与验证

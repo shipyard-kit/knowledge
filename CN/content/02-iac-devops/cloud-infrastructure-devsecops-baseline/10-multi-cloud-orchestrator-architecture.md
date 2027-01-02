@@ -7,6 +7,9 @@ lang: zh
 status: published
 cover: /content/02-iac-devops/assets/cover-column.webp
 legacy_suffix: zh
+tags:
+  - multi-cloud
+  - gitops
 ---
 # 多云 Hybrid / Selfhost / Serverless 编排架构规划
 

@@ -1,10 +1,12 @@
 ---
 title: "AI Didn't Crash—It's Just Spinning in Circles"
-description: "Status: Outline (evidence pending, not ready for final draft)"
+description: 'Explains how to use observability data to locate a task loop when an agent has not crashed but keeps spinning in place.'
 entity: open-platform
 doc_type: blog
 lang: en
 status: published
+tags:
+  - observability
 ---
 
 # AI Didn't Crash—It's Just Spinning in Circles

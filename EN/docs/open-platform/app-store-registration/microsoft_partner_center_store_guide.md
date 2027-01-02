@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: guide
 lang: en
 status: published
+tags:
+  - open-platform
+  - architecture
 ---
 
 # Microsoft Partner Center / Microsoft Store (Company Developer Account) Registration Guide Template

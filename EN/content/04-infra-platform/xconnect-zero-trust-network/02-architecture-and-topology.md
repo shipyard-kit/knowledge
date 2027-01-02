@@ -11,10 +11,11 @@ date: 2026-10-06
 author: shenlan
 category: infra-cloud
 tags:
-- xconnect
+- xconnect-zero
 - zero-trust
 - networking
-- indie-dev
+- architecture
+- xconnect
 weight: 2
 series: xconnect-zero-trust-network
 ---

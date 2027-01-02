@@ -10,8 +10,7 @@ date: 2026-08-05 00:00:00+00:00
 author: shenlan
 category: essays
 tags:
-- indie-dev
-- security
+  - security
 cover: /content/00-global/assets/cover-column.webp
 ---
 

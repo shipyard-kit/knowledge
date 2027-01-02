@@ -6,6 +6,8 @@ doc_type: blog
 lang: zh
 status: published
 cover: /content/00-global/assets/cover-column.webp
+tags:
+  - ai-collaboration
 ---
 
 # AI 与生活：一切从人类生活中来，又回到生活中去

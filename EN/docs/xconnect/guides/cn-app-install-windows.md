@@ -5,6 +5,8 @@ entity: xconnect
 doc_type: guide
 lang: en
 status: published
+tags:
+  - xconnect
 ---
 
 # XConnect Guide: Windows Client Download, Installation, and Setup

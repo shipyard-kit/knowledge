@@ -13,13 +13,10 @@ author: 潘海涛
 category: reference
 tags:
   - security
-  - open-platform
   - fluxgate
   - networking
   - ai-collaboration
   - vault
-  - k3s
-  - gitops
 ---
 
 # ZITADEL v4 零分叉内核、FluxGate 边缘代理与 LiteLLM 多云 IAM 统一架构白皮书

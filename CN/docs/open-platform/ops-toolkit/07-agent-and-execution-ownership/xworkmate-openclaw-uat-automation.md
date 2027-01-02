@@ -5,6 +5,9 @@ entity: xworkmate
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - xworkmate
+  - open-platform
 ---
 
 # XWorkmate / OpenClaw UAT 自动化边界

@@ -6,6 +6,9 @@ doc_type: blog
 lang: en
 status: published
 cover: /content/03-observability/assets/cover-column.webp
+tags:
+  - observability
+  - sre
 ---
 
 # Indie Developer Observer Program (05/12): High-SNR Actionable Alerts Design and Noise Reduction

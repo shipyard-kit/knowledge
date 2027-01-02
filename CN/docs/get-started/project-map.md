@@ -7,7 +7,7 @@ lang: zh
 slug: project-map
 status: published
 tags:
-- docs
+  - operations
 ---
 
 # 项目地图

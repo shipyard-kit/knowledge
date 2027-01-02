@@ -12,7 +12,6 @@ tags:
 - gitops
 - cloudflare
 - multi-cloud
-- release
 ---
 
 # Flux / Flagger Canary External Elastic Offloading Whitepaper (Cloud Run + 15–60 min TTL Auto-Cleanup)

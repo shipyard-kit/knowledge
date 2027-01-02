@@ -5,6 +5,11 @@ entity: open-platform
 doc_type: runbook
 lang: zh
 status: published
+tags:
+  - open-platform
+  - observability
+  - operations
+  - runbook
 ---
 
 # 核心落地成果概览与可观测性集成指南

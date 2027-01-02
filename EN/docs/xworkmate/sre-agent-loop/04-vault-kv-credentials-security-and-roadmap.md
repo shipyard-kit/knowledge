@@ -12,7 +12,6 @@ tags:
 - security
 - agent-teams
 - architecture
-- docs
 ---
 
 # 04 · Vault KV v2 Credential Governance, Security Red Lines, and Phased Implementation Roadmap

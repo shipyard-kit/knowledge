@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: architecture
 lang: zh
 status: published
+tags:
+  - open-platform
+  - operations
+  - architecture
 ---
 
 # Site Migration Toolkit: 基于 AI 驱动的站点级自动化迁移容灾解决方案

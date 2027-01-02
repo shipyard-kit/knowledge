@@ -5,6 +5,8 @@ entity: open-platform
 doc_type: blog
 lang: en
 status: published
+tags:
+  - observability
 ---
 
 # Fact sheet | When an AI-Generated Page Feels Laggy After Launch, I Check User Experience Before CPU

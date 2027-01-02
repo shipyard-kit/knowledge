@@ -5,6 +5,11 @@ entity: xconnect
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - xconnect
+  - networking
+  - security
+  - open-platform
 ---
 
 # XConnect Gateway 公网安全传输入口

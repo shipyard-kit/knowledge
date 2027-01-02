@@ -7,6 +7,9 @@ lang: zh
 status: published
 cover: /content/00-global/assets/cover-column.webp
 legacy_suffix: zh
+tags:
+  - ai-agents
+  - architecture
 ---
 
 # 跨生态多 Agent 共享任务上下文架构：Antigravity、Codex 与 Claude Code 协同实践

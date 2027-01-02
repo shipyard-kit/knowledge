@@ -6,6 +6,9 @@ doc_type: blog
 lang: en
 status: published
 cover: /content/02-iac-devops/assets/cover-column.webp
+tags:
+  - multi-cloud
+  - gitops
 ---
 # Multi-Cloud Identity Bootstrap and State Contract
 

@@ -5,6 +5,11 @@ entity: xconnect
 doc_type: reference
 lang: en
 status: published
+tags:
+  - xconnect
+  - observability
+  - networking
+  - open-platform
 ---
 
 # XConnect Gateway and One observability

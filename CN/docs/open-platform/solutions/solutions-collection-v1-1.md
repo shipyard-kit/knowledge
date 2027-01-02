@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: solution
 lang: zh
 status: published
+tags:
+  - open-platform
+  - multi-cloud
+  - gitops
 ---
 
 # Open Platform 解决方案合集 v1.1

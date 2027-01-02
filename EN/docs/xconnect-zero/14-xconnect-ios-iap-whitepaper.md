@@ -9,7 +9,6 @@ status: published
 tags:
 - xconnect
 - networking
-- website
 - security
 - postgresql
 - gitops

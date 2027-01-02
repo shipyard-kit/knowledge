@@ -5,6 +5,11 @@ entity: open-platform
 doc_type: architecture
 lang: en
 status: published
+tags:
+  - open-platform
+  - cloud-neutral
+  - vault
+  - security
 ---
 
 # Provider-neutral OIDC and node deployment

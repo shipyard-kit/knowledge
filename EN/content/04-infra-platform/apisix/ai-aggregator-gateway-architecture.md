@@ -6,6 +6,9 @@ doc_type: blog
 lang: en
 status: published
 cover: /content/04-infra-platform/assets/cover-column.webp
+tags:
+  - ai-gateway
+  - architecture
 ---
 # AI Aggregator Gateway: Selection, Architecture, and Home-Lab Implementation
 

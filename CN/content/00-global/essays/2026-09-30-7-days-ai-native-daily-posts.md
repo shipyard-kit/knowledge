@@ -7,6 +7,8 @@ lang: zh
 status: published
 cover: /content/00-global/assets/cover-column.webp
 legacy_suffix: zh
+tags:
+  - architecture
 ---
 # AI Native 工程实践七日专栏合集（7 篇图文专题）
 

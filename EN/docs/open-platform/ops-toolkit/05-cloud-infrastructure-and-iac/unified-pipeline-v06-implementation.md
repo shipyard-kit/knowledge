@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: reference
 lang: en
 status: published
+tags:
+  - open-platform
+  - multi-cloud
+  - gitops
 ---
 
 # Multi-Cloud IaC Pipeline v0.6 Implementation and Verification

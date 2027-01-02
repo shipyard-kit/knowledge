@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: reference
 lang: en
 status: published
+tags:
+  - open-platform
+  - operations
 ---
 
 # Draft Execution Ownership Migration Contract (P3 / P4 / Cross-Cutting Convergence)

@@ -5,6 +5,11 @@ entity: open-platform
 doc_type: runbook
 lang: en
 status: published
+tags:
+  - open-platform
+  - observability
+  - operations
+  - runbook
 ---
 
 # Open Platform Observability migration plan

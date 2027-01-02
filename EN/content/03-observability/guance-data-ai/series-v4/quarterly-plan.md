@@ -5,6 +5,8 @@ entity: open-platform
 doc_type: blog
 lang: en
 status: published
+tags:
+  - observability
 ---
 
 # Season 1 Plan (v4)

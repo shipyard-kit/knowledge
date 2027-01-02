@@ -6,6 +6,9 @@ doc_type: blog
 lang: en
 status: published
 cover: /content/03-observability/assets/cover-column.webp
+tags:
+  - observability
+  - operations
 ---
 
 # Indie Developer Observer Program (02/12): AI-Assisted Grafana Dashboard Migration to Guance Cloud with Rollback

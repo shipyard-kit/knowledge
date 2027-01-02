@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: architecture
 lang: en
 status: published
+tags:
+  - open-platform
+  - observability
+  - architecture
 ---
 
 # Observability Multi-Mode Compatibility & Evolutionary Deployment Guide

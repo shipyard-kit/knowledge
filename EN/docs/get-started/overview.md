@@ -7,7 +7,7 @@ lang: en
 slug: overview
 status: published
 tags:
-- docs
+  - architecture
 ---
 
 # Welcome

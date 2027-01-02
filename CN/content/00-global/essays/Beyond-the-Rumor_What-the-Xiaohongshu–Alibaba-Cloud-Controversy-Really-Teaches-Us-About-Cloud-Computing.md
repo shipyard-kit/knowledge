@@ -6,6 +6,9 @@ doc_type: blog
 lang: zh
 status: published
 cover: /content/00-global/assets/cover-column.webp
+tags:
+  - multi-cloud
+  - architecture
 ---
 
 # 云计算架构评析：从“下云”争议看多云演进与云厂商边界

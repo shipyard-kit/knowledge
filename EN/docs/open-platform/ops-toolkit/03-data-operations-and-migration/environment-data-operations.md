@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: runbook
 lang: en
 status: published
+tags:
+  - open-platform
+  - operations
+  - runbook
 ---
 
 # Environment Data Operations: Unified Control Plane and Execution Ownership

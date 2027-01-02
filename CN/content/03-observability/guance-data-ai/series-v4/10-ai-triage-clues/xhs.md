@@ -1,10 +1,12 @@
 ---
 title: 没有值班团队，AI先查什么？
-description: 状态：大纲（证据未就绪，暂不成稿）
+description: '讨论没有值班团队时，如何让 AI 根据可观测数据先整理排障线索。'
 entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+tags:
+  - observability
 ---
 
 # 没有值班团队，AI先查什么？

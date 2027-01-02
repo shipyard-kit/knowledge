@@ -7,7 +7,7 @@ lang: zh
 slug: content-schema
 status: published
 tags:
-- docs
+  - operations
 ---
 
 # 内容规范

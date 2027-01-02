@@ -1,11 +1,13 @@
 ---
 title: "AI-Era Dev Fundamentals (10/10): Core Engineering Skills for the AI Coding Era"
-description: After drawing all ten diagrams, I became even more certain of one thing.
+description: 'Explains the minimum engineering knowledge stack developers still need in the AI coding era to judge, design, troubleshoot, and verify systems.'
 entity: open-platform
 doc_type: blog
 lang: en
 status: published
 cover: /content/00-global/assets/cover-column.webp
+tags:
+  - architecture
 ---
 
 # AI-Era Dev Fundamentals (10/10): Core Engineering Skills for the AI Coding Era

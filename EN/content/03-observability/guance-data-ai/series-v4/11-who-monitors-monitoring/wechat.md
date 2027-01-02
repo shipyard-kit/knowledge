@@ -6,6 +6,8 @@ doc_type: blog
 lang: en
 status: published
 cover: /content/03-observability/assets/cover-column.webp
+tags:
+  - observability
 ---
 
 # Indie Developer Observer Program (11/12): High-Availability Mutual Monitoring and External Synthetic Checks

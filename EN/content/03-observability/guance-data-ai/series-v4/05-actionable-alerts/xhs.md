@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: blog
 lang: en
 status: published
+tags:
+  - observability
+  - sre
 ---
 
 # Too Many Alerts—Can AI Help Filter Them? 🔔

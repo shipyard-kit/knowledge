@@ -5,6 +5,8 @@ entity: open-platform
 doc_type: blog
 lang: en
 status: published
+tags:
+  - observability
 ---
 
 # Fact sheet | The Agent Didn't Error—Why Won't My Task Finish?

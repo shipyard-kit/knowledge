@@ -1,11 +1,13 @@
 ---
 title: "AI 时代开发基础（10/10）：AI 编程时代的开发者核心工程能力"
-description: 做完这套图以后，我越来越确定一件事
+description: '说明 AI 编程时代开发者仍需掌握的最低工程知识栈，用于判断、设计、排查和验收系统。'
 entity: open-platform
 doc_type: blog
 lang: zh
 status: published
 cover: /content/00-global/assets/cover-column.webp
+tags:
+  - architecture
 ---
 
 # AI 时代开发基础（10/10）：AI 编程时代的开发者核心工程能力

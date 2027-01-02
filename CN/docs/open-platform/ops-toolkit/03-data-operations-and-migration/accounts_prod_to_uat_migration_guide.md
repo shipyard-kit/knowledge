@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: runbook
 lang: zh
 status: published
+tags:
+  - open-platform
+  - operations
+  - runbook
 ---
 
 # PROD 至 UAT Accounts 账号数据单向增量迁移方案与操作指南

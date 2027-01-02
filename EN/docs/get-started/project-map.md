@@ -7,7 +7,7 @@ lang: en
 slug: project-map
 status: published
 tags:
-- docs
+  - operations
 ---
 
 # Project map

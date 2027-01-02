@@ -1,10 +1,12 @@
 ---
 title: "R1 | Platform-Switch Drill: Can One OTel Stream Feed Both Self-Hosted and Guance Cloud?"
-description: "Status: Backup outline (no extra episode count; can replace #08) | Template: Hands-on walkthrough | XHS title: Need to rewrite code to switch platforms? Run a dual-target drill first"
+description: 'Backup outline for a drill on whether one OTel stream can feed both a self-hosted observability stack and Guance Cloud.'
 entity: open-platform
 doc_type: blog
 lang: en
 status: published
+tags:
+  - observability
 ---
 
 # R1 | Platform-Switch Drill: Can One OTel Stream Feed Both Self-Hosted and Guance Cloud?

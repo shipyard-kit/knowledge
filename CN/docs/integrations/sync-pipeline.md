@@ -7,7 +7,7 @@ lang: zh
 slug: sync-pipeline
 status: published
 tags:
-- docs
+  - operations
 ---
 
 # 同步链路

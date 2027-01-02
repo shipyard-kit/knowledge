@@ -1,6 +1,6 @@
 ---
 title: 工程对比、指标压测与写在最后
-description: 在相同的网络测试环境（恶劣租房宽带 + 移动 5G 热点限制，对端为普通轻量公网云节点）下，我们将 纯 WireGuard、Tailscale（官方中继模式） 与 自建 XConnect Zero 体系 进行了基准压测对比：
+description: '在相同网络测试环境下，对比纯 WireGuard、Tailscale 官方中继与自建 XConnect Zero 的基准压测结果，并给出工程反思。'
 entity: xconnect-zero
 doc_type: blog
 lang: zh
@@ -13,7 +13,6 @@ tags:
 - xconnect
 - zero-trust
 - networking
-- indie-dev
 weight: 4
 series: xconnect-zero-trust-network
 cover: /content/04-infra-platform/assets/cover-column.webp

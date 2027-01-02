@@ -1,11 +1,13 @@
 ---
 title: "Indie Developer Observer Program (06/12): Codex Task Tool-Call Tracing and Behavior Auditing"
-description: "Status: Outline (evidence pending, not ready for final draft) | Template: Hands-on walkthrough"
+description: 'Outline for episode 6 of the Indie Developer Observer Program: trace Codex task tool calls and audit their behavior.'
 entity: open-platform
 doc_type: blog
 lang: en
 status: published
 cover: /content/03-observability/assets/cover-column.webp
+tags:
+  - observability
 ---
 
 # Indie Developer Observer Program (06/12): Codex Task Tool-Call Tracing and Behavior Auditing

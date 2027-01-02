@@ -5,6 +5,8 @@ entity: open-platform
 doc_type: blog
 lang: en
 status: published
+tags:
+  - observability
 ---
 
 # Fact sheet | After Running a Solo SaaS with AI for a Quarter, Will I Keep Using Observability SaaS?

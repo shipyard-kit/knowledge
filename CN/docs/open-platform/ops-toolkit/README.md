@@ -7,7 +7,6 @@ lang: zh
 slug: platform-ops-toolkit
 status: published
 tags:
-- docs
 - open-platform
 - operations
 - gitops

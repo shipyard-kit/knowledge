@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: runbook
 lang: en
 status: published
+tags:
+  - open-platform
+  - architecture
+  - runbook
 ---
 
 # Architecture Case Study: Optimizing Serverless Static Asset Traffic Through Frontend Router Quotas and Multi-Environment CDN Contracts

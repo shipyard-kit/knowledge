@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: architecture
 lang: zh
 status: published
+tags:
+  - open-platform
+  - postgresql
+  - observability
 ---
 
 # PostgreSQL 架构选型与 Observability (可观测性) 接入指南

@@ -7,7 +7,7 @@ lang: zh
 slug: information-architecture
 status: published
 tags:
-- docs
+  - architecture
 ---
 
 # 信息架构

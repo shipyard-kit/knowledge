@@ -7,6 +7,9 @@ doc_type: reference
 lang: zh
 status: published
 slug: xconnect-zero-one-gateway-plan
+tags:
+  - xconnect-zero
+  - architecture
 ---
 
 # XConnect Zero / Gateway / One 首期闭环规划与实施记录

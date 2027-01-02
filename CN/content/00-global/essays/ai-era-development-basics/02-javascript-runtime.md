@@ -1,11 +1,13 @@
 ---
 title: "AI 时代开发基础（02/10）：JavaScript 运行时环境与执行边界"
-description: 很多初学 Web 的人会产生一个错觉
+description: '说明 JavaScript 语言与浏览器、Node.js 等运行时的区别，以及运行环境如何决定代码能访问的能力。'
 entity: open-platform
 doc_type: blog
 lang: zh
 status: published
 cover: /content/00-global/assets/cover-column.webp
+tags:
+  - architecture
 ---
 
 # AI 时代开发基础（02/10）：JavaScript 运行时环境与执行边界

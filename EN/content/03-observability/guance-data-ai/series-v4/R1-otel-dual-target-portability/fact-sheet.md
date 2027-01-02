@@ -5,6 +5,8 @@ entity: open-platform
 doc_type: blog
 lang: en
 status: published
+tags:
+  - observability
 ---
 
 # Fact sheet | R1 | Platform-Switch Drill: Can One OTel Stream Feed Both Self-Hosted and Guance Cloud?

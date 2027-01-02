@@ -7,6 +7,9 @@ lang: zh
 status: published
 cover: /content/02-iac-devops/assets/cover-column.webp
 legacy_suffix: zh
+tags:
+  - ai-gateway
+  - gitops
 ---
 # AI Aggregator：GitOps 声明路径与 Vault 凭据全景规格说明书
 

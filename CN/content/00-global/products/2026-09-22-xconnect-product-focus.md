@@ -12,6 +12,7 @@ tags:
   - xconnect
   - xconnect-zero
   - zero-trust
+  - networking
 legacy_suffix: zh
 categories:
   - 产品动态

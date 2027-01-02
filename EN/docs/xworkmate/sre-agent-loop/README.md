@@ -13,8 +13,6 @@ tags:
 - agent-teams
 - operations
 - mcp
-- vault
-- docs
 ---
 
 # XWorkmate Composable SRE / OPS / Alert / CodeAgent Closed-Loop Plugin Plan Overview

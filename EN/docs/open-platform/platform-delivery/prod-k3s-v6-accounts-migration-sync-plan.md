@@ -6,6 +6,10 @@ doc_type: reference
 lang: en
 status: published
 slug: prod-k3s-v6-accounts-migration-sync-plan
+tags:
+  - open-platform
+  - k3s
+  - operations
 ---
 
 # V5 → V6 Accounts Standalone Migration API and Snapshot Alignment Plan

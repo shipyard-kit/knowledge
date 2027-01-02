@@ -5,6 +5,11 @@ entity: xconnect
 doc_type: reference
 lang: en
 status: published
+tags:
+  - xconnect
+  - networking
+  - security
+  - open-platform
 ---
 
 # XConnect Gateway Public Secure Transport Entry Point

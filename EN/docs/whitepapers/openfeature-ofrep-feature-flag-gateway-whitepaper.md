@@ -13,9 +13,7 @@ tags:
   - gitops
   - cloudflare
   - observability
-  - vault
   - architecture
-  - website
   - xworkmate
 ---
 

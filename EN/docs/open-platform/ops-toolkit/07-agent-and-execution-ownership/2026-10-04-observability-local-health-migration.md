@@ -5,6 +5,11 @@ entity: open-platform
 doc_type: runbook
 lang: en
 status: published
+tags:
+  - open-platform
+  - observability
+  - operations
+  - runbook
 ---
 
 # P0a: Observability Local Grafana Health Check Ownership Migration

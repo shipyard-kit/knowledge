@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: runbook
 lang: zh
 status: published
+tags:
+  - open-platform
+  - architecture
+  - runbook
 ---
 
 # 案例：web-saas 泛域名证书从未真正复用过（2026-07-28 ~ 2026-07-31）

@@ -12,7 +12,6 @@ categories:
   - Workshop
 tags:
   - workshop
-  - ai-saas-observability
   - observability
   - operations
   - sre

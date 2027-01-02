@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - open-platform
+  - cloud-neutral
+  - multi-cloud
 ---
 
 # 云厂商中立的共享 Vault IaC 流水线设计

@@ -5,6 +5,11 @@ entity: open-platform
 doc_type: architecture
 lang: zh
 status: published
+tags:
+  - open-platform
+  - cloud-neutral
+  - vault
+  - security
 ---
 
 # 云厂商中立的 OIDC 与节点部署

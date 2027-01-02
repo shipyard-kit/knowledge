@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - open-platform
+  - multi-cloud
+  - gitops
 ---
 
 # 统一多云 IaC State 验证用例

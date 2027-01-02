@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: architecture
 lang: zh
 status: published
+tags:
+  - open-platform
+  - networking
+  - architecture
 ---
 
 # UAT Serverless 运行时拓扑、路由契约与全链路验证指南

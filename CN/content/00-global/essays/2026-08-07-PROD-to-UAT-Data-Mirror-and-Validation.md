@@ -7,6 +7,8 @@ lang: zh
 status: published
 cover: /content/00-global/assets/cover-column.webp
 legacy_suffix: zh
+tags:
+  - security
 ---
 
 # PROD 到 UAT 数据安全同步实践：熔断保护、Schema 契约与自动化验证闭环

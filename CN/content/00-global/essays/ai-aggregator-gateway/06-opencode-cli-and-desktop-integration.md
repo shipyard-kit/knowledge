@@ -7,6 +7,8 @@ lang: zh
 status: published
 cover: /content/00-global/assets/cover-column.webp
 legacy_suffix: zh
+tags:
+  - ai-gateway
 ---
 # OpenCode CLI 与桌面 App 接入 AI Gateway
 

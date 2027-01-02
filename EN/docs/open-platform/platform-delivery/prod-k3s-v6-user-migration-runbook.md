@@ -5,6 +5,11 @@ entity: open-platform
 doc_type: runbook
 lang: en
 status: published
+tags:
+  - open-platform
+  - k3s
+  - operations
+  - runbook
 ---
 
 # V5 → V6 User Migration Runbook

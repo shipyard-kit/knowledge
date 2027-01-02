@@ -6,6 +6,8 @@ doc_type: blog
 lang: zh
 status: published
 cover: /content/02-iac-devops/assets/cover-column.webp
+tags:
+  - gitops
 ---
 
 # 云基础设施 DevSecOps 基线与代际演进目录索引 (PROD V2 - V6)

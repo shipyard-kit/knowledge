@@ -7,6 +7,10 @@ lang: zh
 slug: overview
 status: published
 updated: 2027-01-02
+tags:
+  - cloud-neutral
+  - multi-cloud
+  - whitepaper
 ---
 
 # XWorkTech 架构白皮书系列总览

@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: runbook
 lang: en
 status: published
+tags:
+  - open-platform
+  - operations
+  - runbook
 ---
 
 # UAT Accounts schema repair — 2026-10-04

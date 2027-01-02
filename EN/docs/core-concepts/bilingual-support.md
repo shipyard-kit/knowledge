@@ -7,7 +7,7 @@ lang: en
 slug: bilingual-support
 status: published
 tags:
-- docs
+  - operations
 ---
 
 # Bilingual support

@@ -6,6 +6,8 @@ doc_type: blog
 lang: zh
 status: published
 cover: /content/00-global/assets/cover-column.webp
+tags:
+  - ai-collaboration
 ---
 
 # AI 与日常 · 从选题到 AI 辅助创作

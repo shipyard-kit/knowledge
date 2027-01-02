@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - open-platform
+  - architecture
 ---
 
 # Agent workflow_dispatch 目录

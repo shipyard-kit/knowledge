@@ -5,6 +5,10 @@ entity: xconnect
 doc_type: guide
 lang: zh
 status: published
+tags:
+  - xconnect
+  - networking
+  - operations
 ---
 
 # XConnect 用户向导与排障指南

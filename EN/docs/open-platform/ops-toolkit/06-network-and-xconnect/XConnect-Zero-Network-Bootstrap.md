@@ -5,6 +5,10 @@ entity: xconnect-zero
 doc_type: reference
 lang: en
 status: published
+tags:
+  - xconnect-zero
+  - networking
+  - open-platform
 ---
 
 # XConnect Zero network bootstrap workflow

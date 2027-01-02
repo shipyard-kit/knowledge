@@ -10,7 +10,6 @@ tags:
 - xconnect-zero
 - architecture
 - security
-- website
 ---
 
 # End-to-End Wire Contracts, Data Models, and Console Alignment Specification

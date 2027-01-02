@@ -5,6 +5,8 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+tags:
+  - observability
 ---
 
 # 面板搬家，最难的是查询口径对上🧐

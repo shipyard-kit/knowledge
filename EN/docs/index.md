@@ -6,6 +6,9 @@ doc_type: reference
 lang: en
 status: published
 updated: 2026-12-29
+tags:
+  - open-platform
+  - architecture
 ---
 
 # XWorkTech Documentation

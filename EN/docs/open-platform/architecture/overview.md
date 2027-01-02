@@ -5,6 +5,8 @@ entity: open-platform
 doc_type: architecture
 lang: en
 status: published
+tags:
+  - open-platform
 ---
 
 # XWorkTech Documentation

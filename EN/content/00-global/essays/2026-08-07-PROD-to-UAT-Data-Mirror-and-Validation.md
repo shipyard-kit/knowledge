@@ -6,6 +6,8 @@ doc_type: blog
 lang: en
 status: published
 cover: /content/00-global/assets/cover-column.webp
+tags:
+  - security
 ---
 
 # Safe PROD-to-UAT Data Mirroring: Circuit Breakers, Schema Contracts, and Automated Validation

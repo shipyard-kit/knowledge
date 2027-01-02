@@ -12,7 +12,6 @@ tags:
 - multi-cloud
 - vault
 - mcp
-- architecture
 ---
 
 # 场景白皮书（`finops`）：FinOps 多云成本归因与协作闭环（`finops-cost-governance`）

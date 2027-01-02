@@ -12,7 +12,6 @@ tags:
 - xworkmate
 - deepseek-harness
 - architecture
-- docs
 ---
 
 # XWorkmate（开箱即用的 DeepSeek Harness 发行版）工程参考与架构总览

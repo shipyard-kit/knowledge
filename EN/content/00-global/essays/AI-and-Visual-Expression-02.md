@@ -6,6 +6,8 @@ doc_type: blog
 lang: en
 status: published
 cover: /content/00-global/assets/cover-column.webp
+tags:
+  - ai-collaboration
 ---
 
 # AI and Everyday Life · How I Started Making Videos This Way

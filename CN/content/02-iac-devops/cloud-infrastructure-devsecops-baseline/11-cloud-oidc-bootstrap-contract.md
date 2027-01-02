@@ -7,6 +7,9 @@ lang: zh
 status: published
 cover: /content/02-iac-devops/assets/cover-column.webp
 legacy_suffix: zh
+tags:
+  - multi-cloud
+  - gitops
 ---
 # 多云身份 Bootstrap 与状态契约
 

@@ -10,6 +10,7 @@ lang: zh
 status: published
 tags:
   - observability
+  - architecture
 legacy_suffix: zh
 ---
 

@@ -13,8 +13,6 @@ tags:
 - deepseek-harness
 - ai-workspace
 - mcp
-- fluxgate
-- docs
 ---
 
 # 00 · Local Baseline Verification Summary and Technology Selection Rationale (Read-Only Audit Baseline)

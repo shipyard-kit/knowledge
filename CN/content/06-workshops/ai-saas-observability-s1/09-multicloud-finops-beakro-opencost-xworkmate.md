@@ -12,9 +12,9 @@ categories:
   - 工作坊
 tags:
   - workshop
-  - ai-saas-observability
   - finops
   - xworkmate
+  - observability
 ---
 
 ## 引言：让每一类工具站在最合适的位置

@@ -7,7 +7,7 @@ lang: en
 slug: overview
 status: published
 tags:
-- docs
+  - operations
 ---
 
 # Integrations overview

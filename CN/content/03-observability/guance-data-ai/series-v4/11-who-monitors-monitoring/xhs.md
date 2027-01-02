@@ -5,6 +5,8 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+tags:
+  - observability
 ---
 
 # 监控坏了，谁来监控监控？🤯

@@ -5,6 +5,11 @@ entity: open-platform
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - open-platform
+  - postgresql
+  - vault
+  - security
 ---
 
 # Supabase Account DB 初始化

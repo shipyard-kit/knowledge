@@ -5,6 +5,8 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+tags:
+  - observability
 ---
 
 # Fact sheet｜Agent没有报错，为什么我的任务一直跑不完？

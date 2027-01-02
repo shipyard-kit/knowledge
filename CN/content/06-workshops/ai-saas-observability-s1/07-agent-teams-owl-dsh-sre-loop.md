@@ -12,10 +12,10 @@ categories:
   - 工作坊
 tags:
   - workshop
-  - ai-saas-observability
   - xworkmate
   - ai-agents
   - sre
+  - observability
 ---
 
 ## 一、从 15 分钟假象到 7 小时真相：接入观测云 Owl 与多数据源

@@ -13,8 +13,6 @@ tags:
 - deepseek-harness
 - ai-workspace
 - mcp
-- fluxgate
-- docs
 ---
 
 # 00 · 本地现状核验摘要与技术选型决策依据（只读审计基线）

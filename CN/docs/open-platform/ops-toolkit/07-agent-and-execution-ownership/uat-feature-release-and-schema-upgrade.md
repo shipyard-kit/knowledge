@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - open-platform
+  - architecture
 ---
 
 # UAT 特性验收与原地 Schema 升级工作流

@@ -5,6 +5,11 @@ entity: open-platform
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - open-platform
+  - multi-cloud
+  - vault
+  - security
 ---
 
 # 多云架构 CI/CD OIDC 免密认证指南

@@ -10,7 +10,6 @@ category: reference
 tags:
 - xconnect
 - gitops
-- release
 ---
 
 # XConnect GitOps + Flagger Canary Promotion Core API Checkpoints Whitepaper

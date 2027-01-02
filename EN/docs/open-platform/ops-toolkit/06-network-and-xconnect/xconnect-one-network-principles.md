@@ -6,6 +6,11 @@ doc_type: reference
 lang: en
 status: published
 slug: ops-toolkit/06-network-and-xconnect/xconnect-one-network-principles.zh-CN
+tags:
+  - xconnect
+  - networking
+  - architecture
+  - open-platform
 ---
 # XConnect One Network Design Principles
 

@@ -1,10 +1,13 @@
 ---
 title: "R3 | Given Only Read-Only Tools, Can AI Explain Anomalies?"
-description: "Status: Backup outline (no extra episode count; can replace #10) | Template: Hands-on walkthrough | XHS title: AI can look but not touch—is it still useful?"
+description: 'Backup outline on whether AI can explain an anomaly from observability data when it is given only read-only tools.'
 entity: open-platform
 doc_type: blog
 lang: en
 status: published
+tags:
+  - observability
+  - mcp
 ---
 
 # R3 | Given Only Read-Only Tools, Can AI Explain Anomalies?

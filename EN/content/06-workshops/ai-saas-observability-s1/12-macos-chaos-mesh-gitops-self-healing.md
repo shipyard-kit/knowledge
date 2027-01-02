@@ -12,10 +12,10 @@ categories:
   - Workshop
 tags:
   - workshop
-  - ai-saas-observability
   - sre
   - gitops
   - k3s
+  - observability
 ---
 
 ## Introduction: Moving Chaos Drills to a Zero-Risk Local Lab

@@ -12,7 +12,6 @@ date: 2026-12-31
 author: Haitao Pan / XWork Technologies LLC
 category: reference
 tags:
-  - docs
   - cloudflare
   - fluxgate
   - observability

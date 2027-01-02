@@ -5,6 +5,8 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+tags:
+  - observability
 ---
 
 # Fact sheet｜Codex的一次任务，到底调用了多少次工具？

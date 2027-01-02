@@ -6,6 +6,8 @@ doc_type: reference
 lang: zh
 slug: core-api-v1-surface-inventory
 status: published
+tags:
+  - networking
 ---
 
 # Core API v1 全量路由、SSR 与后端 API 动态盘点清单

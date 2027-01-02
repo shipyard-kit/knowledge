@@ -17,6 +17,7 @@ tags:
   - open-platform
   - xworkmate
   - mcp
+  - cloud-neutral
 ---
 # Shipyard 2026 Architecture Notes (4/4): Cloud-Neutral Decoupling & Open Platform / XWorkMate Boundaries
 

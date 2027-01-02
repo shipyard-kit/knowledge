@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: solution
 lang: en
 status: published
+tags:
+  - open-platform
+  - architecture
 ---
 
 # products/solution — Product Solutions

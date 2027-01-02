@@ -5,6 +5,11 @@ entity: open-platform
 doc_type: whitepaper
 lang: en
 status: published
+tags:
+  - fluxgate
+  - cloudflare
+  - k3s
+  - whitepaper
 ---
 
 # `marketing-email-service` Hybrid Dispatch Architecture Design: Cloudflare Workers Primary + VPS/K3s Go Independent Fallback (Based on Fluxgate `hybrid_proxy`)

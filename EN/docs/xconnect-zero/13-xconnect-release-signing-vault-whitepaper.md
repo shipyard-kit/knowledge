@@ -5,6 +5,10 @@ entity: xconnect-zero
 doc_type: whitepaper
 lang: en
 status: published
+tags:
+  - xconnect-zero
+  - vault
+  - whitepaper
 ---
 
 # XConnect Release Signing Certificates and Vault Management Whitepaper

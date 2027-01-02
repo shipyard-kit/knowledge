@@ -6,6 +6,8 @@ doc_type: blog
 lang: en
 status: published
 cover: /content/00-global/assets/cover-column.webp
+tags:
+  - operations
 ---
 
 # WeChat as a Creator Platform: Comparing ROI Across Text, Articles, and Video

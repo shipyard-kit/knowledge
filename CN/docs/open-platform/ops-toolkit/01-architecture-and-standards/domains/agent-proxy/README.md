@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: architecture
 lang: zh
 status: published
+tags:
+  - open-platform
+  - architecture
 ---
 
 # 加速代理与网关域 (Domain: agent-proxy)

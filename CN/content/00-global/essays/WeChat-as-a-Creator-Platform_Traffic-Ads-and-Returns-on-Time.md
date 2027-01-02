@@ -6,6 +6,8 @@ doc_type: blog
 lang: zh
 status: published
 cover: /content/00-global/assets/cover-column.webp
+tags:
+  - operations
 ---
 
 # 微信平台| 文字、图文与视频的投入产出比较

@@ -7,7 +7,7 @@ lang: en
 slug: sync-pipeline
 status: published
 tags:
-- docs
+  - operations
 ---
 
 # Sync pipeline

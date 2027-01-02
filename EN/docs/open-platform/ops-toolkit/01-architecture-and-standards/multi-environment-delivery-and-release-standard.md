@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: architecture
 lang: en
 status: published
+tags:
+  - open-platform
+  - multi-cloud
+  - architecture
 ---
 
 # 多云多环境交付与发布规范

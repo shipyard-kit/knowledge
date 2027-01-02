@@ -5,6 +5,9 @@ entity: xconnect
 doc_type: guide
 lang: zh
 status: published
+tags:
+  - xconnect
+  - architecture
 ---
 
 # CN 环境 iOS（iPhone / iPad）海外软件安装指南（切换海外 Apple ID）

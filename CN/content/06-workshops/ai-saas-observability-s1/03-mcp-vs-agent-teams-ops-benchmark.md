@@ -12,10 +12,10 @@ categories:
   - 工作坊
 tags:
   - workshop
-  - ai-saas-observability
   - mcp
   - ai-agents
   - sre
+  - observability
 ---
 
 ## 一、问题：AI 巡检的“好不好用”怎么比？

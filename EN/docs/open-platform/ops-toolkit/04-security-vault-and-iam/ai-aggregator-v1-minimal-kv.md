@@ -5,6 +5,11 @@ entity: open-platform
 doc_type: reference
 lang: en
 status: published
+tags:
+  - open-platform
+  - ai-gateway
+  - vault
+  - security
 ---
 
 # AI Aggregator v1 minimal Vault KV contract

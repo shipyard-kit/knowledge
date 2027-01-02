@@ -7,7 +7,6 @@ description: 整合已上线的直装双镜像（dl.svc.plus / cn-dl.svc.plus + 
 slug: unified-package-repository-plan
 lang: zh
 tags:
-- release
 - cloudflare
 - vault
 - gitops

@@ -10,21 +10,11 @@ updated: 2027-01-01
 date: 2026-12-04
 category: reference
 tags:
-- website
 - security
-- docs
-- release
-- xconnect
-- xconnect-zero
-- xworkmate
-- ai-workspace
-- fluxgate
 - observability
 - open-platform
-- postgresql
-- cloudflare
+- cloud-neutral
 - architecture
-- operations
 ---
 
 # 云中立 SaaS 平台架构与演进白皮书

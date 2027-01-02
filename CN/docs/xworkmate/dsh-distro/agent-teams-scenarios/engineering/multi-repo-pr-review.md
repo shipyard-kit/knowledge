@@ -12,7 +12,6 @@ tags:
 - operations
 - security
 - mcp
-- architecture
 ---
 
 # 场景白皮书（`engineering`）：多仓 PR 联合评审 & 安全门禁（`multi-repo-pr-review`）

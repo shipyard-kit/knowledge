@@ -7,6 +7,8 @@ lang: zh
 status: published
 cover: /content/04-infra-platform/assets/cover-column.webp
 legacy_suffix: zh
+tags:
+  - architecture
 ---
 # CPA 人工 OAuth TLDR：OpenAI / Anthropic / xAI / Google
 

@@ -6,6 +6,10 @@ doc_type: blog
 lang: zh
 status: planning-evidence-pending
 article_no: 3
+tags:
+  - agent-teams
+  - ai-agents
+  - observability
 ---
 
 # 03｜同一场线上排障：Coding Agent 和观测 Agent 谁更适合独立开发者？

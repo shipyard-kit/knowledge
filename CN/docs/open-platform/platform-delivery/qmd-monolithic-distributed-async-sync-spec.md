@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - open-platform
+  - architecture
 ---
 
 # QMD 单体运行与分布式异步同步架构规范

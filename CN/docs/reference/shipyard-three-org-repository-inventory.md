@@ -5,6 +5,8 @@ entity: open-platform
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - operations
 ---
 
 # 三组织仓库归类与迁移清单

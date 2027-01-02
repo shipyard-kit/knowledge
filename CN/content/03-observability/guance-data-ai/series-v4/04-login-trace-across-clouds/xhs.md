@@ -5,6 +5,8 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+tags:
+  - observability
 ---
 
 # 一个登录请求到底去了哪里？🧭

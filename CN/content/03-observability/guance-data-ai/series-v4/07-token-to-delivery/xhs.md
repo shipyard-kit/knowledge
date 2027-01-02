@@ -1,10 +1,12 @@
 ---
 title: Token用得多，不代表真的干成了
-description: 状态：大纲（证据未就绪，暂不成稿）
+description: '说明 Token 用得多并不等于完成了交付，以及如何用观测数据核对消耗是否换来结果。'
 entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+tags:
+  - observability
 ---
 
 # Token用得多，不代表真的干成了

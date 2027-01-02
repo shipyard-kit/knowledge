@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: architecture
 lang: en
 status: published
+tags:
+  - open-platform
+  - operations
+  - architecture
 ---
 
 # Site Migration Toolkit: AI-Driven Site-Level Automated Migration and Disaster Recovery Solution

@@ -1,11 +1,13 @@
 ---
 title: "独立开发观察者计划（08/12）：无报错场景下 Agent 任务死循环的观测定位"
-description: 状态：大纲（证据未就绪，暂不成稿）｜模板：故障复盘型
+description: '独立开发观察者计划第 8 篇大纲：在没有报错时，观测并定位 Agent 任务死循环。'
 entity: open-platform
 doc_type: blog
 lang: zh
 status: published
 cover: /content/03-observability/assets/cover-column.webp
+tags:
+  - observability
 ---
 
 # 独立开发观察者计划（08/12）：无报错场景下 Agent 任务死循环的观测定位

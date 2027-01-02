@@ -5,6 +5,11 @@ entity: open-platform
 doc_type: runbook
 lang: zh
 status: published
+tags:
+  - open-platform
+  - postgresql
+  - operations
+  - runbook
 ---
 
 # 统一数据库备份与灾备方案 (PostgreSQL)

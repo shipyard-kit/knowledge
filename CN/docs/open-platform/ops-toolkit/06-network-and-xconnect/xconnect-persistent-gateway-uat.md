@@ -5,6 +5,10 @@ entity: xconnect
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - xconnect
+  - networking
+  - open-platform
 ---
 
 # UAT 持久 XConnect Gateway

@@ -6,6 +6,9 @@ doc_type: blog
 lang: en
 status: published
 cover: /content/04-infra-platform/assets/cover-column.webp
+tags:
+  - ai-gateway
+  - architecture
 ---
 # AI Gateway Unified Entrypoint: Design, Home-Lab Status, and Implementation Tasks
 

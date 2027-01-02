@@ -1,11 +1,13 @@
 ---
 title: "Indie Developer Observer Program (07/12): Quantifying ROI from Token Consumption to Engineering Delivery"
-description: "Status: Outline (evidence pending, not ready for final draft) | Template: Cost ledger"
+description: 'Outline for episode 7 of the Indie Developer Observer Program: quantify the return from token consumption through engineering delivery.'
 entity: open-platform
 doc_type: blog
 lang: en
 status: published
 cover: /content/03-observability/assets/cover-column.webp
+tags:
+  - observability
 ---
 
 # Indie Developer Observer Program (07/12): Quantifying ROI from Token Consumption to Engineering Delivery

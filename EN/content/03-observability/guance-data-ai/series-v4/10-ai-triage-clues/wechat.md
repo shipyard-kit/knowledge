@@ -1,11 +1,14 @@
 ---
 title: "Indie Developer Observer Program (10/12): AI-Automated Alert Triage and Clue Aggregation from Observability Data"
-description: "Status: Outline (evidence pending, not ready for final draft) | Template: Q&A breakdown"
+description: 'Outline for episode 10 of the Indie Developer Observer Program: AI-assisted alert triage and clue aggregation from observability data.'
 entity: open-platform
 doc_type: blog
 lang: en
 status: published
 cover: /content/03-observability/assets/cover-column.webp
+tags:
+  - observability
+  - sre
 ---
 
 # Indie Developer Observer Program (10/12): AI-Automated Alert Triage and Clue Aggregation from Observability Data

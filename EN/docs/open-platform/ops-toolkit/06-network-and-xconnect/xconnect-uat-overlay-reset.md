@@ -5,6 +5,10 @@ entity: xconnect
 doc_type: reference
 lang: en
 status: published
+tags:
+  - xconnect
+  - networking
+  - open-platform
 ---
 
 # UAT XConnect overlay reset and address/key policy

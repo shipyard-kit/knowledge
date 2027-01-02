@@ -7,7 +7,7 @@ lang: en
 slug: quickstart
 status: published
 tags:
-- docs
+  - operations
 ---
 
 # Quickstart

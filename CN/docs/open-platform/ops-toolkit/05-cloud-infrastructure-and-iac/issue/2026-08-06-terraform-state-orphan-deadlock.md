@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - open-platform
+  - gitops
 ---
 
 # 案例：Terraform state 里的孤儿实例让 provision 永久卡死（2026-08-06）

@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: runbook
 lang: zh
 status: published
+tags:
+  - open-platform
+  - architecture
+  - runbook
 ---
 
 # 架构案例：Serverless 前端静态资产穿透 Frontend Router 额度优化与多环境 CDN 契约落地

@@ -7,7 +7,7 @@ lang: en
 slug: legacy-docs
 status: published
 tags:
-- docs
+  - operations
 ---
 
 # Legacy docs map

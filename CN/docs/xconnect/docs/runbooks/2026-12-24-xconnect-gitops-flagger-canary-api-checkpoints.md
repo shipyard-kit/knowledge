@@ -10,7 +10,6 @@ category: reference
 tags:
 - xconnect
 - gitops
-- release
 ---
 
 # XConnect GitOps + Flagger Canary 晋级发布核心 API 检查点白皮书

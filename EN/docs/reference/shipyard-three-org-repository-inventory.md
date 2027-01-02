@@ -5,6 +5,8 @@ entity: open-platform
 doc_type: reference
 lang: en
 status: published
+tags:
+  - operations
 ---
 
 # Three-Organization Repository Classification and Migration Inventory

@@ -12,7 +12,6 @@ tags:
 - security
 - agent-teams
 - architecture
-- docs
 ---
 
 # 04 · Vault KV v2 凭据治理、安全红线与分阶段落地路线图

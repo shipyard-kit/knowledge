@@ -14,7 +14,6 @@ tags:
 - xworkmate
 - mcp
 - agent-teams
-- docs
 ---
 
 # 02 · DSH Plugin Integration, Community A2A Evaluation, and DSH Headless Worker Design

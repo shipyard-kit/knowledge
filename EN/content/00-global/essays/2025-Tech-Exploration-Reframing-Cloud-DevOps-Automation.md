@@ -6,6 +6,8 @@ doc_type: blog
 lang: en
 status: published
 cover: /content/00-global/assets/cover-column.webp
+tags:
+  - multi-cloud
 ---
 
 # 2025: Rebuilding an Engineering Mental Model in a Multi-Cloud Reality

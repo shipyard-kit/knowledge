@@ -7,7 +7,7 @@ lang: en
 slug: docs-svc-plus
 status: published
 tags:
-- docs
+  - operations
 ---
 
 # docs.svc.plus

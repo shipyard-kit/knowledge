@@ -1,10 +1,12 @@
 ---
 title: AI写完了，怎么确认没变差？
-description: 状态：大纲（证据未就绪，暂不成稿）
+description: '说明 AI 写完并发布后，如何用发布前后的观测数据确认系统没有变差。'
 entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+tags:
+  - observability
 ---
 
 # AI写完了，怎么确认没变差？

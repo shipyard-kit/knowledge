@@ -12,10 +12,10 @@ categories:
   - Workshop
 tags:
   - workshop
-  - ai-saas-observability
   - mcp
   - ai-agents
   - sre
+  - observability
 ---
 
 ## 1. The Problem: How Do You Fairly Compare AI Operations Tools?

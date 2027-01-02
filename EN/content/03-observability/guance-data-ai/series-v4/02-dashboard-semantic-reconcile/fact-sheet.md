@@ -5,6 +5,8 @@ entity: open-platform
 doc_type: blog
 lang: en
 status: published
+tags:
+  - observability
 ---
 
 # Fact sheet | AI-Assisted Grafana Dashboard Migration: From JSON to Guance Cloud Config with Rollback

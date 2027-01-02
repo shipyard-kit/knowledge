@@ -5,8 +5,6 @@ slug: xconnect-download-page-and-dual-mirror-plan
 lang: en
 tags:
 - xconnect
-- release
-- website
 - cloudflare
 - vault
 - gitops

@@ -10,7 +10,6 @@ status: published
 updated: 2026-12-29
 tags:
   - xworkmate
-  - docs
   - gitops
 ---
 

@@ -6,6 +6,8 @@ doc_type: reference
 lang: en
 slug: core-api-v1-surface-inventory
 status: published
+tags:
+  - networking
 ---
 
 # Core API v1 Complete Routes, SSR, and Backend API Dynamic Surface Inventory

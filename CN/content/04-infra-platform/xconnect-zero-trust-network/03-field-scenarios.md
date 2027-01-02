@@ -13,7 +13,6 @@ tags:
 - xconnect
 - zero-trust
 - networking
-- indie-dev
 weight: 3
 series: xconnect-zero-trust-network
 cover: /content/04-infra-platform/assets/cover-column.webp

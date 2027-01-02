@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - open-platform
+  - ai-agents
 ---
 
 # 本机 QMD：跨 Code APP 接力与 Knowledge 向量归档

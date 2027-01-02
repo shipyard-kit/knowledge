@@ -12,7 +12,6 @@ tags:
 - gitops
 - cloudflare
 - multi-cloud
-- release
 ---
 
 # Flux / Flagger Canary 外部弹性卸载白皮书（Cloud Run + 15–60 min TTL 自动清理）

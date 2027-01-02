@@ -6,6 +6,8 @@ doc_type: blog
 lang: en
 status: published
 cover: /content/02-iac-devops/assets/cover-column.webp
+tags:
+  - gitops
 ---
 # PROD V4 → V5: Baseline and Upgrade Retrospective Index
 

@@ -6,6 +6,9 @@ entity: xconnect
 doc_type: blog
 lang: en
 status: published
+tags:
+  - xconnect
+  - networking
 ---
 
 # XConnect Architectural Evolution: From Automation Script to Multi-Platform Acceleration Network

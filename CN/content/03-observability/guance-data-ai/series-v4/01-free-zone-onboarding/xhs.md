@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+tags:
+  - observability
+  - finops
 ---
 
 # 低成本 SaaS 拼好了，还差一双眼睛👀

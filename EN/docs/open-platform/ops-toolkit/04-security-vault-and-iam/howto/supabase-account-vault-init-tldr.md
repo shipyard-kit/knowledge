@@ -1,10 +1,15 @@
 ---
 title: Supabase Debug Environment Vault Initialization TL;DR
-description: The debug environment is managed as dev, mapped to its corresponding Supabase project
+description: 'TL;DR for initializing Vault in the Supabase debug environment. The debug environment is managed as dev and mapped to its corresponding Supabase project.'
 entity: open-platform
 doc_type: reference
 lang: en
 status: published
+tags:
+  - open-platform
+  - postgresql
+  - vault
+  - security
 ---
 
 # Supabase Debug Environment Vault Initialization TL;DR

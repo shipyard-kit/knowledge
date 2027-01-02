@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: blog
 lang: en
 status: published
+tags:
+  - observability
+  - finops
 ---
 
 # My Low-Cost SaaS Is Assembled, Still Missing a Pair of Eyes 👀

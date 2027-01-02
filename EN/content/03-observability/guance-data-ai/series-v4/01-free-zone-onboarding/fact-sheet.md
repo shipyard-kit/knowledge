@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: blog
 lang: en
 status: published
+tags:
+  - cloudflare
+  - postgresql
+  - observability
 ---
 
 # Fact sheet | After Cloudflare + Cloud Run + Supabase, I Added the Guance Cloud Free Zone to My Solo SaaS

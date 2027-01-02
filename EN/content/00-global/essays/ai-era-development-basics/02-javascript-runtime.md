@@ -1,11 +1,13 @@
 ---
 title: "AI-Era Dev Fundamentals (02/10): JavaScript Runtimes & Execution Boundaries"
-description: Many beginners learning Web development share a common misconception.
+description: 'Explains the difference between the JavaScript language and runtimes such as the browser and Node.js, and how the runtime decides what code can access.'
 entity: open-platform
 doc_type: blog
 lang: en
 status: published
 cover: /content/00-global/assets/cover-column.webp
+tags:
+  - architecture
 ---
 
 # AI-Era Dev Fundamentals (02/10): JavaScript Runtimes & Execution Boundaries

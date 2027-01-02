@@ -13,7 +13,6 @@ tags:
 - operations
 - postgresql
 - cloudflare
-- docs
 ---
 
 # 03 · `task-session-orchestrator` A2A 协议演进与 Go SRE 常驻 Agent 设计

@@ -6,6 +6,8 @@ doc_type: blog
 lang: zh
 status: published
 cover: /content/00-global/assets/cover-column.webp
+tags:
+  - architecture
 ---
 
 # AI 时代开发基础（06/10）：前端请求层设计与 fetch / Axios 选型

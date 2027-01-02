@@ -12,7 +12,6 @@ tags:
 - gitops
 - cloudflare
 - multi-cloud
-- release
 ---
 
 # Mode A Cloud Run Ephemeral Canary & 1-Hour Hard-Ceiling Cleanup Spec

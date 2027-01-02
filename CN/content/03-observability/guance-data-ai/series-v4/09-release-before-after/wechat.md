@@ -1,11 +1,13 @@
 ---
 title: "独立开发观察者计划（09/12）：AI 变更发布前后的可观测基线对比与回归校验"
-description: 状态：大纲（证据未就绪，暂不成稿）｜模板：对比选型型
+description: '独立开发观察者计划第 9 篇大纲：对比 AI 变更发布前后的可观测基线，并做回归校验。'
 entity: open-platform
 doc_type: blog
 lang: zh
 status: published
 cover: /content/03-observability/assets/cover-column.webp
+tags:
+  - observability
 ---
 
 # 独立开发观察者计划（09/12）：AI 变更发布前后的可观测基线对比与回归校验

@@ -7,7 +7,7 @@ lang: zh
 slug: quickstart
 status: published
 tags:
-- docs
+  - operations
 ---
 
 # 快速开始

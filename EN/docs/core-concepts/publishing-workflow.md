@@ -7,7 +7,7 @@ lang: en
 slug: publishing-workflow
 status: published
 tags:
-- docs
+  - operations
 ---
 
 # Publishing workflow

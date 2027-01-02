@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: whitepaper
 lang: en
 status: published
+tags:
+  - architecture
+  - whitepaper
 ---
 
 # Full-Stack 3-Tier End-to-End Fallback Matrix Architecture and Engineering Practice

@@ -12,10 +12,7 @@ tags:
 - deepseek-harness
 - agent-teams
 - observability
-- vault
 - operations
-- mcp
-- release
 ---
 
 # Guance Owl + XWorkmate Virtual AI Operations Team (4-Bot SRE Closed Loop) Step-by-Step Implementation, Deployment, and Agent Teams Verification Guide

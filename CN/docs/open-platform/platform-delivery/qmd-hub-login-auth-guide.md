@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: guide
 lang: zh
 status: published
+tags:
+  - open-platform
+  - architecture
 ---
 
 # QMD Hub 登录：`qmd login` 统一认证使用说明

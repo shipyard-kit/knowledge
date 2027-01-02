@@ -6,6 +6,8 @@ doc_type: blog
 lang: zh
 status: published
 cover: /content/00-global/assets/cover-column.webp
+tags:
+  - architecture
 ---
 
 # AI Native 工程观察笔记：国庆专题合集

@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: architecture
 lang: zh
 status: published
+tags:
+  - open-platform
+  - vault
+  - architecture
 ---
 
 # Akamai Cloud/Linode Vault KV

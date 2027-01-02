@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: whitepaper
 lang: en
 status: published
+tags:
+  - observability
+  - whitepaper
 ---
 
 # Observability Data Ingestion, Archiving, and Storage-Compute Separation Whitepaper

@@ -5,6 +5,9 @@ entity: xconnect
 doc_type: guide
 lang: zh
 status: published
+tags:
+  - xconnect
+  - architecture
 ---
 
 # CN 环境 Linux 海外软件安装与镜像源（Mirrors / Repo）配置指南

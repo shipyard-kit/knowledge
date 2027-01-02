@@ -5,6 +5,8 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+tags:
+  - observability
 ---
 
 # Fact sheet｜R1｜换平台演练：同一份 OTel 数据，能不能同时送进自建和观测云？

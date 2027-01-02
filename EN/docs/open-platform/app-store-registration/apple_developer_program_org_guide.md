@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: guide
 lang: en
 status: published
+tags:
+  - open-platform
+  - architecture
 ---
 
 # Apple Developer Program (Organization Account) Registration Guide Template

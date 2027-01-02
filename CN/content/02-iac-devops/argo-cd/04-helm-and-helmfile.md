@@ -6,6 +6,8 @@ doc_type: blog
 lang: zh
 status: published
 cover: /content/02-iac-devops/assets/cover-column.webp
+tags:
+  - gitops
 ---
 
 # 使用 Argo CD 管理 Helm / Helmfile  

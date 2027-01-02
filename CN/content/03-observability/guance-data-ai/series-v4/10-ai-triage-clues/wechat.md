@@ -1,11 +1,14 @@
 ---
 title: "独立开发观察者计划（10/12）：基于可观测数据的 AI 自动化告警初诊与线索聚合"
-description: 状态：大纲（证据未就绪，暂不成稿）｜模板：问答拆解型
+description: '独立开发观察者计划第 10 篇大纲：基于可观测数据做 AI 自动化告警初诊与线索聚合。'
 entity: open-platform
 doc_type: blog
 lang: zh
 status: published
 cover: /content/03-observability/assets/cover-column.webp
+tags:
+  - observability
+  - sre
 ---
 
 # 独立开发观察者计划（10/12）：基于可观测数据的 AI 自动化告警初诊与线索聚合

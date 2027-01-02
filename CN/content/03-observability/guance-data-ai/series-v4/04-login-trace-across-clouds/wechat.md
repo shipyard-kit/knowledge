@@ -6,6 +6,9 @@ doc_type: blog
 lang: zh
 status: published
 cover: /content/03-observability/assets/cover-column.webp
+tags:
+  - multi-cloud
+  - observability
 ---
 
 # 独立开发观察者计划（04/12）：跨云登录请求的全链路 Distributed Tracing 实践

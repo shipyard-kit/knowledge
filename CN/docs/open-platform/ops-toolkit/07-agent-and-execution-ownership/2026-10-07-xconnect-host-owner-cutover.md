@@ -5,6 +5,9 @@ entity: xconnect
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - xconnect
+  - open-platform
 ---
 
 # XConnect 主机归属切换门禁（2026-10-07）

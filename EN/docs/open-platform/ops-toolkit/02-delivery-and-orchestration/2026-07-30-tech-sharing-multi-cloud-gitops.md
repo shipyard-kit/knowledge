@@ -6,6 +6,10 @@ doc_type: reference
 lang: en
 status: published
 slug: 2026-07-30-tech-sharing-multi-cloud-gitops
+tags:
+  - open-platform
+  - multi-cloud
+  - gitops
 ---
 
 # Multi-Cloud Multi-Environment Docker + GitOps + Vault Automated Delivery Practices

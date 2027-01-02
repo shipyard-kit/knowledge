@@ -7,7 +7,7 @@ lang: en
 slug: content-schema
 status: published
 tags:
-- docs
+  - operations
 ---
 
 # Content schema

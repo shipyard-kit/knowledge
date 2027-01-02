@@ -5,6 +5,8 @@ entity: open-platform
 doc_type: blog
 lang: zh
 status: published
+tags:
+  - observability
 ---
 
 # Fact sheet｜Token花掉以后，怎样知道它有没有换来交付？

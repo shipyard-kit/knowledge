@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: reference
 lang: en
 status: published
+tags:
+  - open-platform
+  - multi-cloud
+  - gitops
 ---
 
 # Multi-Cloud Terraform IaC State Storage Specification

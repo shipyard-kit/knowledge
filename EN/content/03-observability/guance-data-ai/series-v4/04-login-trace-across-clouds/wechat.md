@@ -6,6 +6,9 @@ doc_type: blog
 lang: en
 status: published
 cover: /content/03-observability/assets/cover-column.webp
+tags:
+  - multi-cloud
+  - observability
 ---
 
 # Indie Developer Observer Program (04/12): End-to-End Distributed Tracing for Cross-Cloud Login Requests

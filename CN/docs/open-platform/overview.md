@@ -7,6 +7,10 @@ lang: zh
 slug: overview
 status: published
 updated: 2026-12-27
+tags:
+  - open-platform
+  - multi-cloud
+  - observability
 ---
 
 # Open Platform 开源解决方案系列总览

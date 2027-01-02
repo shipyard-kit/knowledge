@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: solution
 lang: en
 status: published
+tags:
+  - open-platform
+  - multi-cloud
+  - gitops
 ---
 
 # GCP Cloud IaC Solution: Bootstrap OIDC, Credential Tiering, and Multi-Cloud Landing Zone Onboarding

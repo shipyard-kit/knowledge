@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: solution
 lang: zh
 status: published
+tags:
+  - open-platform
+  - multi-cloud
+  - finops
 ---
 
 # 多云 FinOps 与 OpenCost 解决方案

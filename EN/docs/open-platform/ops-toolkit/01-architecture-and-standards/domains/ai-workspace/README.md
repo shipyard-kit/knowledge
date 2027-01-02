@@ -5,6 +5,10 @@ entity: xworkmate
 doc_type: architecture
 lang: en
 status: published
+tags:
+  - ai-workspace
+  - architecture
+  - open-platform
 ---
 
 # AI Workspace Core Business Domain (Domain: ai-workspace)

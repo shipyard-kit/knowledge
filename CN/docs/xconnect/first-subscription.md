@@ -5,6 +5,8 @@ entity: xconnect
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - xconnect
 ---
 
 # Shipyard 首期 · XConnect 个人首次订阅与开通

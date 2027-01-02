@@ -17,6 +17,7 @@ tags:
   - open-platform
   - xworkmate
   - mcp
+  - cloud-neutral
 legacy_suffix: zh
 ---
 # Shipyard 2026 架构笔记（4/4）：云中立底座解耦设计与 Open Platform / XWorkmate 边界

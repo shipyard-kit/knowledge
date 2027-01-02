@@ -6,6 +6,9 @@ doc_type: blog
 lang: zh
 status: published
 cover: /content/03-observability/assets/cover-column.webp
+tags:
+  - observability
+  - sre
 ---
 
 # 独立开发观察者计划（05/12）：高信噪比可行动告警（Actionable Alerts）设计与降噪

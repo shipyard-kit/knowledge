@@ -7,7 +7,7 @@ lang: zh
 slug: overview
 status: published
 tags:
-- docs
+  - architecture
 ---
 
 # 欢迎页

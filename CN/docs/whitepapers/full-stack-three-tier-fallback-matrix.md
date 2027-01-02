@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: whitepaper
 lang: zh
 status: published
+tags:
+  - architecture
+  - whitepaper
 ---
 
 # 全栈三层立体容灾矩阵架构设计与工程落地

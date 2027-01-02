@@ -6,6 +6,10 @@ doc_type: blog
 lang: en
 status: published
 cover: /content/03-observability/assets/cover-column.webp
+tags:
+  - cloudflare
+  - postgresql
+  - observability
 ---
 
 # Indie Developer Observer Program (01/12): Connecting a Cloudflare + Cloud Run + Supabase Stack to Guance Cloud Free Zone

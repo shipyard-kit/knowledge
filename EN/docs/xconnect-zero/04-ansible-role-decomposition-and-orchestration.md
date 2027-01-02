@@ -11,9 +11,7 @@ tags:
 - xconnect-zero
 - networking
 - observability
-- fluxgate
 - gitops
-- architecture
 ---
 
 # XConnect Edge Node 8-Role Responsibility Boundaries, Ownership Matrix, and Composition Plan

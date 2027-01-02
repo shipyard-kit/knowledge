@@ -7,7 +7,7 @@ lang: zh
 slug: legacy-docs
 status: published
 tags:
-- docs
+  - operations
 ---
 
 # 历史文档映射

@@ -9,9 +9,10 @@ status: published
 date: 2026-09-22 00:00:00+00:00
 category: products
 tags:
-- xconnect
-- networking
-- open-platform
+  - xconnect
+  - xconnect-zero
+  - zero-trust
+  - networking
 excerpt: A practical look at how XConnect connects AI workspaces, remote environments, and collaboration.
 categories:
   - Product Updates

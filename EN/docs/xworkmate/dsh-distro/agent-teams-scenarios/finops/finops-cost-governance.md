@@ -12,7 +12,6 @@ tags:
 - multi-cloud
 - vault
 - mcp
-- architecture
 ---
 
 # Scenario Whitepaper (`finops`): FinOps Multi-Cloud Cost Attribution & Agent Loop (`finops-cost-governance`)

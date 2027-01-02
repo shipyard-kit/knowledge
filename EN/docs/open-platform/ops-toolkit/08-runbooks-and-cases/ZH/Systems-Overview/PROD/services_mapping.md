@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: runbook
 lang: en
 status: published
+tags:
+  - open-platform
+  - architecture
+  - runbook
 ---
 
 # Control Plane Node (jp-xhttp-contabo) Service Chain and Proxy Mapping Whitepaper

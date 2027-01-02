@@ -6,6 +6,9 @@ doc_type: blog
 lang: en
 status: published
 cover: /content/00-global/assets/cover-column.webp
+tags:
+  - ai-agents
+  - architecture
 ---
 
 # Multi-Agent Shared Task Context Architecture Across Google Antigravity, GPT Codex, and Claude Code

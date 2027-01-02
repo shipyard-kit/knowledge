@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: runbook
 lang: zh
 status: published
+tags:
+  - open-platform
+  - gitops
+  - runbook
 ---
 
 # Akamai Cloud/Linode UAT 与 PROD Bootstrap Runbook

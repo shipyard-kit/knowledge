@@ -1,11 +1,15 @@
 ---
 title: PROD-K3S-V6 生产节点平滑换机迁移复盘与标准化 SOP 操作手册
-description: '---'
+description: 'PROD-K3S-V6 生产节点平滑换机迁移复盘与标准化 SOP，覆盖单节点 K3s 跨云换机、状态与数据零丢失割接，以及业务增量追平。'
 entity: open-platform
 doc_type: reference
 lang: zh
 status: published
 slug: prod-k3s-v6-host-cutover-retrospective-sop
+tags:
+  - open-platform
+  - k3s
+  - operations
 ---
 
 # PROD-K3S-V6 生产节点平滑换机迁移复盘与标准化 SOP 操作手册

@@ -6,6 +6,9 @@ doc_type: blog
 lang: zh
 status: published
 cover: /content/03-observability/assets/cover-column.webp
+tags:
+  - observability
+  - operations
 ---
 
 # 独立开发观察者计划（02/12）：AI 辅助 Grafana 面板迁移至观测云与回退方案

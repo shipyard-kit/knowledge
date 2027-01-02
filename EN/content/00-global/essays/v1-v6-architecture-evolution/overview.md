@@ -14,8 +14,6 @@ tags:
 - k3s
 - gitops
 - vault
-- postgresql
-- observability
 cover: /content/00-global/assets/cover-column.webp
 ---
 

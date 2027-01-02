@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: reference
 lang: en
 status: published
+tags:
+  - open-platform
+  - gitops
 ---
 
 # Case Study: Orphaned Instance in Terraform State Permanently Deadlocks Provision (2026-08-06)

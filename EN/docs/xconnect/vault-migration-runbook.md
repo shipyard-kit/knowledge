@@ -5,6 +5,11 @@ entity: xconnect
 doc_type: runbook
 lang: en
 status: published
+tags:
+  - xconnect
+  - vault
+  - operations
+  - runbook
 ---
 
 # XConnect + Vault Migration, Deployment, Scaling, and Rollback Runbook

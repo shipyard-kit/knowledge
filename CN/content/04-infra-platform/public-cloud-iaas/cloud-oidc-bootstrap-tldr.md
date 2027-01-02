@@ -7,6 +7,9 @@ lang: zh
 status: published
 cover: /content/04-infra-platform/assets/cover-column.webp
 legacy_suffix: zh
+tags:
+  - security
+  - architecture
 ---
 # Cloud OIDC Bootstrap：操作 TLDR
 

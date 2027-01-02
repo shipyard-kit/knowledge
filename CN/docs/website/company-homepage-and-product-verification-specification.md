@@ -7,8 +7,8 @@ lang: zh
 slug: company-homepage-and-product-verification-specification
 status: published
 tags:
-- website
 - security
+- architecture
 ---
 
 # XWork Technologies LLC 公司主页、产品矩阵与合规审核规范

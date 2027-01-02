@@ -11,7 +11,6 @@ author: shenlan
 category: design
 tags:
 - architecture
-- docs
 - gitops
 ---
 

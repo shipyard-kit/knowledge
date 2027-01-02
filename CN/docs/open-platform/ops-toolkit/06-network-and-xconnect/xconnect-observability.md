@@ -5,6 +5,11 @@ entity: xconnect
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - xconnect
+  - observability
+  - networking
+  - open-platform
 ---
 
 # XConnect Gateway 与 One 可观测性

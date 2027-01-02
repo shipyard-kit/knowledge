@@ -6,6 +6,8 @@ doc_type: blog
 lang: zh
 status: published
 cover: /content/03-observability/assets/cover-column.webp
+tags:
+  - observability
 ---
 
 # 独立开发观察者计划：AI × 可观测 SaaS 首季（v4）

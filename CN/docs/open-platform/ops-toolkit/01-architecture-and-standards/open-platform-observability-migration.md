@@ -5,6 +5,11 @@ entity: open-platform
 doc_type: runbook
 lang: zh
 status: published
+tags:
+  - open-platform
+  - observability
+  - operations
+  - runbook
 ---
 
 # Open Platform 可观测性迁移方案

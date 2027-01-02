@@ -6,6 +6,8 @@ doc_type: blog
 lang: en
 status: published
 cover: /content/00-global/assets/cover-column.webp
+tags:
+  - architecture
 ---
 
 ## IT Salon | From Bare Metal to the Cloud: Humanity's Engineering History Against Complexity

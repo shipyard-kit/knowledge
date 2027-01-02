@@ -6,6 +6,9 @@ doc_type: blog
 lang: en
 status: published
 cover: /content/00-global/assets/cover-column.webp
+tags:
+  - multi-cloud
+  - architecture
 ---
 
 # Cloud Computing Architecture Review: What the "De-Clouding" Controversy Reveals About Multi-Cloud Evolution and Provider Boundaries

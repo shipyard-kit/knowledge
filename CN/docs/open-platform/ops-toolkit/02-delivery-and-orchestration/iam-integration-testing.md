@@ -5,6 +5,10 @@ entity: open-platform
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - open-platform
+  - security
+  - gitops
 ---
 
 # iam.svc.plus 自动测试与手动验收

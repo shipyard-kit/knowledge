@@ -5,6 +5,11 @@ entity: open-platform
 doc_type: runbook
 lang: en
 status: published
+tags:
+  - open-platform
+  - security
+  - architecture
+  - runbook
 ---
 
 # Full-Site Service Architecture and Security Baseline Matrix

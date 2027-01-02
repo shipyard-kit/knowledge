@@ -5,6 +5,9 @@ entity: open-platform
 doc_type: solution
 lang: zh
 status: published
+tags:
+  - open-platform
+  - architecture
 ---
 
 # products/solution — 产品解决方案

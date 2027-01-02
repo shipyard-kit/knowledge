@@ -5,6 +5,8 @@ entity: open-platform
 doc_type: reference
 lang: zh
 status: published
+tags:
+  - architecture
 ---
 
 # 开发环境工具清单（macOS / Windows / Linux / Grok Bot 远程开发机）

@@ -11,7 +11,6 @@ status: published
 tags:
   - multi-cloud
   - finops
-  - indie-dev
 legacy_suffix: zh
 ---
 
