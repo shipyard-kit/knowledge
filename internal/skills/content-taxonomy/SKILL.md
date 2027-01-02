@@ -39,7 +39,7 @@ blogs 只能放进这八个专栏目录：
 | `06-workshops` | 工作坊 | Workshops |
 | `07-product-updates` | 产品动态 | Product Updates |
 
-目录决定主专栏。文章还要出现在另一个专栏时，写 `categories`，不要移动文件。中文文件的 `categories` 用中文专栏名，英文文件用英文专栏名。目前已有的额外归类是「工作坊」/ `Workshop` 和「产品动态」/ `Product Updates`。
+每篇文章只属于一个分类，由所在专栏目录决定，不再用 `categories` 跨专栏重复归类。如果显式填写 `categories`，最多 1 个，且必须与所在目录对应的专栏名一致（中文文件用中文名，英文文件用英文名；英文工作坊兼容已有写法 `Workshop`）。
 
 ebooks 的书稿在 `shipyard-kit/ebooks`。本仓库只维护 `catalog.json`、目录说明和共享封面。`catalog.json` 契约冻结，不要为了加标签去改它。中英文目录里的 `slug` 必须一致。
 
@@ -67,7 +67,7 @@ ebooks 的书稿在 `shipyard-kit/ebooks`。本仓库只维护 `catalog.json`、
 
 `workshop`、`whitepaper`、`runbook`
 
-每篇建议 2 到 4 个标签：通常 1 个产品或服务，加 1 到 3 个技术领域；内容形态最多 1 个。上限 5 个。
+每篇建议 2 到 5 个标签：通常 1 个产品或服务，加 1 到 4 个技术领域；内容形态最多 1 个。上限 6 个。
 
 `xconnect` 和 `xconnect-zero` 是不同产品，不要合并。
 

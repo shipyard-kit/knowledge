@@ -12,8 +12,6 @@ tags:
   - xworkmate
   - ai-agents
 legacy_suffix: zh
-categories:
-  - 产品动态
 ---
 
 ## 为什么“聊天窗口”承接不了真实工程交付？
