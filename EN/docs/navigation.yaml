@@ -39,6 +39,8 @@ sections:
         href: /docs/whitepapers/xworkmate-bidirectional-env-sync-and-pqc-storage-whitepaper
       - title: Content Edge Cumulative Page Views Whitepaper
         href: /docs/whitepapers/content-edge-cumulative-page-views-whitepaper
+      - title: ZITADEL v4 Zero-Fork, FluxGate & LiteLLM Multi-Cloud IAM Whitepaper
+        href: /docs/whitepapers/zitadel-fluxgate-litellm-multicloud-iam-whitepaper
   - title: XWorkmate
     items:
       - title: XWorkmate Overview

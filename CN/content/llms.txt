@@ -1,6 +1,10 @@
 # XWorkTech Engineering Blog Index (content/llms.txt)
 
-> 共收录 237 篇公开发布的工程博客与深度专栏，公开地址：https://xworktech.com/blogs/
+> 共收录 239 篇公开发布的工程博客与深度专栏，公开地址：https://xworktech.com/blogs/
+
+## 01-id-security (2)
+- [ZITADEL v4 零分叉实战：内核裁剪、FluxGate 边缘代理与 LiteLLM 多云 IAM 接入指南](https://xworktech.com/blogs/01-id-security/zitadel-zero-fork-k3s-litellm-iam/)
+- [Zero-Fork ZITADEL v4 in Practice: Kernel Trimming, FluxGate Edge Proxy, and LiteLLM Multi-Cloud IAM Guide](https://xworktech.com/blogs/en/01-id-security/zitadel-zero-fork-k3s-litellm-iam/)
 
 ## 00-global (112)
 - [2025 年，我已经把 AI 当成了生活的一部分](https://xworktech.com/blogs/00-global/essays/2025-Living-With-AI-Daily/)
