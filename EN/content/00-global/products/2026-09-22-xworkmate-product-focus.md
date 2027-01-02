@@ -13,6 +13,8 @@ tags:
 - ai-workspace
 - open-platform
 excerpt: Understand the product boundary and workflow behind XWorkmate, from context to durable delivery.
+categories:
+  - Product Updates
 ---
 
 # Product focus: XWorkmate brings AI into real work

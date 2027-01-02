@@ -12,6 +12,8 @@ tags:
 - open-platform
 - open-source
 excerpt: 'The boundary and intended audience for XWork Open Platform: self-hosting, integration, and control.'
+categories:
+  - Product Updates
 ---
 
 # Product focus: Open Platform keeps control of code, data, and deployment

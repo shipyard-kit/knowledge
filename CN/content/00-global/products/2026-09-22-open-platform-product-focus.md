@@ -14,6 +14,8 @@ tags:
   - self-host
   - platform-engineering
 legacy_suffix: zh
+categories:
+  - 产品动态
 ---
 
 ## 为什么云中立与自主部署在 AI 时代更重要？
