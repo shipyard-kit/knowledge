@@ -39,6 +39,7 @@ tags:
 - [XConnect / Proxy-Server Deployment Routes Overview](runbooks/2026-10-03-xconnect-deployment-routes.md)
 - [XConnect GitOps + Flagger Canary Promotion Core API Checkpoints Whitepaper](runbooks/2026-12-24-xconnect-gitops-flagger-canary-api-checkpoints.md)
 - [Flux / Flagger Canary External Elastic Offloading Whitepaper (Cloud Run + 15–60 min TTL Auto-Cleanup)](runbooks/2026-12-25-flux-canary-cloudrun-offloading.md)
+- [Mode A Cloud Run Ephemeral Canary & 1-Hour Hard-Ceiling Cleanup Spec](runbooks/2027-01-02-mode-a-cloudrun-canary-1h-cleanup.md)
 
 ## Incidents & Historical Snapshots (`incidents/`)
 

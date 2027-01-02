@@ -97,6 +97,8 @@ sections:
         href: /docs/xconnect/docs/runbooks/2026-12-24-xconnect-gitops-flagger-canary-api-checkpoints
       - title: Flux / Flagger 金丝雀 Cloud Run 卸载白皮书
         href: /docs/xconnect/docs/runbooks/2026-12-25-flux-canary-cloudrun-offloading
+      - title: Mode A Cloud Run 临时金丝雀与 1 小时清理规范
+        href: /docs/xconnect/docs/runbooks/2027-01-02-mode-a-cloudrun-canary-1h-cleanup
       - title: XConnect + Vault 迁移与回滚手册
         href: /docs/xconnect/vault-migration-runbook
       - title: 统一客户端分发与包仓库架构规划

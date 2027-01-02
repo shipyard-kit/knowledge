@@ -39,6 +39,7 @@ tags:
 - [XConnect / Proxy-Server 部署路线总览](runbooks/2026-10-03-xconnect-deployment-routes.md)
 - [XConnect GitOps + Flagger Canary 晋级发布核心 API 检查点白皮书](runbooks/2026-12-24-xconnect-gitops-flagger-canary-api-checkpoints.md)
 - [Flux / Flagger Canary 外部弹性卸载白皮书（Cloud Run + 15–60 min TTL 自动清理）](runbooks/2026-12-25-flux-canary-cloudrun-offloading.md)
+- [Mode A Cloud Run 临时金丝雀与 1 小时三层硬上限清理规范](runbooks/2027-01-02-mode-a-cloudrun-canary-1h-cleanup.md)
 
 ## 故障复盘与历史快照 (`incidents/`)
 
