@@ -160,13 +160,13 @@ This repository currently provides Markdown sources, document directories, and t
 | Document | Purpose | Status |
 | --- | --- | --- |
 | [Multi-Region Client Downloads and Dual-Mirror Distribution Plan Index](client-distribution/README.md) | Locked decision summary, directory navigation, and cross-repo ownership | Planning draft |
-| [XConnect Download Page Refinements, Dual-Mirror Distribution, and Vault/GitOps Integration Plan](client-distribution/01-xconnect-download-page-and-dual-mirror-plan.md) | `console.svc.plus/download?product=xconnect` UX/data updates, isomorphic `cn-dl.svc.plus` (OSS) and `dl.svc.plus` (R2) contracts, Vault KV v2 / GitOps templates, and Phase 1–3 task sheets | Planning draft |
+| XConnect Download Page Refinements, Dual-Mirror Distribution, and Vault/GitOps Integration Plan (`internal/ops/client-distribution/01-xconnect-download-page-and-dual-mirror-plan.md`) | `console.svc.plus/download?product=xconnect` UX/data updates, isomorphic `cn-dl.svc.plus` (OSS) and `dl.svc.plus` (R2) contracts, Vault KV v2 / GitOps templates, and Phase 1–3 task sheets | Planning draft |
 
 ### XConnect User Guides and Troubleshooting
 
 | Document | Purpose | Status |
 | --- | --- | --- |
-| [XConnect User Guides and Troubleshooting](xconnect-guides/README.md) | DNS cache flushing and overseas software installation in CN environments for Windows / macOS / Linux / LoongArch (reserved) / iOS / Android | Ops reference |
+| XConnect User Guides and Troubleshooting | DNS cache flushing and overseas software installation in CN environments for Windows / macOS / Linux / LoongArch (reserved) / iOS / Android | Ops reference |
 
 ### XWorkMate (Out-of-the-Box DeepSeek Harness Distribution) Engineering Reference (2026-12-01)
 
