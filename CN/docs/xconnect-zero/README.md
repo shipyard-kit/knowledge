@@ -9,11 +9,7 @@ status: published
 tags:
 - xconnect
 - xconnect-zero
-- xconnect-edge-agent
-- xconnect-gateway
-- xconnect-one
 - architecture
-- planning
 ---
 
 # XConnect Zero 控制面与数据面解耦、混合部署及控制台全链路规划

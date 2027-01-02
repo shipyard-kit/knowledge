@@ -11,12 +11,12 @@ status: published
 categories:
   - Workshop
 tags:
-  - Workshop
-  - AI-SaaS Observability S1
-  - Dual-Agent SRE
-  - Vector
-  - Ansible
-  - Self-Healing
+  - workshop
+  - ai-saas-observability
+  - ai-agents
+  - observability
+  - ansible
+  - self-healing
 ---
 
 ## 1. The Incident: Live Traffic Works, Billing Dashboard Shows 0 B

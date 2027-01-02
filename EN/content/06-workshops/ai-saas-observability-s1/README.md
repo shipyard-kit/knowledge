@@ -11,10 +11,9 @@ status: published
 categories:
   - Workshop
 tags:
-  - Workshop
-  - AI-SaaS Observability S1
-  - Series Index
-  - Guance
+  - workshop
+  - ai-saas-observability
+  - guance
 ---
 
 ## Series Scope & Engineering Principles

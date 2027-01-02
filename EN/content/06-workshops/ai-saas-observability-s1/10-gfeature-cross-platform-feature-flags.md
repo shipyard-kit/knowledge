@@ -11,12 +11,9 @@ status: published
 categories:
   - Workshop
 tags:
-  - Workshop
-  - AI-SaaS Observability S1
-  - Feature Flags
-  - OpenFeature
-  - GFeature
-  - Progressive Delivery
+  - workshop
+  - ai-saas-observability
+  - feature-flags
 ---
 
 ## 1. Background & Pain Points

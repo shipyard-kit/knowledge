@@ -9,10 +9,9 @@ doc_type: blog
 lang: en
 status: published
 tags:
-  - Multi-Agent
-  - MCP
-  - A2A
-  - Shared Context
+  - ai-agents
+  - mcp
+  - a2a
 ---
 ## Where Is the Ceiling of a Single "Do-Everything" Agent?
 

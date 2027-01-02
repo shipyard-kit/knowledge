@@ -12,17 +12,14 @@ date: 2027-01-02
 author: 潘海涛
 category: reference
 tags:
-  - zitadel
-  - agpl-3.0
+  - security
+  - open-source
   - fluxgate
-  - pingora
-  - litellm
+  - networking
+  - ai-gateway
   - vault
-  - oidc
-  - jwt
   - k3s
-  - flagger
-  - multi-cloud-iam
+  - gitops
 ---
 
 # ZITADEL v4 零分叉内核、FluxGate 边缘代理与 LiteLLM 多云 IAM 统一架构白皮书

@@ -12,13 +12,12 @@ updated: 2026-12-30
 author: 潘海涛
 cover: /content/00-global/assets/cover-grok-bot-three-months.webp
 tags:
-  - grok-bot
-  - ai-workflow
-  - retrospective
-  - multi-agent
+  - ai-workspace
+  - sre
+  - ai-agents
   - ebooks
   - fluxgate
-  - dsh-chat-import
+  - deepseek-harness
 ---
 
 # Grok 系列除了写代码不怎样，其他都挺好：三个月实测 Grok Bot

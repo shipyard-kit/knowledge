@@ -9,10 +9,8 @@ doc_type: blog
 lang: en
 status: published
 tags:
-  - FluxGate
-  - SNI Splitting
-  - REALITY
-  - Edge Routing
+  - fluxgate
+  - networking
 ---
 ## Why All Traffic Should Converge on Standard Port 443
 

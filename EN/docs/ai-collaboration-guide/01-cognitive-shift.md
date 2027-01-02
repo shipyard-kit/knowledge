@@ -11,9 +11,6 @@ author: shenlan
 category: ai-architecture
 tags:
 - ai-collaboration
-- cognitive-shift
-- model-routing
-- hybrid-ai
 ---
 
 # Part 1: Cognitive Shift

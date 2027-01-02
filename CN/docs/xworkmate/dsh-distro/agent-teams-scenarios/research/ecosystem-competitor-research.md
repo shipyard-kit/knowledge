@@ -9,12 +9,10 @@ status: published
 tags:
 - xworkmate
 - agent-teams
-- research
-- competitor-analysis
 - open-source
-- plugin-architecture
-- playwright-mcp
-- whitepaper
+- deepseek-harness
+- mcp
+- architecture
 ---
 
 # 场景白皮书（`research`）：竞品与开源生态深度调研（`ecosystem-competitor-research`）

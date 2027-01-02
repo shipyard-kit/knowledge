@@ -10,11 +10,8 @@ tags:
 - xworkmate
 - agent-teams
 - engineering
-- fastforge
-- multi-platform
 - release
-- app-store-compliance
-- whitepaper
+- architecture
 ---
 
 # 场景白皮书（`engineering`）：五端协同构建 & 合规发版闭环（`multi-platform-release-loop`）

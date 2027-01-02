@@ -9,15 +9,8 @@ status: published
 tags:
 - xworkmate
 - agent-teams
-- growth
-- seo
-- geo
-- aeo
-- paid-ads
-- modern-web-guidance
 - gitops
-- flagger
-- whitepaper
+- architecture
 ---
 
 # Scenario Whitepaper (`growth`): Web Growth, SEO/GEO & Ad-Ready Delivery Loop (`web-growth-seo-ads-loop`)

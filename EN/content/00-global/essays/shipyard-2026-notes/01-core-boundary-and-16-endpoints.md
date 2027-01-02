@@ -15,10 +15,7 @@ weight: 1
 cover: /content/00-global/assets/cover-shipyard-surface-inventory.webp
 tags:
   - shipyard
-  - saas-architecture
-  - openapi
-  - core-api-v1
-  - modularization
+  - architecture
 ---
 # Shipyard 2026 Architecture Notes (1/4): Converging 925 Routes Down to 16 Core API Contracts
 

@@ -8,7 +8,6 @@ slug: overview
 status: published
 tags:
 - docs
-- get-started
 ---
 
 # 欢迎页

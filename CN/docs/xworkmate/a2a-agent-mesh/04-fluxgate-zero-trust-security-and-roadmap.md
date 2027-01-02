@@ -9,12 +9,11 @@ status: proposed-not-applied
 date: 2026-12-16
 tags:
 - fluxgate
-- zero-trust
+- security
 - vault
-- jwks
 - observability
-- roadmap
-- reference
+- architecture
+- docs
 ---
 
 # 04 · Fluxgate 边缘网关、零信任安全模型与分阶段落地路线图

@@ -9,12 +9,9 @@ status: published
 tags:
 - xconnect
 - billing
-- quota
-- dual-bucket
-- pro-ec2-pool
-- media-pool
-- migration
-- rollout
+- networking
+- operations
+- gitops
 ---
 
 # XConnect Dual-Bucket Quota (High-Speed + VPS Traffic) Pool Metering and Smooth Upgrade Plan

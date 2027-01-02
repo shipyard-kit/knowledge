@@ -11,10 +11,7 @@ author: 潘海涛
 tags:
 - xworkmate
 - deepseek-harness
-- plugins
-- litellm
-- ecosystem
-- cordis
+- ai-gateway
 ---
 
 # 02. 双形态插件矩阵、LiteLLM 资源中心与 GitHub 仓库索引

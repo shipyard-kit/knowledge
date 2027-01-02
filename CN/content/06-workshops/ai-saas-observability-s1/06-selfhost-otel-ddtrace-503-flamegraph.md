@@ -11,12 +11,10 @@ status: published
 categories:
   - 工作坊
 tags:
-  - Workshop
-  - AI-SaaS 可观测首季
-  - OpenTelemetry
-  - DDTrace
-  - APM
-  - 火焰图
+  - workshop
+  - ai-saas-observability
+  - opentelemetry
+  - observability
 ---
 
 ## 一、痛点：发布窗口全绿，不代表持续运行无忧

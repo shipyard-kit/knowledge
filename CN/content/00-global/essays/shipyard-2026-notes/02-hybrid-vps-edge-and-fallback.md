@@ -16,9 +16,8 @@ cover: /content/00-global/assets/cover-shipyard-hybrid-vps.webp
 tags:
   - shipyard
   - fluxgate
-  - cloudflare-pages
+  - cloudflare
   - cloud-run
-  - vps
   - xconnect
   - xconnect-zero
 legacy_suffix: zh

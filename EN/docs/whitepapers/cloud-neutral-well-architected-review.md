@@ -11,11 +11,11 @@ date: 2026-12-19
 category: reference
 tags:
 - cloud-neutral
-- well-architected
+- architecture
 - open-platform
 - xworkmate
 - xconnect
-- self-hosting
+- self-host
 ---
 
 # Cloud-Neutral Well-Architected Review Guide · Indie Developer Edition

@@ -12,14 +12,9 @@ author: shenlan
 category: observability
 tags:
 - observability
-- victoriametrics
-- victorialogs
-- victoriatraces
-- grafana
 - mcp
-- caddy
+- networking
 - ansible
-- aiops
 ---
 
 # Demystifying Centralized Observability Architecture: VictoriaMetrics, VictoriaLogs, VictoriaTraces Suite, and Integrated MCP Server

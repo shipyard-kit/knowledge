@@ -11,17 +11,14 @@ date: 2026-12-27
 category: reference
 tags:
   - xworkmate
-  - xworkmate-remote-desktop
   - ai-gateway
-  - litellm-rs
-  - juicefs
-  - cloudflare-r2
+  - cloud-storage
+  - cloudflare
   - fluxgate
-  - dsh
+  - deepseek-harness
   - vault
-  - no-claude
-  - multi-tenant
-  - sso
+  - ai-tools
+  - security
 ---
 
 # XWorkmate Remote Desktop 多租户交付与 AI Gateway 归档记录

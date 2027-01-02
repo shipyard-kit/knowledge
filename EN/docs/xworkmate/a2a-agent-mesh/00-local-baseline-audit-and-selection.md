@@ -8,14 +8,13 @@ slug: xworkmate-a2a-agent-mesh-00-baseline-audit
 status: proposed-not-applied
 date: 2026-12-16
 tags:
-- baseline-audit
-- obsyAgentTeams
-- dsh
+- operations
+- agent-teams
+- deepseek-harness
 - qmd
 - a2a
 - fluxgate
-- task-session-orchestrator
-- reference
+- docs
 ---
 
 # 00 · Local Baseline Verification Summary and Technology Selection Rationale (Read-Only Audit Baseline)

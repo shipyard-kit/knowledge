@@ -11,10 +11,7 @@ author: shenlan
 category: ai-architecture
 tags:
 - ai-collaboration
-- development-loop
-- human-in-the-loop
 - ai-workspace
-- model-routing
 ---
 
 # Part 5: Closed-Loop Lifecycle & Hybrid Routing

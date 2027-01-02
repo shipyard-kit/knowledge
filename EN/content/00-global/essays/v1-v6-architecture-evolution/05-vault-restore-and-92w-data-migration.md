@@ -11,9 +11,6 @@ category: cloud-infrastructure
 tags:
 - vault
 - postgresql
-- database-migration
-- raft
-- idempotent
 cover: /content/00-global/assets/cover-column.webp
 ---
 # V1→V6 Deployment Architecture Evolution (5/7) · Streaming Vault Restore & 920k-Row Ledger Migration

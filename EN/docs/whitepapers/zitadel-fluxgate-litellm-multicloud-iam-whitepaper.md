@@ -12,17 +12,14 @@ date: 2027-01-02
 author: Haitao Pan / XWork Technologies LLC
 category: reference
 tags:
-  - zitadel
-  - agpl-3.0
+  - security
+  - open-source
   - fluxgate
-  - pingora
-  - litellm
+  - networking
+  - ai-gateway
   - vault
-  - oidc
-  - jwt
   - k3s
-  - flagger
-  - multi-cloud-iam
+  - gitops
 ---
 
 # ZITADEL v4 Zero-Fork Kernel, FluxGate Edge Proxy, and LiteLLM Multi-Cloud IAM Architecture Whitepaper

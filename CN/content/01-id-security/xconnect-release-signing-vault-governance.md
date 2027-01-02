@@ -9,10 +9,9 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - 发布签名
-  - 供应链安全
-  - Vault
-  - XConnect
+  - security
+  - vault
+  - xconnect
 legacy_suffix: zh
 ---
 ## 五端发版的签名痛点：证书散落与单点风险

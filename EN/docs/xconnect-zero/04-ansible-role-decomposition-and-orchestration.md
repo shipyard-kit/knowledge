@@ -9,17 +9,11 @@ status: published
 tags:
 - xconnect
 - xconnect-zero
-- xconnect-edge-agent
-- xconnect-gateway
-- xconnect-proxy
-- xray-core
-- xray-exporter
+- networking
+- observability
 - fluxgate
-- caddy
-- haproxy
-- ansible
+- iac
 - architecture
-- planning
 ---
 
 # XConnect Edge Node 8-Role Responsibility Boundaries, Ownership Matrix, and Composition Plan

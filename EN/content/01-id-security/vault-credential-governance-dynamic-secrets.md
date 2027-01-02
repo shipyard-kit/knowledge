@@ -9,10 +9,8 @@ doc_type: blog
 lang: en
 status: published
 tags:
-  - Vault
-  - Credential Governance
-  - ESO
-  - DevSecOps
+  - vault
+  - devsecops
 ---
 ## The Hidden Cost of Static `.env` Files and Hardcoded Secrets
 

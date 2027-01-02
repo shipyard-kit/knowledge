@@ -11,12 +11,12 @@ status: published
 categories:
   - 工作坊
 tags:
-  - Workshop
-  - AI-SaaS 可观测首季
-  - Agent Observability
-  - Token ROI
-  - BYOK
-  - XWorkmate
+  - workshop
+  - ai-saas-observability
+  - observability
+  - sre
+  - vault
+  - xworkmate
 ---
 
 ## 引言：把 AI 运维的黑盒账单掀开

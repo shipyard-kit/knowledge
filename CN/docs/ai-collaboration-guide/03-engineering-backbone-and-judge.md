@@ -11,10 +11,7 @@ author: shenlan
 category: ai-architecture
 tags:
 - ai-collaboration
-- engineer-agent
-- architect-judge
-- code-review
-- deepseek-v4
+- engineering
 ---
 
 # AI 协作参考指南（3/5）：工程中枢——次旗舰日常编码与前沿模型架构评审

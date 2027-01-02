@@ -9,11 +9,10 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - Multi-Cloud
-  - IaC
-  - Terraform
-  - FinOps
-  - 跨仓编排
+  - multi-cloud
+  - iac
+  - terraform
+  - finops
 legacy_suffix: zh
 ---
 

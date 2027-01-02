@@ -12,14 +12,11 @@ author: shenlan
 category: infra-platform
 tags:
 - serverless
-- edge-computing
 - cloudflare
 - cloud-run
-- supabase
+- postgresql
 - observability
 - architecture
-- postgresql
-- victoriametrics
 ---
 
 # How to Leverage Free SaaS to Launch Online Services: Full-Stack Architecture from Self-Hosted to Serverless and Hybrid Edge Scheduling

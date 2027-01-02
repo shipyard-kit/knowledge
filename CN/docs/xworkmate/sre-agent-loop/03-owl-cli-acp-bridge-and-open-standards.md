@@ -11,13 +11,9 @@ tags:
 - mcp
 - acp
 - opentelemetry
-- promql
-- alertmanager
-- owl
-- codex-cli
-- gemini-cli
-- grok-build-cli
-- reference
+- agent-teams
+- ai-tools
+- docs
 ---
 
 # 03 · 事实标准对齐、Owl CLI 复用与 ACP 本地 Code Agent 桥接

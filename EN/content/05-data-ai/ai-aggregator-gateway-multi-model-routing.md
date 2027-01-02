@@ -9,10 +9,7 @@ doc_type: blog
 lang: en
 status: published
 tags:
-  - AI Gateway
-  - Multi-Model Routing
-  - APISIX
-  - Quota Governance
+  - ai-gateway
 ---
 ## Why Does Every AI Engineering Team Eventually Build a Unified AI Gateway?
 

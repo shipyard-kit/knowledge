@@ -13,7 +13,7 @@ tags:
 - xconnect
 - zero-trust
 - vault
-- ai-agent
+- ai-agents
 - migration
 - devops
 cover: /content/00-global/assets/cover-column.webp

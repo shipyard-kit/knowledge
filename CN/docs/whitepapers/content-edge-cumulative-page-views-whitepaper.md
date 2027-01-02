@@ -12,16 +12,12 @@ date: 2026-12-31
 author: 潘海涛
 category: reference
 tags:
-  - content-service
-  - cloudflare-d1
-  - cloudflare-workers
+  - docs
+  - cloudflare
   - fluxgate
-  - oink
-  - ga4
-  - ai-crawl-control
-  - mcp
-  - vault-oidc
   - observability
+  - mcp
+  - security
 ---
 
 # 内容边缘累积阅读量统计架构白皮书：OINK 统一渲染、Cloudflare D1 日聚合与四源去重

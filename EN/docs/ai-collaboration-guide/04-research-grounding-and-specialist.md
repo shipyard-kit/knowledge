@@ -11,10 +11,7 @@ author: shenlan
 category: ai-architecture
 tags:
 - ai-collaboration
-- deep-research
-- specialist-ai
-- cybersecurity
-- kimi-k3
+- security
 ---
 
 # Part 4: Research Grounding & Domain Defense

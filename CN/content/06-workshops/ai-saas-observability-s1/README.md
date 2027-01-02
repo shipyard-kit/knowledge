@@ -11,10 +11,9 @@ status: published
 categories:
   - 工作坊
 tags:
-  - Workshop
-  - AI-SaaS 可观测首季
-  - 系列导读
-  - 观测云
+  - workshop
+  - ai-saas-observability
+  - guance
 ---
 
 ## 系列定位与阅读路径

@@ -12,7 +12,6 @@ category: design
 tags:
 - architecture
 - docs
-- content-service
 - gitops
 ---
 

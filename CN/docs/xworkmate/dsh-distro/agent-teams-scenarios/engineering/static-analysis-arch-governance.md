@@ -10,12 +10,8 @@ tags:
 - xworkmate
 - agent-teams
 - engineering
-- static-analysis
-- architecture-governance
-- code-quality
-- tech-debt
+- architecture
 - open-source
-- whitepaper
 ---
 
 # 场景白皮书（`engineering`）：静态分析、代码质量与架构约束治理闭环（`static-analysis-arch-governance`）

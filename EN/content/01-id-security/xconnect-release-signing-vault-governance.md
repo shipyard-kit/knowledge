@@ -9,10 +9,9 @@ doc_type: blog
 lang: en
 status: published
 tags:
-  - Release Signing
-  - Supply Chain Security
-  - Vault
-  - XConnect
+  - security
+  - vault
+  - xconnect
 ---
 ## The Signing Pain Point Across Five Platforms: Scattered Certificates and Single-Point Risk
 

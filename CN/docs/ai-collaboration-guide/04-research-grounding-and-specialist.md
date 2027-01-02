@@ -11,10 +11,7 @@ author: shenlan
 category: ai-architecture
 tags:
 - ai-collaboration
-- deep-research
-- specialist-ai
-- cybersecurity
-- kimi-k3
+- security
 ---
 
 # AI 协作参考指南（4/5）：事实核验与垂直壁垒——Researcher 与 Specialist 角色设计

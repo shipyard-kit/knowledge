@@ -10,12 +10,10 @@ date: 2026-11-10
 category: platform-delivery
 tags:
 - grafana
-- progressive-release
-- matrix-panel
-- cors
-- nextjs
+- gitops
 - observability
-- canary
+- security
+- frontend
 version: '1.0'
 ---
 

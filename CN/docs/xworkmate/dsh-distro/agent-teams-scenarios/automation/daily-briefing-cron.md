@@ -9,13 +9,8 @@ status: published
 tags:
 - xworkmate
 - agent-teams
-- automation
-- cron
 - observability
-- daily-briefing
-- owl
-- slack
-- whitepaper
+- architecture
 ---
 
 # 场景白皮书（`automation`）：每日值守巡检 & 晨报生成（`daily-briefing-cron`）

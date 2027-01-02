@@ -9,9 +9,8 @@ date: 2026-09-09
 category: reference
 tags:
 - xconnect
-- xconnect-one
-- gateway
-- plan
+- networking
+- architecture
 ---
 
 # XConnect One: Productization Plan for One-Command Gateway Connection

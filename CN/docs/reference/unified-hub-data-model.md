@@ -10,9 +10,7 @@ date: 2026-10-18
 category: design
 tags:
 - multi-cloud
-- cmdb
-- app-hub
-- cloud-hub
+- open-platform
 - finops
 version: '0.1'
 ---

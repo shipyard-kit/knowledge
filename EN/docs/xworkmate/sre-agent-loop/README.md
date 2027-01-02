@@ -10,14 +10,12 @@ date: 2026-12-02
 tags:
 - xworkmate
 - deepseek-harness
-- dsh
 - agent-teams
 - sre
 - acp
 - mcp
-- owl
 - vault
-- reference
+- docs
 ---
 
 # XWorkmate Composable SRE / OPS / Alert / CodeAgent Closed-Loop Plugin Plan Overview

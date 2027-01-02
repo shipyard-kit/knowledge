@@ -11,10 +11,6 @@ author: shenlan
 category: ai-architecture
 tags:
 - ai-collaboration
-- model-routing
-- agent-architecture
-- open-weight-models
-- hybrid-intelligence
 ---
 
 # AI Collaboration Reference Guide: From Chat to Worker, Engineer, Architect, Researcher, Specialist

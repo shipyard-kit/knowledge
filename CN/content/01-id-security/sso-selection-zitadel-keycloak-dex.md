@@ -9,11 +9,7 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - SSO
-  - OIDC
-  - ZITADEL
-  - Keycloak
-  - Dex
+  - identity
 legacy_suffix: zh
 ---
 ## 为什么多产品矩阵需要统一 SSO 控制面？

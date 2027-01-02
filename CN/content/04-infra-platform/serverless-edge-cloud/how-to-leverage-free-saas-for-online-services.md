@@ -9,10 +9,10 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - Serverless
-  - Cloudflare Workers
-  - FinOps
-  - 独立开发
+  - serverless
+  - cloudflare
+  - finops
+  - indie-dev
 legacy_suffix: zh
 ---
 

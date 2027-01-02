@@ -12,16 +12,12 @@ date: 2026-12-31
 author: Haitao Pan / XWork Technologies LLC
 category: reference
 tags:
-  - content-service
-  - cloudflare-d1
-  - cloudflare-workers
+  - docs
+  - cloudflare
   - fluxgate
-  - oink
-  - ga4
-  - ai-crawl-control
-  - mcp
-  - vault-oidc
   - observability
+  - mcp
+  - security
 ---
 
 # Content Edge Cumulative Page Views Architecture Whitepaper: Unified OINK Rendering, Cloudflare D1 Daily Rollup & Four-Source Deduplication

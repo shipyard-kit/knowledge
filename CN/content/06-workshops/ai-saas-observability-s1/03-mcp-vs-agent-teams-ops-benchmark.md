@@ -11,11 +11,11 @@ status: published
 categories:
   - 工作坊
 tags:
-  - Workshop
-  - AI-SaaS 可观测首季
-  - MCP
-  - Agent Teams
-  - SRE 巡检
+  - workshop
+  - ai-saas-observability
+  - mcp
+  - agent-teams
+  - sre
 ---
 
 ## 一、问题：AI 巡检的“好不好用”怎么比？

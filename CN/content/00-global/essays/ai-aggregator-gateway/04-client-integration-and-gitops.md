@@ -13,8 +13,8 @@ tags:
 - ai-gateway
 - gitops
 - ansible
-- sdk
-- claude-code
+- frontend
+- ai-tools
 cover: /content/00-global/assets/cover-column.webp
 legacy_suffix: zh
 ---

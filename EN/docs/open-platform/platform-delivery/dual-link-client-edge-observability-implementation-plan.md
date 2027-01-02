@@ -10,8 +10,8 @@ category: reference
 tags:
 - observability
 - performance
-- tcp
-- otel
+- networking
+- opentelemetry
 - xconnect
 entity: open-platform
 doc_type: reference

@@ -9,10 +9,10 @@ doc_type: blog
 lang: en
 status: published
 tags:
-  - Cloud Neutral
-  - SaaS Architecture
-  - Multi-Cloud Resilience
-  - Platform Engineering
+  - cloud-neutral
+  - architecture
+  - multi-cloud
+  - platform-engineering
 ---
 ## Cloud-Neutral Doesn't Mean "Buying Every Cloud at Once"—It Means "Being Able to Leave Anytime"
 

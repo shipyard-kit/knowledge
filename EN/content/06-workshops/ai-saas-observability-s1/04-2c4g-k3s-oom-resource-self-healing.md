@@ -11,12 +11,11 @@ status: published
 categories:
   - Workshop
 tags:
-  - Workshop
-  - AI-SaaS Observability S1
-  - K3s
-  - OOM
-  - Flux CD
-  - Self-Healing
+  - workshop
+  - ai-saas-observability
+  - k3s
+  - gitops
+  - self-healing
 ---
 
 ## Introduction: The Indie Developer's 2C4G Compute Ledger

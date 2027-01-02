@@ -11,12 +11,9 @@ status: published
 categories:
   - 工作坊
 tags:
-  - Workshop
-  - AI-SaaS 可观测首季
-  - Feature Flags
-  - OpenFeature
-  - GFeature
-  - 灰度发布
+  - workshop
+  - ai-saas-observability
+  - feature-flags
 ---
 
 ## 一、背景与痛点

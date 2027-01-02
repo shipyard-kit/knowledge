@@ -10,10 +10,8 @@ date: 2026-10-28
 category: reference
 tags:
 - multi-cloud
-- iam
+- security
 - vault
-- least-privilege
-- cmdb
 - postgresql
 - gitops
 version: '1.3'

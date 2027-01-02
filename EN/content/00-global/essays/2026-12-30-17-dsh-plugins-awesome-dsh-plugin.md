@@ -14,9 +14,7 @@ cover: /content/00-global/assets/cover-17-dsh-plugins-live.webp
 tags:
   - xworkmate
   - deepseek-harness
-  - dsh-plugins
-  - awesome-dsh-plugin
-  - shipyard-products
+  - shipyard
   - open-source
 ---
 

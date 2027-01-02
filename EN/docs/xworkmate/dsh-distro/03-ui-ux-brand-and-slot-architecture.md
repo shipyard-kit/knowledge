@@ -9,10 +9,8 @@ status: published
 updated: 2026-12-30
 tags:
 - xworkmate
-- ui-ux
-- branding
+- website
 - deepseek-harness
-- slots
 ---
 
 # 03. Brand Visuals, Slot System, and UI/Interaction Design Guidelines

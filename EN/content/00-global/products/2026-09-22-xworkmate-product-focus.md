@@ -9,9 +9,9 @@ status: published
 date: 2026-09-22 00:00:00+00:00
 category: products
 tags:
-- XWorkmate
-- AI Workspace
-- product focus
+- xworkmate
+- ai-workspace
+- open-platform
 excerpt: Understand the product boundary and workflow behind XWorkmate, from context to durable delivery.
 ---
 

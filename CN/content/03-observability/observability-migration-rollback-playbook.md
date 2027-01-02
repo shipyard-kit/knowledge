@@ -9,10 +9,10 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - 可观测迁移
-  - 回滚策略
-  - OpenTelemetry
-  - 云中立
+  - observability
+  - sre
+  - opentelemetry
+  - cloud-neutral
 legacy_suffix: zh
 ---
 ## 可观测迁移最忌讳“一刀切直接断流”

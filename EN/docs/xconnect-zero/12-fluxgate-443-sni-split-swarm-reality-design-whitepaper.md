@@ -11,13 +11,8 @@ category: reference
 tags:
 - fluxgate
 - xconnect
-- reality
-- xhttp
-- sni-split
-- swarm
-- ai-acceleration
-- whitepaper
-- design
+- networking
+- architecture
 ---
 
 # FluxGate Extension Design: Port 443 SNI Splitting and REALITY Scheduling in Swarm Mode

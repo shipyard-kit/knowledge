@@ -10,12 +10,9 @@ tags:
 - xworkmate
 - agent-teams
 - finops
-- opencost
-- aws-cur2
-- athena
 - vault
 - acp
-- whitepaper
+- architecture
 ---
 
 # 场景白皮书（`finops`）：FinOps 多云成本归因与协作闭环（`finops-cost-governance`）

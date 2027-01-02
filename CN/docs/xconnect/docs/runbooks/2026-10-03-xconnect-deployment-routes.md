@@ -9,9 +9,8 @@ date: 2026-10-03
 category: reference
 tags:
 - xconnect
-- proxy-server
-- deployment
-- runbook
+- networking
+- operations
 ---
 
 # XConnect / Proxy-Server 部署路线总览

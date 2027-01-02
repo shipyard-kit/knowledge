@@ -8,14 +8,10 @@ slug: jp-xconnect-02-monolithic-optimization-and-capacity-report
 status: published
 tags:
 - xconnect
-- xconnect-proxy-xray
-- xconnect-gateway-xray
 - fluxgate
-- vector
-- k6
-- lightsail
-- capacity-planning
-- roi
+- observability
+- performance
+- multi-cloud
 ---
 
 # XConnect 边缘节点单体聚合架构优化、全链路压测与 2C1G ROI 容量报告

@@ -10,12 +10,9 @@ category: reference
 tags:
 - xconnect
 - gitops
-- flux
-- flagger
-- canary
-- cloud-run
-- offloading
-- distribution
+- serverless
+- multi-cloud
+- release
 ---
 
 # Flux / Flagger Canary External Elastic Offloading Whitepaper (Cloud Run + 15–60 min TTL Auto-Cleanup)

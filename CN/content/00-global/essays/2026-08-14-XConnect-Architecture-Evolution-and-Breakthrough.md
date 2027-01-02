@@ -9,10 +9,8 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - XConnect
-  - 网络架构
-  - 跨平台
-  - 边缘调度
+  - xconnect
+  - networking
 legacy_suffix: zh
 ---
 

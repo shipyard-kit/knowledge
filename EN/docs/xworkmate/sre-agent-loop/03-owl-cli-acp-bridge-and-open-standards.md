@@ -11,13 +11,9 @@ tags:
 - mcp
 - acp
 - opentelemetry
-- promql
-- alertmanager
-- owl
-- codex-cli
-- gemini-cli
-- grok-build-cli
-- reference
+- agent-teams
+- ai-tools
+- docs
 ---
 
 # 03 · De Facto Standards Alignment, Owl CLI Reuse, and ACP Local Code Agent Bridging

@@ -4,18 +4,11 @@ description: Integrates the live direct-download dual mirrors (dl.svc.plus / cn-
 slug: unified-package-repository-plan
 lang: en
 tags:
-- client-distribution
-- package-repository
-- homebrew
-- apt
-- rpm
-- scoop
-- winget
-- cloudflare-r2
-- aliyun-oss
+- release
+- cloudflare
+- cloud-storage
 - vault
 - gitops
-- hub-and-spoke
 entity: xconnect
 doc_type: reference
 status: published

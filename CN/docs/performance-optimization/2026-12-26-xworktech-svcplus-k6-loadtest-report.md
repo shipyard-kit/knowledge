@@ -9,11 +9,9 @@ status: published
 category: performance-optimization
 tags:
 - performance
-- k6
-- load-testing
 - k3s
 - postgresql
-- edge-architecture
+- architecture
 ---
 
 # xworktech.com 与 svc.plus 全链路只读压测报告（2026-12-26）

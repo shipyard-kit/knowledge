@@ -9,10 +9,9 @@ doc_type: blog
 lang: en
 status: published
 tags:
-  - Database Sync
-  - State Machine
-  - UAT
-  - CI/CD
+  - postgresql
+  - operations
+  - iac
 ---
 ## Why Is "Quickly Dumping Prod Into Staging" Guaranteed to Cause an Incident?
 

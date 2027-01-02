@@ -9,12 +9,10 @@ status: published
 tags:
 - xworkmate
 - agent-teams
-- research
-- competitor-analysis
 - open-source
-- plugin-architecture
-- playwright-mcp
-- whitepaper
+- deepseek-harness
+- mcp
+- architecture
 ---
 
 # Scenario Whitepaper (`research`): Competitor & Ecosystem Deep Research (`ecosystem-competitor-research`)

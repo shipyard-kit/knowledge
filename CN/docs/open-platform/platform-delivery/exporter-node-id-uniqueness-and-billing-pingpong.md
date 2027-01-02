@@ -9,9 +9,8 @@ date: 2026-11-23
 category: reference
 tags:
 - observability
-- xray-exporter
 - billing
-- runbook
+- operations
 ---
 
 > **归并说明**：迁移自 `shipyard-platform/docs`（原路径 `runbooks/2026-11-23-exporter-node-id-uniqueness-and-billing-pingpong.md`）。同批复盘文档见 [xconnect-docs/incidents/2026-11-23-duplicate-exporter-node-id-billing-pingpong.md](../../xconnect/docs/incidents/2026-11-23-duplicate-exporter-node-id-billing-pingpong.md)。

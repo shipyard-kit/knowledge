@@ -8,7 +8,6 @@ slug: legacy-docs
 status: published
 tags:
 - docs
-- legacy
 ---
 
 # 历史文档映射

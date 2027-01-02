@@ -10,7 +10,7 @@ category: reference
 tags:
 - xconnect
 - xconnect-zero
-- runbook
+- operations
 ---
 
 # XConnect Zero Cloud：Gateway / One 自建接入 TL;DR

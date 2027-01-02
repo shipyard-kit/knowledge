@@ -9,8 +9,8 @@ date: 2026-08-14
 category: reference
 tags:
 - xconnect
-- runbook
-- quickstart
+- operations
+- docs
 ---
 
 # 普通用户向导式加速节点与客户端配置手册

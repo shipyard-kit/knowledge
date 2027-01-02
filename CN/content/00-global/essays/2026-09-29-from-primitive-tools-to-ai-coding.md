@@ -9,10 +9,7 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - AI Native
-  - Multi-Agent
-  - 工程协作
-  - 工作方式
+  - ai-agents
 legacy_suffix: zh
 ---
 

@@ -10,12 +10,9 @@ date: 2026-10-22
 category: reference
 tags:
 - ai-workspace
-- xworkmate-bridge
+- xworkmate
 - qmd
 - postgresql
-- pgvector
-- three-tier-memory
-- cloud-drive
 - gitops
 version: 1.0-release
 ---

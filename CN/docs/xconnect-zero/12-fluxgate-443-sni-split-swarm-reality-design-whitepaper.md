@@ -11,13 +11,8 @@ category: reference
 tags:
 - fluxgate
 - xconnect
-- reality
-- xhttp
-- sni-split
-- swarm
-- ai-acceleration
-- whitepaper
-- design
+- networking
+- architecture
 ---
 
 # FluxGate 扩展设计：443 端口 SNI 分流与蜂群模式下的 REALITY 调度
