@@ -607,6 +607,7 @@
 | `docs/xworkmate/dsh-distro/03-ui-ux-brand-and-slot-architecture.md` | https://xworktech.com/docs/xworkmate/xworkmate-dsh-distro-03-ui-ux-brand-and-slot-architecture/ | xworkmate | architecture | zh | published |
 | `docs/xworkmate/dsh-distro/04-auth-security-and-remote-services.md` | https://xworktech.com/docs/xworkmate/xworkmate-dsh-distro-04-auth-security-and-remote-services/ | xworkmate | reference | zh | published |
 | `docs/xworkmate/dsh-distro/05-build-verification-and-troubleshooting.md` | https://xworktech.com/docs/xworkmate/xworkmate-dsh-distro-05-build-verification-and-troubleshooting/ | xworkmate | reference | zh | published |
+| `docs/xworkmate/dsh-distro/08-litellm-vault-account-unification.md` | https://xworktech.com/docs/xworkmate/xworkmate-dsh-distro-08-litellm-vault-account-unification/ | xworkmate | reference | zh | published |
 | `docs/xworkmate/dsh-distro/README.md` | https://xworktech.com/docs/xworkmate/xworkmate-dsh-distro-readme/ | xworkmate | reference | zh | published |
 | `docs/xworkmate/dsh-distro/agent-teams-scenarios/README.md` | https://xworktech.com/docs/xworkmate/xworkmate-dsh-distro-agent-teams-scenarios-readme/ | xworkmate | reference | zh | published |
 | `docs/xworkmate/dsh-distro/agent-teams-scenarios/automation/daily-briefing-cron.md` | https://xworktech.com/docs/xworkmate/xworkmate-dsh-distro-scenario-automation-daily-briefing-cron/ | xworkmate | reference | zh | published |

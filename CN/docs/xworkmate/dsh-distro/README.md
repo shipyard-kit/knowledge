@@ -98,6 +98,7 @@ flowchart TB
 | 05 | [05-build-verification-and-troubleshooting.md](05-build-verification-and-troubleshooting.md) | DSH `0.4.0-rc.1` 发行版构建、Cloud-Web `.tar.gz` 打包验收、自动化门禁与避坑实录 |
 | 06 | [agent-teams-scenarios/README.md](agent-teams-scenarios/README.md) | **12 套精选 AgentTeams 场景模板**总表、单源仓库 `shipyard-kit/dsh-workspace-templates`（JSON/YAML/MD 无损导入导出）与开源免费优先依赖治理 |
 | 07 | [agent-teams-scenarios/growth/web-growth-seo-ads-loop.md](agent-teams-scenarios/growth/web-growth-seo-ads-loop.md) | 第 9 场景白皮书（`growth`）：官网增长、多域 SEO/AEO/GEO、投放合规归因与 GitOps Canary 交付闭环 |
+| 08 | [08-litellm-vault-account-unification.md](08-litellm-vault-account-unification.md) | `dsh-litellm-panel` × Vault KV × `dsh-xworkmate-account` 架构诊断、One Account · Run Anywhere 安全方案、3 云供应商内置聚合与阶段 1+2 实施验收记录 |
 
 ---
 
