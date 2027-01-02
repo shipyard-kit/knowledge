@@ -8,7 +8,6 @@ slug: overview
 status: published
 updated: 2027-01-02
 tags:
-  - open-platform
   - cloud-neutral
   - multi-cloud
   - whitepaper

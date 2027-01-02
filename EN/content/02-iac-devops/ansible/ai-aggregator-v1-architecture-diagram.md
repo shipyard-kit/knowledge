@@ -7,7 +7,6 @@ lang: en
 status: published
 cover: /content/02-iac-devops/assets/cover-column.webp
 tags:
-  - open-platform
   - ai-gateway
   - gitops
 ---

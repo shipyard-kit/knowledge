@@ -7,8 +7,7 @@ lang: en
 slug: bilingual-support
 status: published
 tags:
-- open-platform
-- architecture
+  - operations
 ---
 
 # Bilingual support

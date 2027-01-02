@@ -7,7 +7,6 @@ lang: en
 status: published
 cover: /content/00-global/assets/cover-column.webp
 tags:
-  - open-platform
   - architecture
 ---
 # 7-Day AI-Native Engineering Practice Column Collection (7 Illustrated Features)

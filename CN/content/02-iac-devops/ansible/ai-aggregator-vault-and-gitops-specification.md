@@ -8,7 +8,6 @@ status: published
 cover: /content/02-iac-devops/assets/cover-column.webp
 legacy_suffix: zh
 tags:
-  - open-platform
   - ai-gateway
   - gitops
 ---

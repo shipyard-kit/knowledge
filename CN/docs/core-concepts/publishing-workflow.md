@@ -7,8 +7,7 @@ lang: zh
 slug: publishing-workflow
 status: published
 tags:
-- open-platform
-- architecture
+  - operations
 ---
 
 # 发布流程

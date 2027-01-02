@@ -7,8 +7,7 @@ lang: zh
 slug: index
 status: published
 tags:
-- multi-cloud
-- architecture
+  - multi-cloud
 ---
 
 # 参考资料总索引与 PDF 合订编排

@@ -8,7 +8,6 @@ status: published
 cover: /content/04-infra-platform/assets/cover-column.webp
 legacy_suffix: zh
 tags:
-  - open-platform
   - ai-gateway
   - architecture
 ---

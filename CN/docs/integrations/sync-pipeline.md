@@ -7,8 +7,7 @@ lang: zh
 slug: sync-pipeline
 status: published
 tags:
-- open-platform
-- architecture
+  - operations
 ---
 
 # 同步链路

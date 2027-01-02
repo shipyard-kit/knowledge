@@ -6,7 +6,6 @@ doc_type: reference
 lang: zh
 status: published
 tags:
-  - open-platform
   - architecture
 ---
 

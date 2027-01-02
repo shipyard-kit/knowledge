@@ -7,8 +7,7 @@ lang: en
 slug: legacy-docs
 status: published
 tags:
-- open-platform
-- architecture
+  - operations
 ---
 
 # Legacy docs map

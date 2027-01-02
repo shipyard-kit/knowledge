@@ -7,8 +7,7 @@ lang: zh
 slug: project-map
 status: published
 tags:
-- open-platform
-- architecture
+  - operations
 ---
 
 # 项目地图

@@ -7,7 +7,6 @@ lang: zh
 status: planning-evidence-pending
 article_no: 3
 tags:
-  - open-platform
   - agent-teams
   - ai-agents
   - observability

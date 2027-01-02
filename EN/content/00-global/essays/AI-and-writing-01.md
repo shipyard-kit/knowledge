@@ -7,8 +7,7 @@ lang: en
 status: published
 cover: /content/00-global/assets/cover-column.webp
 tags:
-  - open-platform
-  - architecture
+  - ai-collaboration
 ---
 
 # AI and Everyday Life · From Topic Selection to AI-Assisted Writing

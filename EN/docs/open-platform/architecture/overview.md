@@ -7,7 +7,6 @@ lang: en
 status: published
 tags:
   - open-platform
-  - architecture
 ---
 
 # XWorkTech Documentation

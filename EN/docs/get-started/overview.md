@@ -7,8 +7,7 @@ lang: en
 slug: overview
 status: published
 tags:
-- xconnect-zero
-- architecture
+  - architecture
 ---
 
 # Welcome

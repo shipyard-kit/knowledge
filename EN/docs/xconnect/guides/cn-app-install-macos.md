@@ -7,7 +7,6 @@ lang: en
 status: published
 tags:
   - xconnect
-  - architecture
 ---
 
 # XConnect Guide: macOS Client Download, Installation, and Setup

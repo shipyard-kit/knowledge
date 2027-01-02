@@ -11,11 +11,8 @@ date: 2026-08-19 00:00:00+00:00
 author: shenlan
 category: infra-platform
 tags:
-- multi-cloud
-- finops
-- postgresql
-- observability
-- architecture
+  - multi-cloud
+  - finops
 ---
 
 # How to Leverage Free SaaS to Launch Online Services: Full-Stack Architecture from Self-Hosted to Serverless and Hybrid Edge Scheduling

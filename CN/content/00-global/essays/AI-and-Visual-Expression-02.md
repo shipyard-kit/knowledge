@@ -7,8 +7,7 @@ lang: zh
 status: published
 cover: /content/00-global/assets/cover-column.webp
 tags:
-  - open-platform
-  - architecture
+  - ai-collaboration
 ---
 
 # AI 与日常 · 我开始这样做视频

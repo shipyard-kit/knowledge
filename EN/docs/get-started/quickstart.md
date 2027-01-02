@@ -7,8 +7,7 @@ lang: en
 slug: quickstart
 status: published
 tags:
-- open-platform
-- architecture
+  - operations
 ---
 
 # Quickstart

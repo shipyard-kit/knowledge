@@ -7,8 +7,7 @@ lang: zh
 slug: overview
 status: published
 tags:
-- xconnect-zero
-- architecture
+  - architecture
 ---
 
 # 欢迎页

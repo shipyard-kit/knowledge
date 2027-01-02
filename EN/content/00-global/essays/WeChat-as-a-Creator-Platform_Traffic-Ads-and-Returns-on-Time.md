@@ -7,8 +7,7 @@ lang: en
 status: published
 cover: /content/00-global/assets/cover-column.webp
 tags:
-  - open-platform
-  - architecture
+  - operations
 ---
 
 # WeChat as a Creator Platform: Comparing ROI Across Text, Articles, and Video

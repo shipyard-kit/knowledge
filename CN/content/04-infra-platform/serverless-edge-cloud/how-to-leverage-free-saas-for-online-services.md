@@ -11,9 +11,6 @@ status: published
 tags:
   - multi-cloud
   - finops
-  - postgresql
-  - observability
-  - architecture
 legacy_suffix: zh
 ---
 

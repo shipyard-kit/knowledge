@@ -7,8 +7,7 @@ lang: en
 slug: publishing-workflow
 status: published
 tags:
-- open-platform
-- architecture
+  - operations
 ---
 
 # Publishing workflow

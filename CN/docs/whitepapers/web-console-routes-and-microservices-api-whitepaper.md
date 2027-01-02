@@ -6,7 +6,6 @@ doc_type: whitepaper
 lang: zh
 status: published
 tags:
-  - open-platform
   - networking
   - whitepaper
 ---

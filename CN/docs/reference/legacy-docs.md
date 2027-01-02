@@ -7,8 +7,7 @@ lang: zh
 slug: legacy-docs
 status: published
 tags:
-- open-platform
-- architecture
+  - operations
 ---
 
 # 历史文档映射

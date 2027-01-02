@@ -6,7 +6,6 @@ doc_type: blog
 lang: en
 status: published
 tags:
-  - open-platform
   - observability
   - finops
 ---

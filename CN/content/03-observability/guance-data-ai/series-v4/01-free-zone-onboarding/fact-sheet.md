@@ -6,7 +6,6 @@ doc_type: blog
 lang: zh
 status: published
 tags:
-  - open-platform
   - cloudflare
   - postgresql
   - observability

@@ -7,8 +7,7 @@ lang: en
 slug: overview
 status: published
 tags:
-- open-platform
-- architecture
+  - operations
 ---
 
 # Foundations overview

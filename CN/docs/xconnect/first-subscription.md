@@ -7,7 +7,6 @@ lang: zh
 status: published
 tags:
   - xconnect
-  - architecture
 ---
 
 # Shipyard 首期 · XConnect 个人首次订阅与开通

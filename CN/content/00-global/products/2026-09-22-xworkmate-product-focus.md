@@ -11,7 +11,6 @@ status: published
 tags:
   - xworkmate
   - ai-agents
-  - open-platform
 legacy_suffix: zh
 categories:
   - 产品动态

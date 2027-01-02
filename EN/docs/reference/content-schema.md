@@ -7,8 +7,7 @@ lang: en
 slug: content-schema
 status: published
 tags:
-- open-platform
-- architecture
+  - operations
 ---
 
 # Content schema

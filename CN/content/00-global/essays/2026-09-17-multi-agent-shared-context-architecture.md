@@ -8,7 +8,6 @@ status: published
 cover: /content/00-global/assets/cover-column.webp
 legacy_suffix: zh
 tags:
-  - open-platform
   - ai-agents
   - architecture
 ---

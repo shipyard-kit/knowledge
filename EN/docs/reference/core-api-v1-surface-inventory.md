@@ -7,7 +7,6 @@ lang: en
 slug: core-api-v1-surface-inventory
 status: published
 tags:
-  - open-platform
   - networking
 ---
 

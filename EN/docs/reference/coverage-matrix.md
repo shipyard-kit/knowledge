@@ -7,8 +7,7 @@ lang: en
 slug: coverage-matrix
 status: published
 tags:
-- open-platform
-- architecture
+  - operations
 ---
 
 # Coverage matrix
