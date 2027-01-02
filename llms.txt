@@ -45,6 +45,7 @@
 - [XWorkmate Cloud-Web 与本地客户端双向环境感知、跨平台 Ansible Pull 对齐与四层安全存储架构白皮书](https://xworktech.com/docs/whitepapers/xworkmate-bidirectional-env-sync-and-pqc-storage-whitepaper/)
 - [内容边缘累积阅读量统计架构白皮书：OINK 统一渲染、Cloudflare D1 日聚合与四源去重](https://xworktech.com/docs/whitepapers/content-edge-cumulative-page-views-whitepaper/)
 - [ZITADEL v4 零分叉内核、FluxGate 边缘代理与 LiteLLM 多云 IAM 统一架构白皮书](https://xworktech.com/docs/whitepapers/zitadel-fluxgate-litellm-multicloud-iam-whitepaper/)
+- [OIDC-First 多云统一身份架构与 ZITADEL v4 容量基线白皮书](https://xworktech.com/docs/whitepapers/oidc-first-multicloud-iam-and-zitadel-capacity-whitepaper/)
 
 ## Open Platform Solutions
 - [Apple Developer Program（组织号）注册攻略模板](https://xworktech.com/docs/open-platform/app-store-registration/apple_developer_program_org_guide/)

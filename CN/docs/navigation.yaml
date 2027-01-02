@@ -63,6 +63,8 @@ sections:
         href: /docs/whitepapers/content-edge-cumulative-page-views-whitepaper
       - title: ZITADEL v4 零分叉内核、FluxGate 边缘代理与 LiteLLM 多云 IAM 白皮书
         href: /docs/whitepapers/zitadel-fluxgate-litellm-multicloud-iam-whitepaper
+      - title: OIDC-First 多云统一身份架构与 ZITADEL v4 容量基线白皮书
+        href: /docs/whitepapers/oidc-first-multicloud-iam-and-zitadel-capacity-whitepaper
   - title: XWorkmate
     items:
       - title: XWorkmate 文档总览
